@@ -228,3 +228,4 @@ body.tone-bg .tn.t5{background:color-mix(in srgb,var(--t5) 32%,transparent)}
 .hz-pic.tb3{background:color-mix(in srgb,var(--t3) 26%,transparent)}.hz-pic.tb4{background:color-mix(in srgb,var(--t4) 26%,transparent)}
 .hz-pic.tb5{background:color-mix(in srgb,var(--t5) 26%,transparent)}
 body.tone-bg .tone-legend .tn{padding:0 6px}
+.node.n2{font-size:calc(24px*var(--k));white-space:nowrap;letter-spacing:-.04em}.node.n3{font-size:calc(17px*var(--k));white-space:nowrap;letter-spacing:-.06em}

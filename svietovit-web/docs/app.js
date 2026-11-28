@@ -161,6 +161,9 @@ const loadedCourses = new Set();
 async function ensureCourse(cid) {
   if (loadedCourses.has(cid)) return;
   PY.unpackArchive(await (await fetch("py/" + cid + ".zip")).arrayBuffer(), "zip", { extractDir: "/home/pyodide" });
+  if (cid === "han") {   // 汉字: działy tematyczne jako same znaki (langs/han_znaki.py), czyta je bridge.py
+    try { const r = await fetch("py/han_znaki.json"); if (r.ok) PY.FS.writeFile("/home/pyodide/han_znaki.json", await r.text()); } catch (e) {}
+  }
   loadedCourses.add(cid);
 }
 const SAVE_PREFIX = "sv:";
@@ -342,7 +345,7 @@ function pathTab() {
     }
     const marks = "●".repeat(u.crowns) + "○".repeat(H.max_crowns - u.crowns);
     out.push(h("button", { class: "unit" + (u.unlocked ? "" : " locked"), onclick: () => u.unlocked && unitSheet(u) },
-      h("div", { class: "node" }, u.icon || (u.i + 1)),
+      h("div", { class: "node" + ([...String(u.icon || "")].length > 2 ? " n3" : [...String(u.icon || "")].length > 1 ? " n2" : "") }, u.icon || (u.i + 1)),
       h("div", {}, h("div", { class: "nm", dir: "auto" }, u.title), h("div", { class: "cr" }, u.unlocked ? marks : t("locked")),
         u.cracked ? h("div", { class: "hint warn" }, t("repeat")) : (u.i === H.current ? h("div", { class: "hint" }, t("start_here")) : null))));
   });

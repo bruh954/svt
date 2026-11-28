@@ -4,7 +4,7 @@ Wszystkie funkcje przyjmują i zwracają napisy JSON (albo proste typy), żeby �
 Postęp każdego kursu zapisuje JavaScript (funkcja `save_hook`), tu nie dotykamy dysku.
 """
 import importlib
-import json
+import json, os, re
 import random
 import time
 
@@ -49,6 +49,8 @@ def _load(cid, lang, variant=None):
         C = importlib.import_module("courses.%s.content" % cid)
     if cid == "han":
         _han_no_strokes(E, C, lang)
+        if lang == "pl":       # działy tematyczne i polskie znaczenia są tylko w wersji PL
+            _han_chars_only(E)
     _modules[key] = (E, C)
     return E, C
 
@@ -67,6 +69,54 @@ def _han_no_strokes(E, C, lang):
     tr = getattr(C, "TRACKS", None)
     if isinstance(tr, dict) and "kreski" in tr:
         tr["kreski"] = "部首 · KLUCZE" if lang == "pl" else "部首 · RADICALS"
+
+
+def _han_chars_only(E):
+    """Kurs 汉字: działy tematyczne uczą samych znaków (dane: han_znaki.json obok bridge.py, z langs/han_znaki.py).
+    Działy HSK zostają ze słowami; znak, który przeszedł do działu tematycznego, znika z działu HSK (bez powtórek)."""
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "han_znaki.json")
+    units = getattr(E, "UNITS", None)
+    if units is None or not os.path.exists(p):
+        return
+    D = json.load(open(p, encoding="utf-8"))
+    rep = set(D["replace"])
+    if not any(u["id"] in rep for u in units):
+        return
+    E.PINYIN.update(D["pinyin"])
+    new_chars = {w[0] for nu in D["units"] for w in nu["words"]}
+    out, inserted = [], False
+    for u in units:
+        if u["id"] in rep:
+            if not inserted:
+                for nu in D["units"]:
+                    words = []
+                    for c, mean, ex, exm, hook in nu["words"]:
+                        note = ("Np. %s (%s): %s." % (ex, E.pron(ex), exm)) if ex else ""
+                        words.append((c, mean, None, (hook + " " + note).strip() or None))
+                    out.append({"id": nu["id"], "title": nu["title"], "icon": nu["icon"], "track": "znaki", "words": words})
+                inserted = True
+            continue
+        if not re.fullmatch(r"z\d+", u["id"]) and any(len(w[0]) == 1 and w[0] in new_chars for w in u.get("words", [])):
+            u["words"] = [w for w in u["words"] if not (len(w[0]) == 1 and w[0] in new_chars)]
+            if not u["words"] and not u.get("letters"):
+                u["hidden"] = True
+                u["track"] = "_ukryte"
+        out.append(u)
+    units[:] = out
+    old = dict(E.WORDS)
+    E.WORDS.clear()
+    for ui, u in enumerate(units):
+        for lt in u.get("letters", []):
+            w = old.get("lit:" + lt[0])
+            if w:
+                w["unit"] = ui; E.WORDS[w["id"]] = w
+        for f, pl, cog, hook in u.get("words", []):
+            w = old.get(f) or {"id": f, "form": f, "tr": E.pron(f), "pl": pl, "cog": cog, "hook": hook,
+                                "letter": False, "glag": False}
+            w.update(pn=E.pn(f), tr=E.pron(f), unit=ui)
+            if f not in old or u["id"].startswith("c"):
+                w.update(pl=pl, hook=hook)
+            E.WORDS[f] = w
 
 
 # Serbski: łacinka <-> cyrylica (identyfikatory słów w zapisie postępu są zawsze łacińskie)
