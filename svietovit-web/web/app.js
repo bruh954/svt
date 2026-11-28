@@ -304,7 +304,7 @@ async function enterCourse(cid) {
   if (!loadedCourses.has(cid)) { const m = BYID[cid]; show(h("div", { class: "boot", style: "color:" + m.accent }, h("div", { class: "boot-glyph", dir: "auto" }, m.glyph), h("div", {}, m.native))); try { await ensureCourse(cid); } catch (e) { toast(t("err") + " " + e); return showHub(); } }
   track("course_open", { course: cid });
   cur.cid = cid; cur.tab = "path";
-  if (HZ_COURSES.has(cid)) loadHZ();
+  if (HZ_FILE[cid]) loadHZ(HZ_FILE[cid]);
   B.open_course(cid, LANG, store.get(SAVE_PREFIX + cid, ""));
   document.body.classList.toggle("rtl-course", rtl());
   refreshHome();
@@ -518,14 +518,15 @@ function setReady(v) { cur.L.ready = v; cur.L.main.disabled = !v; }
 const hookEl = (txt) => txt ? h("div", { class: "hook", dir: "auto" }, h("b", {}, t("remember")), txt) : null;
 const speakBtn = (txt) => canSpeak() ? h("button", { class: "btn ghost", style: "width:auto;margin:0 auto;padding:8px 18px", onclick: () => speak(txt) }, "🔊 " + t("listen")) : null;
 
-// Kafelki znaków chińskich: każdy składnik w innym kolorze, część fonetyczna zawsze czerwona (dane: py/hz.json)
-const HZ_COURSES = new Set(["han", "hanzi_hero"]);
+// Kafelki znaków: każdy składnik w innym kolorze; w chińskim część fonetyczna zawsze czerwona (py/hz.json),
+// w japońskim same składniki, bez wymowy (py/kanji.json)
+const HZ_FILE = { han: "hz", hanzi_hero: "hz", kana: "kanji", nihon: "kanji" };
 const HZ_COL = ["#2A6FB0", "#3E8A3A", "#7B4FA0", "#B7791F", "#1E8A8A", "#8A5A3C", "#4A5A9A", "#6A8A2A", "#9A4A7A", "#3A6A6A"];
 const HZ_RED = "#C0392B";
-let HZ = null, HZ_P = null;
-function loadHZ() {
-  if (!HZ_P) HZ_P = fetch("py/hz.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (HZ = d));
-  return HZ_P;
+const HZ = {}, HZ_P = {};
+function loadHZ(f) {
+  if (!HZ_P[f]) HZ_P[f] = fetch("py/" + f + ".json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (HZ[f] = d));
+  return HZ_P[f];
 }
 function hzColors(comps) {
   let k = 0;
@@ -545,15 +546,17 @@ function hzTile(ch, d) {
   return h("div", { class: "hz-tile" }, pic, h("div", { class: "hz-chips" }, chips));
 }
 function hzTiles(form) {
-  if (!HZ_COURSES.has(cur.cid) || !form) return null;
+  const f = HZ_FILE[cur.cid];
+  if (!f || !form) return null;
   const box = h("div", { class: "hz-tiles" });
   const fill = () => {
-    const chars = [...new Set([...String(form)])].filter(c => HZ && HZ[c] && HZ[c][1].length > 1);
+    const D = HZ[f] || {};
+    const chars = [...new Set([...String(form)])].filter(c => D[c] && D[c][1].length > 1);
     if (!chars.length) { box.remove(); return; }
-    put(box, chars.map(c => hzTile(c, HZ[c])));
-    if (chars.some(c => HZ[c][1].some(x => x[1] === "p"))) put(box, h("div", { class: "hz-note" }, t("hz_note")));
+    put(box, chars.map(c => hzTile(c, D[c])));
+    if (chars.some(c => D[c][1].some(x => x[1] === "p"))) put(box, h("div", { class: "hz-note" }, t("hz_note")));
   };
-  if (HZ) fill(); else loadHZ().then(fill);
+  if (HZ[f]) fill(); else loadHZ(f).then(fill);
   return box;
 }
 
