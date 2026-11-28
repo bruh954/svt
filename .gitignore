@@ -3,3 +3,4 @@ android/.gradle/
 android/app/build/
 android/build/
 svietovit-web/langs/.mmah/
+__pycache__/
