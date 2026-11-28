@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: izbiram = wybieram (izbirati), boste = będziecie; będzie pan (kaj boste pili? = co pan będzie pił?), pili = pili; pił (od piti), bi = by (rad bi = chciałbym), mlekom = mlekiem (z mlekom = z mlekiem), s = z (s sirom = z serem), sladkorjem = cukrem (s sladkorjem = z cukrem), sladkorja = cukru (dopełniacz: brez sladkorja), vode = wody (dopełniacz od voda), jedli = jedli; jadł (od jesti), žemljo = bułkę (biernik od žemlja), maslom = masłem (z maslom = z masłem), sirom = serem (s sirom = z serem), torte = tortu, ciasta (dopełniacz od torta), izvolite = proszę (gdy coś podajemy); proszę bardzo, vaša = pana, pani, wasza (vaša kava = pana kawa), tek = apetyt (dober tek = smacznego), koga = kogo (biernik od kdo), čakate = czekacie; czeka pan (čakati), čakam = czekam (čakati), želite = życzycie; życzy pan (želite še kaj? = czy życzy pan sobie coś jeszcze?), to = to
+Nowe słowa: izbiram = wybieram (izbirati), boste = będziecie; będzie pan (kaj boste pili? = co pan będzie pił?), pili = pili; pił (od piti), bi = by (rad bi = chciałbym), mlekom = mlekiem (z mlekom = z mlekiem), s = z (s sirom = z serem), sladkorjem = cukrem (s sladkorjem = z cukrem), sladkorja = cukru (dopełniacz: brez sladkorja), vode = wody (dopełniacz od voda), jedli = jedli; jadł (od jesti), žemljo = bułkę (biernik od žemlja), maslom = masłem (z maslom = z masłem), sirom = serem (s sirom = z serem), torte = tortu, ciasta (dopełniacz od torta), izvolite = proszę (gdy coś podajemy); proszę bardzo, vaša = pana, pani, wasza (vaša kava = pana kawa), tek = apetyt (dober tek = smacznego), koga = kogo (biernik od kdo), čakate = czekacie; czeka pan (čakati), čakam = czekam (čakati), želite = życzycie; życzy pan (želite še kaj? = czy życzy pan sobie coś jeszcze?), to = to, Mateja = Mateja (biernik od Matej), Matej = Matej (imię)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -31,7 +31,8 @@ Nowe słowa: izbiram = wybieram (izbirati), boste = będziecie; będzie pan (kaj
 | 9 | Izvolite, vaša kava, žemlja in torta. Dober tek! *(Proszę, pana kawa, bułka i ciasto. Smacznego!)* | **Hvala!** *(Podziękuj kelnerowi.)* | Dziękujesz: hvala. |
 | 10 | Koga čakate? *(Na kogo pan czeka?)* | **Čakam prijatelja.** *(Powiedz, że czekasz na kolegę.)* | „Czekać na kogoś” to po prostu čakati koga (biernik): čakam prijatelja. |
 | 11 | Želite še kaj? *(Czy życzy pan sobie coś jeszcze?)* | **Ne, hvala, to je vse.** *(Odmów: to już wszystko.)* | „To wszystko” to to je vse. |
-| 12 | Prosim! *(Proszę bardzo!)* | — |  |
+| 12 | Ali koga čakate? *(Czy czeka pan na kogoś?)* | **Da, čakam prijatelja Mateja.** *(Powiedz, że czekasz na kolegę Mateja.)* · warianty: Da, čakam Mateja. | Po „čakati” stoi biernik: prijatelja Mateja. |
+| 13 | Matej? To pismo je za vas! *(Matej? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
@@ -42,7 +43,7 @@ Nowe słowa: imamo = mamy, žemlje = bułki, jajca = jajka (l. mn. od jajce), vz
 
 *Scena:* Następnego ranka. Matej czeka już przy stoliku, a kelner przyjmuje zamówienia. Matej prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Matej się śmieje: „Govoriš kot pravi Ljubljančan!” Ciasto dla mamy zapakowane, a Matej obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Matej musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Matej dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Matej się śmieje: „Govoriš kot pravi Ljubljančan!” Ciasto dla mamy zapakowane, a Matej przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Matej musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Matej dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Dober dan! Imamo žemlje in jajca. Želite zajtrk? *(Dzień dobry! Mamy bułki i jajka. Czy życzy pan sobie śniadanie?)* | **Da, rad bi zajtrk.** *(Powiedz, że chcesz zjeść śniadanie.)* | „Rad bi zajtrk” to „chciałbym śniadanie”; zajtrk to biernik (taki sam jak mianownik). |
 | 2 | Kaj boste vzeli? *(Co pan weźmie?)* | **Vzel bom žemljo in jajce.** *(Zamów bułkę i jajko.)* | „Wezmę” to vzel bom (mężczyzna); žemljo to biernik od žemlja, a jajce (nijaki) nie zmienia formy. |
@@ -64,7 +65,7 @@ Nowe słowa: mizo = stół (biernik od miza), sedel = siedział; siedzieć (rad 
 |---|---|---|---|
 
 *Scena:* Po południu. Matej pracuje, więc umówiłeś się z jego siostrą Niną. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Nina jest zachwycona: „Zdaj razumem, zakaj Matej tako govori o tebi!” Zaprasza cię na wieczór do znajomych Mateja. · partial: Obiad się udał, ale Nina musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Nina patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Mogoče kdaj drugič.”
 
 | 1 | Dober dan! Želite mizo za dva? *(Dzień dobry! Czy życzy pan sobie stolik dla dwóch osób?)* | **Da, mizo za dva, prosim.** *(Zgódź się: stolik dla dwóch osób.)* | „Dla dwóch” to za dva; miza jest rodzaju żeńskiego, więc biernik: mizo. |
@@ -77,7 +78,7 @@ Nowe słowa: mizo = stół (biernik od miza), sedel = siedział; siedzieć (rad 
 | 8 | Torta stane štiri evre. *(Ciasto kosztuje cztery euro.)* | **To ni preveč drago. Vzel bom kos.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „To nie za drogo” to to ni preveč drago. |
 | 9 | Želite torto zdaj ali pozneje? *(Czy życzy pan sobie ciasto teraz, czy później?)* | **Torto bi rad pozneje.** *(Powiedz, że ciasto chcesz później.)* | „Później” to pozneje; torta w bierniku: torto. |
 | 10 | Seveda. Še kozarec vode? *(Oczywiście. Jeszcze szklankę wody?)* | **Ne, hvala. Imam dovolj.** *(Grzecznie odmów: masz dość.)* | „Mam dość” to imam dovolj. |
-| 11 | Z veseljem! Trenutek, prosim. *(Chętnie! Chwileczkę.)* | — |  |
+| 11 | Seveda. Dober tek! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -99,7 +100,7 @@ Nowe słowa: govorite = mówicie; mówi pan (govoriti), slovensko = po słoweńs
 | 7 | Ali vam je juha všeč? *(Czy zupa panu smakuje?)* | **Juha je zelo dobra, ampak malo vroča.** *(Pochwal zupę, ale zaznacz, że jest gorąca.)* | „Trochę” to malo; vroča to forma żeńska (juha jest rodzaju żeńskiego). |
 | 8 | Boste še pivo? *(Czy będzie pan jeszcze piwo?)* | **Ne, hvala, zdaj bi rad kavo.** *(Odmów i powiedz, że teraz chcesz kawę.)* | „Teraz” to zdaj; kavo to biernik od kava. |
 | 9 | Ste študent? *(Czy jest pan studentem?)* | **Ne, sem učitelj.** *(Zaprzecz: jesteś nauczycielem.)* | W słoweńskim przy zawodzie nie ma przedimka: sem učitelj. |
-| 10 | Seveda. Še kaj? *(Oczywiście. Coś jeszcze?)* | **Ne, hvala, to je vse.** *(Odmów: to wszystko.)* | „To wszystko” to to je vse. |
+| 10 | To je lepo! Še kaj? *(To ładnie! Coś jeszcze?)* | **Ne, hvala, to je vse.** *(Odmów: to wszystko.)* | „To wszystko” to to je vse. |
 | 11 | Trenutek, prosim! *(Chwileczkę!)* | — |  |
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
@@ -109,8 +110,8 @@ Nowe słowa: jajcem = jajkiem (z jajcem = z jajkiem), priporočate = polecacie; 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Lublanie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Matej ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Lublanie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Matej ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od gospe Novak”. Biegniesz na dworzec, a tam czeka Matej. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Dobro jutro! Kaj boste pili? *(Dzień dobry! Co pan będzie pił?)* | **Dobro jutro! Rad bi kavo z mlekom, ampak brez sladkorja, prosim.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | Po „z” i „brez” rzeczownik w odpowiednim przypadku: z mlekom, brez sladkorja. |
@@ -169,7 +170,7 @@ Nowe słowa: ob = przy (ob oknu = przy oknie), okna = okna (dopełniacz od okno)
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Matej siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Mariboru bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Vse je v redu!” Matej robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Lublany. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Matej pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Matej, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Vse je v redu!” Matej przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Lublany. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Matej pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Matej, a ty dostajesz upomnienie.
 
 | 1 | Dober dan! Vašo vozovnico, prosim. *(Dzień dobry! Pański bilet, proszę.)* | **Tukaj je moja vozovnica.** *(Pokaż bilet.)* | „Oto” przy liczbie pojedynczej to tukaj je. |
 | 2 | Hvala. Želite sedeti ob oknu? *(Dziękuję. Czy życzy pan sobie siedzieć przy oknie?)* | **Da, ob oknu, prosim.** (dobra); złe: Ne, hvala, ne želim okna.; Da, rad bi plačal. | Konduktor pyta o miejsce, nie o płacenie.; Przy oknie to ob oknu, a nie „ne želim okna”. |
@@ -196,7 +197,7 @@ Nowe słowa: mladenič = młodzieniec, młody człowiek, kajne = prawda? (na ko�
 *Zakończenia:* win: Babcia Maria klepie ławkę obok siebie: „Sedite, Pavel!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Babcia Maria zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Babcia Maria nigdy się nie zniechęca.
 
 | 1 | Dober dan, mladenič! Danes je lepo vreme, kajne? *(Dzień dobry, młody człowieku! Dziś jest ładna pogoda, prawda?)* | **Da, danes je lepo vreme.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Da, vreme je danes lepo.;Da, lepo je vreme. |  |
-| 2 | Da, sonce greje! Jaz sem Marija. Kako vam je ime? *(Tak, słońce grzeje! Jestem Maria. Jak się Pan nazywa?)* | **Ime mi je Pavel.** *(Powiedz, jak się nazywasz.)* · warianty: Jaz sem Pavel.;Sem Pavel.;Pavel sem. |  |
+| 2 | Da, sonce greje! Jaz sem Marija. Kako vam je ime? *(Tak, słońce grzeje! Jestem Maria. Jak się Pan nazywa?)* | **Ime mi je Pavel.** *(Przedstaw się: masz na imię Pavel.)* · warianty: Jaz sem Pavel.;Sem Pavel.;Pavel sem. |  |
 | 3 | Pavel! To je lepo ime. Ali živite tukaj? *(Pavel! To ładne imię. Mieszka Pan tutaj?)* | **Ne, ne živim tukaj. Sem iz Poljske.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Ne, tukaj ne živim. Sem iz Poljske. | Najpierw krótko „nie”, potem „jestem z Polski”. |
 | 4 | Iz Poljske! To je daleč. Ali se želite usesti? *(Z Polski! To daleko. Nie usiądzie Pan?)* | **Da, rad. Hvala!** *(Zgódź się i podziękuj.)* · warianty: Da, hvala, rad. |  |
 | 5 | Prosim! Tukaj je prostor. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -381,7 +382,7 @@ Nowe słowa: kupil = kupił (kupiti), jabolka = jabłka, groša = grosze (dual o
 | 2 | Kruh stane dva groša in sir stane tri groše. *(Chleb kosztuje dwa grosze, a ser trzy grosze.)* | **Koliko stane vse skupaj?** *(Zapytaj, ile to kosztuje razem.)* · warianty: Koliko je to skupaj? |  |
 | 3 | To je skupaj pet grošev. Kako boš plačal? *(To będzie pięć groszy. Jak chcesz zapłacić?)* | **Plačal bom s kovanci.** (dobra); złe: Plačal bom z evri.;Plačal bom s kartico. · ŚMIERTELNE | Euro wprowadzono dopiero w 2002 roku. ; Karty płatnicze to wynalazek XX wieku. W 1450 roku płaci się monetami. |
 | 4 | Dobro, kovanci. Čudna oblačila imaš. Kaj je to? *(Dobrze, monety. Twoje ubranie jest dziwne. Co to jest?)* | **To je moda iz vzhoda.** (dobra); złe: To je majica.;To so kavbojke in superge. · ŚMIERTELNE | T-shirty pojawiły się w XX wieku, a kupcowa nigdy takiego nie widziała. ; Dżinsy i adidasy to rzeczy z dwudziestego wieku. Kupcowa zawołałaby straż. |
-| 5 | Iz vzhoda, aha. Župan te hoče videti. Boš šel z mano? *(Z Wschodu, aha. Burmistrz chce cię zobaczyć. Pójdziesz ze mną?)* | **Da, grem s teboj.** *(Zgódź się i idź z nią.)* · warianty: Da, pojdem s teboj. |  |
+| 5 | Iz vzhoda, aha. Župan te hoče videti. Boš šel z mano? *(Ze wschodu, aha. Burmistrz chce cię zobaczyć. Pójdziesz ze mną?)* | **Da, grem s teboj.** *(Zgódź się i idź z nią.)* · warianty: Da, pojdem s teboj. |  |
 | 6 | Pa pojdi! Mestna hiša je tam. *(No to chodź! Ratusz jest tam.)* | — |  |
 
 ### Poziom 4: Burmistrz  (typed=0.5, hint=letters, cierpliwość 4)
@@ -400,7 +401,7 @@ Nowe słowa: tvoji = twojej (tvoja), roki = ręce (miejscownik od roka), zapestn
 | 3 | Samo zapestnica? Koliko je ura? Saj imaš uro. *(Tylko bransoleta? Która godzina? Przecież masz zegarek.)* | **Nimam ure. Sonce kaže poldne.** (dobra); złe: Je štirinajst ur trideset minut.;Pogledam v mobilnik. · ŚMIERTELNE | Dokładna godzina z minutami to nowoczesny sposób liczenia czasu. ; Telefon to rzecz z przyszłości. Burmistrz uznałby ją za czarodziejską. |
 | 4 | Poldne, dobro. Katero leto imamo? *(Południe, dobrze. Który mamy rok?)* | **Imamo leto tisoč štiristo petdeset.** (dobra); złe: Imamo leto dva tisoč.;Ne vem. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast. ; Wczoraj karczmarz powiedział ci, że jest rok 1450. Burmistrz uznałby, że coś ukrywasz. |
 | 5 | Dobro. Pravijo, da imaš čarobno skrinjico. Je to res? *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **Ne, nobene čarobne skrinjice nimam.** (dobra); złe: Da, to je mobilnik.;Da, sem iz prihodnosti. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest. ; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Dobro. Že je pozno. Kam greš zdaj? *(Dobrze. Już późno. Dokąd teraz idziesz?)* | **Grem nazaj k vratom.** (dobra); złe: Grem k stroju časa.;Grem k avtu. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź. ; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
+| 6 | Dobro. Kam greš zdaj? *(Dobrze. Dokąd teraz idziesz?)* | **Grem nazaj k vratom.** (dobra); złe: Grem k stroju časa.;Grem k avtu. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź. ; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
 | 7 | Dobro, pojdi torej. Srečno pot! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -445,7 +446,7 @@ Nowe słowa: novinarka = dziennikarka, občinski = gminny, miejski, svetnik = ra
 | 2 | Razumem. Poznate podjetnika gospoda Vrabca. Ali je vaš prijatelj? *(Rozumiem. Zna Pan biznesmena, pana Vrabca. Czy to Pana przyjaciel?)* | **Ne, je samo znanec.** *(Zaprzecz: to tylko znajomy.)* · warianty: Ne, samo malo ga poznam. |  |
 | 3 | Samo znanec, dobro. Imate nov avto. Od kod imate denar? *(Tylko znajomy, dobrze. Ma Pan nowy samochód. Skąd ma Pan pieniądze?)* | **Kupil sem ga pošteno.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Avto sem kupil pošteno. |  |
 | 4 | Pošteno, aha. Ste kdaj vzeli podkupnino? *(Uczciwie, aha. Czy kiedykolwiek wziął Pan łapówkę?)* | **Ne, nikoli nisem vzel podkupnine.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Ne, nikoli nisem vzel nobene podkupnine. | Zaprzeczenie ze słowem „nigdy” musi być stanowcze. |
-| 5 | Nikoli? Poglejte, tukaj je fotografija. Na njej ste vi, gospod Vrabec in kuverta. *(Nigdy? Proszę spojrzeć, oto zdjęcie. Widać na nim Pana, pana Vrabca i kopertę.)* | **Teh ljudi ne poznam.** *(Powiedz, że nie znasz tych ludzi.)* · warianty: Teh ljudi sploh ne poznam. |  |
+| 5 | Nikoli? Poglejte, tukaj je fotografija. Na njej ste vi, gospod Vrabec in kuverta. *(Nigdy? Proszę spojrzeć, oto zdjęcie. Widać na nim Pana, pana Vrabca i kopertę.)* | **To nisem jaz.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | „Nisem” to przeczenie od sem (jestem). |
 | 6 | Ta fotografija je stara. Volivci bodo kmalu pozabili na to. *(Zdjęcie jest stare. Wyborcy wkrótce o tym zapomną.)* | **Ta fotografija ni pomembna.** *(Zlekceważ zdjęcie: nie jest ważne.)* · warianty: Ta fotografija sploh ni pomembna. |  |
 | 7 | Neka priča pravi, da ste vzeli denar. *(Jedna świadkini twierdzi, że wziął Pan pieniądze.)* | **To ni res. Priča laže.** (dobra); złe: Da, priča ima prav.;Jaz sem priča. | Zaprzeczasz i nazywasz świadkinię kłamczynią. ; Przyznajesz się, więc przegrywasz. ; Nie jesteś świadkiem, tylko podejrzanym. |
 | 8 | Hvala za pogovor. Želite še kaj dodati? *(Dziękuję za wywiad. Czy chce Pan jeszcze coś dodać?)* | **Da, nedolžen sem.** *(Powiedz na koniec, że jesteś niewinny.)* · warianty: Da, rad bi rekel, da sem nedolžen. |  |
@@ -468,7 +469,7 @@ Nowe słowa: državni = państwowy, tožilec = prokurator, Zupan = Zupan (nazwis
 | 4 | Imate pravico do molka. Brez dokazov ni suma. To vemo oba. *(Ma Pan prawo milczeć. Bez dowodów nie ma podejrzenia. Wiemy to obaj.)* | **Nimate nobenih dokazov.** *(Powiedz prokuratorowi, że nie ma dowodów.)* · warianty: Vi nimate nobenih dokazov. |  |
 | 5 | Še ne. Ampak morda bo obtožnica. Kaj porečete na to? *(Jeszcze nie. Ale być może będzie akt oskarżenia. Co Pan na to?)* | **Nedolžen sem.** (dobra); złe: Kriv sem.;To sem bil jaz. | „Niewinny” to słowo, które chcesz tu powiedzieć. ; „Winny” to przyznanie się. ; „To byłem ja” to też przyznanie się. |
 | 6 | Niste krivi, kajne? Gospod Vrabec pravi, da vam je dal kuverto. *(Nie jest Pan winny, tak? Pan Vrabec mówi, że dał Panu kopertę.)* | **To je laž! Nikoli nisem vzel kuverte.** *(Zaprzecz: to kłamstwo, nigdy nie wziąłeś koperty.)* · warianty: To je laž! Nobene kuverte nisem vzel. |  |
-| 7 | Potem povejte to še enkrat pod prisego. Ste vzeli denar od gospoda Vrabca? *(Powiedz to więc jeszcze raz, pod przysięgą. Czy wziął Pan pieniądze od pana Vrabca?)* | **Ne, nisem vzel nobenega denarja od gospoda Vrabca.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy.)* · warianty: Ne, od gospoda Vrabca nisem vzel nobenega denarja. · ŚMIERTELNE | Jedna wpadka i koniec. |
+| 7 | Potem povejte to še enkrat pod prisego. Ste vzeli denar od gospoda Vrabca? *(Proszę więc powtórzyć pod przysięgą. Czy wziął Pan pieniądze od pana Vrabca?)* | **Ne, nisem vzel nobenega denarja od gospoda Vrabca.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy.)* · warianty: Ne, od gospoda Vrabca nisem vzel nobenega denarja. · ŚMIERTELNE | Jedna wpadka i koniec. |
 | 8 | Dobro. Vi ste župan. Nimam več vprašanj. *(Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.)* | — |  |
 
 ### Poziom 4: Poslanec  (typed=0.6, hint=letters, cierpliwość 4)
@@ -500,7 +501,7 @@ Nowe słowa: živo = żywo (v živo = na żywo), televiziji = telewizji (miejsco
 
 *Scena:* Studio telewizyjne, wywiad na żywo. Jesteś ministrem i siedzisz naprzeciw pana Zimy, prowadzącego wiadomości. Na ekranie nagle pojawia się stary dokument z afery „Afera Kukavica”.  
 *Cel:* Wyjdź ze studia nadal jako minister: nie daj się zapędzić w pułapkę na żywo.  
-*Zakończenia:* win: Zima kończy wywiad: „Hvala, gospod minister.” Sondaże rosną. Pan Vrabec dzwoni: „Dobrá práca!” · partial: Wywiad kończy się remisem. Opozycja domaga się dymisji, ale premier cię broni. · fail: Na wizji uciekasz od odpowiedzi, a widzowie wszystko widzą. Rano gazety krzyczą: „Odstop!”
+*Zakończenia:* win: Zima kończy wywiad: „Hvala, gospod minister.” Sondaże rosną. Pan Vrabec dzwoni: „Dobro opravljeno!” · partial: Wywiad kończy się remisem. Opozycja domaga się dymisji, ale premier cię broni. · fail: Na wizji uciekasz od odpowiedzi, a widzowie wszystko widzą. Rano gazety krzyczą: „Odstop!”
 
 | 1 | Dober večer! V živo smo na televiziji. Ste pripravljeni, gospod minister? *(Dobry wieczór! Jesteśmy na żywo w telewizji. Jest Pan gotów, panie ministrze?)* | **Da, pripravljen sem.** *(Potwierdź, że jesteś gotów.)* · warianty: Da, popolnoma sem pripravljen. |  |
 | 2 | Dobro. Opozicija trdi, da je okoli afere Kukavica škandal. *(Dobrze. Opozycja twierdzi, że wokół afery jest skandal.)* | **To ni škandal. To je kampanja.** *(Zbagatelizuj: to nie skandal, tylko kampania.)* · warianty: To ni noben škandal. To je kampanja. |  |
@@ -521,7 +522,7 @@ Nowe słowa: razpravi = debacie (miejscownik od razprava), Medved = Medved (nazw
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera. Naprzeciw stoi Pani Medved z partii „Nova iskrenost” i jej teczka z aferą „Afera Kukavica”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Vrabca leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Medved kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidat laže.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Vrabca leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Medved kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidat laže.”
 
 | 1 | Dobrodošli na razpravi! Gospa Medved, gospod kandidat, prosim. *(Witamy na debacie! Pani Medved, panie kandydacie, proszę.)* | **Dober večer. Želim postati predsednik vlade.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* · warianty: Dober večer. Rad bi postal predsednik vlade. |  |
 | 2 | Sem iz stranke Nova iskrenost. Povejte resnico, gospod kandidat! *(Jestem z partii „Nova iskrenost”. Niech Pan mówi prawdę, panie kandydacie!)* | **Jaz vedno govorim resnico.** *(Zapewnij, że zawsze mówisz prawdę.)* · warianty: Vedno govorim resnico. |  |
@@ -592,7 +593,7 @@ Nowe słowa: Oprostite = przepraszam, zamudo = opóźnienie (biernik od zamuda),
 *Zakończenia:* win: Biegniesz do nowej bramki i wsiadasz jako jeden z ostatnich. Pracownik zamyka drzwi: „To je bilo za las!” · partial: Znalazłeś w końcu właściwą bramkę, choć po drodze kilka razy musiałeś dopytywać. Wchodzisz na pokład spocony. · fail: Zrozumiałeś komunikat na opak i czekasz przy złej bramce. Kiedy orientujesz się w błędzie, drzwi samolotu są już zamknięte.
 
 | 1 | Oprostite! Ste potnik na letu v Varšavo? *(Przepraszam! Czy jest Pan pasażerem lotu do Warszawy?)* | **Da. Moj let ima zamudo, kajne?** *(Potwierdź i zapytaj, czy twój lot jest spóźniony.)* · warianty: Da, moj let ima zamudo, kajne? |  |
-| 2 | Da, let ima štirideset minut zamude. Vkrcavanje se začne ob enajstih. *(Tak, lot ma czterdzieści minut spóźnienia. Wejście na pokład zacznie się o jedenastej.)* | **Kdaj je vkrcavanje? Letim na poroko.** *(Zapytaj, kiedy jest wejście na pokład, i dodaj, że lecisz na ślub.)* · warianty: Kdaj je vkrcavanje? Letim tja na poroko. |  |
+| 2 | Da, let ima štirideset minut zamude. *(Tak, lot ma czterdzieści minut spóźnienia.)* | **Kdaj je vkrcavanje? Letim na poroko.** *(Zapytaj, kiedy jest wejście na pokład, i dodaj, że lecisz na ślub.)* · warianty: Kdaj je vkrcavanje? Letim tja na poroko. |  |
 | 3 | Poroka, to je lepo! Vkrcavanje je ob enajstih. Ali morate presedati v Varšavi? *(Ślub, jak pięknie! Wejście na pokład jest o jedenastej. Czy musi Pan przesiadać się w Warszawie?)* | **Ne, letim naravnost v Varšavo.** *(Odpowiedz, że nie, lecisz bezpośrednio.)* · warianty: Ne, letim v Varšavo naravnost. |  |
 | 4 | Dobro, naravnost. Pozor, obvestilo! Let v Varšavo zdaj odleti z izhoda pet. Izhod dvanajst je zaprt. Ste razumeli? Kam greste? *(Dobrze, bezpośrednio. Uwaga, ogłoszenie! Lot do Warszawy odlatuje teraz z bramki 5. Bramka 12 jest zamknięta. Czy Pan zrozumiał? Dokąd Pan idzie?)* | **Grem k izhodu pet.** (dobra); złe: Ostanem pri izhodu dvanajst.;Grem ven iz letališča. · ŚMIERTELNE | Bramka 12 jest zamknięta, więc czekanie tam kończy się spóźnieniem. ; To wyjście z lotniska, a nie bramka do samolotu. |
 | 5 | Torej hitro! Vstopno kartico, prosim. Lahko vstopite. *(Więc szybko! Karta pokładowa, proszę. Może Pan już wsiadać.)* | **Tukaj je moja vstopna kartica. Vstopam.** *(Podaj kartę i powiedz, że już wsiadasz.)* · warianty: Tukaj je moja vstopna kartica. Že vstopam. |  |
@@ -614,8 +615,9 @@ Nowe słowa: krovu = pokładzie (miejscownik od krov), predal = schowek, szuflad
 | 3 | Odlično. Prosim, pripnite se. Takoj vzletimo. *(Doskonale. Proszę zapiąć pasy. Za chwilę startujemy.)* | **Da, pripenjam se.** *(Powiedz, że zapinasz pas.)* · warianty: Da, že se pripenjam. |  |
 | 4 | Pripeti ste, odlično. Boste kaj pili? *(Pas zapięty, świetnie. Czy chce Pan coś do picia?)* | **Da, kavo, prosim.** *(Poproś o kawę.)* · warianty: Da, prosim kavo. |  |
 | 5 | Izvolite vašo kavo. Bi radi še kaj vprašali? *(Oto Pana kawa. Czy chce Pan jeszcze o coś zapytać?)* | **Kdaj bomo pristali v Varšavi?** *(Zapytaj, kiedy lądujecie w Warszawie.)* · warianty: Kdaj bomo v Varšavi? |  |
-| 6 | Pristali bomo čez deset minut. Prihod je pravočasen. *(Lądujemy za dziesięć minut. Przylot jest punktualny.)* | **Hvala! Kje je mejna kontrola, prosim?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* · warianty: Hvala! Kje je tukaj mejna kontrola? |  |
-| 7 | Mejna kontrola je levo. Potem je trak za prtljago in nato carina. Kam boste šli najprej? *(Kontrola paszportowa jest po lewej. Potem jest taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Najprej grem na mejno kontrolo.** (dobra); złe: Najprej grem na carino.;Najprej grem k traku za prtljago. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki. ; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Točno tako! Nato k traku za prtljago. Vaš kovček pride na traku štiri. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Hvala! Vzel bom kovček s traku.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Hvala! S traku bom vzel kovček. |  |
-| 9 | Dobro. Imate kaj za carinjenje? To vpraša carinik. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Ne, nimam nič za carinjenje.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Ne, nič za carinjenje nimam. |  |
-| 10 | Potem je vse v redu. Dobrodošli na Poljskem in lepo se zabavajte na poroki! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+| 6 | Pristali bomo čez deset minut. *(Lądujemy za dziesięć minut.)* | **Hvala!** *(Podziękuj stewardesie.)* |  |
+| 7 | Prihod je pravočasen. *(Przylot jest punktualny.)* | **Hvala! Kje je mejna kontrola, prosim?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* · warianty: Hvala! Kje je tukaj mejna kontrola? |  |
+| 8 | Mejna kontrola je levo. Potem je trak za prtljago in nato carina. Kam boste šli najprej? *(Kontrola paszportowa jest po lewej. Potem jest taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Najprej grem na mejno kontrolo.** (dobra); złe: Najprej grem na carino.;Najprej grem k traku za prtljago. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki. ; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Točno tako! Nato k traku za prtljago. Vaš kovček pride na traku štiri. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Hvala! Vzel bom kovček s traku.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Hvala! S traku bom vzel kovček. |  |
+| 10 | Dobro. Imate kaj za carinjenje? To vpraša carinik. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Ne, nimam nič za carinjenje.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Ne, nič za carinjenje nimam. |  |
+| 11 | Potem je vse v redu. Dobrodošli na Poljskem in lepo se zabavajte na poroki! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |

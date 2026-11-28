@@ -41,13 +41,21 @@ w большо́е | duże (спаси́бо большо́е = wielkie dzięki)
 t Вот ваш ко́фе и ва́ша бу́лочка. Прия́тного аппети́та! | Oto pana kawa i bułka. Smacznego! | Спаси́бо большо́е! | Podziękuj kelnerowi. | Dziękujesz: спасибо большое.
 w что́-нибудь | coś, cokolwiek
 t Что́-нибудь ещё? | Czy coś jeszcze? | Нет, спаси́бо, э́то всё. | Odmów: to już wszystko. | „To wszystko” to это всё.
-e Пожа́луйста! | Proszę bardzo!
+w кого́-нибудь | kogoś (biernik od кто-нибудь)
+w ждёте | czekacie; czeka pan (ждать)
+w жду | czekam (ждать)
+w дру́га | przyjaciela (biernik od друг)
+w И́горя | Igora (biernik)
+w И́горь | Igor (imię)
+w вас | was, pana (forma grzecznościowa)
+t Вы кого́-нибудь ждёте? | Czy czeka pan na kogoś? | Да, я жду дру́га И́горя. | Powiedz, że czekasz na kolegę Igora. | Po „ждать” stoi biernik (lub dopełniacz): дру́га И́горя. | Да, я жду И́горя.
+e И́горь? Э́то письмо́ для вас! | Igor? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Igorem
 scene Następnego ranka. Igor czeka już przy stoliku, a kelner przyjmuje zamówienia. Igor prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Igor się śmieje: „Вы говорите как москвич!” Ciasto dla mamy zapakowane, a Igor obiecuje pokazać ci jutro miasto.
+win Igor się śmieje: „Вы говорите как москвич!” Ciasto dla mamy zapakowane, a Igor przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Igor musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Igor dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w до́брое | dobre (rodzaj nijaki; до́брое у́тро = dzień dobry rano)
@@ -87,7 +95,7 @@ e Пожа́луйста! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Igor pracuje, więc umówiłeś się z jego siostrą Olgą. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Olga jest zachwycona: „Теперь я понимаю, почему Игорь так о вас говорит!” Zaprasza cię na wieczór do znajomych Igora.
 partial Obiad się udał, ale Olga musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Olga patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Может быть, в другой раз.”
@@ -111,7 +119,7 @@ t Вы хоти́те торт сейча́с и́ли потом? | Czy chce pa
 w мне | mi, mnie (celownik)
 w хва́тит | wystarczy (хвата́ть)
 t Конечно. Ещё стакан воды́? | Oczywiście. Jeszcze szklankę wody? | Нет, спаси́бо. Мне хва́тит. | Grzecznie odmów: masz dość. | „Wystarczy mi” to мне хватит.
-e Конечно! Мину́точку, пожа́луйста. | Oczywiście! Chwileczkę.
+e Конечно. Прия́тного аппети́та! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Нина Петровна | Н
@@ -138,13 +146,13 @@ t Нет, без мя́са. Хоти́те ещё бу́лочку? | Nie, bez 
 t Как вам суп? | Jak panu smakuje zupa? | Суп о́чень вкусный, но немно́го горячий. | Pochwal zupę, ale zaznacz, że jest gorąca. | „Trochę” to немного.
 t Хоти́те ещё пи́во? | Czy chce pan jeszcze piwo? | Нет, спаси́бо, я хочу́ ко́фе. | Odmów i powiedz, że chcesz kawę. | Кофе jest nieodmienne: я хочу кофе.
 t Вы студе́нт? | Czy jest pan studentem? | Нет, я учи́тель. | Zaprzecz: jesteś nauczycielem. | W rosyjskim nie ma czasownika „być” w czasie teraźniejszym: я учитель.
-t Конечно. Что́-нибудь ещё? | Oczywiście. Czy coś jeszcze? | Нет, спаси́бо, э́то всё. | Odmów: to wszystko. | „To wszystko” to это всё.
+t Э́то хорошо́! Что́-нибудь ещё? | To dobrze! Czy coś jeszcze? | Нет, спаси́бо, э́то всё. | Odmów: to wszystko. | „To wszystko” to это всё.
 e Мину́точку, пожа́луйста! | Chwileczkę!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Moskwie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Igor ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Moskwie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Igor ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Niny Pietrowny”. Biegniesz na dworzec, a tam czeka Igor.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -226,7 +234,7 @@ desc Rozdział 3: Konduktor
 partner Проводник | П
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Igor siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Petersburga bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Всё в порядке!” Igor robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Moskwy.
+win Konduktor oddaje bilet z uśmiechem: „Всё в порядке!” Igor przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Moskwy.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Igor pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Igor, a ty dostajesz upomnienie.
 t Добрый день! Ваш биле́т, пожа́луйста. | Dzień dobry! Pański bilet, proszę. | Вот мой биле́т. | Pokaż bilet. | „Oto” to вот; „mój” przy rodzaju męskim to мой.
@@ -271,7 +279,8 @@ t Э́то о́гненная пти́ца. Она́ короле́ва не́б
 w краси́во | ładnie, pięknie
 t Да, она́ кра́сная, как ого́нь. Поэ́тому наш город красный. | Tak, jest czerwona jak ogień. Dlatego nasz gród jest czerwony. | Как краси́во! | Zachwyć się: jak ładnie! | „Как” w okrzyku znaczy „jak”: как красиво!
 w говоря́т | mówią (говори́ть)
-t Твой оте́ц царь. Лю́ди говоря́т: он злой. | Twój ojciec jest carem. Ludzie mówią, że jest zły. | Нет, мой оте́ц не злой. Он добрый. | Zaprzecz: twój ojciec jest dobry. | Przeczenie to не: не злой.
+w гру́стный | smutny
+t Но сего́дня наш город гру́стный. Твой оте́ц царь. Лю́ди говоря́т: он злой. | Ale dziś nasz gród jest smutny. Twój ojciec jest carem. Ludzie mówią, że jest zły. | Нет, мой оте́ц не злой. Он добрый. | Zaprzecz: twój ojciec jest dobry. | Przeczenie to не: не злой.
 w го́роде | mieście (miejscownik od го́род)
 w хле́ба | chleba (dopełniacz od хлеб)
 w голо́дные | głodni (liczba mnoga od голо́дный)
@@ -406,7 +415,8 @@ d Ты возьмёшь прокля́тье потом? То́лько пра́
 w сказа́л | powiedział (сказа́ть)
 w тобо́й | tobą
 w оста́влю | zostawię (оста́вить)
-t Хорошо́. Твой оте́ц тоже сказа́л да. Теперь голод бу́дет жить в нём. | Dobrze. Twój ojciec też powiedział tak. Teraz głód będzie żył w nim. | Оте́ц, я с тобо́й. Я тебя́ не оста́влю. | Powiedz ojcu, że jesteś z nim. | „Nie zostawię cię” to я тебя не оставлю. |  | shift=-1
+w живу́т | żyją (жить)
+t Я возьму́ прокля́тье сейча́с. Пусть лю́ди живу́т. | Wezmę klątwę teraz. Niech ludzie żyją. | Оте́ц, я с тобо́й. Я тебя́ не оста́влю. | Ojciec przyjmuje klątwę. Powiedz mu, że jesteś z nim. | „Nie zostawię cię” to я тебя не оставлю. |  | shift=-1 who=Царь
 w жди | czekaj (ждать)
 w придёт | przyjdzie (прийти́)
 t Иди́ в город и жди. Придёт время. | Idź do miasta i czekaj. Przyjdzie czas. | Спаси́бо, ангел. Я бу́ду ждать. | Podziękuj aniołowi. | „Będę czekał” to я буду ждать.
@@ -710,7 +720,7 @@ w тако́е | taki (r. nijaki)
 w тёплое | ciepłe
 w Га́ля | Gala (imię)
 w Па́вел | Paweł (imię)
-t Да, и со́лнце тако́е тёплое! Как вас зову́т? Я Га́ля. | Tak, a słońce takie ciepłe! Jak Pan się nazywa? Ja jestem Gala. | Меня́ зову́т Па́вел. | Powiedz, jak masz na imię. | „Меня́ зову́т” to „nazywam się” (dosłownie „mnie nazywają”). | Я Па́вел.
+t Да, и со́лнце тако́е тёплое! Как вас зову́т? Я Га́ля. | Tak, a słońce takie ciepłe! Jak Pan się nazywa? Ja jestem Gala. | Меня́ зову́т Па́вел. | Przedstaw się: masz na imię Pavel (Па́вел). | „Меня́ зову́т” to „nazywam się” (dosłownie „mnie nazywają”). | Я Па́вел.
 w краси́вое | piękne
 w живёте | mieszka pan(i); mieszkacie (жить)
 w прие́хал | przyjechał (приехать)
@@ -1055,7 +1065,7 @@ w я́щика | skrzynki (dopełniacz od ящик)
 k Хорошо́. Лю́ди говоря́т, что у тебя́ есть волше́бный ящик. Э́то правда? | Dobrze. Ludzie mówią, że masz magiczną skrzynkę. Czy to prawda? | Нет, у меня́ нет волше́бного я́щика. | Да, э́то телефон.; Да, я из бу́дущего. | Przyznanie się do telefonu zakończy rozmowę. Starosta nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź.
 w идёшь | idziesz
 w воро́там | bramie (к воротам = do bramy)
-k Хорошо́. Уже́ по́здно. Куда ты теперь идёшь? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Я иду́ обратно к воро́там. | Я иду́ к маши́не вре́мени.; Я иду́ к маши́не. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Starosta pomyślałby, że kłamiesz.
+k Хорошо́. Куда ты теперь идёшь? | Dobrze. Dokąd teraz idziesz? | Я иду́ обратно к воро́там. | Я иду́ к маши́не вре́мени.; Я иду́ к маши́не. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Starosta pomyślałby, że kłamiesz.
 e Хорошо́, иди́. Сча́стливого пути́! | Dobrze, idź. Szczęśliwej drogi!
 
 
@@ -1142,7 +1152,7 @@ w посмо́трите | proszę spojrzeć
 w э́ту | tę
 w фотогра́фию | zdjęcie (biernik od фотография)
 w э́тих | tych
-t Правда? Тогда́ посмо́трите на э́ту фотогра́фию. Вы, Воробьёв и конве́рт. | Naprawdę? W takim razie proszę spojrzeć na to zdjęcie. Pan, Worobjow i koperta. | Я не зна́ю э́тих люде́й. | Powiedz, że nie znasz tych ludzi. | „Э́тих люде́й” = tych ludzi (biernik = dopełniacz). |  | shift=-2
+t Правда? Тогда́ посмо́трите на э́ту фотогра́фию. Вы, Воробьёв и конве́рт. | Naprawdę? W takim razie proszę spojrzeć na to zdjęcie. Pan, Worobjow i koperta. | Э́то не я. | Powiedz, że na zdjęciu wcale nie ma ciebie. | „To nie ja” to э́то не я. |  | shift=-2
 w избира́тели | wyborcy
 w забыва́ют | zapominają (забывать)
 w важна́ | ważna
@@ -1193,7 +1203,7 @@ t Воробьёв говори́т, что дал вам конве́рт. | Wo
 w скажи́те | proszę powiedzieć
 w прися́гой | przysięgą (под присягой = pod przysięgą)
 w никаки́х | żadnych
-d Тогда́ скажи́те э́то ещё раз под прися́гой. Вы бра́ли де́ньги у Воробьёва? | A więc powiedz to jeszcze raz pod przysięgą: czy brał Pan pieniądze od Worobjowa? | Нет, я не брал никаки́х де́нег у Воробьёва. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego żadnych pieniędzy. | „Никаки́х де́нег” = żadnych pieniędzy. Jedna wpadka i koniec.
+d Тогда́ скажи́те э́то ещё раз под прися́гой. Вы бра́ли де́ньги у Воробьёва? | Proszę więc powtórzyć pod przysięgą: czy brał Pan pieniądze od Worobjowa? | Нет, я не брал никаки́х де́нег у Воробьёва. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego żadnych pieniędzy. | „Никаки́х де́нег” = żadnych pieniędzy. Jedna wpadka i koniec.
 e Хорошо́. Вы мэр. Бо́льше вопро́сов нет. | Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.
 
 @level 4 | Депутат | patience=4 cap=6 typed=0.6 extra=2 hint=letters
@@ -1227,7 +1237,7 @@ o Вот письмо́ от Воробьёва. Вы его́ зна́ете? |
 w получи́ли | dostał pan(i), otrzymali (получить)
 w деньга́ми | pieniędzmi (narzędnik)
 w получа́л | otrzymywał, dostawał
-t Тогда́ свидетель. Свидетель говори́т, что вы получи́ли конве́рт с деньга́ми. | A więc świadek. Świadek mówi, że dostał Pan kopertę z pieniędzmi. | Свидетель лжёт. Я не получа́л никаки́х де́нег. | Nazwij świadka kłamcą i zaprzecz, że dostałeś pieniądze. | „Лжёт” = kłamie; „никаки́х де́нег” = żadnych pieniędzy. |  | shift=-2 loss=2
+t Тогда́ свидетель. Свидетель говори́т, что вы получи́ли конве́рт с деньга́ми. | Przejdźmy do świadka. Świadek mówi, że dostał Pan kopertę z pieniędzmi. | Свидетель лжёт. Я не получа́л никаки́х де́нег. | Nazwij świadka kłamcą i zaprzecz, że dostałeś pieniądze. | „Лжёт” = kłamie; „никаки́х де́нег” = żadnych pieniędzy. |  | shift=-2 loss=2
 w городско́м | miejskiej (в городском совете = w radzie miejskiej)
 w сове́те | w radzie (miejscownik od совет)
 k В городско́м сове́те вы сказа́ли, что почти́ не зна́ете Воробьёва. Э́то всё ещё так? | W radzie miejskiej powiedział Pan, że ledwo zna Worobjowa. Czy to nadal prawda? | Да, я почти́ не зна́ю его́. | Нет, он мой друг.; Нет, я никогда́ его́ не ви́дел. | Przyznajesz, że to twój przyjaciel: sprzeczność i koniec.; Wcześniej mówiłeś „почти́ не зна́ю”, a nie „nigdy go nie widziałem”. | gain=1
@@ -1403,7 +1413,7 @@ w ре́йса | lotu (dopełniacz od рейс)
 w заде́рживается | jest opóźniony (задерживаться)
 t Извини́те! Вы пассажи́р ре́йса в Варша́ву? | Przepraszam! Czy jest Pan pasażerem lotu do Warszawy? | Да, мой рейс заде́рживается, правда? | Potwierdź i zapytaj, czy twój lot jest opóźniony. | „Заде́рживается” = jest opóźniony; „правда?” na końcu znaczy „prawda?”.
 w начнётся | zacznie się (начаться)
-t Да, рейс заде́рживается на со́рок мину́т. Посадка начнётся в оди́ннадцать часо́в. | Tak, lot jest opóźniony o czterdzieści minut. Wejście na pokład zacznie się o jedenastej. | Когда́ посадка? Мне ну́жно на сва́дьбу. | Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub. | „Когда́” = kiedy; „мне ну́жно” = muszę. | Когда́ начнётся посадка? Я е́ду на сва́дьбу.
+t Да, рейс заде́рживается на со́рок мину́т. | Tak, lot jest opóźniony o czterdzieści minut. | Когда́ посадка? Мне ну́жно на сва́дьбу. | Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub. | „Когда́” = kiedy; „мне ну́жно” = muszę. | Когда́ начнётся посадка? Я е́ду на сва́дьбу.
 w переса́дка | przesiadka
 w Варша́ве | w Warszawie (miejscownik)
 w прямы́м | bezpośrednim (narzędnik)
@@ -1446,7 +1456,8 @@ t Вот ваш ко́фе. У вас есть вопро́сы? | Oto Pana kawa
 w прилёт | przylot
 w расписа́нию | rozkładowi (по расписанию = zgodnie z rozkładem)
 w па́спортный | paszportowy
-t Мы приземля́емся через де́сять мину́т. Добро пожаловать в Варша́ву! Прилёт по расписа́нию. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest zgodnie z rozkładem. | Спаси́бо! Где па́спортный контроль, пожа́луйста? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | „Где” = gdzie.
+t Мы приземля́емся через де́сять мину́т. | Lądujemy za dziesięć minut. | Спаси́бо! | Podziękuj stewardesie.
+t Добро пожаловать в Варша́ву! Прилёт по расписа́нию. | Witamy w Warszawie! Przylot jest zgodnie z rozkładem. | Спаси́бо! Где па́спортный контроль, пожа́луйста? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | „Где” = gdzie. |  | who=Kapitan
 w бага́ж | bagaż
 w тамо́жня | cło, urząd celny
 w тамо́жню | cło (biernik od таможня)

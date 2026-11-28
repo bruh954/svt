@@ -38,13 +38,19 @@ t Voici votre café et votre croissant. Bon appétit ! | Oto pana kawa i rogalik
 w désirez-vous | czy pan(i) sobie życzy… ?
 w c'est | to jest
 t Désirez-vous autre chose ? | Czy coś jeszcze? | Non, merci, c'est tout. | Odmów: to już wszystko. | „To wszystko” to c'est tout.
-e De rien ! | Proszę bardzo!
+w attendez | czekacie; czeka pan (attendre)
+w j'attends | czekam (attendre)
+w mon | mój
+w Julien | Julien (imię)
+w Cette | ta, ten (r. żeński)
+t Vous attendez quelqu'un ? | Czy czeka pan na kogoś? | Oui, j'attends mon ami Julien. | Powiedz, że czekasz na kolegę Juliena. | „Czekać na” to attendre (bez przyimka). | Oui, j'attends Julien.
+e Julien ? Cette lettre est pour vous ! | Julien? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Julienem
 scene Następnego ranka. Julien czeka już przy stoliku, a kelner przyjmuje zamówienia. Julien prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Julien się śmieje: „Tu parles comme un Lyonnais !” Ciasto dla mamy zapakowane, a Julien obiecuje pokazać ci jutro miasto.
+win Julien się śmieje: „Tu parles comme un Lyonnais !” Ciasto dla mamy zapakowane, a Julien przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Julien musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Julien dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 t Bonjour ! Voulez-vous prendre le petit-déjeuner ? | Dzień dobry! Czy chce pan zjeść śniadanie? | Oui, je voudrais prendre le petit-déjeuner. | Powiedz, że chcesz zjeść śniadanie. | Czasownik w bezokoliczniku stoi na końcu: je voudrais prendre.
@@ -78,7 +84,7 @@ e De rien ! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Julien pracuje, więc umówiłeś się z jego siostrą Camille. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Camille jest zachwycona: „Maintenant je comprends pourquoi Julien parle tant de toi !” Zaprasza cię na wieczór do znajomych Juliena.
 partial Obiad się udał, ale Camille musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Camille patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Peut-être une autre fois.”
@@ -101,7 +107,7 @@ t Voulez-vous le gâteau maintenant ou plus tard ? | Czy chce pan ciasto teraz, 
 w assez | dość
 t Bien sûr. Encore un verre d'eau ? | Oczywiście. Jeszcze szklankę wody? | Non, merci. J'ai assez. | Grzecznie odmów: masz dość. | „Mam dość” to j'ai assez.
 w plaisir | przyjemność
-e Avec plaisir ! Un instant, s'il vous plaît. | Chętnie! Chwileczkę.
+e Bien sûr. Bon appétit ! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Madame Dupont | D
@@ -132,13 +138,13 @@ t Comment trouvez-vous la soupe ? | Jak panu smakuje zupa? | La soupe est très 
 t Encore une bière ? | Jeszcze piwo? | Non, merci, je prends un café maintenant. | Odmów i powiedz, że teraz pijesz kawę. | „Biorę kawę” to je prends un café.
 w êtes | jest pan(i), są państwo (être)
 t Vous êtes étudiant ? | Czy jest pan studentem? | Non, je suis professeur. | Zaprzecz: jesteś nauczycielem. | We francuskim przy zawodzie po je suis nie ma rodzajnika.
-t Bien sûr. Autre chose ? | Oczywiście. Czy coś jeszcze? | Non, merci, c'est tout. | Odmów: to wszystko. | „To wszystko” to c'est tout.
+t C'est bien ! Autre chose ? | To ładnie! Czy coś jeszcze? | Non, merci, c'est tout. | Odmów: to wszystko. | „To wszystko” to c'est tout.
 e Un instant, s'il vous plaît ! | Chwileczkę!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Lyonie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Julien ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Lyonie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Julien ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Madame Dupont”. Biegniesz na dworzec, a tam czeka Julien.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -201,7 +207,7 @@ desc Rozdział 3: Kontroler
 partner Contrôleur | C
 scene Pociąg ruszył. Kontroler idzie przez wagon i sprawdza bilety, a Julien siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Paryża bez kłopotów.
-win Kontroler oddaje bilet z uśmiechem: „Tout est en ordre !” Julien robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Lyonu.
+win Kontroler oddaje bilet z uśmiechem: „Tout est en ordre !” Julien przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Lyonu.
 partial Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Julien pomaga ci usiąść.
 fail Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Julien, a ty dostajesz upomnienie.
 t Bonjour ! Votre billet, s'il vous plaît. | Dzień dobry! Pański bilet, proszę. | Voici mon billet. | Pokaż bilet. | „Oto” to voici.
@@ -236,7 +242,7 @@ w Moi | ja (zaimek wzmocniony)
 w Odette | Odette (imię)
 w m'appelle | nazywam się (je m'appelle)
 w Paul | Paul (imię)
-t Quel plaisir ! Comment vous appelez-vous ? Moi, je suis Odette. | Jak miło! Jak się Pan nazywa? Ja jestem Odette. | Je m'appelle Paul. | Powiedz, jak się nazywasz. | „Nazywam się” to je m'appelle. | Moi, c'est Paul.; Je suis Paul.
+t Quel plaisir ! Comment vous appelez-vous ? Moi, je suis Odette. | Jak miło! Jak się Pan nazywa? Ja jestem Odette. | Je m'appelle Paul. | Przedstaw się: masz na imię Paul. | „Nazywam się” to je m'appelle. | Moi, c'est Paul.; Je suis Paul.
 w habitez | mieszka pan(i) (habiter)
 w n'habite | nie mieszkam (je n'habite pas)
 w ne | nie (ne … pas)
@@ -561,7 +567,7 @@ w tiens | no proszę, patrz (tenir)
 w maire | burmistrz, wójt
 w veut | chce (vouloir)
 w toi | ty (zaimek wzmocniony)
-t De l'Est, tiens. Le maire veut te voir. Tu viens avec moi ? | Z Wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną? | Oui, je viens avec toi. | Zgódź się i idź z nią. | „Idę z tobą” to je viens avec toi. | Oui, je viens avec vous.
+t De l'Est, tiens. Le maire veut te voir. Tu viens avec moi ? | Ze wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną? | Oui, je viens avec toi. | Zgódź się i idź z nią. | „Idę z tobą” to je viens avec toi. | Oui, je viens avec vous.
 e Alors viens ! L'hôtel de ville est là-bas. | No to chodź! Ratusz jest tam.
 
 @level 4 | Burmistrz | patience=4 typed=0.5 extra=4 hint=letters reward=25
@@ -593,7 +599,7 @@ k Bien. On dit que tu as une boîte magique. Est-ce vrai ? | Dobrze. Mówią, ż
 w vas-tu | dokąd idziesz (aller)
 w retourne | wracam (retourner)
 w remonter | cofać (machine à remonter le temps = wehikuł czasu)
-k Bien. Il est déjà tard. Où vas-tu maintenant ? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Je retourne à la porte. | Je vais à la machine à remonter le temps.; Je vais à la voiture. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
+k Bien. Où vas-tu maintenant ? | Dobrze. Dokąd teraz idziesz? | Je retourne à la porte. | Je vais à la machine à remonter le temps.; Je vais à la voiture. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
 w vas-y | idź, ruszaj (allez-y)
 e Bon, alors vas-y. Bon voyage ! | Dobrze, to idź. Szczęśliwej podróży!
 
@@ -676,7 +682,7 @@ t Honnêtement, bien sûr. Avez-vous pris des pots-de-vin ? | Uczciwie, oczywiś
 w Regardez | proszę spojrzeć (regarder)
 w voit | widać, widzi (voir)
 w ces | te, ci
-t Jamais ? Regardez cette photo. On vous y voit avec monsieur Pinson et une enveloppe. | Nigdy? Proszę spojrzeć na to zdjęcie. Widać na nim Pana, pana Pinsona i kopertę. | Je ne connais pas ces gens. | Powiedz, że nie znasz tych ludzi. | „Ces gens” = ci ludzie; „ne … pas” otacza czasownik. | | shift=-2
+t Jamais ? Regardez cette photo. On vous y voit avec monsieur Pinson et une enveloppe. | Nigdy? Proszę spojrzeć na to zdjęcie. Widać na nim Pana, pana Pinsona i kopertę. | Ce n'est pas moi. | Powiedz, że na zdjęciu wcale nie ma ciebie. | Po c'est stoi forma akcentowana: moi.
 w ancienne | stara, dawna
 w électeurs | wyborcy
 w oublieront | zapomną (oublier)
@@ -739,7 +745,7 @@ w d'enveloppe | koperty (de + enveloppe)
 t Innocent ? Monsieur Pinson dit qu'il vous a donné une enveloppe. | Niewinny? Pan Pinson mówi, że dał Panu kopertę. | C'est un mensonge ! Je n'ai jamais pris d'enveloppe. | Zaprzecz: to kłamstwo, nigdy nie wziąłeś koperty. | Po przeczeniu: pas d'enveloppe; jamais = nigdy. | | shift=-2 loss=2
 w répétez-le | proszę to powtórzyć (répéter)
 w serment | przysięga
-d Alors répétez-le sous serment. Avez-vous pris de l'argent à monsieur Pinson ? | A więc powtórz to pod przysięgą: czy wziął Pan pieniądze od pana Pinsona? | Non, je n'ai pas pris d'argent à monsieur Pinson. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy. | „Prendre à quelqu'un” = brać od kogoś. Jedna wpadka i koniec. | Non, je n'ai jamais pris d'argent à monsieur Pinson.
+d Alors répétez-le sous serment. Avez-vous pris de l'argent à monsieur Pinson ? | Proszę więc powtórzyć pod przysięgą: czy wziął Pan pieniądze od pana Pinsona? | Non, je n'ai pas pris d'argent à monsieur Pinson. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy. | „Prendre à quelqu'un” = brać od kogoś. Jedna wpadka i koniec. | Non, je n'ai jamais pris d'argent à monsieur Pinson.
 e Bien. Vous êtes maire. Je n'ai plus de questions. | Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.
 
 @level 4 | Député | patience=4 cap=6 typed=0.6 extra=2 hint=letters
@@ -837,7 +843,7 @@ desc Szczebel 6: prezydent
 partner Madame Leclerc | L
 scene Debata finałowa w telewizji. Kandydujesz na prezydenta (président de la République). Naprzeciw stoi Madame Leclerc z partii „Nouvelle Honnêteté” i jej teczka z „affaire Coucou”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz prezydentem, a koperta pana Pinsona leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz prezydentem, a koperta pana Pinsona leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Madame Leclerc kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Le candidat ment.”
 w débat | debata
@@ -1003,7 +1009,8 @@ w atterrissons | lądujemy
 w L'arrivée | przylot
 w passeports | paszporty
 w douane | cło, urząd celny
-t Nous atterrissons dans dix minutes. Bienvenue à Varsovie ! L'arrivée est à l'heure. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Merci ! Où est le contrôle des passeports, s'il vous plaît ? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od où : où est le contrôle des passeports ? | Merci ! Où est la douane, s'il vous plaît ?
+t Nous atterrissons dans dix minutes. | Lądujemy za dziesięć minut. | Merci ! | Podziękuj stewardesie.
+t Bienvenue à Varsovie ! L'arrivée est à l'heure. | Witamy w Warszawie! Przylot jest punktualny. | Merci ! Où est le contrôle des passeports, s'il vous plaît ? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od où : où est le contrôle des passeports ? | Merci ! Où est la douane, s'il vous plaît ? | who=Kapitan
 w Ensuite | następnie
 w viennent | przychodzą, następują (venir)
 w bagages | bagaże

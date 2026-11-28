@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, rogalik i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: désirez = chcecie; życzycie sobie (vous désirez = czego pan sobie życzy), instant = chwila, voici = oto (to tutaj), voulez-vous = czy chce pan(i)… ? (vouloir), du = (trochę) – du = de + le, d'eau = z wody; wody (de + eau), et = i, croissant = rogalik, confiture = dżem, part = kawałek, porcja; odjeżdża (partir), votre = pana, pani, państwa, appétit = apetyt, désirez-vous = czy pan(i) sobie życzy… ?, c'est = to jest
+Nowe słowa: désirez = chcecie; życzycie sobie (vous désirez = czego pan sobie życzy), instant = chwila, voici = oto (to tutaj), voulez-vous = czy chce pan(i)… ? (vouloir), du = (trochę) – du = de + le, d'eau = z wody; wody (de + eau), et = i, croissant = rogalik, confiture = dżem, part = kawałek, porcja; odjeżdża (partir), votre = pana, pani, państwa, appétit = apetyt, désirez-vous = czy pan(i) sobie życzy… ?, c'est = to jest, attendez = czekacie; czeka pan (attendre), j'attends = czekam (attendre), mon = mój, Julien = Julien (imię), Cette = ta, ten (r. żeński)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,7 +30,8 @@ Nowe słowa: désirez = chcecie; życzycie sobie (vous désirez = czego pan sobi
 | 8 | Voulez-vous aussi une part de gâteau ? *(Czy chce pan też kawałek ciasta?)* | **Oui, une part de gâteau, s'il vous plaît.** *(Zgódź się na kawałek ciasta.)* | Po „part” rzeczownik z de, bez rodzajnika: une part de gâteau. |
 | 9 | Voici votre café et votre croissant. Bon appétit ! *(Oto pana kawa i rogalik. Smacznego!)* | **Merci beaucoup !** *(Podziękuj kelnerowi.)* | Dziękujesz: merci beaucoup. |
 | 10 | Désirez-vous autre chose ? *(Czy coś jeszcze?)* | **Non, merci, c'est tout.** *(Odmów: to już wszystko.)* | „To wszystko” to c'est tout. |
-| 11 | De rien ! *(Proszę bardzo!)* | — |  |
+| 11 | Vous attendez quelqu'un ? *(Czy czeka pan na kogoś?)* | **Oui, j'attends mon ami Julien.** *(Powiedz, że czekasz na kolegę Juliena.)* · warianty: Oui, j'attends Julien. | „Czekać na” to attendre (bez przyimka). |
+| 12 | Julien ? Cette lettre est pour vous ! *(Julien? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
@@ -41,7 +42,7 @@ Nowe słowa: nous = my, avons = mamy, des = (liczba mnoga) jakieś, croissants =
 
 *Scena:* Następnego ranka. Julien czeka już przy stoliku, a kelner przyjmuje zamówienia. Julien prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Julien się śmieje: „Tu parles comme un Lyonnais !” Ciasto dla mamy zapakowane, a Julien obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Julien musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Julien dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Julien się śmieje: „Tu parles comme un Lyonnais !” Ciasto dla mamy zapakowane, a Julien przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Julien musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Julien dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Bonjour ! Voulez-vous prendre le petit-déjeuner ? *(Dzień dobry! Czy chce pan zjeść śniadanie?)* | **Oui, je voudrais prendre le petit-déjeuner.** *(Powiedz, że chcesz zjeść śniadanie.)* | Czasownik w bezokoliczniku stoi na końcu: je voudrais prendre. |
 | 2 | Nous avons des croissants, des œufs et du fromage. Que prenez-vous ? *(Mamy rogaliki, jajka i ser. Co pan weźmie?)* | **Je prends deux croissants et un œuf.** *(Zamów dwa rogaliki i jajko.)* | Liczba mnoga: croissants; „jajko” to un œuf, „jajka” to des œufs. |
@@ -63,7 +64,7 @@ Nowe słowa: asseoir = usiąść (vous asseoir = usiąść), avez = macie, ma pa
 |---|---|---|---|
 
 *Scena:* Po południu. Julien pracuje, więc umówiłeś się z jego siostrą Camille. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Camille jest zachwycona: „Maintenant je comprends pourquoi Julien parle tant de toi !” Zaprasza cię na wieczór do znajomych Juliena. · partial: Obiad się udał, ale Camille musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Camille patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Peut-être une autre fois.”
 
 | 1 | Bonjour ! Voulez-vous une table pour deux ? *(Dzień dobry! Czy chce pan stolik dla dwóch osób?)* | **Oui, une table pour deux, s'il vous plaît.** *(Zgódź się: stolik dla dwóch osób.)* | Table jest rodzaju żeńskiego: une table. |
@@ -76,7 +77,7 @@ Nowe słowa: asseoir = usiąść (vous asseoir = usiąść), avez = macie, ma pa
 | 8 | Le gâteau coûte quatre euros. *(Ciasto kosztuje cztery euro.)* | **Ce n'est pas trop cher. Je prends une part.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „Za drogo” to trop cher, a ne … pas to przeczenie: ce n'est pas trop cher. |
 | 9 | Voulez-vous le gâteau maintenant ou plus tard ? *(Czy chce pan ciasto teraz, czy później?)* | **Je voudrais le gâteau plus tard.** *(Powiedz, że ciasto chcesz później.)* | „Później” to plus tard. |
 | 10 | Bien sûr. Encore un verre d'eau ? *(Oczywiście. Jeszcze szklankę wody?)* | **Non, merci. J'ai assez.** *(Grzecznie odmów: masz dość.)* | „Mam dość” to j'ai assez. |
-| 11 | Avec plaisir ! Un instant, s'il vous plaît. *(Chętnie! Chwileczkę.)* | — |  |
+| 11 | Bien sûr. Bon appétit ! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -98,7 +99,7 @@ Nowe słowa: parlez = mówi pan(i) (parler), français = po francusku; francuski
 | 7 | Comment trouvez-vous la soupe ? *(Jak panu smakuje zupa?)* | **La soupe est très bonne, mais un peu chaude.** *(Pochwal zupę, ale zaznacz, że jest gorąca.)* | „Trochę” to un peu; chaude, bo la soupe jest żeńska. |
 | 8 | Encore une bière ? *(Jeszcze piwo?)* | **Non, merci, je prends un café maintenant.** *(Odmów i powiedz, że teraz pijesz kawę.)* | „Biorę kawę” to je prends un café. |
 | 9 | Vous êtes étudiant ? *(Czy jest pan studentem?)* | **Non, je suis professeur.** *(Zaprzecz: jesteś nauczycielem.)* | We francuskim przy zawodzie po je suis nie ma rodzajnika. |
-| 10 | Bien sûr. Autre chose ? *(Oczywiście. Czy coś jeszcze?)* | **Non, merci, c'est tout.** *(Odmów: to wszystko.)* | „To wszystko” to c'est tout. |
+| 10 | C'est bien ! Autre chose ? *(To ładnie! Czy coś jeszcze?)* | **Non, merci, c'est tout.** *(Odmów: to wszystko.)* | „To wszystko” to c'est tout. |
 | 11 | Un instant, s'il vous plaît ! *(Chwileczkę!)* | — |  |
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
@@ -108,8 +109,8 @@ Nowe słowa: volontiers = chętnie, conseillez-vous = co pan(i) poleca (conseill
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Lyonie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Julien ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Lyonie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Julien ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Madame Dupont”. Biegniesz na dworzec, a tam czeka Julien. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Bonjour ! Que voulez-vous boire ? *(Dzień dobry! Co podać do picia?)* | **Bonjour ! Je voudrais un café avec du lait, mais sans sucre, s'il vous plaît.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | Ilość: du lait; „bez cukru” to sans sucre. |
@@ -145,7 +146,7 @@ Nowe słowa: simple = prosty (aller simple = bilet w jedną stronę), aller-reto
 
 ### Poziom 2: Peron  (typed=0.25, hint=bank, cierpliwość 5)
 
-Nowe słowa: peux = mogę (pouvoir), voie = tor, peron, Marseille = Marsylia, mon = mój
+Nowe słowa: peux = mogę (pouvoir), voie = tor, peron, Marseille = Marsylia
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -168,7 +169,7 @@ Nowe słowa: voulez = chce pan(i), chcecie (vouloir), cette = ta (rodzaj żeńsk
 
 *Scena:* Pociąg ruszył. Kontroler idzie przez wagon i sprawdza bilety, a Julien siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Paryża bez kłopotów.  
-*Zakończenia:* win: Kontroler oddaje bilet z uśmiechem: „Tout est en ordre !” Julien robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Lyonu. · partial: Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Julien pomaga ci usiąść. · fail: Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Julien, a ty dostajesz upomnienie.
+*Zakończenia:* win: Kontroler oddaje bilet z uśmiechem: „Tout est en ordre !” Julien przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Lyonu. · partial: Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Julien pomaga ci usiąść. · fail: Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Julien, a ty dostajesz upomnienie.
 
 | 1 | Bonjour ! Votre billet, s'il vous plaît. *(Dzień dobry! Pański bilet, proszę.)* | **Voici mon billet.** *(Pokaż bilet.)* | „Oto” to voici. |
 | 2 | Merci. Vous voulez une place près de la fenêtre ? *(Dziękuję. Czy chce pan miejsce przy oknie?)* | **Oui, près de la fenêtre, s'il vous plaît.** (dobra); złe: Non, merci, je vais à Marseille.; Oui, je voudrais payer. | Jedziesz do Paryża, nie do Marsylii.; Kontroler pyta o miejsce, nie o płacenie. |
@@ -194,7 +195,7 @@ Nowe słowa: beau = ładny, piękny (il fait beau = jest ładna pogoda), n'est-c
 *Zakończenia:* win: Mamie Odette klepie ławkę obok siebie: „Asseyez-vous, Paul !” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Mamie Odette zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Mamie Odette nigdy się nie zniechęca.
 
 | 1 | Bonjour, jeune homme ! Il fait beau aujourd'hui, n'est-ce pas ? *(Dzień dobry, młody człowieku! Dziś jest ładna pogoda, prawda?)* | **Oui, il fait très beau.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Oui, il fait beau.; Oui, il fait très beau aujourd'hui. | „Pogoda jest ładna” to il fait beau. |
-| 2 | Quel plaisir ! Comment vous appelez-vous ? Moi, je suis Odette. *(Jak miło! Jak się Pan nazywa? Ja jestem Odette.)* | **Je m'appelle Paul.** *(Powiedz, jak się nazywasz.)* · warianty: Moi, c'est Paul.; Je suis Paul. | „Nazywam się” to je m'appelle. |
+| 2 | Quel plaisir ! Comment vous appelez-vous ? Moi, je suis Odette. *(Jak miło! Jak się Pan nazywa? Ja jestem Odette.)* | **Je m'appelle Paul.** *(Przedstaw się: masz na imię Paul.)* · warianty: Moi, c'est Paul.; Je suis Paul. | „Nazywam się” to je m'appelle. |
 | 3 | Paul ! C'est un joli prénom. Vous habitez ici ? *(Paul! To ładne imię. Mieszka Pan tutaj?)* | **Non, je n'habite pas ici. Je viens de Pologne.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Non, je ne suis pas d'ici. Je viens de Pologne. | Przeczenie czasownika to ne … pas: je n'habite pas. |
 | 4 | De Pologne ! C'est loin. Voulez-vous vous asseoir ? *(Z Polski! To daleko. Czy chce się Pan przysiąść?)* | **Oui, volontiers. Merci beaucoup !** *(Zgódź się i podziękuj.)* · warianty: Oui, avec plaisir. Merci beaucoup ! | „Chętnie” to volontiers. |
 | 5 | Je vous en prie ! Il y a de la place. *(Proszę bardzo! Jest miejsce.)* | — |  |
@@ -379,7 +380,7 @@ Nowe słowa: deniers = denary (dawne monety), paie = płacę (payer), pièces = 
 | 2 | Du pain et du fromage, bien. Le pain coûte deux deniers et le fromage trois deniers. *(Chleb i ser, dobrze. Chleb kosztuje dwa denary, a ser trzy denary.)* | **Ça fait combien en tout ?** *(Zapytaj, ile to kosztuje razem.)* · warianty: Combien ça coûte en tout ? | „W sumie” to en tout. |
 | 3 | Ça fait cinq deniers. Comment veux-tu payer ? *(To będzie pięć denarów. Jak chcesz zapłacić?)* | **Je paie avec des pièces.** (dobra); złe: Je paie avec des euros.; Je paie avec la carte. · ŚMIERTELNE | Euro wprowadzono dopiero w 2002 roku.; Karty płatnicze to wynalazek XX wieku. W 1450 roku płaci się monetami. |
 | 4 | Bien, des pièces. Tes vêtements sont bizarres. Qu'est-ce que c'est ? *(Dobrze, monety. Twoje ubranie jest dziwne. Co to jest?)* | **C'est la mode de l'Est.** (dobra); złe: C'est un T-shirt.; Ce sont des jeans et des baskets. · ŚMIERTELNE | T-shirty z napisami pojawiły się w XX wieku, a Berthe nigdy takiego nie widziała.; Dżinsy i buty sportowe to rzeczy z dwudziestego wieku. Berthe zawołałaby straż. |
-| 5 | De l'Est, tiens. Le maire veut te voir. Tu viens avec moi ? *(Z Wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną?)* | **Oui, je viens avec toi.** *(Zgódź się i idź z nią.)* · warianty: Oui, je viens avec vous. | „Idę z tobą” to je viens avec toi. |
+| 5 | De l'Est, tiens. Le maire veut te voir. Tu viens avec moi ? *(Ze wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną?)* | **Oui, je viens avec toi.** *(Zgódź się i idź z nią.)* · warianty: Oui, je viens avec vous. | „Idę z tobą” to je viens avec toi. |
 | 6 | Alors viens ! L'hôtel de ville est là-bas. *(No to chodź! Ratusz jest tam.)* | — |  |
 
 ### Poziom 4: Burmistrz  (typed=0.5, hint=letters, cierpliwość 4)
@@ -398,7 +399,7 @@ Nowe słowa: poignet = nadgarstek, qu'un = tylko jeden (ce n'est qu'un = to tylk
 | 3 | Un bracelet ? Quelle heure est-il ? Tu as pourtant une montre. *(Tylko bransoletka? Która godzina? Masz przecież zegarek.)* | **Je n'ai pas de montre. Le soleil indique midi.** (dobra); złe: Il est quatorze heures trente.; Je regarde mon portable. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. Burmistrz uznałby ją za czarodziejską. |
 | 4 | Midi, bon. Quelle année sommes-nous ? *(Południe, dobrze. Który mamy rok?)* | **Nous sommes en l'an mille quatre cent cinquante.** (dobra); złe: Nous sommes en l'an deux mille.; Je ne sais pas. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Karczmarz dał ci wskazówkę wczoraj. Burmistrz uznałby, że ukrywasz coś. |
 | 5 | Bien. On dit que tu as une boîte magique. Est-ce vrai ? *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **Non, je n'ai pas de boîte magique.** (dobra); złe: Oui, c'est un portable.; Oui, je viens du futur. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Bien. Il est déjà tard. Où vas-tu maintenant ? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Je retourne à la porte.** (dobra); złe: Je vais à la machine à remonter le temps.; Je vais à la voiture. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
+| 6 | Bien. Où vas-tu maintenant ? *(Dobrze. Dokąd teraz idziesz?)* | **Je retourne à la porte.** (dobra); złe: Je vais à la machine à remonter le temps.; Je vais à la voiture. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
 | 7 | Bon, alors vas-y. Bon voyage ! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -443,7 +444,7 @@ Nowe słowa: journaliste = dziennikarz, dziennikarka, conseiller = radny; doradc
 | 2 | Bien. Vous connaissez l'homme d'affaires monsieur Pinson. Est-ce votre ami ? *(Dobrze. Zna Pan biznesmena pana Pinsona. Czy to pański przyjaciel?)* | **Non, c'est seulement une connaissance.** *(Zaprzecz: to tylko znajomy.)* | „Seulement” = tylko; „une connaissance” = znajomy. |
 | 3 | Une connaissance, je vois. Vous avez une voiture neuve. D'où vient l'argent ? *(Znajomy, rozumiem. Ma Pan nowy samochód. Skąd są pieniądze?)* | **Je l'ai achetée honnêtement.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: J'ai acheté la voiture honnêtement. | Passé composé: je l'ai achetée (la voiture → l'ai achetée). |
 | 4 | Honnêtement, bien sûr. Avez-vous pris des pots-de-vin ? *(Uczciwie, oczywiście. Czy brał Pan łapówki?)* | **Non, je n'ai jamais pris de pots-de-vin.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Je n'ai jamais pris de pots-de-vin. | „Jamais” = nigdy; po przeczeniu „de” zamiast „des”. |
-| 5 | Jamais ? Regardez cette photo. On vous y voit avec monsieur Pinson et une enveloppe. *(Nigdy? Proszę spojrzeć na to zdjęcie. Widać na nim Pana, pana Pinsona i kopertę.)* | **Je ne connais pas ces gens.** *(Powiedz, że nie znasz tych ludzi.)* | „Ces gens” = ci ludzie; „ne … pas” otacza czasownik. |
+| 5 | Jamais ? Regardez cette photo. On vous y voit avec monsieur Pinson et une enveloppe. *(Nigdy? Proszę spojrzeć na to zdjęcie. Widać na nim Pana, pana Pinsona i kopertę.)* | **Ce n'est pas moi.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | Po c'est stoi forma akcentowana: moi. |
 | 6 | Cette photo est ancienne. Les électeurs oublieront vite. *(To zdjęcie jest stare. Wyborcy szybko zapomną.)* | **Cette photo n'est pas importante.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Ważny” to important; zaprzeczenie: n'est pas importante. |
 | 7 | Un témoin dit que vous avez pris de l'argent. *(Świadek mówi, że wziął Pan pieniądze.)* | **Ce n'est pas vrai. Le témoin ment.** (dobra); złe: Oui, le témoin a raison.; Je suis un témoin. | Zaprzeczasz i mówisz, że świadek kłamie (ment).; Przyznajesz się, więc przegrywasz.; Témoin to „świadek”, a ty nim nie jesteś. |
 | 8 | Merci pour l'interview. Avez-vous encore quelque chose à dire ? *(Dziękuję za wywiad. Czy chce Pan coś jeszcze dodać?)* | **Oui, je suis innocent.** *(Powiedz na koniec, że jesteś niewinny.)* | „Innocent” = niewinny. |
@@ -466,7 +467,7 @@ Nowe słowa: procureur = prokurator, Delmas = Delmas (nazwisko), Ceci = to (to t
 | 4 | Vous refusez ? Sans preuves, il n'y a pas de soupçons, certes. Nous le savons tous les deux. *(Odmawia Pan? Bez dowodów nie ma podejrzeń, to prawda. Wiemy to obaj.)* | **Vous n'avez pas de preuves.** *(Powiedz prokuratorowi, że nie ma dowodów.)* · warianty: Vous n'avez aucune preuve. | „Pas de preuves” = brak dowodów. |
 | 5 | Il y aura peut-être une mise en examen. Qu'en dites-vous ? *(Być może będzie wszczęte postępowanie przeciwko Panu. Co Pan na to?)* | **Je suis innocent.** (dobra); złe: Je suis coupable.; C'était moi. | „Innocent” = niewinny.; „Coupable” = winny, a to przyznanie.; „C'était moi” = to byłem ja, czyli przyznanie się. |
 | 6 | Innocent ? Monsieur Pinson dit qu'il vous a donné une enveloppe. *(Niewinny? Pan Pinson mówi, że dał Panu kopertę.)* | **C'est un mensonge ! Je n'ai jamais pris d'enveloppe.** *(Zaprzecz: to kłamstwo, nigdy nie wziąłeś koperty.)* | Po przeczeniu: pas d'enveloppe; jamais = nigdy. |
-| 7 | Alors répétez-le sous serment. Avez-vous pris de l'argent à monsieur Pinson ? *(A więc powtórz to pod przysięgą: czy wziął Pan pieniądze od pana Pinsona?)* | **Non, je n'ai pas pris d'argent à monsieur Pinson.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy.)* · warianty: Non, je n'ai jamais pris d'argent à monsieur Pinson. · ŚMIERTELNE | „Prendre à quelqu'un” = brać od kogoś. Jedna wpadka i koniec. |
+| 7 | Alors répétez-le sous serment. Avez-vous pris de l'argent à monsieur Pinson ? *(Proszę więc powtórzyć pod przysięgą: czy wziął Pan pieniądze od pana Pinsona?)* | **Non, je n'ai pas pris d'argent à monsieur Pinson.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy.)* · warianty: Non, je n'ai jamais pris d'argent à monsieur Pinson. · ŚMIERTELNE | „Prendre à quelqu'un” = brać od kogoś. Jedna wpadka i koniec. |
 | 8 | Bien. Vous êtes maire. Je n'ai plus de questions. *(Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.)* | — |  |
 
 ### Poziom 4: Député  (typed=0.6, hint=letters, cierpliwość 4)
@@ -519,7 +520,7 @@ Nowe słowa: débat = debata, Leclerc = Leclerc (nazwisko), candidat = kandydat,
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na prezydenta (président de la République). Naprzeciw stoi Madame Leclerc z partii „Nouvelle Honnêteté” i jej teczka z „affaire Coucou”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz prezydentem, a koperta pana Pinsona leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Madame Leclerc kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Le candidat ment.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz prezydentem, a koperta pana Pinsona leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Madame Leclerc kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Le candidat ment.”
 
 | 1 | Bienvenue au débat ! Madame Leclerc, monsieur le candidat, je vous en prie. *(Witamy na debacie! Pani Leclerc, panie kandydacie, proszę.)* | **Bonsoir. Je voudrais devenir président de la République.** *(Przywitaj się i powiedz, że chcesz zostać prezydentem.)* | „Devenir président” = zostać prezydentem. |
 | 2 | Je suis du parti Nouvelle Honnêteté. Dites la vérité, monsieur le candidat ! *(Jestem z partii Nouvelle Honnêteté. Niech Pan mówi prawdę, Panie kandydacie!)* | **Je dis toujours la vérité.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Toujours” = zawsze. |
@@ -612,8 +613,9 @@ Nowe słowa: Mettez = proszę włożyć (mettre), compartiment = schowek, przedz
 | 3 | Parfait. Attachez votre ceinture, s'il vous plaît. Nous décollons tout de suite. *(Doskonale. Proszę zapiąć pas. Za chwilę startujemy.)* | **Oui, j'attache ma ceinture.** *(Powiedz, że zapinasz pas.)* · warianty: Oui, j'attache ma ceinture ! | „Zapinam pas” to j'attache ma ceinture. |
 | 4 | Merci. Voulez-vous une boisson ? *(Dziękuję. Czy chce Pan coś do picia?)* | **Oui, un café, s'il vous plaît.** *(Poproś o kawę.)* · warianty: Oui, je voudrais un café, s'il vous plaît. | Café jest rodzaju męskiego, więc un café. |
 | 5 | Voici votre café. Avez-vous une autre question ? *(Oto Pana kawa. Czy ma Pan jeszcze pytanie?)* | **Oui, quand atterrissons-nous à Varsovie ?** *(Zapytaj, kiedy lądujecie w Warszawie.)* · warianty: Oui, à quelle heure atterrissons-nous à Varsovie ? | „Kiedy” to quand, a „lądujemy” to atterrissons-nous. |
-| 6 | Nous atterrissons dans dix minutes. Bienvenue à Varsovie ! L'arrivée est à l'heure. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **Merci ! Où est le contrôle des passeports, s'il vous plaît ?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* · warianty: Merci ! Où est la douane, s'il vous plaît ? | Pytanie o miejsce zaczyna się od où : où est le contrôle des passeports ? |
-| 7 | Le contrôle des passeports est à gauche. Ensuite viennent le tapis des bagages, puis la douane. Où allez-vous d'abord ? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **D'abord, je vais au contrôle des passeports.** (dobra); złe: D'abord, je vais à la douane.; D'abord, je vais au tapis des bagages. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Exactement ! Et ensuite au tapis des bagages. Votre valise arrive sur le tapis quatre. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Merci beaucoup ! Je prends la valise sur le tapis.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Merci ! Je prends ma valise sur le tapis. | „Zdejmuję” to w tym zdaniu je prends, a „z taśmy” to sur le tapis. |
-| 9 | Avez-vous quelque chose à déclarer ? C'est ce que demande la douane. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Non, je n'ai rien à déclarer.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Non, rien à déclarer. | „Nic” to rien: rien à déclarer. |
-| 10 | Alors tout va bien. Bienvenue en Pologne et bon mariage ! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+| 6 | Nous atterrissons dans dix minutes. *(Lądujemy za dziesięć minut.)* | **Merci !** *(Podziękuj stewardesie.)* |  |
+| 7 | Bienvenue à Varsovie ! L'arrivée est à l'heure. *(Witamy w Warszawie! Przylot jest punktualny.)* | **Merci ! Où est le contrôle des passeports, s'il vous plaît ?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* · warianty: Merci ! Où est la douane, s'il vous plaît ? | Pytanie o miejsce zaczyna się od où : où est le contrôle des passeports ? |
+| 8 | Le contrôle des passeports est à gauche. Ensuite viennent le tapis des bagages, puis la douane. Où allez-vous d'abord ? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **D'abord, je vais au contrôle des passeports.** (dobra); złe: D'abord, je vais à la douane.; D'abord, je vais au tapis des bagages. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Exactement ! Et ensuite au tapis des bagages. Votre valise arrive sur le tapis quatre. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Merci beaucoup ! Je prends la valise sur le tapis.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Merci ! Je prends ma valise sur le tapis. | „Zdejmuję” to w tym zdaniu je prends, a „z taśmy” to sur le tapis. |
+| 10 | Avez-vous quelque chose à déclarer ? C'est ce que demande la douane. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Non, je n'ai rien à déclarer.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Non, rien à déclarer. | „Nic” to rien: rien à déclarer. |
+| 11 | Alors tout va bien. Bienvenue en Pologne et bon mariage ! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |

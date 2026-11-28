@@ -73,13 +73,20 @@ w kadar | tyle, aż (hepsi bu kadar = to wszystko)
 t Başka bir isteğiniz var mı? | Czy jest coś jeszcze? | Hayır, teşekkürler. Hepsi bu kadar. | Odmów: to już wszystko. | „To wszystko” to hepsi bu kadar.
 w rica | prośba
 w ederim | robię (rica ederim = proszę bardzo, nie ma za co)
-e Rica ederim! | Proszę bardzo!
+w Birini | kogoś (biri + biernik)
+w bekliyorsunuz | czekacie; czeka pan(i) (beklemek)
+w Emre'yi | Emre (biernik)
+w bekliyorum | czekam (beklemek)
+w Emre | Emre (imię)
+w sizin | pana, pani, wasz (siz, dopełniacz)
+t Birini mi bekliyorsunuz? | Czy czeka pan(i) na kogoś? | Evet, arkadaşım Emre'yi bekliyorum. | Powiedz, że czekasz na kolegę Emre. | Po „beklemek” stoi biernik: Emre'yi. | Evet, Emre'yi bekliyorum.
+e Emre mi? Bu mektup sizin için! | Emre? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Emrem
 scene Następnego ranka. Emre czeka już przy stoliku, a kelner przyjmuje zamówienia. Emre prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Emre się śmieje: „İstanbullu gibi konuşuyorsun!” Ciasto dla mamy zapakowane, a Emre obiecuje pokazać ci jutro miasto.
+win Emre się śmieje: „İstanbullu gibi konuşuyorsun!” Ciasto dla mamy zapakowane, a Emre przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Emre musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Emre dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w günaydın | dzień dobry (rano)
@@ -112,7 +119,7 @@ e Rica ederim! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Emre pracuje, więc umówiłeś się z jego siostrą Elif. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Elif jest zachwycona: „Şimdi Emre'nin senden neden bu kadar bahsettiğini anlıyorum!” Zaprasza cię na wieczór do znajomych Emrego.
 partial Obiad się udał, ale Elif musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Elif patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Belki başka bir zaman.”
@@ -144,7 +151,7 @@ w daha | jeszcze
 w yeterli | wystarczający
 t Tabii. Bir bardak su daha? | Oczywiście. Jeszcze szklankę wody? | Hayır, teşekkürler. Yeterli. | Grzecznie odmów: masz dość. | „Wystarczy” to yeterli.
 w geliyorum | przychodzę (gelmek)
-e Memnuniyetle! Hemen geliyorum. | Chętnie! Zaraz przyjdę.
+e Tabii. Afiyet olsun! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Ayşe Hanım | A
@@ -194,8 +201,8 @@ e Memnuniyetle! | Chętnie!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Stambule. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Emre ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Stambule. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Emre ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od pani Ayşe”. Biegniesz na dworzec, a tam czeka Emre.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -297,7 +304,7 @@ desc Rozdział 3: Konduktor
 partner Kondüktör | K
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Emre siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Ankary bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Her şey yolunda!” Emre robi ci miejsce przy oknie i pyta o pierwsze wrażenia ze Stambułu.
+win Konduktor oddaje bilet z uśmiechem: „Her şey yolunda!” Emre przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia ze Stambułu.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Emre pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Emre, a ty dostajesz upomnienie.
 w biletinizi | bilet pana(i) (bilet + -iniz + -i: biernik)
@@ -336,7 +343,7 @@ w Hatice | Hatice (imię)
 w adınız | Pana(i) imię (ad + -ınız)
 w adım | moje imię (ad + -ım)
 w Pavel | Pavel (imię; Paweł)
-t Değil mi? Ben Hatice. Sizin adınız ne? | Prawda? Ja jestem Hatice. Jak Pan(i) ma na imię? | Benim adım Pavel. | Powiedz, jak się nazywasz. | „Moje imię to…” to benim adım …. | Adım Pavel.
+t Değil mi? Ben Hatice. Sizin adınız ne? | Prawda? Ja jestem Hatice. Jak Pan(i) ma na imię? | Benim adım Pavel. | Przedstaw się: masz na imię Pavel. | „Moje imię to…” to benim adım …. | Adım Pavel.
 w oturuyorsunuz | mieszka Pan(i) (oturmak)
 w oturmuyorum | nie mieszkam (oturmak)
 w geldim | przyjechałem (gelmek)
@@ -733,7 +740,7 @@ w efendi | pan (tytuł grzecznościowy)
 w seni | ciebie
 w istiyor | chce (istemek)
 w seninle | z tobą
-t Doğu modası, öyle mi. Kadı efendi seni görmek istiyor. Benimle gelir misin? | Z Wschodu, tak. Kadi chce cię zobaczyć. Idziesz ze mną? | Evet, seninle geliyorum. | Zgódź się i idź z nią. | „Idę z tobą” to seninle geliyorum (końcówka -le: „z”).
+t Doğu modası, öyle mi. Kadı efendi seni görmek istiyor. Benimle gelir misin? | Ze wschodu, tak. Kadi chce cię zobaczyć. Idziesz ze mną? | Evet, seninle geliyorum. | Zgódź się i idź z nią. | „Idę z tobą” to seninle geliyorum (końcówka -le: „z”).
 w gel | chodź (gelmek)
 e O zaman gel! Kadı efendi orada. | No to chodź! Kadi jest tam.
 
@@ -881,7 +888,7 @@ t Hiç rüşvet aldınız mı? | Czy kiedykolwiek wziął/wzięła Pan(i) łapó
 w Arslan | Arslan (nazwisko)
 w Fotoğrafta | na zdjęciu
 w insanları | ludzi (insan + -ları: biernik)
-t Bayan Arslan bir fotoğraf gösteriyor. Fotoğrafta siz, Bay Kuşçu ve bir zarf var. | Pani Arslan pokazuje zdjęcie. Na zdjęciu jest Pan(i), pan Kuşçu i koperta. | Bu insanları tanımıyorum. | Powiedz, że nie znasz tych ludzi. | „Ci ludzie” w bierniku to bu insanları. | | shift=-2
+t Bayan Arslan bir fotoğraf gösteriyor. Fotoğrafta siz, Bay Kuşçu ve bir zarf var. | Pani Arslan pokazuje zdjęcie. Na zdjęciu jest Pan(i), pan Kuşçu i koperta. | O ben değilim. | Powiedz, że na zdjęciu wcale nie ma ciebie. | „Değilim” = nie jestem.
 w eski | stary
 w Seçmenler | wyborcy
 w unutur | zapomina (unutmak)
@@ -1054,7 +1061,7 @@ desc Szczebel 6: premier
 partner Bayan Ekinci | E
 scene Debata finałowa w telewizji. Kandydujesz na premiera (başbakan). Naprzeciw stoi pani Ekinci z partii „Yeni Dürüstlük” i jej teczka z „Guguk dosyası”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Kuşçu leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Kuşçu leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Ekinci kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Aday yalan söylüyor.”
 w Münazaraya | na debatę (münazara + -ya)
@@ -1195,7 +1202,7 @@ w uçuşum | mój lot
 t Pardon! Varşova uçuşunun yolcusu musunuz? | Przepraszam! Czy jest Pan(i) pasażerem lotu do Warszawy? | Evet, uçuşum gecikmeli, değil mi? | Potwierdź i zapytaj, czy twój lot jest spóźniony. | „Spóźniony” to gecikmeli; „değil mi?” na końcu znaczy „prawda?”.
 w birde | o pierwszej (bir + -de; on birde = o jedenastej)
 w başlıyor | zaczyna się (başlamak)
-t Evet, uçuş kırk dakika gecikmeli. Biniş saat on birde başlıyor. | Tak, lot ma czterdzieści minut opóźnienia. Wejście na pokład zacznie się o jedenastej. | Biniş ne zaman başlıyor? Bir düğüne gidiyorum. | Zapytaj, kiedy jest boarding, i dodaj, że jedziesz na ślub. | „Kiedy” to ne zaman: biniş ne zaman başlıyor?
+t Evet, uçuş kırk dakika gecikmeli. | Tak, lot ma czterdzieści minut opóźnienia. | Biniş ne zaman başlıyor? Bir düğüne gidiyorum. | Zapytaj, kiedy jest boarding, i dodaj, że jedziesz na ślub. | „Kiedy” to ne zaman: biniş ne zaman başlıyor?
 w Varşova'da | w Warszawie
 w aktarma | przesiadka
 w yapmanız | że Pan(i) zrobi (yapmak)
@@ -1242,7 +1249,8 @@ w kahveniz | Pana(i) kawa (kahve + -niz)
 w ineceğiz | wylądujemy (inmek)
 t işte kahveniz. Başka bir şey sormak ister misiniz? | Oto Pana(i) kawa. Czy chce Pan(i) jeszcze o coś zapytać? | Varşova'ya ne zaman ineceğiz? | Zapytaj, kiedy lądujecie w Warszawie. | „Kiedy” to ne zaman, a „wylądujemy” to ineceğiz.
 w Varış | przylot
-t On dakika sonra ineceğiz. Varşova'ya hoş geldiniz! Varış zamanında. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Teşekkürler! Pasaport kontrolü nerede, lütfen? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zawiera nerede: pasaport kontrolü nerede?
+t On dakika sonra ineceğiz. | Lądujemy za dziesięć minut. | Teşekkürler! | Podziękuj stewardesie.
+t Varşova'ya hoş geldiniz! Varış zamanında. | Witamy w Warszawie! Przylot jest punktualny. | Teşekkürler! Pasaport kontrolü nerede, lütfen? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zawiera nerede: pasaport kontrolü nerede? |  | who=Kapitan
 w bagaj | bagaż
 w bandı | taśma (bant + -ı)
 w gümrük | cło, urząd celny

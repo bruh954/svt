@@ -912,8 +912,8 @@ function larpScene(S, lid, lvl, R) {
     h("div", { class: "goal", style: "font-weight:400" }, h("b", {}, t("larp_goal") + ": "), S.goal), log, reply], "course");
   scr.style.cssText = themeStyle(); drawPips();
   const toBottom = () => setTimeout(() => log.scrollTo({ top: log.scrollHeight, behavior: "smooth" }), 30);
-  const bubble = (text, sub, pl, mine, wrong) => {
-    const b = h("div", { class: "msg" + (mine ? " me" : "") + (wrong ? " wrong" : ""), dir: "auto", onclick: () => b.classList.toggle("open") }, text, sub ? h("small", {}, sub) : null, pl ? h("div", { class: "en" }, pl) : null);
+  const bubble = (text, sub, pl, mine, wrong, who) => {
+    const b = h("div", { class: "msg" + (mine ? " me" : "") + (wrong ? " wrong" : ""), dir: "auto", onclick: () => b.classList.toggle("open") }, who ? h("div", { class: "who" }, who) : null, text, sub ? h("small", {}, sub) : null, pl ? h("div", { class: "en" }, pl) : null);
     log.append(b); toBottom(); return b;
   };
   const note = (txt, cls) => { log.append(h("div", { class: "note" + (cls ? " " + cls : "") }, txt)); toBottom(); };
@@ -922,7 +922,7 @@ function larpScene(S, lid, lvl, R) {
   const botSay = () => {
     reply.replaceChildren(); excluded.clear();
     const typing = h("div", { class: "msg" }, "…"); log.append(typing); toBottom();
-    setTimeout(() => { typing.remove(); bubble(node.bot_text, node.bot_sub, node.pl); speak(node.bot_text, true, true); if (node.note) note(node.note); if (node.deadly) note(t("larp_deadly"), "deadly"); showReply(); }, 600);
+    setTimeout(() => { typing.remove(); bubble(node.bot_text, node.bot_sub, node.pl, false, false, node.who && node.who !== S.partner ? node.who : null); speak(node.bot_text, true, true); if (node.note) note(node.note); if (node.deadly) note(t("larp_deadly"), "deadly"); showReply(); }, 600);
   };
   const finish = (ev) => {
     over = true; reply.replaceChildren(); (ev.outcome === "fail" ? sfx.wrong : sfx.done)(); track("larp_end", { course: cur.cid, larp: lid, outcome: ev.outcome });

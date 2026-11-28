@@ -264,7 +264,7 @@ w heitir | nazywa się (heita)
 w heiti | nazywam się (heita)
 w Gerðr | Gerðr (imię)
 w Pétr | Pétr (imię)
-t Vel mælt! Hvé heitir þú? Ek heiti Gerðr. | Dobrze powiedziane! Jak się nazywasz? Ja nazywam się Gerðr. | Ek heiti Pétr. | Powiedz, jak się nazywasz. | „Nazywam się” to ek heiti. | Ek em Pétr.
+t Vel mælt! Hvé heitir þú? Ek heiti Gerðr. | Dobrze powiedziane! Jak się nazywasz? Ja nazywam się Gerðr. | Ek heiti Pétr. | Przedstaw się: masz na imię Pétr. | „Nazywam się” to ek heiti. | Ek em Pétr.
 w Býr | mieszka (búa)
 w Póllandi | Polska (celownik)
 w ekki
@@ -673,7 +673,7 @@ w hliðs | bramy (dopełniacz)
 w tímavélar | wehikuł czasu (dopełniacz)
 w bílsins | samochód (dopełniacz, z rodzajnikiem)
 w aptr
-k Gott. Nú er sein. Hvert ferr þú nú? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Ek fer aptr til hliðs. | Ek fer til tímavélar.; Ek fer til bílsins. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w czasach wikingów nie ma.
+k Gott. Hvert ferr þú nú? | Dobrze. Dokąd teraz idziesz? | Ek fer aptr til hliðs. | Ek fer til tímavélar.; Ek fer til bílsins. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w czasach wikingów nie ma.
 e Gott, far þá. Góða ferð! | Dobrze, to idź. Szczęśliwej podróży!
 
 
@@ -767,7 +767,7 @@ w rúnakefli | kij z runami
 w pungr | mieszek
 w þessa | tych (biernik r. m.)
 w menn
-t Ragnhildr sýnir rúnakefli. Þar eru þú, Úlfr ok pungr. | Ragnhildr pokazuje rune-kij. Są na nim Pan, Úlfr i mieszek. | Ek kenni eigi þessa menn. | Powiedz, że nie znasz tych ludzi. | „Ci ludzie” to þessir menn; w bierniku þessa menn. | | shift=-2
+t Ragnhildr sýnir rúnakefli. Þar eru þú, Úlfr ok pungr. | Ragnhildr pokazuje rune-kij. Są na nim Pan, Úlfr i mieszek. | Þat em ek eigi. | Powiedz, że na zdjęciu wcale nie ma ciebie. | Czasownik zgadza się z ek: em.
 w Keflit | kij (z rodzajnikiem)
 w gamalt | stary (r. nijaki)
 w Kjósendr | wyborcy
@@ -830,7 +830,7 @@ w eiði | przysięga (celownik)
 w Úlfi | Úlfr (celownik)
 w tók | wziął (taka)
 w ekki
-d Segðu þá enn eitt sinn undir eiði. Tókt þú silfr af Úlfi? | A więc powiedz to jeszcze raz pod przysięgą. Wziął Pan srebro od Úlfra? | Nei, ek tók ekki silfr af Úlfi. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego srebra. | „Od Úlfra” to af Úlfi (celownik); „nie wziąłem” to ek tók ekki. Jedna wpadka i koniec.
+d Segðu þá enn eitt sinn undir eiði. Tókt þú silfr af Úlfi? | Proszę więc powtórzyć pod przysięgą. Wziął Pan srebro od Úlfra? | Nei, ek tók ekki silfr af Úlfi. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego srebra. | „Od Úlfra” to af Úlfi (celownik); „nie wziąłem” to ek tók ekki. Jedna wpadka i koniec.
 w hersir | hersir (władca okręgu)
 w engar | żadne (r. ż.)
 e Gott. Þú ert hersir. Ek hefi engar spurningar. | Dobrze. Jest Pan hersirem. Nie mam więcej pytań.
@@ -925,7 +925,7 @@ desc Szczebel 6: król
 partner Jarl Gunnhildr | G
 scene Wielki spór na tingu przed wyborem króla. Kandydujesz na króla (konungr). Naprzeciw stoi Jarl Gunnhildr z rodu „Hin heiðarliga ætt” i jej księga ze „Gauksmál”. Cały kraj słucha.
 goal Wygraj spór, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet wróżba: pięćdziesiąt dwóch na stu woła twoje imię. Zostajesz królem, a mieszek Úlfra leży na dnie skrzyni.
+win Nawet wróżba nie zostawia wątpliwości: pięćdziesiąt dwóch na stu woła twoje imię. Zostajesz królem, a mieszek Úlfra leży na dnie skrzyni.
 partial Spór kończy się remisem. Wybór wygrywasz o włos i obiecujesz „więcej jawności”.
 fail Gunnhildr kładzie na stole księgę. Kraj widzi sprzeczność w twoich słowach, a skald wyśpiewuje: „Konungsefni lýgr.”
 w Velkomin | witaj (r. ż.)

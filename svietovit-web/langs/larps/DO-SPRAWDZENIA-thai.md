@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: (brak)
+Nowe słowa: สมชาย = Somchai (imię)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -29,7 +29,8 @@ Nowe słowa: (brak)
 | 7 | คุณ อยาก กิน เค้ก ไหม *(Czy chce pan też ciasto?)* | **ใช่ ครับ ขอ เค้ก หนึ่ง ชิ้น** *(Zgódź się na kawałek ciasta.)* | Licznik ชิ้น znaczy „kawałek”: หนึ่ง ชิ้น. |
 | 8 | นี่ กาแฟ และ ขนมปังก้อน ของ คุณ ค่ะ *(Oto pana kawa i bułka.)* | **ขอบคุณ ครับ** *(Podziękuj kelnerce.)* | Dziękujesz: ขอบคุณ ครับ. |
 | 9 | คุณ ต้องการ บางอย่าง ไหม *(Czy życzy pan sobie coś jeszcze?)* | **ไม่ ครับ ขอบคุณ** *(Odmów grzecznie: to już wszystko.)* | ไม่ ครับ ขอบคุณ znaczy „nie, dziękuję”. |
-| 10 | เชิญ ค่ะ *(Proszę bardzo!)* | — |  |
+| 10 | คุณ รอ ใคร ไหม คะ *(Czy czeka pan na kogoś?)* | **ครับ ผม รอ เพื่อน ชื่อ สมชาย** *(Powiedz, że czekasz na kolegę Somchaia.)* | ชื่อ znaczy „o imieniu”. |
+| 11 | สมชาย หรือ คะ จดหมาย นี้ สำหรับ คุณ ค่ะ *(Somchai? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
@@ -40,7 +41,7 @@ Nowe słowa: (brak)
 
 *Scena:* Następnego ranka. Somchai czeka już przy stoliku, a kelnerka przyjmuje zamówienia. Somchai prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Somchai się śmieje, że mówisz jak rodowity Taj. Ciasto dla mamy zapakowane, a Somchai obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Somchai musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Somchai dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Somchai się śmieje, że mówisz jak rodowity Taj. Ciasto dla mamy zapakowane, a Somchai przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Somchai musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Somchai dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | สวัสดี ค่ะ คุณ อยาก กิน อาหารเช้า ไหม *(Dzień dobry! Czy chce pan zjeść śniadanie?)* | **ใช่ ครับ ผม อยาก กิน อาหารเช้า** *(Powiedz, że chcesz zjeść śniadanie.)* | อาหารเช้า to „śniadanie”. |
 | 2 | เรา มี ขนมปังก้อน ไข่ และ ชีส คุณ เอา อะไร *(Mamy bułki, jajka i ser. Co pan weźmie?)* | **ผม เอา ขนมปังก้อน และ ไข่ ครับ** *(Zamów bułkę i jajko.)* | เอา znaczy „wezmę”, a และ „i”. |
@@ -62,7 +63,7 @@ Nowe słowa: (brak)
 |---|---|---|---|
 
 *Scena:* Po południu. Somchai pracuje, więc umówiłeś się z jego siostrą. Kelnerka pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Siostra Somchaia jest zachwycona i zaprasza cię wieczorem do jego znajomych. · partial: Obiad się udał, ale siostra musiała kilka razy tłumaczyć kelnerce, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerką, a siostra patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Może innym razem.”
 
 | 1 | สวัสดี ค่ะ คุณ เอา โต๊ะ สำหรับ สอง คน ไหม *(Dzień dobry! Czy chce pan stolik dla dwóch osób?)* | **ใช่ ครับ โต๊ะ สำหรับ สอง คน** *(Zgódź się: stolik dla dwóch osób.)* | Licznik คน stoi po liczebniku: สอง คน = „dwie osoby”. |
@@ -104,8 +105,8 @@ Nowe słowa: (brak)
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Bangkoku. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Somchai ma pojawić się na dworcu.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Bangkoku. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Somchai ma pojawić się na dworcu.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelnerka życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od właścicielki”. Biegniesz na dworzec, a tam czeka Somchai. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelnerka nie rozumiała, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | สวัสดี ค่ะ คุณ อยาก ดื่ม อะไร *(Dzień dobry! Co chce pan pić?)* | **สวัสดี ครับ ผม อยาก ดื่ม กาแฟ กับ นม ไม่ เอา น้ำตาล** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | กับ นม = „z mlekiem”, ไม่ เอา น้ำตาล = „nie biorę cukru”. |
@@ -164,7 +165,7 @@ Nowe słowa: (brak)
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Somchai siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Chiang Mai bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem. Somchai robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Bangkoku. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Somchai pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Somchai, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem. Somchai przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Bangkoku. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Somchai pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Somchai, a ty dostajesz upomnienie.
 
 | 1 | สวัสดี ค่ะ ตั๋ว ของ คุณ *(Dzień dobry! Pański bilet.)* | **นี่ ตั๋ว ของ ผม ครับ** *(Pokaż bilet.)* | ของ ผม znaczy „mój”. |
 | 2 | ขอบคุณ ค่ะ คุณ อยาก นั่ง ที่ หน้าต่าง ไหม *(Dziękuję. Czy chce pan siedzieć przy oknie?)* | **ใช่ ครับ ที่ หน้าต่าง** (dobra); złe: ไม่ ครับ ผม ไม่ อยาก หน้าต่าง; ใช่ ครับ ผม อยาก จ่ายเงิน | Konduktor pyta o miejsce, nie o płacenie.; „ไม่ อยาก หน้าต่าง” znaczy „nie chcę okna”. |
@@ -515,7 +516,7 @@ Nowe słowa: (brak)
 
 *Scena:* Finałowa debata wyborcza w telewizji. Kandydujesz na szefa kraju. Naprzeciw stoi rywalka i jej teczka ze „sprawą worka pieniędzy”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz szefem kraju, a worek leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Rywalka kładzie na stoliku zdjęcie. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis o kłamcy.
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz szefem kraju, a worek leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Rywalka kładzie na stoliku zdjęcie. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis o kłamcy.
 
 | 1 | ตอนนี้ เรา ดู การเลือกตั้ง คุณ อยาก เป็น เจ้านาย ของ ประเทศ ไหม *(Teraz oglądamy wybory. Czy chce Pan zostać szefem kraju?)* | **ใช่ ครับ ผม อยาก เป็น เจ้านาย ของ ประเทศ** *(Powiedz, że chcesz zostać szefem kraju.)* | ประเทศ znaczy „kraj”. |
 | 2 | ฉัน อยาก ให้ คุณ พูด ความจริง *(Chcę, żeby Pan mówił prawdę.)* | **ผม พูด ความจริง เสมอ** *(Zapewnij, że zawsze mówisz prawdę.)* | เสมอ znaczy „zawsze”. |

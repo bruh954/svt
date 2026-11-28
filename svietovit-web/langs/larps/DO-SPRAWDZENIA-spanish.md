@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, tost i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: buenos = dobre (buenos días = dzień dobry), días = dni, desea = czego pan(i) sobie życzy (desear), momento = chwila, favor = uprzejmość (por favor = proszę), tiene = ma pan(i) (tener); aquí tiene = proszę (podając), quisiera = chciałbym; chciałabym (grzecznie), quiere = chce pan(i) (querer), tostada = tost, grzanka, mermelada = dżem, su = pana, pani, państwa, buen = dobry (buen provecho = smacznego), provecho = pożytek (buen provecho = smacznego), muchas = wiele (muchas gracias = dziękuję bardzo), más = więcej, eso = to
+Nowe słowa: buenos = dobre (buenos días = dzień dobry), días = dni, desea = czego pan(i) sobie życzy (desear), momento = chwila, favor = uprzejmość (por favor = proszę), tiene = ma pan(i) (tener); aquí tiene = proszę (podając), quisiera = chciałbym; chciałabym (grzecznie), quiere = chce pan(i) (querer), tostada = tost, grzanka, mermelada = dżem, su = pana, pani, państwa, buen = dobry (buen provecho = smacznego), provecho = pożytek (buen provecho = smacznego), muchas = wiele (muchas gracias = dziękuję bardzo), más = więcej, eso = to, Espera = czeka pan (esperar), espero = czekam (esperar), mi = mój, moja, Javier = Javier (imię), Esta = ta, ten (r. żeński), usted = pan, pani
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,18 +30,19 @@ Nowe słowa: buenos = dobre (buenos días = dzień dobry), días = dni, desea = 
 | 8 | ¿Quiere también un trozo de pastel? *(Czy chce pan też kawałek ciasta?)* | **Sí, un trozo de pastel, por favor.** *(Zgódź się na kawałek ciasta.)* | „Kawałek ciasta” to un trozo de pastel. |
 | 9 | Aquí tiene su café y su tostada. ¡Buen provecho! *(Oto pana kawa i tost. Smacznego!)* | **¡Muchas gracias!** *(Podziękuj kelnerowi.)* | Dziękujesz: muchas gracias. |
 | 10 | ¿Desea algo más? *(Czy coś jeszcze?)* | **No, gracias, eso es todo.** *(Odmów: to już wszystko.)* | „To wszystko” to eso es todo. |
-| 11 | ¡De nada! *(Proszę bardzo!)* | — |  |
+| 11 | ¿Espera a alguien? *(Czy czeka pan na kogoś?)* | **Sí, espero a mi amigo Javier.** *(Powiedz, że czekasz na kolegę Javiera.)* · warianty: Sí, espero a Javier. | Przed osobą stoi a: espero a mi amigo. |
+| 12 | ¿Javier? ¡Esta carta es para usted! *(Javier? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
-Nowe słowa: desayunar = jeść śniadanie, tenemos = mamy, tostadas = tosty, huevos = jajka, toma = bierze pan(i) (tomar), tomo = biorę (tomar), cucharadita = łyżeczka, tarta = tarta, ciasto, usted = pan, pani (grzecznie), mi = mój, moja, lo = to, go (zaimek), traigo = przynoszę (traer), enseguida = od razu, hay = jest, są (haber); no hay problema = nie ma problemu, igualmente = nawzajem
+Nowe słowa: desayunar = jeść śniadanie, tenemos = mamy, tostadas = tosty, huevos = jajka, toma = bierze pan(i) (tomar), tomo = biorę (tomar), cucharadita = łyżeczka, tarta = tarta, ciasto, lo = to, go (zaimek), traigo = przynoszę (traer), enseguida = od razu, hay = jest, są (haber); no hay problema = nie ma problemu, igualmente = nawzajem
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
 *Scena:* Następnego ranka. Javier czeka już przy stoliku, a kelner przyjmuje zamówienia. Javier prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Javier się śmieje: „¡Hablas como un sevillano!” Ciasto dla mamy zapakowane, a Javier obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Javier musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Javier dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Javier się śmieje: „¡Hablas como un sevillano!” Ciasto dla mamy zapakowane, a Javier przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Javier musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Javier dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | ¡Buenos días! ¿Quiere desayunar? *(Dzień dobry! Czy chce pan zjeść śniadanie?)* | **Sí, quisiera desayunar.** *(Powiedz, że chcesz zjeść śniadanie.)* | Czasownik w bezokoliczniku stoi po quisiera: quisiera desayunar. |
 | 2 | Tenemos tostadas, huevos y queso. ¿Qué toma? *(Mamy tosty, jajka i ser. Co pan weźmie?)* | **Tomo dos tostadas y un huevo.** *(Zamów dwa tosty i jajko.)* | Liczba mnoga: tostadas; „jajko” to un huevo, a „jajka” to huevos. |
@@ -63,7 +64,7 @@ Nowe słowa: buenas = dobre (buenas tardes = dzień dobry po południu), tardes 
 |---|---|---|---|
 
 *Scena:* Po południu. Javier pracuje, więc umówiłeś się z jego siostrą Lucią. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Lucía jest zachwycona: „¡Ahora entiendo por qué Javier habla tanto de ti!” Zaprasza cię na wieczór do znajomych Javiera. · partial: Obiad się udał, ale Lucía musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Lucía patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Quizás otro día.”
 
 | 1 | ¡Buenas tardes! ¿Quiere una mesa para dos? *(Dzień dobry! Czy chce pan stolik dla dwóch osób?)* | **Sí, una mesa para dos, por favor.** *(Zgódź się: stolik dla dwóch osób.)* | Mesa jest rodzaju żeńskiego: una mesa. |
@@ -76,7 +77,7 @@ Nowe słowa: buenas = dobre (buenas tardes = dzień dobry po południu), tardes 
 | 8 | La tarta cuesta cuatro euros. *(Ciasto kosztuje cztery euro.)* | **No es muy cara. Tomo un trozo.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „Droga” to cara (tarta jest żeńska). |
 | 9 | ¿Quiere la tarta ahora o más tarde? *(Czy chce pan ciasto teraz, czy później?)* | **Quisiera la tarta más tarde.** *(Powiedz, że ciasto chcesz później.)* | „Później” to más tarde. |
 | 10 | Claro. ¿Otro vaso de agua? *(Oczywiście. Jeszcze szklankę wody?)* | **No, gracias. Ya tengo bastante.** *(Grzecznie odmów: masz dość.)* | „Mam dość” to tengo bastante. |
-| 11 | ¡Con mucho gusto! Un momento, por favor. *(Chętnie! Chwileczkę.)* | — |  |
+| 11 | Claro. ¡Buen provecho! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -98,7 +99,7 @@ Nowe słowa: noches = noce, wieczór (buenas noches = dobry wieczór), habla = m
 | 7 | ¿Qué le parece la sopa? *(Jak panu smakuje zupa?)* | **La sopa está muy buena, pero un poco caliente.** *(Pochwal zupę, ale zaznacz, że jest gorąca.)* | „Trochę” to un poco. |
 | 8 | ¿Otra cerveza? *(Jeszcze piwo?)* | **No, gracias, ahora tomo un café.** *(Odmów i powiedz, że teraz pijesz kawę.)* | „Biorę kawę” to tomo un café. |
 | 9 | ¿Es usted estudiante? *(Czy jest pan studentem?)* | **No, soy profesor.** *(Zaprzecz: jesteś nauczycielem.)* | W hiszpańskim przy zawodzie po soy nie ma rodzajnika. |
-| 10 | Claro. ¿Algo más? *(Oczywiście. Czy coś jeszcze?)* | **No, gracias, eso es todo.** *(Odmów: to wszystko.)* | „To wszystko” to eso es todo. |
+| 10 | ¡Qué bien! ¿Algo más? *(Jak miło! Czy coś jeszcze?)* | **No, gracias, eso es todo.** *(Odmów: to wszystko.)* | „To wszystko” to eso es todo. |
 | 11 | ¡Un momento, por favor! *(Chwileczkę!)* | — |  |
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
@@ -108,8 +109,8 @@ Nowe słowa: recomienda = poleca pan(i) (recomendar), estar = być, przebywać, 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Sewilli. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Javier ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Sewilli. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Javier ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Señory García”. Biegniesz na dworzec, a tam czeka Javier. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | ¡Buenos días! ¿Qué desea beber? *(Dzień dobry! Co podać do picia?)* | **¡Buenos días! Quisiera un café con leche, pero sin azúcar, por favor.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | „Z” to con, „bez” to sin. |
@@ -168,7 +169,7 @@ Nowe słowa: asiento = miejsce siedzące, libre = wolny, retraso = spóźnienie
 
 *Scena:* Pociąg ruszył. Kontroler idzie przez wagon i sprawdza bilety, a Javier siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Madrytu bez kłopotów.  
-*Zakończenia:* win: Kontroler oddaje bilet z uśmiechem: „¡Todo en orden!” Javier robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Sewilli. · partial: Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Javier pomaga ci usiąść. · fail: Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Javier, a ty dostajesz upomnienie.
+*Zakończenia:* win: Kontroler oddaje bilet z uśmiechem: „¡Todo en orden!” Javier przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Sewilli. · partial: Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Javier pomaga ci usiąść. · fail: Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Javier, a ty dostajesz upomnienie.
 
 | 1 | ¡Buenos días! Su billete, por favor. *(Dzień dobry! Pański bilet, proszę.)* | **Aquí tiene mi billete.** *(Pokaż bilet.)* | „Oto” przy podawaniu to aquí tiene. |
 | 2 | Gracias. ¿Quiere un asiento junto a la ventana? *(Dziękuję. Czy chce pan miejsce przy oknie?)* | **Sí, junto a la ventana, por favor.** (dobra); złe: No, gracias, voy a Málaga.; Sí, quisiera pagar. | Jedziesz do Madrytu, nie do Malagi.; Kontroler pyta o miejsce, nie o płacenie. |
@@ -194,7 +195,7 @@ Nowe słowa: precioso = piękny, cudowny, se = się, llama = nazywa się (llamar
 *Zakończenia:* win: Abuela Carmen klepie ławkę obok siebie: „¡Siéntese, Pablo!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Abuela Carmen zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Abuela Carmen nigdy się nie zniechęca.
 
 | 1 | ¡Buenos días, joven! Hoy hace buen tiempo, ¿verdad? *(Dzień dobry, młody człowieku! Dziś jest ładna pogoda, prawda?)* | **Sí, hace muy buen tiempo.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Sí, hace buen tiempo.; Sí, hoy hace un día precioso. | „Pogoda jest ładna” to hace buen tiempo. |
-| 2 | ¡Qué alegría! ¿Cómo se llama usted? Yo soy Carmen. *(Jak miło! Jak się Pan nazywa? Ja jestem Carmen.)* | **Me llamo Pablo.** *(Powiedz, jak się nazywasz.)* · warianty: Soy Pablo.; Yo soy Pablo. | „Nazywam się” to me llamo. |
+| 2 | ¡Qué alegría! ¿Cómo se llama usted? Yo soy Carmen. *(Jak miło! Jak się Pan nazywa? Ja jestem Carmen.)* | **Me llamo Pablo.** *(Przedstaw się: masz na imię Pablo.)* · warianty: Soy Pablo.; Yo soy Pablo. | „Nazywam się” to me llamo. |
 | 3 | ¡Pablo! Es un nombre bonito. ¿Vive usted aquí? *(Pablo! To ładne imię. Mieszka Pan tutaj?)* | **No, no vivo aquí. Soy de Polonia.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: No, no vivo aquí. Vengo de Polonia. | Przeczenie czasownika to no przed czasownikiem: no vivo. |
 | 4 | ¡De Polonia! Está lejos. ¿Quiere sentarse? *(Z Polski! To daleko. Czy chce się Pan przysiąść?)* | **Sí, con mucho gusto. ¡Muchas gracias!** *(Zgódź się i podziękuj.)* · warianty: Sí, encantado. ¡Muchas gracias! | „Z przyjemnością” to con mucho gusto. |
 | 5 | ¡De nada! Aquí hay sitio. *(Nie ma za co! Tu jest miejsce.)* | — |  |
@@ -242,7 +243,7 @@ Nowe słowa: Sabe = wie pan(i) (saber), al = do (a + el), todos = wszyscy, wszys
 
 ### Poziom 1: Hasło na dworcu  (typed=0, hint=none, cierpliwość 2)
 
-Nowe słowa: llega = przychodzi, nadchodzi (llegar), Chis = cicho, escucha = słucha (escuchar), Navarro = Navarro (nazwisko z przykrywki), comerciante = kupiec, handlowiec, Halcón = Halcón (sokół; imię agenta), agente = agent, sigue = śledzi, idzie za (seguir), estoy = jestem (estar), Esta = ta, misión = misja, zadanie, ocho = osiem, va = idzie pan(i), jedzie (ir), embajada = ambasada, entendido = zrozumiany; „zrozumiałem”, Ruiseñor = Ruiseñor (słowik; hasło), Viene = przychodzi (venir), conoce = zna (conocer), conozco = znam (conocer), señor = pan (przed nazwiskiem)
+Nowe słowa: llega = przychodzi, nadchodzi (llegar), Chis = cicho, escucha = słucha (escuchar), Navarro = Navarro (nazwisko z przykrywki), comerciante = kupiec, handlowiec, Halcón = Halcón (sokół; imię agenta), agente = agent, sigue = śledzi, idzie za (seguir), estoy = jestem (estar), misión = misja, zadanie, ocho = osiem, va = idzie pan(i), jedzie (ir), embajada = ambasada, entendido = zrozumiany; „zrozumiałem”, Ruiseñor = Ruiseñor (słowik; hasło), Viene = przychodzi (venir), conoce = zna (conocer), conozco = znam (conocer), señor = pan (przed nazwiskiem)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -398,7 +399,7 @@ Nowe słowa: muñeca = nadgarstek, pulsera = bransoletka, pila = bateria, digita
 | 3 | ¿Una pulsera? ¿Qué hora es? Tienes un reloj, ¿no? *(Bransoletka? Która godzina? Masz przecież zegarek, prawda?)* | **No tengo reloj. El sol marca el mediodía.** (dobra); złe: Son las catorce treinta.; Miro mi móvil. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. Burmistrz uznałby ją za czarodziejską. |
 | 4 | Mediodía, bien. ¿En qué año estamos? *(Południe, dobrze. Który mamy rok?)* | **Estamos en el año mil cuatrocientos cincuenta.** (dobra); złe: Estamos en el año dos mil.; No lo sé. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Karczmarz dał ci wskazówkę wczoraj. Burmistrz uznałby, że ukrywasz coś. |
 | 5 | Bien. Dicen que tienes una caja mágica. ¿Es verdad? *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **No, no tengo ninguna caja mágica.** (dobra); złe: Sí, es un móvil.; Sí, vengo del futuro. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Bien. Ya es tarde. ¿Adónde vas ahora? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Vuelvo a la puerta.** (dobra); złe: Voy a la máquina del tiempo.; Voy al coche. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
+| 6 | Bien. ¿Adónde vas ahora? *(Dobrze. Dokąd teraz idziesz?)* | **Vuelvo a la puerta.** (dobra); złe: Voy a la máquina del tiempo.; Voy al coche. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
 | 7 | Bien, pues vete. ¡Buen viaje! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -443,7 +444,7 @@ Nowe słowa: periodista = dziennikarz, dziennikarka, concejal = radny, empresari
 | 2 | Bien. Usted conoce al empresario, el señor Palomo. ¿Es su amigo? *(Dobrze. Zna Pan przedsiębiorcę, pana Palomo. Czy to Pana przyjaciel?)* | **No, es solo un conocido.** *(Zaprzecz: to tylko znajomy.)* | „Solo” = tylko; „un conocido” = znajomy. |
 | 3 | Un conocido, ya veo. Tiene un coche nuevo. ¿De dónde sale el dinero? *(Znajomy, rozumiem. Ma Pan nowy samochód. Skąd są pieniądze?)* | **Lo compré honestamente.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: He comprado el coche honestamente. | Czas przeszły: lo compré (el coche → lo). |
 | 4 | Honestamente, claro. ¿Ha aceptado sobornos? *(Uczciwie, oczywiście. Czy brał Pan łapówki?)* | **No, nunca he aceptado sobornos.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Nunca he aceptado sobornos. | „Nunca” = nigdy; „soborno” = łapówka. |
-| 5 | ¿Nunca? Mire esta foto. Aparece usted con el señor Palomo y un sobre. *(Nigdy? Proszę spojrzeć na to zdjęcie. Jest na nim Pan z panem Palomo i kopertą.)* | **No conozco a esa gente.** *(Powiedz, że nie znasz tych ludzi.)* | „Esa gente” = ci ludzie; po „conocer” przed osobami stoi a. |
+| 5 | ¿Nunca? Mire esta foto. Aparece usted con el señor Palomo y un sobre. *(Nigdy? Proszę spojrzeć na to zdjęcie. Jest na nim Pan z panem Palomo i kopertą.)* | **Ese no soy yo.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | Czasownik zgadza się z yo: no soy yo. |
 | 6 | La foto es antigua. Los votantes lo olvidarán pronto. *(Zdjęcie jest stare. Wyborcy szybko o tym zapomną.)* | **La foto no es importante.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Ważny” to importante; zaprzeczenie: no es importante. |
 | 7 | Un testigo dice que usted recibió dinero. *(Świadek mówi, że otrzymał Pan pieniądze.)* | **No es verdad. El testigo miente.** (dobra); złe: Sí, el testigo tiene razón.; Soy un testigo. | Zaprzeczasz i mówisz, że świadek kłamie (miente).; Przyznajesz się, więc przegrywasz.; Testigo to „świadek”, a ty nim nie jesteś. |
 | 8 | Gracias por la entrevista. ¿Quiere añadir algo más? *(Dziękuję za wywiad. Czy chce Pan coś jeszcze dodać?)* | **Sí, soy inocente.** *(Powiedz na koniec, że jesteś niewinny.)* | „Inocente” = niewinny. |
@@ -519,7 +520,7 @@ Nowe słowa: Bienvenidos = witamy (liczba mnoga), debate = debata, Cabrera = Cab
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera (presidente del Gobierno). Naprzeciw stoi pani Cabrera z partii „Nueva Honestidad” i jej teczka z „caso Cuco”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Palomo leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Cabrera kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „El candidato miente.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Palomo leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Cabrera kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „El candidato miente.”
 
 | 1 | ¡Bienvenidos al debate! Señora Cabrera, señor candidato, por favor. *(Witamy na debacie! Pani Cabrera, panie kandydacie, proszę.)* | **Buenas noches. Quiero ser presidente del Gobierno.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* | „Presidente del Gobierno” = premier. |
 | 2 | Soy del partido Nueva Honestidad. ¡Diga la verdad, señor candidato! *(Jestem z partii Nueva Honestidad. Niech Pan mówi prawdę, Panie kandydacie!)* | **Siempre digo la verdad.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Siempre” = zawsze. |
@@ -612,8 +613,9 @@ Nowe słowa: bordo = pokład (a bordo = na pokładzie), compartimento = schowek,
 | 3 | Perfecto. Abróchese el cinturón, por favor. Despegamos enseguida. *(Doskonale. Proszę zapiąć pas. Za chwilę startujemy.)* | **Sí, me abrocho el cinturón.** *(Powiedz, że zapinasz pas.)* · warianty: ¡Sí, me abrocho el cinturón! | „Zapinam pas” to me abrocho el cinturón. |
 | 4 | Gracias. ¿Quiere algo de beber? *(Dziękuję. Czy chce Pan coś do picia?)* | **Sí, un café, por favor.** *(Poproś o kawę.)* · warianty: Sí, quisiera un café, por favor. | Café jest rodzaju męskiego, więc un café. |
 | 5 | Aquí tiene su café. ¿Tiene otra pregunta? *(Oto Pana kawa. Czy ma Pan jeszcze pytanie?)* | **Sí, ¿cuándo aterrizamos en Varsovia?** *(Zapytaj, kiedy lądujecie w Warszawie.)* · warianty: Sí, ¿a qué hora aterrizamos en Varsovia? | „Kiedy” to cuándo, a „lądujemy” to aterrizamos. |
-| 6 | Aterrizamos dentro de diez minutos. ¡Bienvenido a Varsovia! La llegada es puntual. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **¡Gracias! ¿Dónde está el control de pasaportes, por favor?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* · warianty: ¡Gracias! ¿Dónde está la aduana, por favor? | Pytanie o miejsce zaczyna się od dónde: ¿dónde está el control de pasaportes? |
-| 7 | El control de pasaportes está a la izquierda. Después viene la cinta de equipaje y luego la aduana. ¿Adónde va primero? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Primero voy al control de pasaportes.** (dobra); złe: Primero voy a la aduana.; Primero voy a la cinta de equipaje. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | ¡Exacto! Y después a la cinta de equipaje. Su maleta llega por la cinta cuatro. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **¡Muchas gracias! Tomo la maleta de la cinta.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: ¡Gracias! Tomo mi maleta de la cinta. | „Zdejmuję, biorę” to tomo, a „z taśmy” to de la cinta. |
-| 9 | ¿Tiene algo que declarar? Eso lo pregunta la aduana. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, no tengo nada que declarar.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: No, nada que declarar. | „Nic” to nada: nada que declarar. |
-| 10 | Entonces todo está bien. ¡Bienvenido a Polonia y que disfrute de la boda! *(Wtedy wszystko w porządku. Witamy w Polsce i miłej zabawy na ślubie!)* | — |  |
+| 6 | Aterrizamos dentro de diez minutos. *(Lądujemy za dziesięć minut.)* | **¡Gracias!** *(Podziękuj stewardesie.)* |  |
+| 7 | ¡Bienvenido a Varsovia! La llegada es puntual. *(Witamy w Warszawie! Przylot jest punktualny.)* | **¡Gracias! ¿Dónde está el control de pasaportes, por favor?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* · warianty: ¡Gracias! ¿Dónde está la aduana, por favor? | Pytanie o miejsce zaczyna się od dónde: ¿dónde está el control de pasaportes? |
+| 8 | El control de pasaportes está a la izquierda. Después viene la cinta de equipaje y luego la aduana. ¿Adónde va primero? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Primero voy al control de pasaportes.** (dobra); złe: Primero voy a la aduana.; Primero voy a la cinta de equipaje. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | ¡Exacto! Y después a la cinta de equipaje. Su maleta llega por la cinta cuatro. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **¡Muchas gracias! Tomo la maleta de la cinta.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: ¡Gracias! Tomo mi maleta de la cinta. | „Zdejmuję, biorę” to tomo, a „z taśmy” to de la cinta. |
+| 10 | ¿Tiene algo que declarar? Eso lo pregunta la aduana. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, no tengo nada que declarar.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: No, nada que declarar. | „Nic” to nada: nada que declarar. |
+| 11 | Entonces todo está bien. ¡Bienvenido a Polonia y que disfrute de la boda! *(Wtedy wszystko w porządku. Witamy w Polsce i miłej zabawy na ślubie!)* | — |  |

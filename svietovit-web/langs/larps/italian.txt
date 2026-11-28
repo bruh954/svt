@@ -37,13 +37,20 @@ w buon | dobry (buon appetito = smacznego)
 w appetito | apetyt
 t Ecco il suo caffè e il suo cornetto. Buon appetito! | Oto pana kawa i rogalik. Smacznego! | Grazie mille! | Podziękuj kelnerowi. | Dziękujesz: grazie mille.
 t Desidera altro? | Czy coś jeszcze? | No, grazie, è tutto. | Odmów: to już wszystko. | „To wszystko” to è tutto.
-e Prego! | Proszę bardzo!
+w Aspetta | czeka pan (aspettare)
+w aspetto | czekam (aspettare)
+w mio | mój
+w Marco | Marco (imię)
+w Questa | ta, ten (r. żeński)
+w Lei | pan, pani (forma grzecznościowa)
+t Aspetta qualcuno? | Czy czeka pan na kogoś? | Sì, aspetto il mio amico Marco. | Powiedz, że czekasz na kolegę Marca. | „Czekać na” to aspettare (bez przyimka). | Sì, aspetto Marco.
+e Marco? Questa lettera è per Lei! | Marco? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Marciem
 scene Następnego ranka. Marco czeka już przy stoliku, a kelner przyjmuje zamówienia. Marco prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Marco się śmieje: „Parli proprio come un fiorentino!” Ciasto dla mamy zapakowane, a Marco obiecuje pokazać ci jutro miasto.
+win Marco się śmieje: „Parli proprio come un fiorentino!” Ciasto dla mamy zapakowane, a Marco przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Marco musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Marco dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 t Buongiorno! Vuole fare colazione? | Dzień dobry! Czy chce pan zjeść śniadanie? | Sì, vorrei fare colazione. | Powiedz, że chcesz zjeść śniadanie. | Czasownik w bezokoliczniku stoi po vorrei: vorrei fare colazione.
@@ -75,7 +82,7 @@ e Prego! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Marco pracuje, więc umówiłeś się z jego siostrą Chiarą. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Chiara jest zachwycona: „Adesso capisco perché Marco parla tanto di te!” Zaprasza cię na wieczór do znajomych Marca.
 partial Obiad się udał, ale Chiara musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Chiara patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Forse un'altra volta.”
@@ -104,7 +111,7 @@ w basta | wystarczy
 w così | tak
 t Certo. Ancora un bicchiere d'acqua? | Oczywiście. Jeszcze szklankę wody? | No, grazie. Basta così. | Grzecznie odmów: to już dość. | „Basta così” to „wystarczy”.
 w volentieri | chętnie
-e Volentieri! Un momento, per favore. | Chętnie! Chwileczkę.
+e Certo. Buon appetito! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Signora Rossi | R
@@ -132,13 +139,13 @@ w calda | gorąca (caldo)
 t Come trova la zuppa? | Jak panu smakuje zupa? | La zuppa è molto buona, ma un po' calda. | Pochwal zupę, ale zaznacz, że jest gorąca. | „Trochę” to un po'; calda, bo la zuppa jest żeńska.
 t Ancora una birra? | Jeszcze piwo? | No, grazie, adesso prendo un caffè. | Odmów i powiedz, że teraz pijesz kawę. | „Biorę kawę” to prendo un caffè.
 t È studente? | Czy jest pan studentem? | No, sono insegnante. | Zaprzecz: jesteś nauczycielem. | We włoskim przy zawodzie po sono nie ma rodzajnika.
-t Certo. Desidera altro? | Oczywiście. Czy coś jeszcze? | No, grazie, è tutto. | Odmów: to wszystko. | „To wszystko” to è tutto.
+t Che bello! Desidera altro? | Jak miło! Czy coś jeszcze? | No, grazie, è tutto. | Odmów: to wszystko. | „To wszystko” to è tutto.
 e Un momento, per favore! | Chwileczkę!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień we Florencji. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Marco ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień we Florencji. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Marco ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Signory Rossi”. Biegniesz na dworzec, a tam czeka Marco.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -204,7 +211,7 @@ desc Rozdział 3: Konduktor
 partner Controllore | C
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Marco siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Rzymu bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Tutto in ordine!” Marco robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Florencji.
+win Konduktor oddaje bilet z uśmiechem: „Tutto in ordine!” Marco przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Florencji.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Marco pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Marco, a ty dostajesz upomnienie.
 w mio | mój
@@ -243,7 +250,7 @@ w Rosa | Rosa (imię)
 w Mi | mi, mnie
 w chiamo | nazywam się (chiamarsi)
 w Paolo | Paolo (imię)
-t Che piacere! Come si chiama? Io sono Rosa. | Jak miło! Jak się Pan nazywa? Ja jestem Rosa. | Mi chiamo Paolo. | Powiedz, jak się nazywasz. | „Nazywam się” to mi chiamo. | Sono Paolo.; Io sono Paolo.
+t Che piacere! Come si chiama? Io sono Rosa. | Jak miło! Jak się Pan nazywa? Ja jestem Rosa. | Mi chiamo Paolo. | Przedstaw się: masz na imię Paolo. | „Nazywam się” to mi chiamo. | Sono Paolo.; Io sono Paolo.
 w Abita | mieszka (abitare)
 t Paolo! È un bel nome. Abita qui? | Paolo! To ładne imię. Mieszka Pan tutaj? | No, non abito qui. Vengo dalla Polonia. | Zaprzecz i powiedz, że jesteś z Polski. | Przeczenie czasownika to non przed czasownikiem: non abito. | No, non sono di qui. Vengo dalla Polonia.
 t Dalla Polonia! È lontano. Vuole sedersi? | Z Polski! To daleko. Czy chce się Pan przysiąść? | Sì, volentieri. Grazie mille! | Zgódź się i podziękuj. | „Chętnie” to volentieri. | Sì, con piacere. Grazie mille!
@@ -594,7 +601,7 @@ w magica | magiczna
 k Bene. Dicono che hai una scatola magica. È vero? | Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda? | No, non ho una scatola magica. | Sì, è un telefonino.; Sì, vengo dal futuro. | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź.
 w vai | idziesz (andare)
 w Torno | wracam (tornare)
-k Bene. È già tardi. Dove vai ora? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Torno alla porta. | Vado alla macchina del tempo.; Vado alla macchina. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
+k Bene. Dove vai ora? | Dobrze. Dokąd teraz idziesz? | Torno alla porta. | Vado alla macchina del tempo.; Vado alla macchina. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
 e Bene, allora vai. Buon viaggio! | Dobrze, to idź. Szczęśliwej podróży!
 
 @larp politiker | Polityk | L'elettore | E | Jesteś skorumpowanym politykiem. Dawno temu pan Passero dał ci kopertę, a „caso Cuculo” (afera Kukułka) wraca na każdym szczeblu twojej kariery. Wyborcy ci wierzą… i przestają… i zapominają. | Przekonaj wyborców, że nadajesz się na stanowisko. Nigdy się nie przyznaj i nie sprzeczaj sam sobie.
@@ -674,7 +681,7 @@ t Onestamente, certo. Ha preso tangenti? | Uczciwie, oczywiście. Czy brał Pan 
 w Guardi | niech pan(i) spojrzy (guardare)
 w queste | te
 w persone | osoby, ludzie
-t Mai? Guardi questa foto. C'è Lei con il signor Passero e una busta. | Nigdy? Proszę spojrzeć na to zdjęcie. Jest na nim Pan z panem Passero i kopertą. | Non conosco queste persone. | Powiedz, że nie znasz tych ludzi. | „Queste persone” = te osoby; non stoi przed czasownikiem. | | shift=-2
+t Mai? Guardi questa foto. C'è Lei con il signor Passero e una busta. | Nigdy? Proszę spojrzeć na to zdjęcie. Jest na nim Pan z panem Passero i kopertą. | Non sono io. | Powiedz, że na zdjęciu wcale nie ma ciebie. | Czasownik zgadza się z io: non sono io.
 w vecchia | stara
 w elettori | wyborcy
 w dimenticheranno | zapomną (dimenticare)
@@ -833,7 +840,7 @@ desc Szczebel 6: premier
 partner Signora Serra | S
 scene Debata finałowa w telewizji. Kandydujesz na premiera (presidente del Consiglio). Naprzeciw stoi pani Serra z partii „Nuova Onestà” i jej teczka z „caso Cuculo”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Passero leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Passero leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Serra kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Il candidato mente.”
 w Benvenuti | witamy (liczba mnoga)
@@ -1003,7 +1010,8 @@ t Ecco il suo caffè. Ha un'altra domanda? | Oto Pana kawa. Czy ma Pan jeszcze p
 w L'arrivo | przylot
 w passaporti | paszporty
 w dogana | cło, urząd celny
-t Atterriamo tra dieci minuti. Benvenuto a Varsavia! L'arrivo è in orario. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Grazie! Dov'è il controllo passaporti, per favore? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od dove: dov'è il controllo passaporti? | Grazie! Dov'è la dogana, per favore?
+t Atterriamo tra dieci minuti. | Lądujemy za dziesięć minut. | Grazie! | Podziękuj stewardesie.
+t Benvenuto a Varsavia! L'arrivo è in orario. | Witamy w Warszawie! Przylot jest punktualny. | Grazie! Dov'è il controllo passaporti, per favore? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od dove: dov'è il controllo passaporti? | Grazie! Dov'è la dogana, per favore? | who=Kapitan
 w bagagli | bagaże
 k Il controllo passaporti è a sinistra. Poi c'è il nastro dei bagagli e poi la dogana. Dove va prima? | Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw? | Prima vado al controllo passaporti. | Prima vado alla dogana.; Prima vado al nastro dei bagagli. | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej.
 w Esatto | dokładnie

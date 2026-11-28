@@ -64,13 +64,23 @@ w tass
 t Siin on teie kohv ja sai. Head isu! | Oto pana kawa i bułka. Smacznego! | Aitäh väga! | Podziękuj kelnerowi. | Dziękujesz: aitäh väga.
 w midagi | czegoś
 t Kas soovite veel midagi? | Czy chce pan jeszcze coś? | Ei, aitäh. See on kõik. | Odmów: to już wszystko. | „To wszystko” to see on kõik.
-e Palun väga! | Proszę bardzo!
+w te | wy, pan (forma grzecznościowa)
+w ootate | czekacie; czeka pan (ootama)
+w kedagi | kogoś (forma cząstkowa)
+w ootan | czekam (ootama)
+w oma | swój
+w sõpra | przyjaciela (sõber, forma cząstkowa)
+w Marti | Marta (forma cząstkowa od Mart)
+w Mart | Mart (imię)
+w teile | wam, panu (te + -le)
+t Kas te ootate kedagi? | Czy czeka pan na kogoś? | Jah, ma ootan oma sõpra Marti. | Powiedz, że czekasz na kolegę Marta. | Po „ootama” stoi forma cząstkowa: sõpra Marti. | Jah, ma ootan Marti.
+e Mart? See kiri on teile! | Mart? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Martem
 scene Następnego ranka. Mart czeka już przy stoliku, a kelner przyjmuje zamówienia. Mart prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Mart się śmieje: „Sa räägid nagu tallinlane!” Ciasto dla mamy zapakowane, a Mart obiecuje pokazać ci jutro miasto.
+win Mart się śmieje: „Sa räägid nagu tallinlane!” Ciasto dla mamy zapakowane, a Mart przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Mart musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Mart dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w hommikusööki | śniadania (hommikusöök + -i: forma cząstkowa)
@@ -113,7 +123,7 @@ e Palun väga! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Mart pracuje, więc umówiłeś się z jego siostrą Liis. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Liis jest zachwycona: „Nüüd ma saan aru, miks Mart sinust nii palju räägib!” Zaprasza cię na wieczór do znajomych Marta.
 partial Obiad się udał, ale Liis musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Liis patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Võib-olla mõni teine kord.”
@@ -149,7 +159,7 @@ t Kas soovite torti praegu või hiljem? | Czy chce pan ciasto teraz czy późnie
 w muidugi | oczywiście
 w küllalt | dość
 t Muidugi. Veel klaas vett? | Oczywiście. Jeszcze szklankę wody? | Ei, aitäh. Mul on küllalt. | Grzecznie odmów: masz dość. | „Mam dość” to mul on küllalt.
-e Hea meelega! | Chętnie!
+e Muidugi. Head isu! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Proua Tamm | T
@@ -193,13 +203,13 @@ t Kuidas supp maitseb? | Jak smakuje zupa? | Supp on hea, aga natuke kuum. | Poc
 w joon | piję (jooma)
 t Kas soovite veel õlut? | Czy chce pan jeszcze piwo? | Ei, aitäh, nüüd ma joon kohvi. | Odmów i powiedz, że teraz pijesz kawę. | „Piję kawę” to ma joon kohvi.
 t Kas te olete õpilane? | Czy pan jest studentem? | Ei, ma olen õpetaja. | Zaprzecz: jesteś nauczycielem. | Po „olen” w estońskim nie ma rodzajnika: ma olen õpetaja.
-t Muidugi. Kas soovite veel midagi? | Oczywiście. Czy chce pan jeszcze coś? | Ei, aitäh, see on kõik. | Odmów: to wszystko. | „To wszystko” to see on kõik.
+t Tore! Kas soovite veel midagi? | Świetnie! Czy chce pan jeszcze coś? | Ei, aitäh, see on kõik. | Odmów: to wszystko. | „To wszystko” to see on kõik.
 e Hea meelega! | Chętnie!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Tallinie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Mart ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Tallinie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Mart ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od pani Tamm”. Biegniesz na dworzec, a tam czeka Mart.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -294,7 +304,7 @@ desc Rozdział 3: Konduktor
 partner Konduktor | K
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Mart siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Tartu bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Kõik on korras!” Mart robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Tallina.
+win Konduktor oddaje bilet z uśmiechem: „Kõik on korras!” Mart przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Tallina.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Mart pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Mart, a ty dostajesz upomnienie.
 w päevast | dnia (tere päevast = dzień dobry)
@@ -332,7 +342,7 @@ w nii | tak, taki
 w nimi | imię, nazwa
 w Helga | Helga (imię)
 w Paul | Paul (imię, Paweł)
-t Nii ilus! Mis teie nimi on? Mina olen Helga. | Taka ładna! Jak się Pan nazywa? Ja jestem Helga. | Minu nimi on Paul. | Powiedz, jak się nazywasz. | „Moje imię jest” to minu nimi on. | Mina olen Paul.
+t Nii ilus! Mis teie nimi on? Mina olen Helga. | Taka ładna! Jak się Pan nazywa? Ja jestem Helga. | Minu nimi on Paul. | Przedstaw się: masz na imię Paul. | „Moje imię jest” to minu nimi on. | Mina olen Paul.
 w elate | mieszkacie; mieszka Pan (elama)
 w ela | mieszkam (elama; ma ei ela = nie mieszkam)
 t Paul! Ilus nimi. Kas te elate siin? | Paul! Ładne imię. Czy Pan mieszka tutaj? | Ei, ma ei ela siin. Ma olen Poolast. | Zaprzecz i powiedz, że jesteś z Polski. | „Z Polski” to Poolast (końcówka -st: „z”). | Ei, ma ei ela siin. Ma olen pärit Poolast.
@@ -735,7 +745,7 @@ w tagasi | z powrotem
 w värava | bramy (gen. od värav)
 w juurde | do, koło (värava juurde = do bramy)
 w ajamasina | wehikułu czasu (forma cząstkowa od ajamasin)
-k Hea. On juba hilja. Kuhu sa nüüd lähed? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Ma lähen tagasi värava juurde. | Ma lähen ajamasina juurde.;Ma lähen auto juurde. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma.
+k Hea. Kuhu sa nüüd lähed? | Dobrze. Dokąd teraz idziesz? | Ma lähen tagasi värava juurde. | Ma lähen ajamasina juurde.;Ma lähen auto juurde. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma.
 w mine | idź (minema)
 e Hea, mine siis. Head teed! | Dobrze, to idź. Szczęśliwej podróży!
 
@@ -821,7 +831,7 @@ w sellel | na tym (see + -l)
 w ümbrik | koperta
 w neid | tych (forma cząstkowa od need)
 w inimesi | ludzi (forma cząstkowa l. mn.)
-t Huvitav. Siin on foto. Sellel on teie, härra Lind ja ümbrik. | Ciekawe. Oto zdjęcie. Jest na nim Pan, pan Lind i koperta. | Ma ei tunne neid inimesi. | Powiedz, że nie znasz tych ludzi. | „Neid inimesi” = tych ludzi (forma cząstkowa po przeczeniu). |  | shift=-2
+t Huvitav. Siin on foto. Sellel on teie, härra Lind ja ümbrik. | Ciekawe. Oto zdjęcie. Jest na nim Pan, pan Lind i koperta. | See ei ole mina. | Powiedz, że na zdjęciu wcale nie ma ciebie. | „To nie jestem ja” to see ei ole mina. |  | shift=-2
 w valijad | wyborcy
 w unustavad | zapomną, zapominają (unustama)
 w tähtis | ważny
@@ -991,7 +1001,7 @@ desc Szczebel 6: premier
 partner Proua Orav | O
 scene Debata finałowa w telewizji. Kandydujesz na premiera (peaminister). Naprzeciw stoi pani Orav z partii „Uus Ausus” i jej teczka z „Kägu-afääriga”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Linda leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Linda leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Orav kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidaat valetab.”
 w debatile | na debatę (debatt + -ile)
@@ -1163,7 +1173,8 @@ w maandume | lądujemy (maanduma)
 t Siin on teie kohv. Mida te veel soovite teada? | Oto Pana kawa. O co jeszcze chce Pan zapytać? | Millal me Varssavis maandume? | Zapytaj, kiedy lądujecie w Warszawie. | „Kiedy” to millal, a „lądujemy” to maandume.
 w saabumine | przylot, przybycie
 w passikontroll | kontrola paszportowa
-t Maandume kümne minuti pärast. Tere tulemast Varssavisse! Saabumine on õigel ajal. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Aitäh! Kus on passikontroll, palun? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od kus.
+t Maandume kümne minuti pärast. | Lądujemy za dziesięć minut. | Aitäh! | Podziękuj stewardesie.
+t Tere tulemast Varssavisse! Saabumine on õigel ajal. | Witamy w Warszawie! Przylot jest punktualny. | Aitäh! Kus on passikontroll, palun? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od kus. |  | who=Kapitan
 w pagasiliin | taśma bagażowa
 w toll | cło
 w kõigepealt | najpierw

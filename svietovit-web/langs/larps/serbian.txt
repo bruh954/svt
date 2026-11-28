@@ -55,13 +55,18 @@ w prijatelja | kolegę, kolegi (biernik od prijatelj)
 t Čekate li nekoga? | Czy na kogoś pan czeka? | Da, čekam prijatelja. | Powiedz, że czekasz na kolegę. | „Czekać na kogoś” to čekati nekoga (biernik, bez przyimka): čekam prijatelja.
 w to | to
 t Želite li još nešto? | Czy życzy pan sobie coś jeszcze? | Ne, hvála, to je sve. | Odmów: to już wszystko. | „To wszystko” to to je sve.
-e Mólim! | Proszę bardzo!
+w Marka | Marka (biernik od Marko)
+w Marko | Marko (imię)
+w Ovo | to, ten (r. nijaki)
+w vas | was, pana (forma grzecznościowa)
+t Čekate li nekoga? | Czy czeka pan na kogoś? | Da, čekam prijatelja Marka. | Powiedz, że czekasz na kolegę Marka. | Po „čekati” stoi biernik: prijatelja Marka. | Da, čekam Marka.
+e Marko? Ovo pismo je za vas! | Marko? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Markiem
 scene Następnego ranka. Marko czeka już przy stoliku, a kelner przyjmuje zamówienia. Marko prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Marko się śmieje: „Pričaš kao pravi Beograđanin!” Ciasto dla mamy zapakowane, a Marko obiecuje pokazać ci jutro miasto.
+win Marko się śmieje: „Pričaš kao pravi Beograđanin!” Ciasto dla mamy zapakowane, a Marko przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Marko musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Marko dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w imamo | mamy
@@ -94,7 +99,7 @@ e Mólim! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Marko pracuje, więc umówiłeś się z jego siostrą Jeleną. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Jelena jest zachwycona: „Sad mi je jasno zašto Marko toliko priča o tebi!” Zaprasza cię na wieczór do znajomych Marka.
 partial Obiad się udał, ale Jelena musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Jelena patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Možda nekom drugom prilikom.”
@@ -124,7 +129,7 @@ t Želite li tortu odmah ili kasnije? | Czy życzy pan sobie ciasto od razu, czy
 w imam | mam
 w dovoljno | dość
 t Naravno. Još čašu vode? | Oczywiście. Jeszcze szklankę wody? | Ne, hvála. Ímam dovoljno. | Grzecznie odmów: masz dość. | „Mam dość” to imam dovoljno.
-e Rado! Trenutak, mólim. | Chętnie! Chwileczkę.
+e Naravno. Prijatno! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Gospođa Jovanović | J
@@ -164,13 +169,13 @@ w jedno | jedno (nijaki)
 w Sada | Sadu (dopełniacz od Sad)
 t Želite li još jedno pivo? | Czy życzy pan sobie jeszcze jedno piwo? | Ne, hvála, sada ću káfu. | Odmów i powiedz, że teraz zamawiasz kawę. | „Teraz” to sada; kafu to biernik od kafa.
 t Da li ste student? | Czy jest pan studentem? | Ne, ja sam nástavnik. | Zaprzecz: jesteś nauczycielem. | W serbskim przy zawodzie nie ma przedimka: ja sam nastavnik.
-t Naravno. Još nešto? | Oczywiście. Coś jeszcze? | Ne, hvála, to je sve. | Odmów: to wszystko. | „To wszystko” to to je sve.
+t To je lepo! Još nešto? | To ładnie! Coś jeszcze? | Ne, hvála, to je sve. | Odmów: to wszystko. | „To wszystko” to to je sve.
 e Trenutak, mólim! | Chwileczkę!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Belgradzie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Marko ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Belgradzie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Marko ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od gospođe Jovanović”. Biegniesz na dworzec, a tam czeka Marko.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -249,7 +254,7 @@ desc Rozdział 3: Konduktor
 partner Kondukter | K
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Marko siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Nowego Sadu bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Sve je u redu!” Marko robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Belgradu.
+win Konduktor oddaje bilet z uśmiechem: „Sve je u redu!” Marko przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Belgradu.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Marko pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Marko, a ty dostajesz upomnienie.
 w moje | mojej (dopełniacz żeński)
@@ -287,7 +292,7 @@ w zovete | nazywacie; nazywa się Pan (zvati se)
 w Mira | Mira (imię)
 w zovem | nazywam (zvati se: zovem se = nazywam się)
 w Pavle | Pavle (imię, Paweł)
-t Veoma lepo! Kako se zovete? Ja sam Mira. | Bardzo ładnie! Jak się Pan nazywa? Ja jestem Mira. | Zovem se Pavle. | Powiedz, jak się nazywasz. | „Nazywam się” to zovem se. | Ja sam Pavle.
+t Veoma lepo! Kako se zovete? Ja sam Mira. | Bardzo ładnie! Jak się Pan nazywa? Ja jestem Mira. | Zovem se Pavle. | Przedstaw się: masz na imię Pavle. | „Nazywam się” to zovem se. | Ja sam Pavle.
 w živite | mieszkacie; mieszka Pan (živeti)
 w živim | mieszkam (živeti)
 w dolazim | przychodzę, pochodzę (dolaziti)
@@ -670,7 +675,7 @@ w nazad | z powrotem
 w kapije | bramy (dopełniacz od kapija)
 w vremeplova | wehikułu czasu (dopełniacz od vremeplov)
 w auta | samochodu (dopełniacz od auto)
-k Dobro. Već je kasno. Kuda sada ideš? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Ídem nazad do kapije. | Ídem do vremeplova.;Ídem do auta. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma.
+k Dobro. Kuda sada ideš? | Dobrze. Dokąd teraz idziesz? | Ídem nazad do kapije. | Ídem do vremeplova.;Ídem do auta. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma.
 w idi | idź
 e Dobro, onda idi. Srećan put! | Dobrze, to idź. Szczęśliwej podróży!
 
@@ -759,7 +764,7 @@ w fotografiju | fotografię (biernik od fotografija)
 w njoj | niej (miejscownik; na njoj = na niej)
 w koverta | koperta
 w ljude | ludzi (biernik od ljudi)
-t Zanimljivo. Pogledajte ovu fotografiju. Na njoj ste vi, gospodin Orlović i koverta. | Ciekawe. Proszę spojrzeć na to zdjęcie. Widać na nim Pana, pana Orlovicia i kopertę. | Ne poznajem te ljude. | Powiedz, że nie znasz tych ludzi. | „Te ljude” = tych ludzi. |  | shift=-2
+t Zanimljivo. Pogledajte ovu fotografiju. Na njoj ste vi, gospodin Orlović i koverta. | Ciekawe. Proszę spojrzeć na to zdjęcie. Widać na nim Pana, pana Orlovicia i kopertę. | To nisam ja. | Powiedz, że na zdjęciu wcale nie ma ciebie. | „Nisam” to przeczenie od sam (jestem). |  | shift=-2
 w stara | stara
 w birači | wyborcy
 w će | będzie (czasownik pomocniczy)
@@ -906,7 +911,7 @@ desc Szczebel 6: premier
 partner Gospođa Jelić | J
 scene Debata finałowa w telewizji. Kandydujesz na premiera (premijer). Naprzeciw stoi pani Jelić z partii „Nova iskrenost” i jej teczka z aferą Kukavica. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Orlovicia leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Orlovicia leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Jelić kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidat laže.”
 w debatu | debatę (biernik od debata)
@@ -1064,7 +1069,8 @@ t Hvála. Želite li neko piće? | Dziękuję. Czy chce Pan coś do picia? | Da
 w sletamo | lądujemy (sletati)
 t Evo vaše kafe. Šta još želite da znate? | Oto Pana kawa. Czy chce Pan jeszcze o coś zapytać? | Kada sletamo u Varšavu? | Zapytaj, kiedy lądujecie w Warszawie. | „Kiedy” to kada, a „lądujemy” to sletamo.
 w pasoška | paszportowa (r. żeński)
-t Sletamo za deset minuta. Dobro došli u Varšavu! Dolazak je na vreme. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Hvála! Gde je pasoška kontrola, molim? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od gde.
+t Sletamo za deset minuta. | Lądujemy za dziesięć minut. | Hvála! | Podziękuj stewardesie.
+t Dobro došli u Varšavu! Dolazak je na vreme. | Witamy w Warszawie! Przylot jest punktualny. | Hvála! Gde je pasoška kontrola, molim? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od gde. |  | who=Kapitan
 w nje | niej (dopełniacz)
 w carina | cło, urząd celny
 w prvo | najpierw

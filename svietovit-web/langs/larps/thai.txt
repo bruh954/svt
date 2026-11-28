@@ -45,13 +45,15 @@ w ต้องการ
 w บางอย่าง
 t คุณ ต้องการ บางอย่าง ไหม | Czy życzy pan sobie coś jeszcze? | ไม่ ครับ ขอบคุณ | Odmów grzecznie: to już wszystko. | ไม่ ครับ ขอบคุณ znaczy „nie, dziękuję”.
 w เชิญ
-e เชิญ ค่ะ | Proszę bardzo!
+w สมชาย | Somchai (imię)
+t คุณ รอ ใคร ไหม คะ | Czy czeka pan na kogoś? | ครับ ผม รอ เพื่อน ชื่อ สมชาย | Powiedz, że czekasz na kolegę Somchaia. | ชื่อ znaczy „o imieniu”.
+e สมชาย หรือ คะ จดหมาย นี้ สำหรับ คุณ ค่ะ | Somchai? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Somchaiem
 scene Następnego ranka. Somchai czeka już przy stoliku, a kelnerka przyjmuje zamówienia. Somchai prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Somchai się śmieje, że mówisz jak rodowity Taj. Ciasto dla mamy zapakowane, a Somchai obiecuje pokazać ci jutro miasto.
+win Somchai się śmieje, że mówisz jak rodowity Taj. Ciasto dla mamy zapakowane, a Somchai przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Somchai musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Somchai dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w อาหารเช้า
@@ -83,7 +85,7 @@ e เชิญ ค่ะ | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Somchai pracuje, więc umówiłeś się z jego siostrą. Kelnerka pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Siostra Somchaia jest zachwycona i zaprasza cię wieczorem do jego znajomych.
 partial Obiad się udał, ale siostra musiała kilka razy tłumaczyć kelnerce, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerką, a siostra patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Może innym razem.”
@@ -150,8 +152,8 @@ e เชิญ ค่ะ | Proszę bardzo!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Bangkoku. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Somchai ma pojawić się na dworcu.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Bangkoku. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Somchai ma pojawić się na dworcu.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelnerka życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od właścicielki”. Biegniesz na dworzec, a tam czeka Somchai.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelnerka nie rozumiała, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -230,7 +232,7 @@ desc Rozdział 3: Konduktor
 partner พนักงาน | พ
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Somchai siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Chiang Mai bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem. Somchai robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Bangkoku.
+win Konduktor oddaje bilet z uśmiechem. Somchai przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Bangkoku.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Somchai pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Somchai, a ty dostajesz upomnienie.
 t สวัสดี ค่ะ ตั๋ว ของ คุณ | Dzień dobry! Pański bilet. | นี่ ตั๋ว ของ ผม ครับ | Pokaż bilet. | ของ ผม znaczy „mój”.
@@ -713,7 +715,7 @@ desc Szczebel 6: szef kraju
 partner ผู้หญิง | ผ
 scene Finałowa debata wyborcza w telewizji. Kandydujesz na szefa kraju. Naprzeciw stoi rywalka i jej teczka ze „sprawą worka pieniędzy”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz szefem kraju, a worek leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz szefem kraju, a worek leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Rywalka kładzie na stoliku zdjęcie. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis o kłamcy.
 w ประเทศ

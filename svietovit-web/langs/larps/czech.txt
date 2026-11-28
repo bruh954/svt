@@ -61,7 +61,7 @@ e Prosím! | Proszę bardzo!
 desc Rozdział 2: Śniadanie z Honzą
 scene Następnego ranka. Honza czeka już przy stoliku, a kelner przyjmuje zamówienia. Honza prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Honza się śmieje: „Mluvíš jako pravý Pražák!” Ciasto dla mamy zapakowane, a Honza obiecuje pokazać ci jutro miasto.
+win Honza się śmieje: „Mluvíš jako pravý Pražák!” Ciasto dla mamy zapakowane, a Honza przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Honza musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Honza dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w snídani | śniadanie (biernik od snídaně)
@@ -102,7 +102,7 @@ e Prosím! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Honza pracuje, więc umówiłeś się z jego siostrą Petrą. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Petra jest zachwycona: „Teď chápu, proč o tobě Honza tak básní!” Zaprasza cię na wieczór do znajomych Honzy.
 partial Obiad się udał, ale Petra musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Petra patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Možná někdy příště.”
@@ -128,7 +128,7 @@ w hned | zaraz, od razu
 t Chcete dort hned, nebo později? | Czy chce pan ciasto od razu, czy później? | Chci dort později. | Powiedz, że ciasto chcesz później. | „Później” to později; dort jest biernikiem (= mianownikowi).
 w dost | dość
 t Samozřejmě. Ještě sklenici vody? | Oczywiście. Jeszcze szklankę wody? | Ne, děkuji. Už mám dost. | Grzecznie odmów: masz dość. | „Mam dość” to mám dost.
-e Rád! Okamžik, prosím. | Chętnie! Chwileczkę.
+e Samozřejmě. Dobrou chuť! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Paní Nováková | N
@@ -164,13 +164,13 @@ w horká | gorąca (żeński)
 t Jak vám chutná polévka? | Jak panu smakuje zupa? | Polévka je velmi dobrá, ale trochu horká. | Pochwal zupę, ale zaznacz, że jest gorąca. | „Trochę” to trochu; horká to forma żeńska (polévka jest rodzaju żeńskiego).
 t Dáte si ještě pivo? | Czy poprosi pan jeszcze piwo? | Ne, děkuji, teď si dám kávu. | Odmów i powiedz, że teraz zamawiasz kawę. | „Teraz” to teď; kávu to biernik od káva.
 t Jste student? | Czy jest pan studentem? | Ne, jsem učitel. | Zaprzecz: jesteś nauczycielem. | W czeskim przy zawodzie nie ma przedimka: jsem učitel.
-t Samozřejmě. Ještě něco? | Oczywiście. Czy coś jeszcze? | Ne, děkuji, to je všechno. | Odmów: to wszystko. | „To wszystko” to to je všechno.
+t To je hezké! Ještě něco? | To ładnie! Czy coś jeszcze? | Ne, děkuji, to je všechno. | Odmów: to wszystko. | „To wszystko” to to je všechno.
 e Okamžik, prosím! | Chwileczkę!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Pradze. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Honza ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Pradze. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Honza ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od paní Novákové”. Biegniesz na dworzec, a tam czeka Honza.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -250,7 +250,7 @@ desc Rozdział 3: Konduktor
 partner Průvodčí | P
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Honza siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Brna bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Všechno v pořádku!” Honza robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Pragi.
+win Konduktor oddaje bilet z uśmiechem: „Všechno v pořádku!” Honza przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Pragi.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Honza pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Honza, a ty dostajesz upomnienie.
 w vaši | pana, pani (biernik: vaši jízdenku)
@@ -289,7 +289,7 @@ w Marta | Marta (imię)
 w jmenujete | nazywacie się; nazywa się Pan (jmenovat se)
 w Jmenuji | nazywam (jmenovat se: jmenuji se = nazywam się)
 w Pavel | Paweł (imię)
-t Ano, slunce hřeje! Já jsem Marta. Jak se jmenujete? | Tak, słońce grzeje! Jestem Marta. Jak się Pan nazywa? | Jmenuji se Pavel. | Powiedz, jak się nazywasz. |  | Jsem Pavel.;Já jsem Pavel.
+t Ano, slunce hřeje! Já jsem Marta. Jak se jmenujete? | Tak, słońce grzeje! Jestem Marta. Jak się Pan nazywa? | Jmenuji se Pavel. | Przedstaw się: masz na imię Pavel. |  | Jsem Pavel.;Já jsem Pavel.
 w Pavle | Pawle (wołacz od Pavel)
 w Bydlíte | mieszka Pan (bydlet)
 w nebydlím | nie mieszkam (bydlet)
@@ -665,7 +665,7 @@ w tě | cię
 w chce | chce (chtít)
 w Půjdeš | pójdziesz (jít)
 w tebou | tobą
-t Z východu, aha. Purkmistr tě chce vidět. Půjdeš se mnou? | Z Wschodu, aha. Burmistrz chce cię zobaczyć. Pójdziesz ze mną? | Ano, půjdu s tebou. | Zgódź się i idź z nią. |  | Ano, jdu s tebou.
+t Z východu, aha. Purkmistr tě chce vidět. Půjdeš se mnou? | Ze wschodu, aha. Burmistrz chce cię zobaczyć. Pójdziesz ze mną? | Ano, půjdu s tebou. | Zgódź się i idź z nią. |  | Ano, jdu s tebou.
 w pojď | chodź (jít)
 w Radnice | ratusz
 e Tak pojď! Radnice je támhle. | No to chodź! Ratusz jest tam.
@@ -702,7 +702,7 @@ w bráně | bramie (celownik od brána)
 w stroji | maszynie (celownik od stroj)
 w času | czasu (dopełniacz od čas)
 w autu | samochodowi (celownik od auto)
-k Dobře. Už je pozdě. Kam teď jdeš? | Dobrze. Już późno. Dokąd teraz idziesz? | Jdu zpátky k bráně. | Jdu ke stroji času.;Jdu k autu. | Wehikuł czasu to najgorsza odpowiedź. ; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
+k Dobře. Kam teď jdeš? | Dobrze. Dokąd teraz idziesz? | Jdu zpátky k bráně. | Jdu ke stroji času.;Jdu k autu. | Wehikuł czasu to najgorsza odpowiedź. ; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
 w jdi | idź (jít)
 e Dobře, tak jdi. Šťastnou cestu! | Dobrze, to idź. Szczęśliwej podróży!
 @larp politiker | Polityk | Volič | W | Jesteś skorumpowanym politykiem. Dawno temu pan Vrabec dał ci kopertę, a afera „Kauza Kukačka” wraca na każdym szczeblu twojej kariery. Wyborcy ci wierzą… i przestają… i zapominają. | Przekonaj wyborców, że nadajesz się na stanowisko. Nigdy się nie przyznaj i nie sprzeczaj sam sobie.
@@ -792,7 +792,7 @@ w ní | niej (na ní = na niej)
 w obálka | koperta
 w lidi | ludzi (potocznie: ty lidi = ci ludzie)
 w vůbec | w ogóle
-t Nikdy? Podívejte se, tady je fotka. Jste na ní vy, pan Vrabec a obálka. | Nigdy? Proszę spojrzeć, oto zdjęcie. Widać na nim Pana, pana Vrabca i kopertę. | Ty lidi neznám. | Powiedz, że nie znasz tych ludzi. |  | Ty lidi vůbec neznám. | shift=-2
+t Nikdy? Podívejte se, tady je fotka. Jste na ní vy, pan Vrabec a obálka. | Nigdy? Proszę spojrzeć, oto zdjęcie. Widać na nim Pana, pana Vrabca i kopertę. | To nejsem já. | Powiedz, że na zdjęciu wcale nie ma ciebie. | „Ja” po czesku to já; „to nie jestem ja” to to nejsem já. |  | shift=-2
 w Ta | ta
 w stará | stara (starý)
 w Voliči | wyborcy
@@ -867,7 +867,7 @@ w Pak | potem
 w řekněte | powiedzcie; proszę powiedzieć (říct)
 w jednou | raz (ještě jednou = jeszcze raz)
 w přísahou | przysięgą (narzędnik od přísaha)
-d Pak to řekněte ještě jednou pod přísahou. Vzal jste od pana Vrabce peníze? | Powiedz to więc jeszcze raz, pod przysięgą. Czy wziął Pan pieniądze od pana Vrabca? | Ne, nevzal jsem od pana Vrabce žádné peníze. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy. | Jedna wpadka i koniec. | Ne, od pana Vrabce jsem nevzal žádné peníze.
+d Pak to řekněte ještě jednou pod přísahou. Vzal jste od pana Vrabce peníze? | Proszę więc powtórzyć pod przysięgą. Czy wziął Pan pieniądze od pana Vrabca? | Ne, nevzal jsem od pana Vrabce žádné peníze. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy. | Jedna wpadka i koniec. | Ne, od pana Vrabce jsem nevzal žádné peníze.
 w primátor | burmistrz dużego miasta
 w otázky | pytania
 e Dobře. Jste primátor. Už nemám žádné otázky. | Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.
@@ -922,7 +922,7 @@ desc Szczebel 5: minister
 partner Pan Zima | Z
 scene Studio telewizyjne, wywiad na żywo. Jesteś ministrem i siedzisz naprzeciw pana Zimy, prowadzącego wiadomości. Na ekranie nagle pojawia się stary dokument z afery „Kauza Kukačka”.
 goal Wyjdź ze studia nadal jako minister: nie daj się zapędzić w pułapkę na żywo.
-win Zima kończy wywiad: „Děkuji, pane ministře.” Sondaże rosną. Pan Vrabec dzwoni: „Dobrá práca!”
+win Zima kończy wywiad: „Děkuji, pane ministře.” Sondaże rosną. Pan Vrabec dzwoni: „Dobrá práce!”
 partial Wywiad kończy się remisem. Opozycja domaga się dymisji, ale premier cię broni.
 fail Na wizji uciekasz od odpowiedzi, a widzowie wszystko widzą. Rano gazety krzyczą: „Demise!”
 w živě | na żywo
@@ -972,7 +972,7 @@ desc Szczebel 6: premier
 partner Paní Medvědová | M
 scene Debata finałowa w telewizji. Kandydujesz na premiera. Naprzeciw stoi Pani Medvědová z partii „Nová upřímnost” i jej teczka z aferą „Kauza Kukačka”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Vrabca leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Vrabca leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Medvědová kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidát lže.”
 w debatě | debacie (miejscownik od debata)
@@ -1118,7 +1118,7 @@ t Promiňte! Jste cestující letu do Varšavy? | Przepraszam! Czy jest Pan pasa
 w Nástup | wejście na pokład
 w začne | zacznie (začít)
 w nástup | wejście na pokład
-t Ano, let má čtyřicet minut zpoždění. Nástup začne v jedenáct hodin. | Tak, lot ma czterdzieści minut spóźnienia. Wejście na pokład zacznie się o jedenastej. | Kdy je nástup? Letím na svatbu. | Zapytaj, kiedy jest wejście na pokład, i dodaj, że lecisz na ślub. |  | Kdy je nástup? Letím tam na svatbu.
+t Ano, let má čtyřicet minut zpoždění. | Tak, lot ma czterdzieści minut spóźnienia. | Kdy je nástup? Letím na svatbu. | Zapytaj, kiedy jest wejście na pokład, i dodaj, że lecisz na ślub. |  | Kdy je nástup? Letím tam na svatbu.
 w krásné | piękne (krásný)
 w Musíte | musi Pan (muset)
 w Varšavě | w Warszawie (miejscownik od Varšava)
@@ -1169,7 +1169,8 @@ w budeme | będziemy (být)
 t Tady je vaše káva. Chcete se ještě na něco zeptat? | Oto Pana kawa. Czy chce Pan jeszcze o coś zapytać? | Kdy přistaneme ve Varšavě? | Zapytaj, kiedy lądujecie w Warszawie. |  | Kdy budeme ve Varšavě?
 w Přílet | przylot
 w pasová | paszportowa (pasový)
-t Přistaneme za deset minut. Přílet je včas. | Lądujemy za dziesięć minut. Przylot jest punktualny. | Děkuji! Kde je pasová kontrola, prosím? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. |  | Děkuji! Kde je tady pasová kontrola?
+t Přistaneme za deset minut. | Lądujemy za dziesięć minut. | Děkuji! | Podziękuj stewardesie.
+t Přílet je včas. | Przylot jest punktualny. | Děkuji! Kde je pasová kontrola, prosím? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. |  | Děkuji! Kde je tady pasová kontrola? | who=Kapitan
 w Potom | potem
 w zavazadla | bagażu (dopełniacz od zavazadlo; pás na zavazadla = taśma bagażowa)
 w celnice | urząd celny

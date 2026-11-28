@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: má = może, mogę (hvað má bjóða þér = co mogę zaproponować), þér = ci, panu(i) (celownik od þú), matseðillinn = menu (matseðill + -inn: rodzajnik na końcu), viltu = chcesz (vilt þú; pytanie), sykurs = cukru (sykur w dopełniaczu; po „án”), af = z, od (glas af vatni = szklanka wody), vatni = wodzie (vatn w celowniku; po „af”), rúnnstykki = bułka (mała, okrągła), osti = serem (ostur w celowniku; po „með”), skinku = szynką (skinka w celowniku; po „með”), sneið = kawałek, plaster, tertu = ciastem (terta w celowniku; po „af”), gjörðu = zrób (gjörðu svo vel = proszę bardzo), verði = niech będzie (verði þér að góðu = smacznego), góðu = dobremu (að góðu), fleira = więcej, þetta = to, þakka = dziękować
+Nowe słowa: má = może, mogę (hvað má bjóða þér = co mogę zaproponować), þér = ci, panu(i) (celownik od þú), matseðillinn = menu (matseðill + -inn: rodzajnik na końcu), viltu = chcesz (vilt þú; pytanie), sykurs = cukru (sykur w dopełniaczu; po „án”), af = z, od (glas af vatni = szklanka wody), vatni = wodzie (vatn w celowniku; po „af”), rúnnstykki = bułka (mała, okrągła), osti = serem (ostur w celowniku; po „með”), skinku = szynką (skinka w celowniku; po „með”), sneið = kawałek, plaster, tertu = ciastem (terta w celowniku; po „af”), gjörðu = zrób (gjörðu svo vel = proszę bardzo), verði = niech będzie (verði þér að góðu = smacznego), góðu = dobremu (að góðu), fleira = więcej, þetta = to, þakka = dziękować, Ertu = czy jesteś (ert + þú), einhverjum = na kogoś (celownik od einhver), vini = przyjacielowi (celownik od vinur), mínum = mojemu (celownik), Gunnari = Gunnarowi (celownik od Gunnar), Gunnar = Gunnar (imię), þín = ciebie (dopełniacz od þú; til þín = do ciebie)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,7 +30,8 @@ Nowe słowa: má = może, mogę (hvað má bjóða þér = co mogę zaproponowa�
 | 8 | Viltu líka sneið af tertu? *(Czy chcesz też kawałek ciasta?)* | **Já, ég vil fá sneið af tertu.** *(Zgódź się na kawałek ciasta.)* | Po „sneið af” rzecz, z której bierzemy kawałek, stoi w celowniku: af tertu. |
 | 9 | Gjörðu svo vel! Verði þér að góðu! *(Proszę bardzo! Smacznego!)* | **Takk fyrir!** *(Podziękuj kelnerowi.)* | Dziękujesz: takk fyrir. |
 | 10 | Viltu eitthvað fleira? *(Czy chcesz coś jeszcze?)* | **Nei, takk. Þetta er allt.** *(Odmów: to już wszystko.)* | „To wszystko” to þetta er allt. |
-| 11 | Ekkert að þakka! *(Nie ma za co!)* | — |  |
+| 11 | Ertu að bíða eftir einhverjum? *(Czy na kogoś czekasz?)* | **Já, ég er að bíða eftir vini mínum, Gunnari.** *(Powiedz, że czekasz na kolegę Gunnara.)* · warianty: Já, ég er að bíða eftir Gunnari. | Po „eftir” stoi celownik: Gunnari. |
+| 12 | Gunnar? Þetta bréf er til þín! *(Gunnar? Ten list jest dla ciebie!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
@@ -41,7 +42,7 @@ Nowe słowa: morgunmat = śniadanie (morgunmatur w bierniku), tekurðu = bierzes
 
 *Scena:* Następnego ranka. Gunnar czeka już przy stoliku, a kelner przyjmuje zamówienia. Gunnar prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Gunnar się śmieje: „Þú talar eins og Reykvíkingur!” Ciasto dla mamy zapakowane, a Gunnar obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Gunnar musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Gunnar dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Gunnar się śmieje: „Þú talar eins og Reykvíkingur!” Ciasto dla mamy zapakowane, a Gunnar przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Gunnar musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Gunnar dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Góðan dag! Viltu fá morgunmat? *(Dzień dobry! Czy chcesz śniadanie?)* | **Já, ég vil fá morgunmat.** *(Powiedz, że chcesz zjeść śniadanie.)* | „Chcę dostać śniadanie” to ég vil fá morgunmat (biernik). |
 | 2 | Við erum með rúnnstykki, egg og ost. Hvað tekurðu? *(Mamy bułki, jajka i ser. Co weźmiesz?)* | **Ég tek tvö rúnnstykki og egg.** *(Zamów dwie bułki i jajko.)* | „Biorę” to ég tek, a „dwie” (rodzaj nijaki) to tvö. |
@@ -63,7 +64,7 @@ Nowe słowa: tveggja = dwóch (dopełniacz od tveir), manna = ludzi (dopełniacz
 |---|---|---|---|
 
 *Scena:* Po południu. Gunnar pracuje, więc umówiłeś się z jego siostrą Katrín. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Katrín jest zachwycona: „Nú skil ég af hverju Gunnar talar svona mikið um þig!” Zaprasza cię na wieczór do znajomych Gunnara. · partial: Obiad się udał, ale Katrín musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Katrín patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Kannski seinna.”
 
 | 1 | Góðan dag! Viltu tveggja manna borð? *(Dzień dobry! Czy chcesz stolik dla dwóch osób?)* | **Já, tveggja manna borð, takk.** *(Zgódź się: stolik dla dwóch osób.)* | „Dla dwóch osób” to tveggja manna borð (dosłownie „stolik dwóch ludzi”). |
@@ -76,7 +77,7 @@ Nowe słowa: tveggja = dwóch (dopełniacz od tveir), manna = ludzi (dopełniacz
 | 8 | Kakan kostar þúsund krónur. *(Ciasto kosztuje tysiąc koron.)* | **Það er ekki of dýrt. Ég tek eina sneið.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „Nie za drogo” to ekki of dýrt; „jedną” przy sneið to eina. |
 | 9 | Viltu kökuna núna eða seinna? *(Czy chcesz ciasto teraz, czy później?)* | **Ég vil fá kökuna seinna.** *(Powiedz, że ciasto chcesz później.)* | „To ciasto” w bierniku to kökuna. |
 | 10 | Auðvitað. Viltu annað glas af vatni? *(Oczywiście. Czy chcesz jeszcze szklankę wody?)* | **Nei, takk. Þetta er nóg.** *(Grzecznie odmów: masz dość.)* | „To wystarczy” to þetta er nóg. |
-| 11 | Með ánægju! Ég kem strax. *(Chętnie! Zaraz przyjdę.)* | — |  |
+| 11 | Auðvitað. Verði þér að góðu! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -108,8 +109,8 @@ Nowe słowa: lagi = porządek (allt í lagi = w porządku), mælirðu = polecasz
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Reykjavíku. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę autobus, a Gunnar ma pojawić się na przystanku.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na autobus.  
+*Scena:* Ostatni dzień w Reykjavíku. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę autobus, a Gunnar ma pojawić się na przystanku.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na autobus.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od pani Sigríður”. Biegniesz na przystanek, a tam czeka Gunnar. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na przystanek w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Autobus odjechał bez ciebie.
 
 | 1 | Góðan dag! Hvað viltu drekka? *(Dzień dobry! Co chcesz pić?)* | **Góðan dag! Ég vil kaffi með mjólk en án sykurs.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | „Z mlekiem” to með mjólk, a „bez cukru” to án sykurs (dopełniacz). |
@@ -168,7 +169,7 @@ Nowe słowa: miðann = ten bilet (miði w bierniku, z rodzajnikiem), glugga = ok
 
 *Scena:* Autobus ruszył. Kierowca zerka na bilety wsiadających, a Gunnar siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Akureyri bez kłopotów.  
-*Zakończenia:* win: Kierowca oddaje bilet z uśmiechem: „Allt í lagi!” Gunnar robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Reykjavíku. · partial: Kierowca w końcu skasował bilet, ale musiał kilka razy powtarzać. Gunnar pomaga ci usiąść. · fail: Kierowca uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Gunnar, a ty dostajesz upomnienie.
+*Zakończenia:* win: Kierowca oddaje bilet z uśmiechem: „Allt í lagi!” Gunnar przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Reykjavíku. · partial: Kierowca w końcu skasował bilet, ale musiał kilka razy powtarzać. Gunnar pomaga ci usiąść. · fail: Kierowca uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Gunnar, a ty dostajesz upomnienie.
 
 | 1 | Góðan dag! Miðann, takk. *(Dzień dobry! Bilet, proszę.)* | **Gjörðu svo vel, hér er miðinn minn.** *(Pokaż bilet.)* | „Oto mój bilet” to hér er miðinn minn. |
 | 2 | Takk. Viltu sitja við gluggann? *(Dziękuję. Czy chcesz siedzieć przy oknie?)* | **Já, við gluggann, takk.** (dobra); złe: Nei, ég vil ekki glugga.; Já, ég vil borga. | Kierowca pyta o miejsce, nie o płacenie.; Przy oknie to við gluggann, a „ég vil ekki glugga” znaczy „nie chcę okna”. |
@@ -194,7 +195,7 @@ Nowe słowa: ungi = młody (ungi maður = młody człowiek), Veðrið = pogoda (
 *Zakończenia:* win: Amma Gerða klepie ławkę obok siebie: „Seztu hérna, Páll!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Amma Gerða zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Amma Gerða nigdy się nie zniechęca.
 
 | 1 | Góðan dag, ungi maður! Veðrið er fallegt í dag, er það ekki? *(Dzień dobry, młody człowieku! Pogoda jest dziś ładna, prawda?)* | **Jú, veðrið er mjög fallegt.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Já, veðrið er fallegt. | „Pogoda” to veðrið, a „ładna” to fallegt. |
-| 2 | Ekki satt? Ég heiti Gerða. Hvað heitir þú? *(Prawda? Ja mam na imię Gerða. A ty jak masz na imię?)* | **Ég heiti Páll.** *(Powiedz, jak masz na imię.)* · warianty: Ég er Páll. | „Mam na imię” to ég heiti. |
+| 2 | Ekki satt? Ég heiti Gerða. Hvað heitir þú? *(Prawda? Ja mam na imię Gerða. A ty jak masz na imię?)* | **Ég heiti Páll.** *(Przedstaw się: masz na imię Páll.)* · warianty: Ég er Páll. | „Mam na imię” to ég heiti. |
 | 3 | Páll! Fallegt nafn. Býrðu hér í nágrenninu? *(Páll! Ładne imię. Mieszkasz tu w okolicy?)* | **Nei, ég bý ekki hér. Ég kem frá Póllandi.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Nei, ég bý ekki hér. Ég er frá Póllandi. | „Nie” przy czasowniku to ekki po czasowniku: ég bý ekki. „Z Polski” to frá Póllandi (celownik). |
 | 4 | Frá Póllandi! Það er langt. Viltu setjast aðeins? *(Z Polski! To daleko. Chcesz na chwilę usiąść?)* | **Já, með ánægju. Takk kærlega!** *(Zgódź się i podziękuj.)* | „Chętnie” to með ánægju. |
 | 5 | Gjörðu svo vel! Hér er pláss. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -366,7 +367,7 @@ Nowe słowa: mjöð = miód pitny (biernik), fæ = dostaję, biorę (fá; ég f�
 
 ### Poziom 3: Targ  (typed=0.3, hint=bank, cierpliwość 4)
 
-Nowe słowa: þrjá = trzy (biernik r. męski), aura = aury (eyrir; biernik l. mn. - dawna moneta), osturinn = ser (ostur + -inn), samtals = razem, aurar = aury (dawna moneta), borgarðu = płacisz (borgar þú), evrum = euro (celownik l. mn.), korti = karcie (celownik; með korti = kartą), Fötin = ubranie (föt + -in), þín = twoje (l. mn.), skrýtin = dziwne, tíska = moda, austan = ze wschodu, bolur = koszulka, gallabuxur = dżinsy, strigaskór = adidasy, buty sportowe, Sýslumaðurinn = zarządca okręgu (sýslumaður + -inn), vill = chce (vilja), Kemurðu = czy przyjdziesz (kemur þú), Komdu = chodź (koma)
+Nowe słowa: þrjá = trzy (biernik r. męski), aura = aury (eyrir; biernik l. mn. - dawna moneta), osturinn = ser (ostur + -inn), samtals = razem, aurar = aury (dawna moneta), borgarðu = płacisz (borgar þú), evrum = euro (celownik l. mn.), korti = karcie (celownik; með korti = kartą), Fötin = ubranie (föt + -in), skrýtin = dziwne, tíska = moda, austan = ze wschodu, bolur = koszulka, gallabuxur = dżinsy, strigaskór = adidasy, buty sportowe, Sýslumaðurinn = zarządca okręgu (sýslumaður + -inn), vill = chce (vilja), Kemurðu = czy przyjdziesz (kemur þú), Komdu = chodź (koma)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -398,7 +399,7 @@ Nowe słowa: úlnliðnum = nadgarstku (celownik z rodzajnikiem), þínum = twoim
 | 3 | Bara armband? Hvað er klukkan? Þú ert nú með úr. *(Tylko bransoleta? Która godzina? Przecież masz zegarek.)* | **Ég er ekki með úr. Sólin sýnir hádegi.** (dobra); złe: Hún er tvö þrjátíu.; Ég lít á símann minn. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. Ormur uznałby ją za czarodziejską. |
 | 4 | Hádegi, gott. Hvaða ár er núna? *(Południe, dobrze. Który mamy rok?)* | **Núna er árið fjórtán hundruð og fimmtíu.** (dobra); złe: Núna er árið tvö þúsund.; Ég veit það ekki. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Gospodarz dał ci wskazówkę wczoraj. Ormur uznałby, że ukrywasz coś. |
 | 5 | Gott. Fólk segir að þú sért með töfrakassa. Er það satt? *(Dobrze. Ludzie mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **Nei, ég er ekki með neinn töfrakassa.** (dobra); złe: Já, þetta er sími.; Já, ég kem úr framtíðinni. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę. Ormur nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Gott. Það er orðið áliðið. Hvert ferð þú núna? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Ég fer aftur að hliðinu.** (dobra); złe: Ég fer að tímavélinni.; Ég fer að bílnum. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Ormur pomyślałby, że kłamiesz. |
+| 6 | Gott. Hvert ferð þú núna? *(Dobrze. Dokąd teraz idziesz?)* | **Ég fer aftur að hliðinu.** (dobra); złe: Ég fer að tímavélinni.; Ég fer að bílnum. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Ormur pomyślałby, że kłamiesz. |
 | 7 | Jæja, farðu þá. Góða ferð! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (stjornmalamadur)
@@ -443,7 +444,7 @@ Nowe słowa: blaðamaður = dziennikarz, bæjarfulltrúi = radny miejski, kaups�
 | 2 | Þú þekkir kaupsýslumanninn Arnarson. Er hann vinur þinn? *(Znasz biznesmena Arnarsona. Czy to twój przyjaciel?)* | **Nei, hann er bara kunningi.** *(Zaprzecz: to tylko znajomy.)* | „Tylko” to bara; „kunningi” = znajomy. |
 | 3 | Þú átt nýjan bíl. Hvaðan komu peningarnir? *(Masz nowy samochód. Skąd masz pieniądze?)* | **Ég keypti bílinn heiðarlega.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Ég keypti hann heiðarlega. | „Kupiłem” to ég keypti; „uczciwie” to heiðarlega. |
 | 4 | Hefur þú einhvern tíma tekið við mútum? *(Czy kiedykolwiek wziąłeś łapówkę?)* | **Nei, ég hef aldrei tekið við mútum.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* | „Łapówka” to múta (po „taka við” celownik: mútum); „nigdy” to aldrei. |
-| 5 | Hanna sýnir mynd. Þar ert þú, Arnarson og umslag. *(Hanna pokazuje zdjęcie. Jesteś na nim ty, Arnarson i koperta.)* | **Ég þekki ekki þetta fólk.** *(Powiedz, że nie znasz tych ludzi.)* | „Ci ludzie” to þetta fólk. |
+| 5 | Hanna sýnir mynd. Þar ert þú, Arnarson og umslag. *(Hanna pokazuje zdjęcie. Jesteś na nim ty, Arnarson i koperta.)* | **Þetta er ekki ég.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | „To nie ja” to þetta er ekki ég. |
 | 6 | Myndin er gömul. Kjósendur gleyma fljótt. *(Zdjęcie jest stare. Wyborcy szybko zapominają.)* | **Myndin skiptir ekki máli.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „To nie ma znaczenia” to það skiptir ekki máli. |
 | 7 | Vitni segir að þú hafir tekið við peningum. *(Świadek mówi, że wziąłeś pieniądze.)* | **Þetta er ekki satt. Vitnið lýgur.** (dobra); złe: Já, vitnið hefur rétt fyrir sér.; Ég er vitnið. | Zaprzeczasz i nazywasz świadka kłamcą.; Przyznajesz się, więc przegrywasz.; Świadek to osoba, która widziała, a ty nią nie jesteś. |
 | 8 | Takk fyrir viðtalið. Viltu bæta einhverju við? *(Dziękuję za wywiad. Chcesz coś jeszcze dodać?)* | **Já, ég er saklaus.** *(Powiedz na koniec, że jesteś niewinny.)* | „Saklaus” = niewinny. |
@@ -519,7 +520,7 @@ Nowe słowa: Velkomin = witajcie, kappræðurnar = debata (kappræður + -nar), 
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera (forsætisráðherra). Naprzeciw stoi Dagný z Uczciwej Partii (Heiðarlegi flokkurinn) i jej teczka z „Gaukamálinu”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Arnarsona leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Dagný kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Frambjóðandinn lýgur.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Arnarsona leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Dagný kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Frambjóðandinn lýgur.”
 
 | 1 | Velkomin í kappræðurnar! Dagný, frambjóðandi, gjörið svo vel. *(Witajcie w debacie! Dagný, kandydacie, proszę.)* | **Gott kvöld. Ég vil verða forsætisráðherra.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* | „Forsætisráðherra” = premier. |
 | 2 | Ég er frá Heiðarlega flokknum. Segðu sannleikann, frambjóðandi! *(Jestem z Uczciwej Partii. Mów prawdę, kandydacie!)* | **Ég segi alltaf sannleikann.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Zawsze” = alltaf; „prawda” = sannleikur (biernik: sannleikann). |
@@ -590,7 +591,7 @@ Nowe słowa: Afsakið = przepraszam, seinkað = opóźniony, fluginu = lotowi (c
 *Zakończenia:* win: Biegniesz do nowej bramki i wsiadasz jako jeden z ostatnich. Pracownik zamyka drzwi: „Þetta var tæpt!” · partial: Znalazłeś w końcu właściwą bramkę, choć po drodze kilka razy musiałeś dopytywać. Wchodzisz na pokład spocony. · fail: Zrozumiałeś komunikat na opak i czekasz przy złej bramce. Kiedy orientujesz się w błędzie, drzwi samolotu są już zamknięte.
 
 | 1 | Afsakið! Ert þú farþegi í flugið til Varsjár? *(Przepraszam! Jesteś pasażerem lotu do Warszawy?)* | **Já, flugið mitt er seinkað, er það ekki?** *(Potwierdź i zapytaj, czy twój lot jest spóźniony.)* | „Spóźniony” to seinkað; „er það ekki?” na końcu znaczy „prawda?”. |
-| 2 | Já, fluginu seinkar um fjörutíu mínútur. Farið verður um borð klukkan ellefu. *(Tak, lot jest spóźniony o czterdzieści minut. Wejście na pokład będzie o jedenastej.)* | **Hvenær verður farið um borð? Ég er að fara í brúðkaup.** *(Zapytaj, kiedy jest wejście na pokład, i dodaj, że jedziesz na ślub.)* | Pytanie o czas zaczyna się od hvenær; „um borð” = na pokład. |
+| 2 | Já, fluginu seinkar um fjörutíu mínútur. *(Tak, lot jest spóźniony o czterdzieści minut.)* | **Hvenær verður farið um borð? Ég er að fara í brúðkaup.** *(Zapytaj, kiedy jest wejście na pokład, i dodaj, że jedziesz na ślub.)* | Pytanie o czas zaczyna się od hvenær; „um borð” = na pokład. |
 | 3 | Brúðkaup, hvað það er gaman! Farið er um borð klukkan ellefu. Þarftu að skipta um flug í Varsjá? *(Ślub, jak miło! Wejście na pokład jest o jedenastej. Musisz się przesiadać w Warszawie?)* | **Nei, ég flýg beint til Varsjár.** *(Odpowiedz, że nie, lecisz bezpośrednio.)* | „Bezpośrednio” to beint. |
 | 4 | Gott, beint. Athugið, tilkynning! Flugið til Varsjár fer núna frá hliði fimm. Hlið tólf er lokað. Skildirðu þetta? Hvert ferð þú? *(Dobrze, bezpośrednio. Uwaga, ogłoszenie! Lot do Warszawy odlatuje teraz z bramki 5. Bramka 12 jest zamknięta. Zrozumiałeś? Dokąd idziesz?)* | **Ég fer að hliði fimm.** (dobra); złe: Ég verð við hlið tólf.; Ég fer að útganginum. · ŚMIERTELNE | Bramka 12 jest zamknięta, więc czekanie tam kończy się spóźnieniem.; Wyjście to wyjście z lotniska, nie bramka na pokład. |
 | 5 | Þá fljótt! Brottfararspjaldið þitt, takk. Þú mátt fara um borð núna. *(W takim razie szybko! Karta pokładowa, proszę. Możesz już wsiadać.)* | **Hér er brottfararspjaldið mitt. Ég fer um borð núna.** *(Podaj kartę i powiedz, że już wsiadasz.)* | „Wsiadać” to fara um borð. |
@@ -612,8 +613,9 @@ Nowe słowa: Sætið = miejsce (sæti + -ð), númer = numer, hólfið = schowek
 | 3 | Takk. Spenntu beltið, við förum í loftið bráðum. *(Dziękuję. Zapnij pas, zaraz startujemy.)* | **Já, ég spenni beltið.** *(Powiedz, że zapinasz pas.)* | „Zapinać pas” to spenna beltið. |
 | 4 | Takk. Viltu fá eitthvað að drekka? *(Dziękuję. Chcesz coś do picia?)* | **Já, kaffi, takk.** *(Poproś o kawę.)* | „Poproszę” to takk. |
 | 5 | Hér er kaffið þitt. Viltu spyrja um eitthvað fleira? *(Oto twoja kawa. Chcesz jeszcze o coś zapytać?)* | **Hvenær lendum við í Varsjá?** *(Zapytaj, kiedy lądujecie w Warszawie.)* | „Kiedy” to hvenær, a „lądujemy” to lendum við. |
-| 6 | Við lendum eftir tíu mínútur. Velkominn til Varsjár! Lendingin er á áætlun. *(Lądujemy za dziesięć minut. Witaj w Warszawie! Lądowanie jest zgodne z planem.)* | **Takk! Hvar er vegabréfaskoðunin, takk?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od hvar. |
-| 7 | Vegabréfaskoðunin er til vinstri. Svo kemur farangursbandið og svo tollurinn. Hvert ferð þú fyrst? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa i cło. Dokąd idziesz najpierw?)* | **Fyrst fer ég í vegabréfaskoðunina.** (dobra); złe: Fyrst fer ég í tollinn.; Fyrst fer ég að farangursbandinu. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Einmitt! Svo að farangursbandinu. Ferðataskan þín kemur á bandi fjögur. *(Dokładnie! A potem do taśmy bagażowej. Twoja walizka przyjedzie na taśmie czwartej.)* | **Takk kærlega! Ég tek ferðatöskuna af bandinu.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Zdejmuję” to ég tek, a „z taśmy” to af bandinu (celownik po „af”). |
-| 9 | Ertu með eitthvað til að tollafgreiða? Tollurinn spyr um það. *(Masz coś do oclenia? Cło o to zapyta.)* | **Nei, ég er ekki með neitt til að tollafgreiða.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to neitt; „do oclenia” to til að tollafgreiða. |
-| 10 | Þá er allt í lagi. Velkominn til Póllands og góða skemmtun í brúðkaupinu! *(Wtedy wszystko w porządku. Witaj w Polsce i dobrej zabawy na weselu!)* | — |  |
+| 6 | Við lendum eftir tíu mínútur. *(Lądujemy za dziesięć minut.)* | **Takk!** *(Podziękuj stewardesie.)* |  |
+| 7 | Velkominn til Varsjár! Lendingin er á áætlun. *(Witaj w Warszawie! Lądowanie jest zgodne z planem.)* | **Takk! Hvar er vegabréfaskoðunin, takk?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od hvar. |
+| 8 | Vegabréfaskoðunin er til vinstri. Svo kemur farangursbandið og svo tollurinn. Hvert ferð þú fyrst? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa i cło. Dokąd idziesz najpierw?)* | **Fyrst fer ég í vegabréfaskoðunina.** (dobra); złe: Fyrst fer ég í tollinn.; Fyrst fer ég að farangursbandinu. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Einmitt! Svo að farangursbandinu. Ferðataskan þín kemur á bandi fjögur. *(Dokładnie! A potem do taśmy bagażowej. Twoja walizka przyjedzie na taśmie czwartej.)* | **Takk kærlega! Ég tek ferðatöskuna af bandinu.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Zdejmuję” to ég tek, a „z taśmy” to af bandinu (celownik po „af”). |
+| 10 | Ertu með eitthvað til að tollafgreiða? Tollurinn spyr um það. *(Masz coś do oclenia? Cło o to zapyta.)* | **Nei, ég er ekki með neitt til að tollafgreiða.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to neitt; „do oclenia” to til að tollafgreiða. |
+| 11 | Þá er allt í lagi. Velkominn til Póllands og góða skemmtun í brúðkaupinu! *(Wtedy wszystko w porządku. Witaj w Polsce i dobrej zabawy na weselu!)* | — |  |

@@ -204,7 +204,7 @@ Nowe słowa: fǫgr = piękny, mælt = powiedziane (mæla), heitir = nazywa się 
 *Zakończenia:* win: Amma Gerðr klepie ławę obok siebie: „Sit hjá mér, Pétr!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Amma Gerðr zachowuje cierpliwość i robi ci miejsce na ławie. · fail: Amma Gerðr nigdy się nie zniechęca.
 
 | 1 | Heill, ungr maðr! Er eigi veðr gott í dag? *(Witaj, młody człowieku! Czyż pogoda nie jest dziś dobra?)* | **Já, veðr er gott.** *(Zgódź się, że pogoda jest dobra.)* · warianty: Já, sól er fǫgr. | „Pogoda” to veðr; „dobra” (nijaki) to gott. |
-| 2 | Vel mælt! Hvé heitir þú? Ek heiti Gerðr. *(Dobrze powiedziane! Jak się nazywasz? Ja nazywam się Gerðr.)* | **Ek heiti Pétr.** *(Powiedz, jak się nazywasz.)* · warianty: Ek em Pétr. | „Nazywam się” to ek heiti. |
+| 2 | Vel mælt! Hvé heitir þú? Ek heiti Gerðr. *(Dobrze powiedziane! Jak się nazywasz? Ja nazywam się Gerðr.)* | **Ek heiti Pétr.** *(Przedstaw się: masz na imię Pétr.)* · warianty: Ek em Pétr. | „Nazywam się” to ek heiti. |
 | 3 | Pétr! Þat er gott nafn. Býr þú hér? *(Piotr! To dobre imię. Mieszkasz tutaj?)* | **Nei, ek bý eigi hér. Ek em frá Póllandi.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Nei, ek bý ekki hér. Ek em frá Póllandi. | „Nie” przy czasowniku to eigi; „z” to frá + celownik. |
 | 4 | Frá Póllandi! Þat er langt. Vilt þú sitja? *(Z Polski! To daleko. Chcesz usiąść?)* | **Já, gjarna. Þökk!** *(Zgódź się i podziękuj.)* | „Chętnie” to gjarna. |
 | 5 | Heill ok sæll! Hér er rúm. *(Zdrów i szczęśliwy! Tu jest miejsce.)* | — |  |
@@ -408,7 +408,7 @@ Nowe słowa: hendi = ręka (celownik), þinni = twojej (celownik r. ż.), armban
 | 3 | Einungis hringr? Hvat er klukkan? Þú hefir víst úr. *(Tylko pierścień? Która godzina? Masz przecież zegarek.)* | **Ek hefi ekki úr. Sól sýnir miðjan dag.** (dobra); złe: Klukkan er hálf þrjú.; Ek lít á símann minn. · ŚMIERTELNE | Taka dokładna godzina to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. |
 | 4 | Miðjan dag, gott. Hverr ræðr landi nú? *(Południe, dobrze. Kto teraz rządzi krajem?)* | **Haraldr konungr ræðr landi.** (dobra); złe: Forseti ræðr landi.; Ek veit þat eigi. · ŚMIERTELNE | Prezydent to nowoczesny urząd.; Nie wiedzieć, kto rządzi? Jarl uznałby, że ukrywasz coś. |
 | 5 | Gott. Menn segja at þú hafir galdrakistu. Er þat satt? *(Dobrze. Mówią, że masz magiczną skrzynię. Czy to prawda?)* | **Nei, ek hefi enga galdrakistu.** (dobra); złe: Já, þat er sími.; Já, ek kem ór framtíð. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Gott. Nú er sein. Hvert ferr þú nú? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Ek fer aptr til hliðs.** (dobra); złe: Ek fer til tímavélar.; Ek fer til bílsins. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w czasach wikingów nie ma. |
+| 6 | Gott. Hvert ferr þú nú? *(Dobrze. Dokąd teraz idziesz?)* | **Ek fer aptr til hliðs.** (dobra); złe: Ek fer til tímavélar.; Ek fer til bílsins. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w czasach wikingów nie ma. |
 | 7 | Gott, far þá. Góða ferð! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (stjornmal)
@@ -453,7 +453,7 @@ Nowe słowa: skáldkona = skaldka, kunningi = znajomy, nýtt = nowy (r. nijaki),
 | 2 | Þú kennir Úlf kaupmann. Er hann vinr þinn? *(Zna Pan kupca Úlfra. Czy to pański przyjaciel?)* | **Nei, hann er einungis kunningi.** *(Zaprzecz: to tylko znajomy.)* | „Tylko” to einungis; „kunningi” to znajomy. |
 | 3 | Þú hefir nýtt skip. Hvaðan hefir þú silfrit? *(Ma Pan nowy okręt. Skąd ma Pan srebro?)* | **Ek keypta þat heiðarliga.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Ek keypta skipit heiðarliga. | „Kupiłem” to ek keypta; „uczciwie” to heiðarliga. |
 | 4 | Hefir þú tekit við mútu? *(Czy brał Pan łapówki?)* | **Nei, ek hefi aldri tekit við mútu.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Ek hefi aldri tekit við mútu. | „Wziąć łapówkę” to taka við mútu: hefi tekit; „nigdy” to aldri. |
-| 5 | Ragnhildr sýnir rúnakefli. Þar eru þú, Úlfr ok pungr. *(Ragnhildr pokazuje rune-kij. Są na nim Pan, Úlfr i mieszek.)* | **Ek kenni eigi þessa menn.** *(Powiedz, że nie znasz tych ludzi.)* | „Ci ludzie” to þessir menn; w bierniku þessa menn. |
+| 5 | Ragnhildr sýnir rúnakefli. Þar eru þú, Úlfr ok pungr. *(Ragnhildr pokazuje rune-kij. Są na nim Pan, Úlfr i mieszek.)* | **Þat em ek eigi.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | Czasownik zgadza się z ek: em. |
 | 6 | Keflit er gamalt. Kjósendr gleyma því brátt. *(Kij jest stary. Wyborcy szybko o tym zapomną.)* | **Keflit er eigi mikilvægt.** *(Zlekceważ kij: nie jest ważny.)* | „Ważny” to mikilvægr; „nie” to eigi. |
 | 7 | Vitni segir, at þú tókt silfr. *(Świadek mówi, że wziął Pan srebro.)* | **Þat er eigi satt. Vitnit lýgr.** (dobra); złe: Já, vitnit hefir rétt.; Ek em vitni. | Przyznajesz się, więc przegrywasz.;Vitni to świadek, a ty nim nie jesteś. |
 | 8 | Þakka þér fyrir. Hefir þú nǫkkut ok at segja? *(Dziękuję. Czy chce Pan coś jeszcze dodać?)* | **Já, ek em saklauss.** *(Powiedz na koniec, że jesteś niewinny.)* | „Saklauss” to niewinny. |
@@ -476,7 +476,7 @@ Nowe słowa: lǫgmaðr = prawnik, Hallsteinn = Hallsteinn (imię), lǫgmann = pr
 | 4 | Án vitna er engi grunr. Þat vitum vér báðir. *(Bez świadków nie ma podejrzenia. Wiemy to obaj.)* | **Þú hefir engi vitni.** *(Powiedz prawnikowi, że nie ma świadków.)* | „Żadne świadki” to engi vitni. |
 | 5 | Kannski kemr ákæra. Hvat segir þú? *(Być może będzie oskarżenie. Co Pan na to?)* | **Ek em saklauss.** (dobra); złe: Ek em sekr.; Ek gerða þat. | „Sekr” to winny, a to przyznanie.;„Ek gerða þat” to przyznanie się. |
 | 6 | Úlfr segir, at hann gaf þér pung. *(Úlfr mówi, że dał Panu mieszek.)* | **Þat er lygi! Ek hefi aldri tekit pung.** *(Zaprzecz: to kłamstwo, nigdy nie wziąłeś mieszka.)* · warianty: Þat er lygi! Ek hefi aldri tekit pung. | „Nigdy nie wziąłem” to ek hefi aldri tekit; pung w bierniku to pung. |
-| 7 | Segðu þá enn eitt sinn undir eiði. Tókt þú silfr af Úlfi? *(A więc powiedz to jeszcze raz pod przysięgą. Wziął Pan srebro od Úlfra?)* | **Nei, ek tók ekki silfr af Úlfi.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego srebra.)* · ŚMIERTELNE | „Od Úlfra” to af Úlfi (celownik); „nie wziąłem” to ek tók ekki. Jedna wpadka i koniec. |
+| 7 | Segðu þá enn eitt sinn undir eiði. Tókt þú silfr af Úlfi? *(Proszę więc powtórzyć pod przysięgą. Wziął Pan srebro od Úlfra?)* | **Nei, ek tók ekki silfr af Úlfi.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego srebra.)* · ŚMIERTELNE | „Od Úlfra” to af Úlfi (celownik); „nie wziąłem” to ek tók ekki. Jedna wpadka i koniec. |
 | 8 | Gott. Þú ert hersir. Ek hefi engar spurningar. *(Dobrze. Jest Pan hersirem. Nie mam więcej pytań.)* | — |  |
 
 ### Poziom 4: Lǫgréttumaðr  (typed=0.6, hint=letters, cierpliwość 4)
@@ -529,7 +529,7 @@ Nowe słowa: Velkomin = witaj (r. ż.), Gunnhildr = Gunnhildr (imię), konungsef
 
 *Scena:* Wielki spór na tingu przed wyborem króla. Kandydujesz na króla (konungr). Naprzeciw stoi Jarl Gunnhildr z rodu „Hin heiðarliga ætt” i jej księga ze „Gauksmál”. Cały kraj słucha.  
 *Cel:* Wygraj spór, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet wróżba: pięćdziesiąt dwóch na stu woła twoje imię. Zostajesz królem, a mieszek Úlfra leży na dnie skrzyni. · partial: Spór kończy się remisem. Wybór wygrywasz o włos i obiecujesz „więcej jawności”. · fail: Gunnhildr kładzie na stole księgę. Kraj widzi sprzeczność w twoich słowach, a skald wyśpiewuje: „Konungsefni lýgr.”
+*Zakończenia:* win: Nawet wróżba nie zostawia wątpliwości: pięćdziesiąt dwóch na stu woła twoje imię. Zostajesz królem, a mieszek Úlfra leży na dnie skrzyni. · partial: Spór kończy się remisem. Wybór wygrywasz o włos i obiecujesz „więcej jawności”. · fail: Gunnhildr kładzie na stole księgę. Kraj widzi sprzeczność w twoich słowach, a skald wyśpiewuje: „Konungsefni lýgr.”
 
 | 1 | Velkomin á þing! Gunnhildr jarl, konungsefni, ger svá vel. *(Witamy na tingu! Jarlu Gunnhildr, kandydacie, proszę.)* | **Gott kvǫld. Ek vil verða konungr.** *(Przywitaj się i powiedz, że chcesz zostać królem.)* | „Zostać królem” to verða konungr. |
 | 2 | Ek em af ætt hinni heiðarligu. Seg satt, konungsefni! *(Jestem z rodu Uczciwych. Mów prawdę, kandydacie!)* | **Ek segi ávallt satt.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Ávallt” to „zawsze”, stoi po czasowniku. |

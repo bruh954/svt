@@ -40,13 +40,20 @@ t Aquí tiene su café y su tostada. ¡Buen provecho! | Oto pana kawa i tost. Sm
 w más | więcej
 w eso | to
 t ¿Desea algo más? | Czy coś jeszcze? | No, gracias, eso es todo. | Odmów: to już wszystko. | „To wszystko” to eso es todo.
-e ¡De nada! | Proszę bardzo!
+w Espera | czeka pan (esperar)
+w espero | czekam (esperar)
+w mi | mój, moja
+w Javier | Javier (imię)
+w Esta | ta, ten (r. żeński)
+w usted | pan, pani
+t ¿Espera a alguien? | Czy czeka pan na kogoś? | Sí, espero a mi amigo Javier. | Powiedz, że czekasz na kolegę Javiera. | Przed osobą stoi a: espero a mi amigo. | Sí, espero a Javier.
+e ¿Javier? ¡Esta carta es para usted! | Javier? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Javierem
 scene Następnego ranka. Javier czeka już przy stoliku, a kelner przyjmuje zamówienia. Javier prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Javier się śmieje: „¡Hablas como un sevillano!” Ciasto dla mamy zapakowane, a Javier obiecuje pokazać ci jutro miasto.
+win Javier się śmieje: „¡Hablas como un sevillano!” Ciasto dla mamy zapakowane, a Javier przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Javier musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Javier dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w desayunar | jeść śniadanie
@@ -79,7 +86,7 @@ e ¡De nada! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Javier pracuje, więc umówiłeś się z jego siostrą Lucią. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Lucía jest zachwycona: „¡Ahora entiendo por qué Javier habla tanto de ti!” Zaprasza cię na wieczór do znajomych Javiera.
 partial Obiad się udał, ale Lucía musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Lucía patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Quizás otro día.”
@@ -103,7 +110,7 @@ t ¿Quiere la tarta ahora o más tarde? | Czy chce pan ciasto teraz, czy późni
 w bastante | dość
 t Claro. ¿Otro vaso de agua? | Oczywiście. Jeszcze szklankę wody? | No, gracias. Ya tengo bastante. | Grzecznie odmów: masz dość. | „Mam dość” to tengo bastante.
 w gusto | upodobanie, przyjemność (con mucho gusto = chętnie)
-e ¡Con mucho gusto! Un momento, por favor. | Chętnie! Chwileczkę.
+e Claro. ¡Buen provecho! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Señora García | G
@@ -132,13 +139,13 @@ t ¿Qué le parece la sopa? | Jak panu smakuje zupa? | La sopa está muy buena, 
 w otra | inna, jeszcze jedna
 t ¿Otra cerveza? | Jeszcze piwo? | No, gracias, ahora tomo un café. | Odmów i powiedz, że teraz pijesz kawę. | „Biorę kawę” to tomo un café.
 t ¿Es usted estudiante? | Czy jest pan studentem? | No, soy profesor. | Zaprzecz: jesteś nauczycielem. | W hiszpańskim przy zawodzie po soy nie ma rodzajnika.
-t Claro. ¿Algo más? | Oczywiście. Czy coś jeszcze? | No, gracias, eso es todo. | Odmów: to wszystko. | „To wszystko” to eso es todo.
+t ¡Qué bien! ¿Algo más? | Jak miło! Czy coś jeszcze? | No, gracias, eso es todo. | Odmów: to wszystko. | „To wszystko” to eso es todo.
 e ¡Un momento, por favor! | Chwileczkę!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Sewilli. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Javier ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Sewilli. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Javier ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Señory García”. Biegniesz na dworzec, a tam czeka Javier.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -204,7 +211,7 @@ desc Rozdział 3: Kontroler
 partner Revisor | R
 scene Pociąg ruszył. Kontroler idzie przez wagon i sprawdza bilety, a Javier siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Madrytu bez kłopotów.
-win Kontroler oddaje bilet z uśmiechem: „¡Todo en orden!” Javier robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Sewilli.
+win Kontroler oddaje bilet z uśmiechem: „¡Todo en orden!” Javier przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Sewilli.
 partial Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Javier pomaga ci usiąść.
 fail Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Javier, a ty dostajesz upomnienie.
 t ¡Buenos días! Su billete, por favor. | Dzień dobry! Pański bilet, proszę. | Aquí tiene mi billete. | Pokaż bilet. | „Oto” przy podawaniu to aquí tiene.
@@ -238,7 +245,7 @@ w Carmen | Carmen (imię)
 w Me | mi, mnie
 w llamo | nazywam się (llamarse)
 w Pablo | Pablo (imię)
-t ¡Qué alegría! ¿Cómo se llama usted? Yo soy Carmen. | Jak miło! Jak się Pan nazywa? Ja jestem Carmen. | Me llamo Pablo. | Powiedz, jak się nazywasz. | „Nazywam się” to me llamo. | Soy Pablo.; Yo soy Pablo.
+t ¡Qué alegría! ¿Cómo se llama usted? Yo soy Carmen. | Jak miło! Jak się Pan nazywa? Ja jestem Carmen. | Me llamo Pablo. | Przedstaw się: masz na imię Pablo. | „Nazywam się” to me llamo. | Soy Pablo.; Yo soy Pablo.
 w Vive | mieszka (vivir)
 w vivo | mieszkam (vivir)
 w Vengo | pochodzę, przychodzę (venir)
@@ -575,7 +582,7 @@ w ninguna | żadna
 k Bien. Dicen que tienes una caja mágica. ¿Es verdad? | Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda? | No, no tengo ninguna caja mágica. | Sí, es un móvil.; Sí, vengo del futuro. | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź.
 w vas | idziesz (ir)
 w Vuelvo | wracam (volver)
-k Bien. Ya es tarde. ¿Adónde vas ahora? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Vuelvo a la puerta. | Voy a la máquina del tiempo.; Voy al coche. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
+k Bien. ¿Adónde vas ahora? | Dobrze. Dokąd teraz idziesz? | Vuelvo a la puerta. | Voy a la máquina del tiempo.; Voy al coche. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
 w vete | idź sobie (irse)
 e Bien, pues vete. ¡Buen viaje! | Dobrze, to idź. Szczęśliwej podróży!
 
@@ -654,7 +661,7 @@ t Honestamente, claro. ¿Ha aceptado sobornos? | Uczciwie, oczywiście. Czy bra�
 w Mire | niech pan(i) spojrzy (mirar)
 w Aparece | pojawia się, widać (aparecer)
 w esa | ta
-t ¿Nunca? Mire esta foto. Aparece usted con el señor Palomo y un sobre. | Nigdy? Proszę spojrzeć na to zdjęcie. Jest na nim Pan z panem Palomo i kopertą. | No conozco a esa gente. | Powiedz, że nie znasz tych ludzi. | „Esa gente” = ci ludzie; po „conocer” przed osobami stoi a. | | shift=-2
+t ¿Nunca? Mire esta foto. Aparece usted con el señor Palomo y un sobre. | Nigdy? Proszę spojrzeć na to zdjęcie. Jest na nim Pan z panem Palomo i kopertą. | Ese no soy yo. | Powiedz, że na zdjęciu wcale nie ma ciebie. | Czasownik zgadza się z yo: no soy yo.
 w antigua | stara
 w votantes | wyborcy
 w olvidarán | zapomną (olvidar)
@@ -809,7 +816,7 @@ desc Szczebel 6: premier
 partner Señora Cabrera | C
 scene Debata finałowa w telewizji. Kandydujesz na premiera (presidente del Gobierno). Naprzeciw stoi pani Cabrera z partii „Nueva Honestidad” i jej teczka z „caso Cuco”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Palomo leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Palomo leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Cabrera kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „El candidato miente.”
 w Bienvenidos | witamy (liczba mnoga)
@@ -967,7 +974,8 @@ t Aquí tiene su café. ¿Tiene otra pregunta? | Oto Pana kawa. Czy ma Pan jeszc
 w llegada | przylot
 w pasaportes | paszporty
 w aduana | cło, urząd celny
-t Aterrizamos dentro de diez minutos. ¡Bienvenido a Varsovia! La llegada es puntual. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | ¡Gracias! ¿Dónde está el control de pasaportes, por favor? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od dónde: ¿dónde está el control de pasaportes? | ¡Gracias! ¿Dónde está la aduana, por favor?
+t Aterrizamos dentro de diez minutos. | Lądujemy za dziesięć minut. | ¡Gracias! | Podziękuj stewardesie.
+t ¡Bienvenido a Varsovia! La llegada es puntual. | Witamy w Warszawie! Przylot jest punktualny. | ¡Gracias! ¿Dónde está el control de pasaportes, por favor? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od dónde: ¿dónde está el control de pasaportes? | ¡Gracias! ¿Dónde está la aduana, por favor? | who=Kapitan
 w Después | potem
 w luego | następnie
 k El control de pasaportes está a la izquierda. Después viene la cinta de equipaje y luego la aduana. ¿Adónde va primero? | Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw? | Primero voy al control de pasaportes. | Primero voy a la aduana.; Primero voy a la cinta de equipaje. | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej.

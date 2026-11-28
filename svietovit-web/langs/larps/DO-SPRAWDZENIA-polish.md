@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Coffee, a roll and cake  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: się = oneself (reflexive: zastanawiam się = I am thinking), zastanawiam = I am thinking, I am wondering (zastanawiać się), oto = here is, here are, picia = drinking, a drink (genitive of picie: do picia = to drink), mlekiem = with milk (instrumental of mleko), cukrem = with sugar (instrumental of cukier), cukru = sugar (genitive of cukier), a = and, but (contrasting), jedzenia = eating, food (genitive of jedzenie: do jedzenia = to eat), bułkę = roll (accusative of bułka), masłem = with butter (instrumental of masło), serem = with cheese (instrumental of ser), ciasta = of cake (genitive of ciasto), smacznego = enjoy your meal (literally: of tasty)
+Nowe słowa: się = oneself (reflexive: zastanawiam się = I am thinking), zastanawiam = I am thinking, I am wondering (zastanawiać się), oto = here is, here are, picia = drinking, a drink (genitive of picie: do picia = to drink), mlekiem = with milk (instrumental of mleko), cukrem = with sugar (instrumental of cukier), cukru = sugar (genitive of cukier), a = and, but (contrasting), jedzenia = eating, food (genitive of jedzenie: do jedzenia = to eat), bułkę = roll (accusative of bułka), masłem = with butter (instrumental of masło), serem = with cheese (instrumental of ser), ciasta = of cake (genitive of ciasto), smacznego = enjoy your meal (literally: of tasty), czeka = waits, is waiting (czekać), pan = you (polite, to a man), kogoś = somebody (accusative of ktoś), czekam = I am waiting (czekać), kolegę = friend, colleague (accusative of kolega), Marka = Marek (accusative), Marek = Marek (first name), pana = you (polite: dla pana = for you)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,18 +30,19 @@ Nowe słowa: się = oneself (reflexive: zastanawiam się = I am thinking), zasta
 | 8 | Czy podać też kawałek ciasta? *(Shall I also bring a piece of cake?)* | **Tak, poproszę kawałek ciasta.** *(Say yes to a piece of cake.)* | After „kawałek” comes the genitive: ciasto → ciasta. |
 | 9 | Oto kawa i bułka. Smacznego! *(Here are your coffee and roll. Enjoy!)* | **Dziękuję bardzo!** *(Thank the waiter.)* | „Dziękuję bardzo” means “thank you very much”. |
 | 10 | Czy coś jeszcze? *(Anything else?)* | **Nie, dziękuję. To wszystko.** *(Decline: that is everything.)* | „To wszystko” means “that is all”. |
-| 11 | Proszę bardzo! *(You are welcome!)* | — |  |
+| 11 | Czy czeka pan na kogoś? *(Are you waiting for somebody?)* | **Tak, czekam na kolegę Marka.** *(Say that you are waiting for your friend Marek.)* · warianty: Tak, czekam na Marka. | „Czekać na” takes the accusative: na Marka. |
+| 12 | Marek? Ten list jest dla pana! *(Marek? This letter is for you!)* | — |  |
 
 ### Poziom 2: Breakfast  (typed=0.25, hint=bank, cierpliwość 6)
 
-Nowe słowa: pan = sir, you (polite, to a man), zjeść = to eat up, to have (a meal), mamy = we have, bułki = rolls (plural of bułka), jajka = eggs (plural of jajko), weźmie = will take (he/she/you-polite; wziąć), wezmę = I will take (wziąć), dwie = two (feminine), łyżeczkę = teaspoon (accusative of łyżeczka), szarlotkę = apple cake (accusative of szarlotka), czekoladowy = chocolate (adjective), szklankę = glass (accusative of szklanka), soku = of juice (genitive of sok), pomarańczowego = orange (adjective, genitive: sok pomarańczowy → soku pomarańczowego), takim = such, that kind of (w takim razie = in that case), razie = case (w takim razie = in that case), pana = of the gentleman, you (polite, genitive/accusative of pan), mojej = my (feminine, genitive: moja mama → mojej mamy), chwileczkę = just a moment (accusative of chwileczka), zaraz = right away, przyniosę = I will bring (przynieść), poczekam = I will wait (poczekać), nawzajem = likewise
+Nowe słowa: zjeść = to eat up, to have (a meal), mamy = we have, bułki = rolls (plural of bułka), jajka = eggs (plural of jajko), weźmie = will take (he/she/you-polite; wziąć), wezmę = I will take (wziąć), dwie = two (feminine), łyżeczkę = teaspoon (accusative of łyżeczka), szarlotkę = apple cake (accusative of szarlotka), czekoladowy = chocolate (adjective), szklankę = glass (accusative of szklanka), soku = of juice (genitive of sok), pomarańczowego = orange (adjective, genitive: sok pomarańczowy → soku pomarańczowego), takim = such, that kind of (w takim razie = in that case), razie = case (w takim razie = in that case), mojej = my (feminine, genitive: moja mama → mojej mamy), chwileczkę = just a moment (accusative of chwileczka), zaraz = right away, przyniosę = I will bring (przynieść), poczekam = I will wait (poczekać), nawzajem = likewise
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
 *Scena:* The next morning. Marek is already waiting at the table, and the waiter is taking orders. Marek asks you to order for yourself and to buy a cake to take to your mother.  
 *Cel:* Order breakfast and buy a cake for your mother.  
-*Zakończenia:* win: Marek laughs: „Mówi pan jak krakowianin!” The cake for your mother is wrapped, and Marek promises to show you the city tomorrow. · partial: You got breakfast and the cake, but Marek had to help you several times. He says next time you will order on your own. · fail: You mixed up the orders and Marek got something completely different. He ate in silence and left for work.
+*Zakończenia:* win: Marek laughs: „Mówi pan jak krakowianin!” The cake for your mother is wrapped, and Marek apologises that he has to work tomorrow, but he will set you up with his sister. · partial: You got breakfast and the cake, but Marek had to help you several times. He says next time you will order on your own. · fail: You mixed up the orders and Marek got something completely different. He ate in silence and left for work.
 
 | 1 | Dzień dobry! Czy chce pan zjeść śniadanie? *(Good morning! Would you like to have breakfast?)* | **Tak, chcę zjeść śniadanie.** *(Say that you want to have breakfast.)* | After „chcę” the verb stays in the infinitive: chcę zjeść. |
 | 2 | Mamy bułki, jajka i ser. Co pan weźmie? *(We have rolls, eggs and cheese. What will you have?)* | **Wezmę dwie bułki i jajko.** *(Order two rolls and an egg.)* | After „dwie” the noun is plural: dwie bułki; „wezmę” means “I will take”. |
@@ -63,7 +64,7 @@ Nowe słowa: dwóch = two (genitive, for people), osób = people (genitive plura
 |---|---|---|---|
 
 *Scena:* The afternoon. Marek is at work, so you have arranged to meet his sister Kasia. The waiter asks about a table, and you must choose the seat, the food and find out how much it costs.  
-*Cel:* Get a table for two, order lunch for both of you and do not overpay.  
+*Cel:* Get a table for two, order lunch for yourself and do not overpay. Kasia has already eaten at work and is only joining you for a chat.  
 *Zakończenia:* win: Kasia is delighted: „Teraz rozumiem, dlaczego Marek tyle o panu mówi!” She invites you to a gathering of Marek's friends in the evening. · partial: Lunch was a success, but Kasia had to explain several times to the waiter what you wanted. The evening gathering is still on. · fail: You could not get along with the waiter, and Kasia watched in disbelief. In the evening you get a short message from her: „Może innym razem.”
 
 | 1 | Dzień dobry! Czy chce pan stolik dla dwóch osób? *(Hello! Would you like a table for two?)* | **Tak, stolik dla dwóch osób, poproszę.** *(Say yes: a table for two.)* | After „dla” comes the genitive plural: dwie osoby → dwóch osób. |
@@ -76,7 +77,7 @@ Nowe słowa: dwóch = two (genitive, for people), osób = people (genitive plura
 | 8 | Ciasto kosztuje dwanaście złotych. *(The cake costs twelve zloty.)* | **To nie jest za drogo. Poproszę kawałek.** *(Say the price is fine and take a piece.)* | „Za drogo” means “too expensive”; „nie jest za drogo” means “it is not too expensive”. |
 | 9 | Czy podać ciasto teraz, czy później? *(Shall I bring the cake now or later?)* | **Poproszę ciasto później.** *(Say you want the cake later.)* | „Później” means “later”. |
 | 10 | Oczywiście. Jeszcze szklankę wody? *(Of course. Another glass of water?)* | **Nie, dziękuję. Mam dość.** *(Politely decline: you have had enough.)* | „Mam dość” means “I have had enough”. |
-| 11 | Chętnie! Chwileczkę. *(Gladly! Just a moment.)* | — |  |
+| 11 | Oczywiście. Smacznego! *(Of course. Enjoy your meal!)* | — |  |
 
 ### Poziom 4: A chat at the table  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -98,7 +99,7 @@ Nowe słowa: skąd = from where, długo = for a long time, uczy = learns (he/she
 | 7 | Jak panu smakuje zupa? *(How do you like the soup?)* | **Zupa jest bardzo dobra, ale trochę gorąca.** *(Praise the soup but mention that it is a little hot.)* | „Trochę” means “a little”. |
 | 8 | Czy podać jeszcze piwo? *(Shall I bring another beer?)* | **Nie, dziękuję, poproszę teraz kawę.** *(Decline and say you would like a coffee now.)* | „Teraz” means “now”. |
 | 9 | Czy jest pan studentem? *(Are you a student?)* | **Nie, jestem nauczycielem.** *(Say no: you are a teacher.)* | After „jestem” a profession takes the instrumental: nauczyciel → nauczycielem. |
-| 10 | Oczywiście. Coś jeszcze? *(Of course. Anything else?)* | **Nie, dziękuję, to wszystko.** *(Decline: that is everything.)* | „To wszystko” means “that is all”. |
+| 10 | To miło! Coś jeszcze? *(That is nice! Anything else?)* | **Nie, dziękuję, to wszystko.** *(Decline: that is everything.)* | „To wszystko” means “that is all”. |
 | 11 | Chwileczkę! *(Just a moment!)* | — |  |
 
 ### Poziom 5: The full visit and the bill  (typed=1, hint=none, cierpliwość 4)
@@ -108,8 +109,8 @@ Nowe słowa: jajkiem = with an egg (instrumental of jajko), poleca = recommends 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* The last day in Kraków. Early in the morning you sit in the café to have a farewell breakfast and pay. The train leaves in an hour, and Marek is to appear on the platform.  
-*Cel:* Order a full breakfast, sit by the window, pay and say goodbye. You must not miss the train.  
+*Scena:* The last day in Kraków. Early in the morning you walk into the café for a farewell breakfast. The waiter takes your order at the counter, and only then do you choose a table. The train leaves in an hour, and Marek is to appear on the platform.  
+*Cel:* Order a full breakfast at the counter, then sit by the window, pay and say goodbye. You must not miss the train.  
 *Zakończenia:* win: The waiter wishes you a good trip and hands you a box of cake „na drogę od pani Zofii”. You run to the station, and Marek is waiting there. · partial: You paid, but lost a lot of time on corrections. You run to the station at the last moment. · fail: The bill became a problem, and the waiter did not understand how much you had to pay. The train left without you.
 
 | 1 | Dzień dobry! Co podać do picia? *(Good morning! What can I get you to drink?)* | **Dzień dobry! Poproszę kawę z mlekiem, ale bez cukru.** *(Greet him and order coffee with milk but without sugar.)* | „Z” takes the instrumental (z mlekiem), „bez” the genitive (bez cukru). |
@@ -168,7 +169,7 @@ Nowe słowa: lubię = I like (lubić), okna = of the window (genitive of okno), 
 
 *Scena:* The train has started. The conductor walks through the carriage checking tickets, and Marek sits a few rows away, waving at you.  
 *Cel:* Show your ticket, choose a seat and get to Gdańsk without trouble.  
-*Zakończenia:* win: The conductor returns your ticket with a smile: „Wszystko w porządku!” Marek makes room for you by the window and asks about your first impressions of Kraków. · partial: The conductor finally validated your ticket, but had to repeat himself several times. Marek helps you sit down. · fail: The conductor decided that you do not understand what is said to you. Only Marek checked your ticket, and you get a reprimand.
+*Zakończenia:* win: The conductor returns your ticket with a smile: „Wszystko w porządku!” Marek moves to the free seat next to you and asks about your first impressions of Kraków. · partial: The conductor finally validated your ticket, but had to repeat himself several times. Marek helps you sit down. · fail: The conductor decided that you do not understand what is said to you. Only Marek checked your ticket, and you get a reprimand.
 
 | 1 | Dzień dobry! Pański bilet, proszę. *(Hello! Your ticket, please.)* | **Oto mój bilet.** *(Show your ticket.)* | „Oto” means “here is”; „mój” is “my” for a masculine noun. |
 | 2 | Dziękuję. Czy chce pan siedzieć przy oknie? *(Thank you. Would you like to sit by the window?)* | **Tak, przy oknie, poproszę.** (dobra); złe: Nie, dziękuję, nie lubię okna.; Tak, chcę zapłacić. | The conductor is asking about a seat, not about paying.; „Przy oknie” means “by the window”, not “I do not like the window”. |
@@ -194,7 +195,7 @@ Nowe słowa: człowieku = man (vocative of człowiek: młody człowieku = young 
 *Zakończenia:* win: Granny Halina pats the bench beside her: „Niech pan usiądzie, Pawle!” You stay a while longer. · partial: The conversation worked out, despite a few mistakes. Granny Halina keeps her patience and makes room for you on the bench. · fail: Granny Halina never gives up.
 
 | 1 | Dzień dobry, młody człowieku! Dzisiaj jest ładna pogoda, prawda? *(Good afternoon, young man! The weather is lovely today, isn't it?)* | **Tak, pogoda jest bardzo ładna.** *(Agree that the weather is nice.)* · warianty: Tak, dzisiaj jest ładna pogoda.; Tak, jest ładna. | „Pogoda” is feminine, so the adjective is „ładna”. |
-| 2 | Tak, a słońce jest takie ciepłe! Jak się pan nazywa? Ja jestem Halina. *(Yes, and the sun is so warm! What is your name? I am Halina.)* | **Nazywam się Paweł.** *(Say what your name is.)* · warianty: Jestem Paweł. | „Nazywam się” means “my name is” (literally “I call myself”). |
+| 2 | Tak, a słońce jest takie ciepłe! Jak się pan nazywa? Ja jestem Halina. *(Yes, and the sun is so warm! What is your name? I am Halina.)* | **Nazywam się Paweł.** *(Introduce yourself: your name is Paweł.)* · warianty: Jestem Paweł. | „Nazywam się” means “my name is” (literally “I call myself”). |
 | 3 | Paweł! Ładne imię. Mieszka pan tutaj? *(Paweł! A nice name. Do you live here?)* | **Nie, nie mieszkam tutaj. Jestem z Anglii.** *(Say no, you do not live here; you are from England.)* · warianty: Nie, nie mieszkam tutaj. Przyjechałem z Anglii. | „Nie” goes before the verb: nie mieszkam. „Z” + genitive: z Anglii. |
 | 4 | Z Anglii! To daleko. Czy chciałby pan usiąść? *(From England! That is far. Would you like to sit down?)* | **Tak, poproszę. Dziękuję bardzo!** *(Say yes and thank her.)* · warianty: Tak, chętnie. Dziękuję! | „Poproszę” is a polite “yes, please”. |
 | 5 | Proszę bardzo! Tutaj jest miejsce. *(You are welcome! There is room here.)* | — |  |
@@ -281,7 +282,7 @@ Nowe słowa: witamy = we welcome (witamy w = welcome to), ambasadzie = embassy (
 
 ### Poziom 3: The interrogation  (typed=0.35, hint=bank, cierpliwość 1)
 
-Nowe słowa: kim = whom, who (instrumental of kto: kim pan jest = who are you), robi = does, makes, gościem = guest (instrumental of gość), szukam = I am looking for, toalety = toilet (genitive of toaleta), gabinecie = office (locative of gabinet: w gabinecie = in the office), toalecie = toilet (locative of toaleta), hm = hm, torbie = bag (locative of torba: w torbie = in the bag), teczkę = file, folder (accusative of teczka), zobaczymy = we will see, zawołam = I will call, panią = Mrs, lady (accusative of pani), Bielską = Bielska (accusative of Bielska), wszystkich = all (genitive/accusative plural), gości = guests (genitive/accusative plural of gość), Bielska = Bielska (surname), kogoś = someone (accusative), widział = saw (male), nikogo = nobody (genitive: nikogo nie widziałem = I saw nobody), widziałem = I saw (male speaker), no = well (no dobrze = all right)
+Nowe słowa: kim = whom, who (instrumental of kto: kim pan jest = who are you), robi = does, makes, gościem = guest (instrumental of gość), szukam = I am looking for, toalety = toilet (genitive of toaleta), gabinecie = office (locative of gabinet: w gabinecie = in the office), toalecie = toilet (locative of toaleta), hm = hm, torbie = bag (locative of torba: w torbie = in the bag), teczkę = file, folder (accusative of teczka), zobaczymy = we will see, zawołam = I will call, panią = Mrs, lady (accusative of pani), Bielską = Bielska (accusative of Bielska), wszystkich = all (genitive/accusative plural), gości = guests (genitive/accusative plural of gość), Bielska = Bielska (surname), widział = saw (male), nikogo = nobody (genitive: nikogo nie widziałem = I saw nobody), widziałem = I saw (male speaker), no = well (no dobrze = all right)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -366,7 +367,7 @@ Nowe słowa: witaj = welcome (to one person), karczmie = inn (locative: w karczm
 
 ### Poziom 3: The market  (typed=0.3, hint=bank, cierpliwość 4)
 
-Nowe słowa: kupić = to buy, jabłka = apples, grosze = groszy (old coins; plural), płacę = I pay, groszy = groszy (genitive plural), zapłacę = I will pay, monetami = coins (instrumental plural of moneta), dziwne = strange (neuter/plural), wschodnia = eastern (feminine), koszulka = T-shirt, shirt, trampki = trainers, sneakers, czeka = waits (czekać), ciebie = you (genitive/accusative, informal: czeka na ciebie = waits for you), pójdziemy = we will go (perfective), chodźmy = let us go
+Nowe słowa: kupić = to buy, jabłka = apples, grosze = groszy (old coins; plural), płacę = I pay, groszy = groszy (genitive plural), zapłacę = I will pay, monetami = coins (instrumental plural of moneta), dziwne = strange (neuter/plural), wschodnia = eastern (feminine), koszulka = T-shirt, shirt, trampki = trainers, sneakers, ciebie = you (genitive/accusative, informal: czeka na ciebie = waits for you), pójdziemy = we will go (perfective), chodźmy = let us go
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -398,7 +399,7 @@ Nowe słowa: burmistrzem = mayor (instrumental of burmistrz), Lipowca = Lipowiec
 | 3 | Tylko bransoletka? Która jest godzina? Przecież masz zegarek. *(Only a bracelet? What time is it? You do have a watch, after all.)* | **Nie mam zegarka. Słońce pokazuje południe.** (dobra); złe: Jest wpół do trzeciej.; Patrzę w telefon. · ŚMIERTELNE | Such an exact time with minutes is a modern way of counting time.; A phone is a thing from the future. The mayor would think it magic. |
 | 4 | Południe, dobrze. Który mamy rok? *(Noon, good. What year is it?)* | **Mamy rok tysiąc czterysta pięćdziesiąty.** (dobra); złe: Mamy rok dwa tysiące.; Nie wiem. · ŚMIERTELNE | If you give a year from the future, you give yourself away at once.; Not knowing the year? The innkeeper gave you a hint yesterday. The mayor would think you are hiding something. |
 | 5 | Dobrze. Ludzie mówią, że masz magiczną skrzynkę. Czy to prawda? *(Good. People say you have a magic box. Is it true?)* | **Nie, nie mam żadnej skrzynki.** (dobra); złe: Tak, to jest telefon.; Tak, jestem z przyszłości. · ŚMIERTELNE | Admitting the phone ends the conversation. The mayor does not know what it is.; Admitting time travel is the worst possible answer. |
-| 6 | Dobrze. Już jest późno. Dokąd teraz idziesz? *(Good. It is late now. Where are you going now?)* | **Idę z powrotem do bramy.** (dobra); złe: Idę do wehikułu czasu.; Idę do samochodu. · ŚMIERTELNE | A time machine is the worst answer.; There is no car in 1450. The mayor would think you are lying. |
+| 6 | Dobrze. Dokąd teraz idziesz? *(Good. Where are you going now?)* | **Idę z powrotem do bramy.** (dobra); złe: Idę do wehikułu czasu.; Idę do samochodu. · ŚMIERTELNE | A time machine is the worst answer.; There is no car in 1450. The mayor would think you are lying. |
 | 7 | Dobrze, to idź. Szczęśliwej drogi! *(Good, then go. Have a safe journey!)* | — |  |
 
 ## Politician (politiker)
@@ -443,7 +444,7 @@ Nowe słowa: dziennikarką = journalist (instrumental of dziennikarka), radnym =
 | 2 | Zna pan biznesmena Wróbla. Czy to pana przyjaciel? *(You know the businessman Mr Wróbel. Is he your friend?)* | **Nie, to tylko znajomy.** *(Deny it: he is only an acquaintance.)* · warianty: Nie, to zwykły znajomy. | „Tylko” means “only”; „znajomy” means “acquaintance”. |
 | 3 | Znajomy, rozumiem. Ma pan nowy samochód. Skąd ma pan pieniądze? *(An acquaintance, I see. You have a new car. Where did you get the money?)* | **Kupiłem go uczciwie.** *(Say that you bought it honestly.)* · warianty: Uczciwie kupiłem ten samochód. | „Kupiłem” is the past tense of a man; „go” refers to the masculine „samochód”. |
 | 4 | Czy brał pan łapówki? *(Did you take bribes?)* | **Nie, nigdy nie brałem łapówek.** *(Deny that you ever took bribes.)* · warianty: Nie, nigdy nie brałem łapówki. | „Nigdy nie” + genitive: łapówek. |
-| 5 | Naprawdę? W takim razie proszę spojrzeć na to zdjęcie. Pan, pan Wróbel i koperta. *(Really? Then look at this photo. You, Mr Wróbel and an envelope.)* | **Nie znam tych ludzi.** *(Say you do not know these people.)* | „Tych ludzi” means “these people” (genitive after negation). |
+| 5 | Naprawdę? W takim razie proszę spojrzeć na to zdjęcie. Pan, pan Wróbel i koperta. *(Really? Then look at this photo. You, Mr Wróbel and an envelope.)* | **To nie jestem ja.** *(Say that the person in the photo is not you.)* | „To nie jestem ja” means “that is not me”. |
 | 6 | Hm. To zdjęcie jest bardzo stare. Wyborcy szybko o tym zapominają. *(Hm. This photo is very old. Voters soon forget such things.)* | **To zdjęcie nie jest ważne.** *(Dismiss the photo: it is not important.)* | „Nie jest ważne” means “is not important”. |
 | 7 | Świadek mówi, że brał pan pieniądze. *(A witness says that you took money.)* | **To nieprawda. Świadek kłamie.** (dobra); złe: Tak, świadek ma rację.; Jestem świadkiem. | You admit it, so you lose.; You are not a witness, so this answer makes no sense. |
 | 8 | Dziękuję za wywiad. Czy chciałby pan coś dodać? *(Thank you for the interview. Do you want to add anything?)* | **Tak, jestem niewinny.** *(Say at the end that you are innocent.)* | „Niewinny” means innocent. |
@@ -590,7 +591,7 @@ Nowe słowa: pasażerem = passenger (instrumental of pasażer), lotu = flight (g
 *Zakończenia:* win: You run to the new gate and board among the last. The employee closes the door: „Zdążył pan w ostatniej chwili!” · partial: You finally found the right gate, though you had to ask several times on the way. You board sweating. · fail: You understood the announcement the wrong way round and wait at the wrong gate. When you notice the mistake, the plane door is already shut.
 
 | 1 | Przepraszam! Czy jest pan pasażerem lotu do Warszawy? *(Excuse me! Are you a passenger on the flight to Warsaw?)* | **Tak, mój lot jest opóźniony, prawda?** *(Confirm and ask whether your flight is delayed.)* · warianty: Tak, czy mój lot jest opóźniony? | „Opóźniony” means delayed; „prawda?” at the end means “right?”. |
-| 2 | Tak, lot ma czterdzieści minut opóźnienia. Wejście na pokład zacznie się o jedenastej. *(Yes, the flight is forty minutes late. Boarding begins at eleven.)* | **Kiedy jest wejście na pokład? Muszę zdążyć na ślub.** *(Ask when boarding is and add that you are going to a wedding.)* · warianty: Kiedy zaczyna się wejście na pokład? Lecę na ślub. | „Kiedy” means “when”; „muszę zdążyć” means “I must make it in time”. |
+| 2 | Tak, lot ma czterdzieści minut opóźnienia. *(Yes, the flight is forty minutes late.)* | **Kiedy jest wejście na pokład? Muszę zdążyć na ślub.** *(Ask when boarding is and add that you are going to a wedding.)* · warianty: Kiedy zaczyna się wejście na pokład? Lecę na ślub. | „Kiedy” means “when”; „muszę zdążyć” means “I must make it in time”. |
 | 3 | Ślub, jak miło! Wejście na pokład jest o jedenastej. Czy musi pan się przesiadać w Warszawie? *(A wedding, how nice! Boarding is at eleven. Do you have to change planes in Warsaw?)* | **Nie, lecę bezpośrednio do Warszawy.** *(Answer that you do not; you are flying direct.)* · warianty: Nie, lecę prosto do Warszawy. | „Bezpośrednio” means directly. |
 | 4 | Dobrze, bezpośrednio. Uwaga, komunikat! Lot do Warszawy odlatuje teraz z bramki pięć. Bramka dwanaście jest zamknięta. Czy pan zrozumiał? Dokąd pan idzie? *(Good, direct. Attention, an announcement! The flight to Warsaw now leaves from gate five. Gate twelve is closed. Did you understand? Where are you going?)* | **Idę do bramki pięć.** (dobra); złe: Zostaję przy bramce dwanaście.; Idę do wyjścia. · ŚMIERTELNE | Gate twelve is closed, so waiting there ends in a missed flight.; The exit leads out of the airport, not to the plane. |
 | 5 | W takim razie szybko! Proszę o kartę pokładową. Może pan już wsiadać. *(Then hurry! Your boarding pass, please. You can board now.)* | **Oto moja karta pokładowa. Już wsiadam.** *(Hand over the card and say that you are boarding now.)* · warianty: Oto karta pokładowa. Wsiadam do samolotu. | „Wsiadać” means “to board”; „już” means “already”. |
@@ -612,8 +613,9 @@ Nowe słowa: pokładzie = board, deck (locative: na pokładzie = on board), pó�
 | 3 | Dziękuję. Proszę zapiąć pasy. Za chwilę startujemy. *(Thank you. Please fasten your seat belt. We take off in a moment.)* | **Tak, zapinam pas.** *(Say that you are fastening your seat belt.)* · warianty: Tak, już zapinam pas. | „Zapinam pas” means “I am fastening the belt”. |
 | 4 | Dziękuję. Czy chciałby pan coś do picia? *(Thank you. Would you like something to drink?)* | **Tak, poproszę kawę.** *(Ask for a coffee.)* | „Poproszę” + accusative: kawa → kawę. |
 | 5 | Oto pana kawa. Czy ma pan jakieś pytania? *(Here is your coffee. Do you have any questions?)* | **Tak, kiedy lądujemy w Warszawie?** *(Ask when you land in Warsaw.)* · warianty: Tak, kiedy będziemy w Warszawie? | „Kiedy” means “when”; „lądujemy” means “we land”. |
-| 6 | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualnie. *(We land in ten minutes. Welcome to Warsaw! The arrival is on time.)* | **Dziękuję! Gdzie jest kontrola paszportowa?** *(Thank her and ask where passport control is.)* | „Gdzie” means “where”. |
-| 7 | Kontrola paszportowa jest po lewej. Potem odbiór bagażu, a potem cło. Dokąd pan idzie najpierw? *(Passport control is on the left. Then baggage claim, and then customs. Where do you go first?)* | **Najpierw idę na kontrolę paszportową.** (dobra); złe: Najpierw idę na cło.; Najpierw idę po bagaż. · ŚMIERTELNE | You go to customs last, after collecting your suitcase.; You collect your suitcase only after passport control. |
-| 8 | Dokładnie! A potem po bagaż. Pana walizka przyjedzie na taśmie numer cztery. *(Exactly! And then for the luggage. Your suitcase will come on belt number four.)* | **Bardzo dziękuję! Zdejmę walizkę z taśmy.** *(Thank her and say that you will take the suitcase off the belt.)* · warianty: Dziękuję! Wezmę walizkę z taśmy. | „Z taśmy” means “from the belt” (z + genitive). |
-| 9 | Czy ma pan coś do oclenia? O to zapyta cło. *(Do you have anything to declare? Customs will ask that.)* | **Nie, nie mam nic do oclenia.** *(Say that you have nothing to declare.)* | „Nic” means “nothing”. |
-| 10 | Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na weselu! *(Then everything is fine. Welcome to Poland and enjoy the wedding!)* | — |  |
+| 6 | Lądujemy za dziesięć minut. *(We land in ten minutes.)* | **Dziękuję!** *(Thank the flight attendant.)* |  |
+| 7 | Witamy w Warszawie! Przylot jest punktualnie. *(Welcome to Warsaw! The arrival is on time.)* | **Dziękuję! Gdzie jest kontrola paszportowa?** *(The plane has landed. Say thank you and ask the flight attendant where passport control is.)* | „Gdzie” means “where”. |
+| 8 | Kontrola paszportowa jest po lewej. Potem odbiór bagażu, a potem cło. Dokąd pan idzie najpierw? *(Passport control is on the left. Then baggage claim, and then customs. Where do you go first?)* | **Najpierw idę na kontrolę paszportową.** (dobra); złe: Najpierw idę na cło.; Najpierw idę po bagaż. · ŚMIERTELNE | You go to customs last, after collecting your suitcase.; You collect your suitcase only after passport control. |
+| 9 | Dokładnie! A potem po bagaż. Pana walizka przyjedzie na taśmie numer cztery. *(Exactly! And then for the luggage. Your suitcase will come on belt number four.)* | **Bardzo dziękuję! Zdejmę walizkę z taśmy.** *(Thank her and say that you will take the suitcase off the belt.)* · warianty: Dziękuję! Wezmę walizkę z taśmy. | „Z taśmy” means “from the belt” (z + genitive). |
+| 10 | Czy ma pan coś do oclenia? O to zapyta cło. *(Do you have anything to declare? Customs will ask that.)* | **Nie, nie mam nic do oclenia.** *(Say that you have nothing to declare.)* | „Nic” means “nothing”. |
+| 11 | Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na weselu! *(Then everything is fine. Welcome to Poland and enjoy the wedding!)* | — |  |

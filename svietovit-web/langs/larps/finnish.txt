@@ -65,13 +65,21 @@ w jotain | czegoś (od jokin)
 w se | to, ono
 t Haluatko vielä jotain? | Czy chcesz jeszcze coś? | Ei, kiitos. Se on kaikki. | Odmów: to już wszystko. | „To wszystko” to se on kaikki.
 w ole | bądź (ole hyvä = proszę bardzo)
-e Ole hyvä! | Proszę bardzo!
+w Odotatko | czy czekasz (odottaa + -ko)
+w jotakuta | kogoś (forma cząstkowa od joku)
+w odotan | czekam (odottaa)
+w ystävääni | mojego przyjaciela (ystävä, forma cząstkowa + -ni)
+w Mikkoa | Mikka (forma cząstkowa od Mikko)
+w Mikko | Mikko (imię)
+w sinulle | dla ciebie (sinä + -lle)
+t Odotatko jotakuta? | Czy czekasz na kogoś? | Kyllä, odotan ystävääni Mikkoa. | Powiedz, że czekasz na kolegę Mikka. | Po „odottaa” stoi forma cząstkowa: Mikkoa. | Kyllä, odotan Mikkoa.
+e Mikko? Tämä kirje on sinulle! | Mikko? Ten list jest dla ciebie!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Mikkiem
 scene Następnego ranka. Mikko czeka już przy stoliku, a kelner przyjmuje zamówienia. Mikko prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Mikko się śmieje: „Puhut kuin helsinkiläinen!” Ciasto dla mamy zapakowane, a Mikko obiecuje pokazać ci jutro miasto.
+win Mikko się śmieje: „Puhut kuin helsinkiläinen!” Ciasto dla mamy zapakowane, a Mikko przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Mikko musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Mikko dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w aamiaista | śniadania (aamiainen + -a: forma cząstkowa)
@@ -116,7 +124,7 @@ e Ole hyvä! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Mikko pracuje, więc umówiłeś się z jego siostrą Aino. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Aino jest zachwycona: „Nyt ymmärrän, miksi Mikko puhuu sinusta niin paljon!” Zaprasza cię na wieczór do znajomych Mikka.
 partial Obiad się udał, ale Aino musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Aino patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Ehkä joskus toiste.”
@@ -155,7 +163,7 @@ w riittää | wystarcza
 w minulle | dla mnie (minä + -lle)
 t Selvä. Vielä lasi vettä? | Dobrze. Jeszcze szklankę wody? | Ei kiitos, minulle riittää. | Grzecznie odmów: masz dość. | „Dla mnie wystarczy” to minulle riittää.
 w mielellään | chętnie
-e Mielellään! Tulen heti. | Chętnie! Zaraz przyjdę.
+e Selvä. Hyvää ruokahalua! | Dobrze. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Rouva Virtanen | V
@@ -204,13 +212,13 @@ w kahvin | kawę (kahvi + -n: biernik)
 t Haluatko vielä oluen? | Czy chcesz jeszcze piwo? | Ei kiitos, nyt juon kahvin. | Odmów i powiedz, że teraz pijesz kawę. | „Piję kawę” to juon kahvin (biernik -n).
 w oletko | czy jesteś (olet + -ko)
 t Oletko opiskelija? | Czy jesteś studentem? | Ei, olen opettaja. | Zaprzecz: jesteś nauczycielem. | Po „olen” w fińskim nie ma rodzajnika: olen opettaja.
-t Selvä. Haluatko vielä jotain? | Dobrze. Czy chcesz jeszcze coś? | Ei kiitos, se on kaikki. | Odmów: to wszystko. | „To wszystko” to se on kaikki.
+t Hyvä! Haluatko vielä jotain? | Dobrze! Czy chcesz jeszcze coś? | Ei kiitos, se on kaikki. | Odmów: to wszystko. | „To wszystko” to se on kaikki.
 e Mielellään! | Chętnie!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Helsinkach. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Mikko ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Helsinkach. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Mikko ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od rouvy Virtanen”. Biegniesz na dworzec, a tam czeka Mikko.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -312,7 +320,7 @@ desc Rozdział 3: Konduktor
 partner Konduktööri | K
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Mikko siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Tampere bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Kaikki kunnossa!” Mikko robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Helsinków.
+win Konduktor oddaje bilet z uśmiechem: „Kaikki kunnossa!” Mikko przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Helsinków.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Mikko pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Mikko, a ty dostajesz upomnienie.
 w päivää | dnia (hyvää päivää = dzień dobry)
@@ -353,7 +361,7 @@ w Aino | Aino (imię)
 w minun | mój (minun nimeni = moje imię)
 w nimeni | moje imię (nimi + -ni)
 w Paavo | Paavo (imię, Paweł)
-t Niinpä! Mikä sinun nimesi on? Minä olen Aino. | Właśnie! Jak masz na imię? Ja jestem Aino. | Minun nimeni on Paavo. | Powiedz, jak się nazywasz. | „Moje imię jest” to minun nimeni on. | Nimeni on Paavo.;Olen Paavo.
+t Niinpä! Mikä sinun nimesi on? Minä olen Aino. | Właśnie! Jak masz na imię? Ja jestem Aino. | Minun nimeni on Paavo. | Przedstaw się: masz na imię Paavo. | „Moje imię jest” to minun nimeni on. | Nimeni on Paavo.;Olen Paavo.
 w nimi | imię, nazwa
 w asutko | czy mieszkasz (asut + -ko)
 w asu | mieszkam (asua; en asu = nie mieszkam)
@@ -756,7 +764,7 @@ w minne | dokąd
 w portille | do bramki (portti + -lle)
 w aikakoneelle | do wehikułu czasu (aikakone + -lle)
 w autolle | do samochodu (auto + -lle)
-k Hyvä. On jo myöhä. Minne sinä nyt menet? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Menen takaisin portille. | Menen aikakoneelle.;Menen autolle. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma.
+k Hyvä. Minne sinä nyt menet? | Dobrze. Dokąd teraz idziesz? | Menen takaisin portille. | Menen aikakoneelle.;Menen autolle. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma.
 e Hyvä, mene sitten. Hyvää matkaa! | Dobrze, to idź. Szczęśliwej podróży!
 
 
@@ -843,7 +851,7 @@ w mielenkiintoista | ciekawe
 w kirjekuori | koperta
 w näitä | tych (forma cząstkowa od nämä)
 w ihmisiä | ludzi (forma cząstkowa l. mn.)
-t Mielenkiintoista. Tässä on valokuva. Siinä olet sinä, herra Lintunen ja kirjekuori. | Ciekawe. Oto zdjęcie. Jesteś na nim ty, pan Lintunen i koperta. | En tunne näitä ihmisiä. | Powiedz, że nie znasz tych ludzi. | „Näitä ihmisiä” = tych ludzi (forma cząstkowa po przeczeniu). |  | shift=-2
+t Mielenkiintoista. Tässä on valokuva. Siinä olet sinä, herra Lintunen ja kirjekuori. | Ciekawe. Oto zdjęcie. Jesteś na nim ty, pan Lintunen i koperta. | Tuo en ole minä. | Powiedz, że na zdjęciu wcale nie ma ciebie. | Czasownik przeczący zgadza się z „minä”: en ole. |  | shift=-2
 w äänestäjät | wyborcy
 w unohtavat | zapomną, zapominają (unohtaa)
 t Valokuva on vanha. Äänestäjät unohtavat sen pian. | Zdjęcie jest stare. Wyborcy szybko o tym zapomną. | Valokuva ei ole tärkeä. | Zlekceważ zdjęcie: nie jest ważne. | „Tärkeä” = ważny; „ei ole tärkeä” = nie jest ważne. |  | shift=+2
@@ -1013,7 +1021,7 @@ desc Szczebel 6: premier
 partner Rouva Orava | O
 scene Debata finałowa w telewizji. Kandydujesz na premiera (pääministeri). Naprzeciw stoi pani Orava z partii „Uusi Rehellisyys” i jej teczka z „käkiskandaalilla”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Lintunena leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Lintunena leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Orava kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Ehdokas valehtelee.”
 w vaaliväittelyyn | do debaty wyborczej (vaaliväittely + -yn)
@@ -1212,7 +1220,8 @@ w laskeudumme | lądujemy (laskeutua)
 t Tässä on kahvisi. Mitä muuta haluat tietää? | Oto twoja kawa. Co jeszcze chcesz wiedzieć? | Milloin laskeudumme Varsovaan? | Zapytaj, kiedy lądujecie w Warszawie. | „Kiedy” to milloin, a „lądujemy” to laskeudumme.
 w saapuminen | przylot, przybycie
 w passintarkastus | kontrola paszportowa
-t Laskeudumme kymmenen minuutin päästä. Tervetuloa Varsovaan! Saapuminen on ajoissa. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Kiitos! Missä passintarkastus on? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od missä.
+t Laskeudumme kymmenen minuutin päästä. | Lądujemy za dziesięć minut. | Kiitos! | Podziękuj stewardesie.
+t Tervetuloa Varsovaan! Saapuminen on ajoissa. | Witamy w Warszawie! Przylot jest punktualny. | Kiitos! Missä passintarkastus on? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od missä. |  | who=Kapitan
 w tulevat | przychodzą (tulla)
 w matkatavarahihna | taśma bagażowa
 w tulli | cło

@@ -47,13 +47,22 @@ w άλλο | inny, inne (rodzaj nijaki)
 w τίποτα
 t Κάτι άλλο; | Coś jeszcze? | Όχι, ευχαριστώ, τίποτα άλλο. | Odmów: nic więcej nie trzeba. | „Nic więcej” to τίποτα άλλο.
 w σημείωμα | karteczka, notatka
-e Ορίστε! Και ένα σημείωμα για σας. | Proszę! I karteczka dla pana(i).
+w Περιμένετε | czekacie; czeka pan (περιμένω)
+w κάποιον | kogoś (biernik od κάποιος)
+w τον | (rodzajnik r. męskiego w bierniku)
+w μου | mój (po rzeczowniku)
+w Νίκο | Nikosa (biernik od Νίκος)
+w Νίκος | Nikos (imię)
+w Αυτό | to, ten
+w εσάς | pana, panią, was (forma grzecznościowa)
+t Περιμένετε κάποιον; | Czy czeka pan na kogoś? | Ναι, περιμένω τον φίλο μου τον Νίκο. | Powiedz, że czekasz na kolegę Nikosa. | Po περιμένω stoi biernik: τον Νίκο. | Ναι, περιμένω τον Νίκο.
+e Ο Νίκος; Αυτό το γράμμα είναι για εσάς! | Nikos? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Nikosem
 scene Następnego ranka. Nikos czeka już przy stoliku, a kelner przyjmuje zamówienia. Nikos prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Nikos się śmieje: „Μιλάς σαν Αθηναίος!” Ciasto dla mamy zapakowane, a Nikos obiecuje pokazać ci jutro miasto.
+win Nikos się śmieje: „Μιλάς σαν Αθηναίος!” Ciasto dla mamy zapakowane, a Nikos przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Nikos musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Nikos dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w πρωινό
@@ -113,7 +122,7 @@ w αργότερα
 t Θέλετε τη μηλόπιτα τώρα ή αργότερα; | Czy chce pan(i) szarlotkę teraz czy później? | Θέλω τη μηλόπιτα αργότερα. | Powiedz, że szarlotkę chcesz później. | „Później” to αργότερα.
 w φτάνει | wystarczy (φτάνω)
 t Βεβαίως. Ακόμα ένα νερό; | Oczywiście. Jeszcze jedną wodę? | Όχι, ευχαριστώ, φτάνει. | Grzecznie odmów: wystarczy. | „Wystarczy” to φτάνει.
-e Εντάξει! Μια στιγμή, παρακαλώ. | W porządku! Chwileczkę.
+e Βεβαίως. Καλή όρεξη! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Κυρία Μαρία | Μ
@@ -147,8 +156,8 @@ e Μια στιγμή, παρακαλώ! | Chwileczkę!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Atenach. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Nikos ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź na zewnątrz, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Atenach. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Nikos ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź na zewnątrz, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od kyrii Marii”. Biegniesz na dworzec, a tam czeka Nikos.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -231,7 +240,7 @@ desc Rozdział 3: Kontroler biletów
 partner Ελεγκτής | Ε
 scene Pociąg ruszył. Kontroler idzie przez wagon i sprawdza bilety, a Nikos siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Salonik bez kłopotów.
-win Kontroler oddaje bilet z uśmiechem: „Όλα εντάξει!” Nikos robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Aten.
+win Kontroler oddaje bilet z uśmiechem: „Όλα εντάξει!” Nikos przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Aten.
 partial Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Nikos pomaga ci usiąść.
 fail Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Nikos, a ty dostajesz upomnienie.
 w ελεγκτής | kontroler biletów
@@ -270,7 +279,7 @@ w Ελένη | Helena (imię)
 w Πέτρο | Piotr (biernik od Πέτρος)
 w Πέτρος | Piotr (imię)
 w είμαι
-t Πολύ ωραία! Πώς σας λένε; Εγώ είμαι η Ελένη. | Bardzo ładnie! Jak się Pan(i) nazywa? Ja jestem Helena. | Με λένε Πέτρο. | Powiedz, jak się nazywasz. | „Nazywam się” to με λένε (po με rzeczownik w bierniku: Πέτρος → Πέτρο). | Είμαι ο Πέτρος.
+t Πολύ ωραία! Πώς σας λένε; Εγώ είμαι η Ελένη. | Bardzo ładnie! Jak się Pan(i) nazywa? Ja jestem Helena. | Με λένε Πέτρο. | Przedstaw się: masz na imię Petros (Πέτρος). | „Nazywam się” to με λένε (po με rzeczownik w bierniku: Πέτρος → Πέτρο). | Είμαι ο Πέτρος.
 w ωραίο | ładne (rodzaj nijaki)
 w μένετε | mieszkacie; mieszka pan(i) (μένω)
 w μένω
@@ -705,7 +714,7 @@ w χρόνου | czasu (dopełniacz); „μηχανή του χρόνου” = w
 w πηγαίνω
 w πίσω
 w μηχανή
-k Καλά. Είναι ήδη αργά. Πού πηγαίνεις τώρα; | Dobrze. Jest już późno. Dokąd teraz idziesz? | Πηγαίνω πίσω στην πύλη. | Πηγαίνω στη μηχανή του χρόνου.; Πηγαίνω στο αυτοκίνητο. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma.
+k Καλά. Πού πηγαίνεις τώρα; | Dobrze. Dokąd teraz idziesz? | Πηγαίνω πίσω στην πύλη. | Πηγαίνω στη μηχανή του χρόνου.; Πηγαίνω στο αυτοκίνητο. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma.
 w πήγαινε | idź (πηγαίνω)
 e Καλά, τότε πήγαινε. Καλό ταξίδι! | Dobrze, to idź. Szczęśliwej podróży!
 
@@ -807,7 +816,7 @@ w Ρήγα | Riga (nazwisko)
 w αυτούς | tych (biernik, męski)
 w ανθρώπους | ludzi (biernik)
 w τους
-t Η κυρία Ρήγα δείχνει μια φωτογραφία. Εκεί είστε εσείς, ο κύριος Πουλίδης και ένα φακελάκι. | Pani Riga pokazuje zdjęcie. Widać na nim Pana, pana Pulidisa i kopertę. | Δεν ξέρω αυτούς τους ανθρώπους. | Powiedz, że nie znasz tych ludzi. | „Αυτούς τους ανθρώπους” = tych ludzi (biernik). | | shift=-2
+t Η κυρία Ρήγα δείχνει μια φωτογραφία. Εκεί είστε εσείς, ο κύριος Πουλίδης και ένα φακελάκι. | Pani Riga pokazuje zdjęcie. Widać na nim Pana, pana Pulidisa i kopertę. | Αυτός δεν είμαι εγώ. | Powiedz, że na zdjęciu wcale nie ma ciebie. | „To nie ja” to αυτός δεν είμαι εγώ.
 w παλιά | stara (żeński); dawno
 w οι | (rodzajnik liczba mnoga, męski)
 w ψηφοφόροι | wyborcy
@@ -868,7 +877,7 @@ o Ίσως υπάρξει κατηγορητήριο. Τι λέτε; | Być moż
 t Ο κύριος Πουλίδης λέει ότι σας έδωσε ένα φακελάκι. | Pan Pulidis mówi, że dał Panu kopertę. | Αυτό είναι ψέμα! Ποτέ δεν πήρα φακελάκι. | Zaprzecz: to kłamstwo, nigdy nie wziąłeś koperty. | „Ποτέ δεν πήρα” = nigdy nie wziąłem. | Αυτό είναι ψέμα! Ποτέ δεν πήρα φακελάκι. | shift=-2 loss=2
 w πείτε | powiedzcie; niech pan(i) powie (λέω)
 w όρκο | przysięga (biernik)
-d Τότε πείτε το ξανά, με όρκο. Πήρατε χρήματα από τον κύριο Πουλίδη; | A więc powiedz to jeszcze raz pod przysięgą: czy wziął Pan pieniądze od pana Pulidisa? | Όχι, δεν πήρα χρήματα από τον κύριο Πουλίδη. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy. | „Από” = od, po nim biernik. Jedna wpadka i koniec.
+d Τότε πείτε το ξανά, με όρκο. Πήρατε χρήματα από τον κύριο Πουλίδη; | Proszę więc powtórzyć pod przysięgą: czy wziął Pan pieniądze od pana Pulidisa? | Όχι, δεν πήρα χρήματα από τον κύριο Πουλίδη. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy. | „Από” = od, po nim biernik. Jedna wpadka i koniec.
 w δήμαρχος | burmistrz
 w άλλες | inne (liczba mnoga, żeński)
 e Καλά. Είστε δήμαρχος. Δεν έχω άλλες ερωτήσεις. | Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.
@@ -968,7 +977,7 @@ desc Szczebel 6: premier
 partner Κυρία Αναστασίου | Α
 scene Finałowa debata w telewizji. Kandydujesz na premiera (πρωθυπουργός). Naprzeciw stoi pani Anastasiou z partii „Νέα Ειλικρίνεια” i jej teczka z „υπόθεση Κούκος”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Pulidisa leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Pulidisa leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Anastasiou kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Ο υποψήφιος λέει ψέματα.”
 w τελική | finałowa (rodzaj żeński)
@@ -1119,7 +1128,7 @@ t Συγγνώμη! Είστε επιβάτης της πτήσης για τη 
 w επιβίβαση | wejście na pokład
 w αρχίζει | zaczyna się (αρχίζω)
 w πότε
-t Ναι, η πτήση έχει σαράντα λεπτά καθυστέρηση. Η επιβίβαση αρχίζει στις έντεκα. | Tak, lot ma czterdzieści minut opóźnienia. Wejście na pokład zacznie się o jedenastej. | Πότε είναι η επιβίβαση; Πηγαίνω σε έναν γάμο. | Zapytaj, kiedy jest wejście na pokład, i dodaj, że jedziesz na ślub. | „Πότε” = kiedy.
+t Ναι, η πτήση έχει σαράντα λεπτά καθυστέρηση. | Tak, lot ma czterdzieści minut opóźnienia. | Πότε είναι η επιβίβαση; Πηγαίνω σε έναν γάμο. | Zapytaj, kiedy jest wejście na pokład, i dodaj, że jedziesz na ślub. | „Πότε” = kiedy.
 w αλλάξετε | zmienić (αλλάζω; po „να”); „αλλάξετε αεροπλάνο” = przesiąść się
 w κατευθείαν | bezpośrednio; prosto
 t Ένας γάμος, τι ωραία! Η επιβίβαση είναι στις έντεκα. Πρέπει να αλλάξετε αεροπλάνο στη Βαρσοβία; | Ślub, jak miło! Wejście jest o jedenastej. Czy musi Pan(i) się przesiadać w Warszawie? | Όχι, πετάω κατευθείαν για τη Βαρσοβία. | Odpowiedz, że nie, lecisz bezpośrednio. | „Bezpośrednio” to κατευθείαν.
@@ -1162,7 +1171,8 @@ w προσγειωνόμαστε | lądujemy (προσγειώνομαι)
 t Ορίστε ο καφές σας. Θέλετε να ρωτήσετε κάτι άλλο; | Oto Pana(i) kawa. Czy chce Pan(i) jeszcze o coś zapytać? | Πότε προσγειωνόμαστε στη Βαρσοβία; | Zapytaj, kiedy lądujecie w Warszawie. | „Kiedy” to πότε, a „lądujemy” to προσγειωνόμαστε.
 w άφιξη | przylot; przybycie
 w διαβατηρίων | paszportów (dopełniacz); „έλεγχος διαβατηρίων” = kontrola paszportowa
-t Προσγειωνόμαστε σε δέκα λεπτά. Καλώς ήρθατε στη Βαρσοβία! Η άφιξη είναι στην ώρα της. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Ευχαριστώ! Πού είναι ο έλεγχος διαβατηρίων, παρακαλώ; | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od πού.
+t Προσγειωνόμαστε σε δέκα λεπτά. | Lądujemy za dziesięć minut. | Ευχαριστώ! | Podziękuj stewardesie.
+t Καλώς ήρθατε στη Βαρσοβία! Η άφιξη είναι στην ώρα της. | Witamy w Warszawie! Przylot jest punktualny. | Ευχαριστώ! Πού είναι ο έλεγχος διαβατηρίων, παρακαλώ; | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od πού. |  | who=Kapitan
 w ιμάντας | taśma
 w αποσκευών | bagaży (dopełniacz); „ιμάντας αποσκευών” = taśma bagażowa
 w τελωνείο | cło; urząd celny

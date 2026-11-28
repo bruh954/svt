@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: θέλετε = chcecie; chce pan(i) (forma grzecznościowa od θέλω), έναν = jednego (biernik, rodzaj męski), φίλο = przyjaciela (biernik od φίλος), ορίστε = proszę (gdy coś podajemy); oto, φαγητό = jedzenie, έχουμε = mamy (έχω), αβγά = jajka (liczba mnoga od αβγό), γλυκό = ciasto; deser; coś słodkiego, σας = pański, pani, państwa; panu, pani, państwu (grzecznie), καλή = dobra, dobry (rodzaj żeński), όρεξη = apetyt, άλλο = inny, inne (rodzaj nijaki), σημείωμα = karteczka, notatka
+Nowe słowa: θέλετε = chcecie; chce pan(i) (forma grzecznościowa od θέλω), έναν = jednego (biernik, rodzaj męski), φίλο = przyjaciela (biernik od φίλος), ορίστε = proszę (gdy coś podajemy); oto, φαγητό = jedzenie, έχουμε = mamy (έχω), αβγά = jajka (liczba mnoga od αβγό), γλυκό = ciasto; deser; coś słodkiego, σας = pański, pani, państwa; panu, pani, państwu (grzecznie), καλή = dobra, dobry (rodzaj żeński), όρεξη = apetyt, άλλο = inny, inne (rodzaj nijaki), σημείωμα = karteczka, notatka, Περιμένετε = czekacie; czeka pan (περιμένω), κάποιον = kogoś (biernik od κάποιος), τον = (rodzajnik r. męskiego w bierniku), μου = mój (po rzeczowniku), Νίκο = Nikosa (biernik od Νίκος), Νίκος = Nikos (imię), Αυτό = to, ten, εσάς = pana, panią, was (forma grzecznościowa)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -29,18 +29,19 @@ Nowe słowa: θέλετε = chcecie; chce pan(i) (forma grzecznościowa od θέ�
 | 7 | Έχουμε τούρτα και παγωτό. Θέλετε και ένα γλυκό; *(Mamy ciasto i lody. Czy chce pan(i) też coś słodkiego?)* | **Ναι, ένα κομμάτι τούρτα, παρακαλώ.** *(Zgódź się na kawałek ciasta.)* | Po „κομμάτι” rzeczownik stoi bez rodzajnika: ένα κομμάτι τούρτα. |
 | 8 | Ορίστε ο καφές σας και το ψωμάκι σας. Καλή όρεξη! *(Oto pana kawa i bułka. Smacznego!)* | **Ευχαριστώ πολύ!** *(Podziękuj kelnerowi.)* | Dziękujesz: ευχαριστώ πολύ. |
 | 9 | Κάτι άλλο; *(Coś jeszcze?)* | **Όχι, ευχαριστώ, τίποτα άλλο.** *(Odmów: nic więcej nie trzeba.)* | „Nic więcej” to τίποτα άλλο. |
-| 10 | Ορίστε! Και ένα σημείωμα για σας. *(Proszę! I karteczka dla pana(i).)* | — |  |
+| 10 | Περιμένετε κάποιον; *(Czy czeka pan na kogoś?)* | **Ναι, περιμένω τον φίλο μου τον Νίκο.** *(Powiedz, że czekasz na kolegę Nikosa.)* · warianty: Ναι, περιμένω τον Νίκο. | Po περιμένω stoi biernik: τον Νίκο. |
+| 11 | Ο Νίκος; Αυτό το γράμμα είναι για εσάς! *(Nikos? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
-Nowe słowa: ψωμάκια = bułki (liczba mnoga od ψωμάκι), λίγη = trochę (rodzaj żeński: λίγη ζάχαρη), μηλόπιτα = szarlotka, σοκολατένια = czekoladowa (rodzaj żeński), μια = jedna, jakaś (rodzaj żeński), χυμό = sok (biernik od χυμός), τη = (rodzajnik żeński w bierniku, przed spółgłoską), μου = mój, moja (po rzeczowniku), στιγμή = chwila, αμέσως = od razu
+Nowe słowa: ψωμάκια = bułki (liczba mnoga od ψωμάκι), λίγη = trochę (rodzaj żeński: λίγη ζάχαρη), μηλόπιτα = szarlotka, σοκολατένια = czekoladowa (rodzaj żeński), μια = jedna, jakaś (rodzaj żeński), χυμό = sok (biernik od χυμός), τη = (rodzajnik żeński w bierniku, przed spółgłoską), στιγμή = chwila, αμέσως = od razu
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
 *Scena:* Następnego ranka. Nikos czeka już przy stoliku, a kelner przyjmuje zamówienia. Nikos prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Nikos się śmieje: „Μιλάς σαν Αθηναίος!” Ciasto dla mamy zapakowane, a Nikos obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Nikos musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Nikos dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Nikos się śmieje: „Μιλάς σαν Αθηναίος!” Ciasto dla mamy zapakowane, a Nikos przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Nikos musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Nikos dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Καλημέρα! Θέλετε πρωινό; *(Dzień dobry! Czy chce pan(i) śniadanie?)* | **Ναι, θέλω πρωινό.** *(Powiedz, że chcesz zjeść śniadanie.)* | „Śniadanie” to πρωινό; „chcę” to θέλω. |
 | 2 | Έχουμε ψωμάκια, αβγά και τυρί. Τι θέλετε; *(Mamy bułki, jajka i ser. Co podać?)* | **Θέλω δύο ψωμάκια και ένα αβγό.** *(Zamów dwie bułki i jajko.)* | Liczba mnoga od ψωμάκι to ψωμάκια, a od αβγό to αβγά; „jajko” to ένα αβγό. |
@@ -74,7 +75,7 @@ Nowe słowa: ψαρόσουπα = zupa rybna, δεν = nie (przed czasownikiem),
 | 8 | Η μηλόπιτα κάνει τρία ευρώ. *(Szarlotka kosztuje trzy euro.)* | **Δεν είναι ακριβή. Θέλω ένα κομμάτι.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | Μηλόπιτα jest żeńska, stąd ακριβή (a nie ακριβός). |
 | 9 | Θέλετε τη μηλόπιτα τώρα ή αργότερα; *(Czy chce pan(i) szarlotkę teraz czy później?)* | **Θέλω τη μηλόπιτα αργότερα.** *(Powiedz, że szarlotkę chcesz później.)* | „Później” to αργότερα. |
 | 10 | Βεβαίως. Ακόμα ένα νερό; *(Oczywiście. Jeszcze jedną wodę?)* | **Όχι, ευχαριστώ, φτάνει.** *(Grzecznie odmów: wystarczy.)* | „Wystarczy” to φτάνει. |
-| 11 | Εντάξει! Μια στιγμή, παρακαλώ. *(W porządku! Chwileczkę.)* | — |  |
+| 11 | Βεβαίως. Καλή όρεξη! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -100,13 +101,13 @@ Nowe słowa: μιλάτε = mówicie; mówi pan(i) (μιλάω), ελληνικ�
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
 
-Nowe słowa: ευχαρίστως = chętnie, προτείνετε = polecacie; poleca pan(i) (προτείνω), νόστιμο = smaczne (rodzaj nijaki), τον = (rodzajnik męski w bierniku), λογαριασμό = rachunek (biernik od λογαριασμός), κρατήστε = zatrzymajcie; niech pan(i) zatrzyma (κρατάω, tryb rozkazujący), τα = (rodzajnik nijaki w liczbie mnogiej), ευχαριστούμε = dziękujemy
+Nowe słowa: ευχαρίστως = chętnie, προτείνετε = polecacie; poleca pan(i) (προτείνω), νόστιμο = smaczne (rodzaj nijaki), λογαριασμό = rachunek (biernik od λογαριασμός), κρατήστε = zatrzymajcie; niech pan(i) zatrzyma (κρατάω, tryb rozkazujący), τα = (rodzajnik nijaki w liczbie mnogiej), ευχαριστούμε = dziękujemy
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Atenach. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Nikos ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź na zewnątrz, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Atenach. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Nikos ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź na zewnątrz, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od kyrii Marii”. Biegniesz na dworzec, a tam czeka Nikos. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Καλημέρα! Τι θέλετε για ποτό; *(Dzień dobry! Co podać do picia?)* | **Καλημέρα! Θέλω έναν καφέ με γάλα, αλλά χωρίς ζάχαρη.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | Po με i χωρίς rzeczownik stoi bez rodzajnika: με γάλα, χωρίς ζάχαρη. |
@@ -165,7 +166,7 @@ Nowe słowa: ελεγκτής = kontroler biletów, θέση = miejsce (siedząc
 
 *Scena:* Pociąg ruszył. Kontroler idzie przez wagon i sprawdza bilety, a Nikos siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Salonik bez kłopotów.  
-*Zakończenia:* win: Kontroler oddaje bilet z uśmiechem: „Όλα εντάξει!” Nikos robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Aten. · partial: Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Nikos pomaga ci usiąść. · fail: Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Nikos, a ty dostajesz upomnienie.
+*Zakończenia:* win: Kontroler oddaje bilet z uśmiechem: „Όλα εντάξει!” Nikos przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Aten. · partial: Kontroler w końcu skasował bilet, ale musiał kilka razy powtarzać. Nikos pomaga ci usiąść. · fail: Kontroler uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Nikos, a ty dostajesz upomnienie.
 
 | 1 | Καλημέρα! Το εισιτήριο, παρακαλώ. *(Dzień dobry! Bilet, proszę.)* | **Ορίστε το εισιτήριο.** *(Pokaż bilet.)* | „Oto” przy podawaniu czegoś to ορίστε. |
 | 2 | Ευχαριστώ. Θέλετε θέση δίπλα στο παράθυρο; *(Dziękuję. Czy chce pan(i) miejsce przy oknie?)* | **Ναι, δίπλα στο παράθυρο, παρακαλώ.** (dobra); złe: Όχι, ευχαριστώ, δεν θέλω παράθυρο.; Ναι, πληρώνω τώρα. | Kontroler pyta o miejsce, a nie o okno w ogóle: „nie chcę okna” nie jest odpowiedzią.; Kontroler pyta o miejsce, nie o płacenie. |
@@ -191,7 +192,7 @@ Nowe słowa: ωραίος = ładny, piękny (rodzaj męski), έτσι = tak; „
 *Zakończenia:* win: Babcia Helena klepie ławkę obok siebie: „Κάτσε εδώ, Πέτρο!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Babcia Helena zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Babcia Helena nigdy się nie zniechęca.
 
 | 1 | Καλημέρα, παιδί μου! Ο καιρός είναι σήμερα ωραίος, έτσι δεν είναι; *(Dzień dobry, dziecko! Pogoda jest dziś ładna, prawda?)* | **Ναι, ο ήλιος είναι ωραίος.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Ναι, ο καιρός είναι ωραίος. | „Słońce” to ο ήλιος. |
-| 2 | Πολύ ωραία! Πώς σας λένε; Εγώ είμαι η Ελένη. *(Bardzo ładnie! Jak się Pan(i) nazywa? Ja jestem Helena.)* | **Με λένε Πέτρο.** *(Powiedz, jak się nazywasz.)* · warianty: Είμαι ο Πέτρος. | „Nazywam się” to με λένε (po με rzeczownik w bierniku: Πέτρος → Πέτρο). |
+| 2 | Πολύ ωραία! Πώς σας λένε; Εγώ είμαι η Ελένη. *(Bardzo ładnie! Jak się Pan(i) nazywa? Ja jestem Helena.)* | **Με λένε Πέτρο.** *(Przedstaw się: masz na imię Petros (Πέτρος).)* · warianty: Είμαι ο Πέτρος. | „Nazywam się” to με λένε (po με rzeczownik w bierniku: Πέτρος → Πέτρο). |
 | 3 | Πέτρο! Τι ωραίο όνομα. Μένετε εδώ; *(Piotr! Jakie ładne imię. Mieszka Pan(i) tutaj?)* | **Όχι, δεν μένω εδώ. Είμαι από την Πολωνία.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Όχι, δεν μένω εδώ. Έρχομαι από την Πολωνία. | „Nie” przed czasownikiem to δεν: δεν μένω. „Z Polski” to από την Πολωνία. |
 | 4 | Από την Πολωνία! Είναι πολύ μακριά. Θέλετε να καθίσετε; *(Z Polski! To bardzo daleko. Czy chce Pan(i) usiąść?)* | **Ναι, ευχαρίστως. Ευχαριστώ πολύ!** *(Zgódź się i podziękuj.)* | „Chętnie” to ευχαρίστως. |
 | 5 | Παρακαλώ! Εδώ υπάρχει θέση. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -395,7 +396,7 @@ Nowe słowa: Γιάννης = Giannis (imię), αυτό = to (nijaki), βραχ�
 | 3 | Μόνο ένα βραχιόλι; Τι ώρα είναι; Έχεις βέβαια ένα ρολόι. *(Tylko bransoleta? Która godzina? Masz przecież zegarek.)* | **Δεν έχω ρολόι. Ο ήλιος δείχνει μεσημέρι.** (dobra); złe: Είναι δύο και μισή.; Κοιτάζω το κινητό μου. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. |
 | 4 | Μεσημέρι, καλά. Ποια χρονιά έχουμε; *(Południe, dobrze. Który mamy rok?)* | **Έχουμε τη χρονιά χίλια τετρακόσια πενήντα.** (dobra); złe: Έχουμε τη χρονιά δύο χιλιάδες.; Δεν το ξέρω. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Władca uznałby, że ukrywasz coś. |
 | 5 | Καλά. Λένε ότι έχεις ένα μαγικό κουτί. Είναι αλήθεια; *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **Όχι, δεν έχω κανένα μαγικό κουτί.** (dobra); złe: Ναι, είναι ένα κινητό.; Ναι, έρχομαι από το μέλλον. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Καλά. Είναι ήδη αργά. Πού πηγαίνεις τώρα; *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Πηγαίνω πίσω στην πύλη.** (dobra); złe: Πηγαίνω στη μηχανή του χρόνου.; Πηγαίνω στο αυτοκίνητο. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. |
+| 6 | Καλά. Πού πηγαίνεις τώρα; *(Dobrze. Dokąd teraz idziesz?)* | **Πηγαίνω πίσω στην πύλη.** (dobra); złe: Πηγαίνω στη μηχανή του χρόνου.; Πηγαίνω στο αυτοκίνητο. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. |
 | 7 | Καλά, τότε πήγαινε. Καλό ταξίδι! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -440,7 +441,7 @@ Nowe słowa: δημοσιογράφος = dziennikarz, dziennikarka, δημοτ�
 | 2 | Γνωρίζετε τον επιχειρηματία κύριο Πουλίδη. Είναι φίλος σας; *(Zna Pan biznesmena pana Pulidisa. Czy to Pana przyjaciel?)* | **Όχι, είναι μόνο ένας γνωστός.** *(Zaprzecz: to tylko znajomy.)* | „Μόνο” = tylko; „ένας γνωστός” = znajomy. |
 | 3 | Έχετε ένα καινούργιο αυτοκίνητο. Από πού έχετε τα χρήματα; *(Ma Pan nowy samochód. Skąd Pan ma pieniądze?)* | **Το αγόρασα τίμια.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Αγόρασα το αυτοκίνητο τίμια. | „Αγόρασα” to „kupiłem”; „τίμια” to „uczciwie”. |
 | 4 | Έχετε πάρει δωροδοκία; *(Czy brał Pan łapówki?)* | **Όχι, ποτέ δεν έχω πάρει δωροδοκία.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Ποτέ δεν πήρα δωροδοκία. | „Ποτέ δεν” = nigdy; „έχω πάρει” = wziąłem (dokonane). |
-| 5 | Η κυρία Ρήγα δείχνει μια φωτογραφία. Εκεί είστε εσείς, ο κύριος Πουλίδης και ένα φακελάκι. *(Pani Riga pokazuje zdjęcie. Widać na nim Pana, pana Pulidisa i kopertę.)* | **Δεν ξέρω αυτούς τους ανθρώπους.** *(Powiedz, że nie znasz tych ludzi.)* | „Αυτούς τους ανθρώπους” = tych ludzi (biernik). |
+| 5 | Η κυρία Ρήγα δείχνει μια φωτογραφία. Εκεί είστε εσείς, ο κύριος Πουλίδης και ένα φακελάκι. *(Pani Riga pokazuje zdjęcie. Widać na nim Pana, pana Pulidisa i kopertę.)* | **Αυτός δεν είμαι εγώ.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | „To nie ja” to αυτός δεν είμαι εγώ. |
 | 6 | Η φωτογραφία είναι παλιά. Οι ψηφοφόροι σύντομα το ξεχνούν. *(Zdjęcie jest stare. Wyborcy szybko o tym zapomną.)* | **Η φωτογραφία δεν είναι σημαντική.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Σημαντική” = ważna (rodzaj żeński). |
 | 7 | Μια μάρτυρας λέει ότι πήρατε χρήματα. *(Świadkini twierdzi, że brał Pan pieniądze.)* | **Αυτό δεν είναι αλήθεια. Η μάρτυρας λέει ψέματα.** (dobra); złe: Ναι, η μάρτυρας έχει δίκιο.; Είμαι μάρτυρας. | Zaprzeczasz i nazywasz świadka kłamcą.; Przyznajesz się, więc przegrywasz. |
 | 8 | Ευχαριστώ για τη συνέντευξη. Έχετε κάτι να προσθέσετε; *(Dziękuję za wywiad. Czy chce Pan coś jeszcze dodać?)* | **Ναι, είμαι αθώος.** *(Powiedz na koniec, że jesteś niewinny.)* | „Αθώος” = niewinny. |
@@ -463,7 +464,7 @@ Nowe słowa: εισαγγελέας = prokurator, Χατζής = Chatzis (nazwis
 | 4 | Χωρίς αποδείξεις δεν υπάρχει υποψία. Το ξέρουμε και οι δύο. *(Bez dowodów nie ma podejrzenia. Wiemy to obaj.)* | **Δεν έχετε αποδείξεις.** *(Powiedz prokuratorowi, że nie ma dowodów.)* | „Αποδείξεις” = dowody (liczba mnoga). |
 | 5 | Ίσως υπάρξει κατηγορητήριο. Τι λέτε; *(Być może będzie akt oskarżenia. Co Pan na to?)* | **Είμαι αθώος.** (dobra); złe: Είμαι ένοχος.; Εγώ ήμουν. | „Ένοχος” = winny, a to przyznanie.;„Εγώ ήμουν” = to byłem ja, czyli przyznanie się. |
 | 6 | Ο κύριος Πουλίδης λέει ότι σας έδωσε ένα φακελάκι. *(Pan Pulidis mówi, że dał Panu kopertę.)* | **Αυτό είναι ψέμα! Ποτέ δεν πήρα φακελάκι.** *(Zaprzecz: to kłamstwo, nigdy nie wziąłeś koperty.)* · warianty: Αυτό είναι ψέμα! Ποτέ δεν πήρα φακελάκι. | „Ποτέ δεν πήρα” = nigdy nie wziąłem. |
-| 7 | Τότε πείτε το ξανά, με όρκο. Πήρατε χρήματα από τον κύριο Πουλίδη; *(A więc powiedz to jeszcze raz pod przysięgą: czy wziął Pan pieniądze od pana Pulidisa?)* | **Όχι, δεν πήρα χρήματα από τον κύριο Πουλίδη.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy.)* · ŚMIERTELNE | „Από” = od, po nim biernik. Jedna wpadka i koniec. |
+| 7 | Τότε πείτε το ξανά, με όρκο. Πήρατε χρήματα από τον κύριο Πουλίδη; *(Proszę więc powtórzyć pod przysięgą: czy wziął Pan pieniądze od pana Pulidisa?)* | **Όχι, δεν πήρα χρήματα από τον κύριο Πουλίδη.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy.)* · ŚMIERTELNE | „Από” = od, po nim biernik. Jedna wpadka i koniec. |
 | 8 | Καλά. Είστε δήμαρχος. Δεν έχω άλλες ερωτήσεις. *(Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.)* | — |  |
 
 ### Poziom 4: Poseł  (typed=0.6, hint=letters, cierpliwość 4)
@@ -516,7 +517,7 @@ Nowe słowa: τελική = finałowa (rodzaj żeński), συζήτηση = dysk
 
 *Scena:* Finałowa debata w telewizji. Kandydujesz na premiera (πρωθυπουργός). Naprzeciw stoi pani Anastasiou z partii „Νέα Ειλικρίνεια” i jej teczka z „υπόθεση Κούκος”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Pulidisa leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Anastasiou kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Ο υποψήφιος λέει ψέματα.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Pulidisa leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Anastasiou kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Ο υποψήφιος λέει ψέματα.”
 
 | 1 | Καλώς ήρθατε στην τελική συζήτηση! Κυρία Αναστασίου, κύριε υποψήφιε, ορίστε. *(Witamy w debacie finałowej! Pani Anastasiou, Panie kandydacie, proszę.)* | **Καλησπέρα. Θέλω να γίνω πρωθυπουργός.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* | „Πρωθυπουργός” = premier. |
 | 2 | Είμαι από το κόμμα Νέα Ειλικρίνεια. Πείτε την αλήθεια, κύριε υποψήφιε! *(Jestem z partii Nowa Szczerość. Niech Pan mówi prawdę, Panie kandydacie!)* | **Λέω πάντα την αλήθεια.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Πάντα” = zawsze. |
@@ -587,7 +588,7 @@ Nowe słowa: πτήσης = lotu (dopełniacz), σωστά = prawda; poprawnie, 
 *Zakończenia:* win: Biegniesz do nowej bramki i wsiadasz jako jeden z ostatnich. Pracownik zamyka drzwi: „Για λίγο!” · partial: Znalazłeś w końcu właściwą bramkę, choć po drodze kilka razy musiałeś dopytywać. Wchodzisz na pokład spocony. · fail: Zrozumiałeś komunikat na opak i czekasz przy złej bramce. Kiedy orientujesz się w błędzie, drzwi samolotu są już zamknięte.
 
 | 1 | Συγγνώμη! Είστε επιβάτης της πτήσης για τη Βαρσοβία; *(Przepraszam! Czy jest Pan(i) pasażerem lotu do Warszawy?)* | **Ναι, η πτήση μου έχει καθυστέρηση, σωστά;** *(Potwierdź i zapytaj, czy twój lot jest opóźniony.)* | „Ma opóźnienie” to έχει καθυστέρηση; „σωστά;” na końcu znaczy „prawda?”. |
-| 2 | Ναι, η πτήση έχει σαράντα λεπτά καθυστέρηση. Η επιβίβαση αρχίζει στις έντεκα. *(Tak, lot ma czterdzieści minut opóźnienia. Wejście na pokład zacznie się o jedenastej.)* | **Πότε είναι η επιβίβαση; Πηγαίνω σε έναν γάμο.** *(Zapytaj, kiedy jest wejście na pokład, i dodaj, że jedziesz na ślub.)* | „Πότε” = kiedy. |
+| 2 | Ναι, η πτήση έχει σαράντα λεπτά καθυστέρηση. *(Tak, lot ma czterdzieści minut opóźnienia.)* | **Πότε είναι η επιβίβαση; Πηγαίνω σε έναν γάμο.** *(Zapytaj, kiedy jest wejście na pokład, i dodaj, że jedziesz na ślub.)* | „Πότε” = kiedy. |
 | 3 | Ένας γάμος, τι ωραία! Η επιβίβαση είναι στις έντεκα. Πρέπει να αλλάξετε αεροπλάνο στη Βαρσοβία; *(Ślub, jak miło! Wejście jest o jedenastej. Czy musi Pan(i) się przesiadać w Warszawie?)* | **Όχι, πετάω κατευθείαν για τη Βαρσοβία.** *(Odpowiedz, że nie, lecisz bezpośrednio.)* | „Bezpośrednio” to κατευθείαν. |
 | 4 | Καλά, κατευθείαν. Προσοχή, ανακοίνωση! Η πτήση για τη Βαρσοβία φεύγει τώρα από την πύλη πέντε. Η πύλη δώδεκα είναι κλειστή. Καταλάβατε; Πού πηγαίνετε; *(Dobrze, bezpośrednio. Uwaga, ogłoszenie! Lot do Warszawy odlatuje teraz z bramki 5. Bramka 12 jest zamknięta. Czy Pan(i) zrozumiał(a)? Dokąd Pan(i) idzie?)* | **Πηγαίνω στην πύλη πέντε.** (dobra); złe: Μένω στην πύλη δώδεκα.; Πηγαίνω στην έξοδο. · ŚMIERTELNE | Bramka 12 jest zamknięta, więc czekanie tam kończy się spóźnieniem.; Wyjście to wyjście z lotniska, nie bramka na pokład. |
 | 5 | Τότε γρήγορα! Την κάρτα επιβίβασής σας, παρακαλώ. Μπορείτε να επιβιβαστείτε τώρα. *(W takim razie szybko! Karta pokładowa, proszę. Może Pan(i) już wsiadać.)* | **Ορίστε η κάρτα μου. Επιβιβάζομαι τώρα.** *(Podaj kartę i powiedz, że już wsiadasz.)* | „Wsiadać” to επιβιβάζομαι. |
@@ -609,8 +610,9 @@ Nowe słowa: αεροσκάφος = samolot, ντουλάπι = schowek; szafka,
 | 3 | Παρακαλώ δέστε τη ζώνη σας. Απογειωνόμαστε σε λίγο. *(Proszę zapiąć pasy. Za chwilę startujemy.)* | **Ναι, δένω τη ζώνη μου.** *(Powiedz, że zapinasz pas.)* | „Zapinam pas” to δένω τη ζώνη μου. |
 | 4 | Θέλετε κάτι να πιείτε; *(Czy chce Pan(i) coś do picia?)* | **Ναι, έναν καφέ, παρακαλώ.** *(Poproś o kawę.)* | Καφές jest męski, więc w bierniku έναν καφέ. |
 | 5 | Ορίστε ο καφές σας. Θέλετε να ρωτήσετε κάτι άλλο; *(Oto Pana(i) kawa. Czy chce Pan(i) jeszcze o coś zapytać?)* | **Πότε προσγειωνόμαστε στη Βαρσοβία;** *(Zapytaj, kiedy lądujecie w Warszawie.)* | „Kiedy” to πότε, a „lądujemy” to προσγειωνόμαστε. |
-| 6 | Προσγειωνόμαστε σε δέκα λεπτά. Καλώς ήρθατε στη Βαρσοβία! Η άφιξη είναι στην ώρα της. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **Ευχαριστώ! Πού είναι ο έλεγχος διαβατηρίων, παρακαλώ;** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od πού. |
-| 7 | Ο έλεγχος διαβατηρίων είναι αριστερά. Μετά ο ιμάντας αποσκευών και μετά το τελωνείο. Πού πηγαίνετε πρώτα; *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan(i) idzie najpierw?)* | **Πρώτα πηγαίνω στον έλεγχο διαβατηρίων.** (dobra); złe: Πρώτα πηγαίνω στο τελωνείο.; Πρώτα πηγαίνω στον ιμάντα αποσκευών. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Ακριβώς! Και μετά στον ιμάντα αποσκευών. Η βαλίτσα σας θα έρθει στον ιμάντα τέσσερα. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Ευχαριστώ πολύ! Παίρνω τη βαλίτσα από τον ιμάντα.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to από τον ιμάντα. |
-| 9 | Έχετε κάτι να δηλώσετε; Αυτό ρωτάει το τελωνείο. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Όχι, δεν έχω τίποτα να δηλώσω.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to τίποτα: δεν έχω τίποτα. |
-| 10 | Τότε όλα είναι εντάξει. Καλώς ήρθατε στην Πολωνία και καλή διασκέδαση στον γάμο! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+| 6 | Προσγειωνόμαστε σε δέκα λεπτά. *(Lądujemy za dziesięć minut.)* | **Ευχαριστώ!** *(Podziękuj stewardesie.)* |  |
+| 7 | Καλώς ήρθατε στη Βαρσοβία! Η άφιξη είναι στην ώρα της. *(Witamy w Warszawie! Przylot jest punktualny.)* | **Ευχαριστώ! Πού είναι ο έλεγχος διαβατηρίων, παρακαλώ;** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od πού. |
+| 8 | Ο έλεγχος διαβατηρίων είναι αριστερά. Μετά ο ιμάντας αποσκευών και μετά το τελωνείο. Πού πηγαίνετε πρώτα; *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan(i) idzie najpierw?)* | **Πρώτα πηγαίνω στον έλεγχο διαβατηρίων.** (dobra); złe: Πρώτα πηγαίνω στο τελωνείο.; Πρώτα πηγαίνω στον ιμάντα αποσκευών. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Ακριβώς! Και μετά στον ιμάντα αποσκευών. Η βαλίτσα σας θα έρθει στον ιμάντα τέσσερα. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Ευχαριστώ πολύ! Παίρνω τη βαλίτσα από τον ιμάντα.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to από τον ιμάντα. |
+| 10 | Έχετε κάτι να δηλώσετε; Αυτό ρωτάει το τελωνείο. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Όχι, δεν έχω τίποτα να δηλώσω.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to τίποτα: δεν έχω τίποτα. |
+| 11 | Τότε όλα είναι εντάξει. Καλώς ήρθατε στην Πολωνία και καλή διασκέδαση στον γάμο! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
