@@ -937,7 +937,7 @@ def _larp_node(lp, key):
     cfg = _larp["cfg"]
     n = cfg["nodes"][key]
     out = {"key": key, "bot_text": _larp_disp(n["bot"]), "bot_sub": _sent_sub(n["bot"]), "pl": n.get("pl"),
-           "deadly": bool(n.get("deadly")), "note": n.get("note")}
+           "deadly": bool(n.get("deadly")), "note": n.get("note"), "who": n.get("who")}
     if n.get("unit") and key not in _larp["rounds"]:
         out["lesson"] = True            # najpierw seria ćwiczeń z tematu tej kwestii
     if n.get("end"):
@@ -1131,7 +1131,7 @@ def _addr_variants(cands, lp):
     """Zwrot do rozmówcy po imieniu („Danke, Greta.”) jest dodatkiem: odpowiedź bez imienia też jest dobra."""
     names = set()
     for lv in (lp.get("levels") or [lp]):
-        for w in str(lv.get("partner") or "").replace("|", " ").split():
+        for w in str(lv.get("partner") or "").replace("|", " ").split() + [x for n in (lv.get("nodes") or {}).values() for x in str(n.get("who") or "").split()]:
             if len(w) > 2:
                 names.add(w.lower())
     out = []
