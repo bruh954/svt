@@ -19,7 +19,7 @@ for cid in ("hanzi_hero","glagol","ave","logos","abba","kaszeby","hangeul","han"
     mkzip(cid + ".zip", lambda p, cid=cid: len(p) == 3 and p[1] == cid and not p[2].startswith(("ui", "audio")))
 shutil.copy(os.path.join(HERE, "src", "bridge.py"), os.path.join(OUT, "py", "bridge.py"))
 # kafelki znaków (python3 langs/hanzi_tiles.py): hz.json dla han / hanzi_hero, kanji.json dla kana / nihon
-for f in ("hz.json", "kanji.json"):
+for f in ("hz.json", "kanji.json", "yomi_ja.json"):  # yomi_ja.json: python3 langs/yomi.py
     shutil.copy(os.path.join(HERE, "langs", f), os.path.join(OUT, "py", f))
 for f in ("pyodide.js", "pyodide.asm.js", "pyodide.asm.wasm", "python_stdlib.zip", "pyodide-lock.json"):
     shutil.copy(os.path.join(HERE, "node_modules", "pyodide", f), os.path.join(OUT, "pyodide", f))

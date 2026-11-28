@@ -50,7 +50,7 @@ const TX = {
     placeholder_type: "wpisz odpowiedź…", clear_pad: "Wyczyść", show_guide: "Pokaż wzór", hide_guide: "Ukryj wzór",
     draw_hint: "Porównaj swoje pociągnięcia z czerwonym wzorem. Bądź uczciwy!", listen: "Posłuchaj", play_pitch: "Odtwórz wysokość",
     hum_hint: "Brzęczenie, które idzie za melodią tonu. Bez słowa, sama melodia.", loading: "Ładuję silnik kursów…",
-    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj", hz_phon: "wymowa", hz_note: "Na czerwono: część, która podpowiada wymowę. Pozostałe kolory to inne składniki.",
+    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj", yomi_t: "Czytania kanji", yomi_d: "Sinoczytanie (on) czy japoczytanie (kun)? Jak przeczytać znak w danym słowie?", yomi_none: "Najpierw poznaj kilka słów z kanji na ścieżce.", hz_phon: "wymowa", hz_note: "Na czerwono: część, która podpowiada wymowę. Pozostałe kolory to inne składniki.",
     insight_note: "Nie ucz się tego na pamięć. Zauważ to, a potem użyj w kolejnych krokach.", offline_ready: "Gotowe do pracy offline.",
     installed: "Dodaj do ekranu głównego, żeby uruchamiać jak aplikację.", err: "Coś poszło nie tak:", retry: "Spróbuj ponownie",
   },
@@ -80,7 +80,7 @@ const TX = {
     placeholder_type: "type your answer…", clear_pad: "Clear", show_guide: "Show guide", hide_guide: "Hide guide",
     draw_hint: "Compare your strokes with the red model. Be honest!", listen: "Listen", play_pitch: "Play pitch",
     hum_hint: "A hum that follows the tone's pitch. No word, just the melody.", loading: "Loading the course engine…",
-    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember", hz_phon: "sound", hz_note: "Red: the part that hints at the pronunciation. Other colours mark the other components.",
+    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember", yomi_t: "Kanji readings", yomi_d: "On or kun reading? How is the kanji read in this word?", yomi_none: "Learn a few words with kanji on the path first.", hz_phon: "sound", hz_note: "Red: the part that hints at the pronunciation. Other colours mark the other components.",
     insight_note: "Don't memorise this. Notice it, then use it in the next steps.", offline_ready: "Ready to work offline.",
     installed: "Add it to your home screen to launch it like an app.", err: "Something went wrong:", retry: "Try again",
   },
@@ -275,7 +275,7 @@ const rtl = () => (cur.cid === "abba");
 
 /* ---------------- ekran główny (arka) ---------------- */
 function showHub() {
-  cur.cid = null; document.body.classList.remove("rtl-course"); SOUND_ON = true;
+  cur.cid = null; document.body.classList.remove("rtl-course", "tone-bg"); SOUND_ON = true;
   const cards = META.filter(m => m.id === "polish" ? LANG === "en" : m.id === "english" ? LANG === "pl" : true).map(m => {
     const pr = J(B.course_progress(m.id, store.get(SAVE_PREFIX + m.id, "")));
     const info = pr.xp ? `${pr.xp} ${t("xp")} · ${"●".repeat(Math.min(pr.crowns, 5))}${pr.crowns > 5 ? "+" + (pr.crowns - 5) : ""}` : t("new");
@@ -305,6 +305,7 @@ async function enterCourse(cid) {
   track("course_open", { course: cid });
   cur.cid = cid; cur.tab = "path";
   if (HZ_FILE[cid]) loadHZ(HZ_FILE[cid]);
+  document.body.classList.toggle("tone-bg", cid === "han");   // 汉字: tony w tle, kolor znaku należy do składników
   B.open_course(cid, LANG, store.get(SAVE_PREFIX + cid, ""));
   document.body.classList.toggle("rtl-course", rtl());
   refreshHome();
@@ -356,6 +357,7 @@ function practiceTab() {
   const H = cur.home;
   const out = [h("div", { class: "card" }, h("h4", {}, t("practice_t")), h("p", {}, t("practice_d")), h("button", { class: "btn green", onclick: () => startSession("practice") }, t("practice_t")))];
   if (H.has_sounds) out.push(h("div", { class: "card" }, h("h4", {}, H.hanzi ? t("sound_t_h") : t("sound_t")), h("p", {}, t("sound_d")), h("button", { class: "btn blue", onclick: () => startSession("sound") }, H.hanzi ? t("sound_t_h") : t("sound_t"))));
+  if (YOMI_COURSES.has(cur.cid)) out.push(h("div", { class: "card" }, h("h4", {}, t("yomi_t")), h("p", {}, t("yomi_d")), h("button", { class: "btn blue", onclick: () => startYomi() }, t("yomi_t"))));
   return out;
 }
 function profileTab() {
@@ -479,9 +481,18 @@ function openChat(cid, idx) {
 function tile(tk, onclick) { return h("button", { class: tk.nog ? "tile gw" : "tile", dir: "auto", onclick: () => { sfx.tap(); onclick(); } }, tk.v, tk.sub && cur.home.settings.pron !== false ? h("small", {}, tk.sub) : null); }
 
 /* ---------------- lekcja ---------------- */
+// Czytania kanji (kana, nihon): dane py/yomi_ja.json, ćwiczenia budowane w bridge.yomi_start
+const YOMI_COURSES = new Set(["kana", "nihon"]);
+let YOMI_TXT = null;
+async function startYomi() {
+  if (!YOMI_TXT) { try { const r = await fetch("py/yomi_ja.json"); if (r.ok) YOMI_TXT = await r.text(); } catch (e) {} }
+  if (!YOMI_TXT) { toast(t("err")); return; }
+  startSession("yomi");
+}
 function startSession(kind, unit) {
-  const nEx = B.start(kind, unit == null ? -1 : unit);
+  const nEx = kind === "yomi" ? B.yomi_start(YOMI_TXT) : B.start(kind, unit == null ? -1 : unit);
   if (kind === "larp" && !(nEx > 0)) { toast(t("larp_help_none")); return; }
+  if (kind === "yomi" && !(nEx > 0)) { toast(t("yomi_none")); return; }
   track("lesson_start", { course: cur.cid, kind });
   const L = cur.L = { kind, phase: "answer", ready: false, getPayload: null, lastOk: null, ex: null };
   const bar = h("i", { style: "width:0" }), combo = h("div", { class: "combo" }), hearts = h("span", { class: "stat s-heart" });
@@ -532,11 +543,11 @@ function hzColors(comps) {
   let k = 0;
   return comps.map(c => c[1] === "p" ? HZ_RED : HZ_COL[k++ % HZ_COL.length]);
 }
-function hzTile(ch, d) {
+function hzTile(ch, d, tone) {
   const [paths, comps, asg] = d, col = hzColors(comps);
   const svg = '<svg viewBox="0 0 1024 1024" class="hz-svg" role="img" aria-label="' + ch + '"><g transform="scale(1,-1) translate(0,-900)">' +
     paths.map((p, i) => { const k = asg[i]; return '<path d="' + p + '" fill="' + (k && k !== "-" ? col[+k] : "var(--ink)") + '"/>'; }).join("") + "</g></svg>";
-  const pic = h("div", { class: "hz-pic" }); pic.innerHTML = svg;
+  const pic = h("div", { class: "hz-pic" + (tone ? " tb" + tone : "") }); pic.innerHTML = svg;
   const chips = comps.map((c, i) => {
     const mean = LANG === "pl" ? c[3] : (c[4] || c[3]);
     return h("div", { class: "hz-chip" + (c[1] === "p" ? " phon" : ""), style: "--c:" + col[i] },
@@ -553,7 +564,9 @@ function hzTiles(form) {
     const D = HZ[f] || {};
     const chars = [...new Set([...String(form)])].filter(c => D[c] && D[c][1].length > 1);
     if (!chars.length) { box.remove(); return; }
-    put(box, chars.map(c => hzTile(c, D[c])));
+    let tones = {};
+    if (toneOn()) { const tm = toneMap()[form]; if (tm && tm.length === [...String(form)].length) [...String(form)].forEach((c, k) => { tones[c] = tones[c] || tm[k]; }); }
+    put(box, chars.map(c => hzTile(c, D[c], tones[c])));
     if (chars.some(c => D[c][1].some(x => x[1] === "p"))) put(box, h("div", { class: "hz-note" }, t("hz_note")));
   };
   if (HZ[f]) fill(); else loadHZ(f).then(fill);
@@ -583,6 +596,12 @@ const RENDER = {
     if (m === "listen") put(L.body, h("div", { style: "text-align:center" }, h("button", { class: "btn blue", style: "width:auto;display:inline-block;padding:14px 28px", onclick: () => speak(ex.audio) }, "🔊 " + t("listen"))));
     else if (m === "sentence") put(L.body, h("div", { class: "sentence", dir: "auto", onclick: () => speak(ex.audio || ex.sentence) }, ex.sentence), h("div", { class: "sub", style: "text-align:left;font-style:italic" }, ex.sentence_sub));
     else if (m === "form" || m === "hanzi") put(L.body, h("div", { class: "bubble", style: "text-align:center" }, `„${ex.prompt}”`));
+    else if (m === "yomi") {
+      const Y = ex.yomi || { segs: [] };
+      put(L.body, h("div", { class: "yomi-w", lang: "ja", onclick: ex.audio ? () => speak(ex.audio) : null },
+        Y.segs.map(([txt, rt, hl]) => rt ? h("ruby", { class: hl ? "hl" : null }, txt, h("rt", {}, rt)) : h("span", { class: hl ? "hl" : null }, txt))),
+        Y.meaning ? h("div", { class: "sub", style: "text-align:center" }, Y.meaning) : null);
+    }
     else if (m === "cloze") put(L.body, h("div", { class: "mid2", style: "font-size:calc(36px*var(--k))", dir: "auto" }, ex.prompt), ex.prompt_sub ? h("div", { class: "sub g" }, ex.prompt_sub) : null);
     else {
       const big = ex.word_view && ex.word_view.letter;
@@ -820,6 +839,7 @@ function toneMap() {
 function colorText(node) {
   const txt = node.nodeValue; if (!txt || !HAN_RE.test(txt)) return;
   const par = node.parentNode; if (!par || (par.classList && (par.classList.contains("tcw") || par.classList.contains("tn"))) || /^(TEXTAREA|INPUT|SCRIPT|STYLE)$/.test(par.nodeName)) return;
+  if (par.closest && par.closest(".hz-chips")) return;   // składniki w kafelkach mają własne kolory
   const map = toneMap(), wrap = document.createElement("span"); wrap.className = "tcw";
   let i = 0, plain = "";
   const flush = () => { if (plain) { wrap.append(plain); plain = ""; } };

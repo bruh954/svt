@@ -47,8 +47,26 @@ def _load(cid, lang, variant=None):
     except ImportError:  # kurs bez wersji w tym języku: używamy podstawowej
         E = importlib.import_module("courses.%s.engine" % cid)
         C = importlib.import_module("courses.%s.content" % cid)
+    if cid == "han":
+        _han_no_strokes(E, C, lang)
     _modules[key] = (E, C)
     return E, C
+
+
+def _han_no_strokes(E, C, lang):
+    """Kurs 汉字: bez działu z nazwami kresek (uczenie się nazw kresek nie ma sensu). Dział zostaje w danych
+    (indeksy słów się nie zmieniają), ale jest ukryty, a działy, które go wymagały, są odblokowane od razu."""
+    for units in (getattr(E, "UNITS", []), getattr(C, "UNITS", [])):
+        gone = {u["id"] for u in units if u.get("kind") == "stroke"}
+        for u in units:
+            if u["id"] in gone:
+                u["hidden"] = True
+                u["track"] = "_ukryte"      # żeby następny dział w ścieżce nie czekał na ten
+            elif u.get("requires") in gone:
+                u["requires"] = None
+    tr = getattr(C, "TRACKS", None)
+    if isinstance(tr, dict) and "kreski" in tr:
+        tr["kreski"] = "部首 · KLUCZE" if lang == "pl" else "部首 · RADICALS"
 
 
 # Serbski: łacinka <-> cyrylica (identyfikatory słów w zapisie postępu są zawsze łacińskie)
@@ -557,6 +575,159 @@ def start(kind, unit=None):
     return len(exs)
 
 
+# ---------------------------------------------------------------------------
+# Czytania kanji (kursy kana i nihon): sinoczytanie (on), japoczytanie (kun), całe słowo (jukujikun).
+# Dane: py/yomi_ja.json (langs/yomi.py), przekazywane z app.js do yomi_start.
+# ---------------------------------------------------------------------------
+_YOMI = {}
+_YT = {
+    "pl": {"on": "sinoczytanie (on)", "kun": "japoczytanie (kun)", "juku": "czytanie całego słowa",
+           "t_kind": "Sinoczytanie czy japoczytanie?", "t_read": "Jak czytasz %s w tym słowie?",
+           "t_word": "W którym słowie %s czyta się 「%s」?", "sub_on": "sino", "sub_kun": "japo",
+           "r_okuri": "Po znaku stoi kana (okurigana): to typowy znak japoczytania.",
+           "r_alone": "Kanji samo jako całe słowo czyta się zwykle po japońsku.",
+           "r_comp": "W złożeniu kilku kanji zwykle obowiązuje sinoczytanie.",
+           "r_comp_kun": "Wyjątek: to złożenie czyta się po japońsku, choć składa się z samych kanji.",
+           "r_alone_on": "Wyjątek: ten pojedynczy znak czyta się po chińsku (podobnie 本 ほん, 茶 ちゃ, 肉 にく).",
+           "r_suru": "Rzeczownik sinojapoński + する: czasownik, a kanji czytamy po chińsku.",
+           "r_okuri_on": "Mimo kany po znaku tu jest sinoczytanie.",
+           "r_juku": "Jukujikun: znaki pokazują znaczenie, a wymowę ma całe słowo naraz.",
+           "c_rendaku": "W złożeniu pierwszy dźwięk się udźwięcznił (rendaku): %s → %s.",
+           "c_handaku": "W złożeniu h zmieniło się w p: %s → %s.",
+           "c_sokuon": "Końcówka skróciła się do っ (podwojenie spółgłoski): %s → %s."},
+    "en": {"on": "Sino-Japanese reading (on)", "kun": "native Japanese reading (kun)", "juku": "whole-word reading",
+           "t_kind": "On or kun reading?", "t_read": "How do you read %s in this word?",
+           "t_word": "In which word is %s read 「%s」?", "sub_on": "on", "sub_kun": "kun",
+           "r_okuri": "Kana follows the kanji (okurigana): a typical sign of a kun reading.",
+           "r_alone": "A kanji standing alone as a word is usually read the native (kun) way.",
+           "r_comp": "Compounds of several kanji usually take on readings.",
+           "r_comp_kun": "Exception: this compound is read the native (kun) way.",
+           "r_alone_on": "Exception: this single kanji takes its on reading (like 本 ほん, 茶 ちゃ, 肉 にく).",
+           "r_suru": "Sino-Japanese noun + する makes a verb; the kanji take on readings.",
+           "r_okuri_on": "Despite the kana after it, this is an on reading.",
+           "r_juku": "Jukujikun: the kanji show the meaning; the reading belongs to the whole word.",
+           "c_rendaku": "In the compound the first sound became voiced (rendaku): %s → %s.",
+           "c_handaku": "In the compound h turned into p: %s → %s.",
+           "c_sokuon": "The ending shrank to っ (doubled consonant): %s → %s."},
+}
+
+
+def _kata(s):
+    return "".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in s)
+
+
+def _yomi_rule(e, i, T):
+    """Krótkie wyjaśnienie, dlaczego segment i słowa e ma takie czytanie."""
+    segs = e["s"]; sg = segs[i]; kind = sg[2]
+    if kind == "juku":
+        return T["r_juku"]
+    nk = sum(1 for x in segs if x[2] != "kana")
+    after = segs[i + 1] if i + 1 < len(segs) else None
+    okuri = after is not None and after[2] == "kana" and not after[0].startswith("する")
+    if kind == "kun":
+        r = T["r_okuri"] if okuri else (T["r_alone"] if nk == 1 else T["r_comp_kun"])
+    else:
+        if after is not None and after[2] == "kana" and after[0].startswith("する"):
+            r = T["r_suru"]
+        elif okuri:
+            r = T["r_okuri_on"]
+        else:
+            r = T["r_comp"] if nk > 1 else T["r_alone_on"]
+    chg = sg[3] if len(sg) > 3 else ""
+    if chg in ("rendaku", "handaku", "sokuon") and len(sg) > 4 and sg[4]:
+        r += " " + T["c_" + chg] % (sg[4], sg[1])
+    return r
+
+
+def _yomi_view(e, i, hide=False):
+    """Słowo do wyświetlenia: [[tekst, furigana, wyróżnione]]; przy hide furigana celu to „？”."""
+    return [[sg[0], ("？" if hide and j == i else sg[1]), j == i] for j, sg in enumerate(e["s"])]
+
+
+def yomi_start(data_json):
+    """Seria ćwiczeń z czytań kanji. Zwraca liczbę ćwiczeń (0, gdy uczeń zna jeszcze za mało kanji)."""
+    E, st = _cur["E"], _cur["state"]
+    if not _YOMI or _YOMI.get("_src") != len(data_json):
+        _YOMI.clear(); _YOMI.update(json.loads(data_json)); _YOMI["_src"] = len(data_json)
+    L = "pl" if _cur.get("lang") == "pl" else "en"
+    T = _YT[L]
+    rng = random.Random()
+    words = [e for e in _YOMI["words"] if e["c"] == _cur["cid"] and any(sg[2] in ("on", "kun", "juku") for sg in e["s"])]
+    learned = set(st.learned_words())
+    pool = [e for e in words if e["w"] in learned]
+    if len(pool) < 12:     # dopełnij słowami z odblokowanych działów
+        opened = set()
+        for ui, u in enumerate(E.UNITS):
+            if st.unlocked(ui) and not u.get("hidden"):
+                opened.update(w[0] for w in u.get("words", []))
+        pool += [e for e in words if e["w"] in opened and e not in pool]
+    if len(pool) < 4:
+        return 0
+    # wszystkie czytania znaku w kursie: znak → {czytanie: (rodzaj, [słowa])}
+    # klucz to forma bazowa: しゅっ w 出身 to to samo czytanie co しゅつ w 演出 (skrócenie), が to か (rendaku)
+    base = lambda sg: sg[4] if len(sg) > 4 and sg[4] else sg[1]
+    reads = {}
+    for e in words:
+        for sg in e["s"]:
+            if sg[2] in ("on", "kun") and len(sg[0]) == 1 and sg[0] != "々":
+                reads.setdefault(sg[0], {}).setdefault(base(sg), [sg[2], []])[1].append(e)
+    mean = lambda e: (e.get("e") or e["m"]) if L == "en" else e["m"]
+    rng.shuffle(pool)
+
+    def make(want, e):
+        """Jedno ćwiczenie danego rodzaju dla słowa e albo None, gdy się nie da (np. znak ma w kursie jedno czytanie)."""
+        i = rng.choice([j for j, sg in enumerate(e["s"]) if sg[2] in ("on", "kun", "juku")])
+        sg = e["s"][i]
+        ex0 = {"type": "choice", "mode": "yomi", "why": _yomi_rule(e, i, T), "solution": "%s 【%s】" % (e["w"], e["r"])}
+        if e["w"] in E.WORDS:
+            ex0["word"] = e["w"]
+        if want == "read" and sg[2] in ("on", "kun") and sg[0] in reads:
+            right, rb = sg[1], base(sg)
+            k = _YOMI["kanji"].get(sg[0], [[], []])
+            others = [r for r in reads[sg[0]] if r not in (right, rb)]
+            others += [r for r in k[0] if r not in (right, rb) and r not in others]
+            rng.shuffle(others)
+            opts = [right] + others[:3]
+            if len(opts) < 2:
+                return None
+            rng.shuffle(opts)
+            kind_of = lambda r: reads[sg[0]][r][0] if r in reads[sg[0]] else ("on" if r in k[0] else "kun")
+            return dict(ex0, title=T["t_read"] % sg[0], options=opts, answer=right,
+                        option_subs=[T["sub_" + kind_of(r)] for r in opts],
+                        yomi={"segs": _yomi_view(e, i, hide=True), "meaning": mean(e)})
+        if want == "word" and sg[2] in ("on", "kun") and len(reads.get(sg[0], {})) >= 2:
+            right = base(sg)
+            cands = [x for r, (_, ws) in reads[sg[0]].items() if r != right for x in ws]
+            rng.shuffle(cands)
+            seen, opts_e = {e["w"]}, [e]
+            for x in cands:
+                if x["w"] not in seen and len(opts_e) < 4:
+                    seen.add(x["w"]); opts_e.append(x)
+            if len(opts_e) < 2:
+                return None
+            rng.shuffle(opts_e)
+            return dict(ex0, title=T["t_word"] % (sg[0], right), options=[x["w"] for x in opts_e], answer=e["w"],
+                        option_subs=[mean(x) for x in opts_e], yomi={"segs": [[sg[0], right, True]], "meaning": T[sg[2]]})
+        if want == "kind":
+            return dict(ex0, title=T["t_kind"], options=[T["on"], T["kun"], T["juku"]], answer=T[sg[2]],
+                        yomi={"segs": _yomi_view(e, i), "meaning": mean(e)}, audio=e["w"])
+        return None
+
+    exs = []
+    for n in range(12):
+        want = ("kind", "read", "word")[n % 3]
+        ex = None
+        for attempt in range(10):      # nie dla każdego słowa da się zbudować „jak czytasz” i „w którym słowie”
+            ex = make(want, pool[(n + 7 * attempt) % len(pool)])
+            if ex:
+                break
+        exs.append(ex or make("kind", pool[n % len(pool)]))
+    sess = E.Session(exs, "sound", None, hearts=False)
+    _cur["session"], _cur["kind"] = sess, "yomi"
+    _cur["miss"] = {"grammar": 0, "words": {}, "sentences": 0}
+    return len(exs)
+
+
 DEAD_LANGS = {"ave", "logos", "abba", "norse", "glagol"}
 
 
@@ -593,6 +764,8 @@ def _render(ex):
             out["sentence_sub"] = _sent_sub(toks) if toks else None
         if ex.get("word"):
             out["word_view"] = _word_view(ex["word"])
+        if ex.get("yomi"):
+            out["yomi"] = ex["yomi"]
     elif t == "match":
         out.update(pairs=[list(p) for p in ex["pairs"]])
     elif t == "build":
@@ -646,6 +819,8 @@ def _check_raw(payload_json):
     if t == "choice":
         ok = p.get("value") == ex["answer"]
         why = None if ok else ex.get("why")
+        if ok and ex.get("mode") == "yomi":
+            note = ex.get("solution", "") + "\n" + ex.get("why", "")   # reguła także po dobrej odpowiedzi
     elif t == "tone":
         ok = int(p.get("value")) == int(ex["answer"])
         return json.dumps({"ok": ok, "solution": solution, "answer_tone": int(ex["answer"])}, ensure_ascii=False)
