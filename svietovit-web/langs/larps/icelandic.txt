@@ -70,13 +70,21 @@ w allt | wszystko
 t Viltu eitthvað fleira? | Czy chcesz coś jeszcze? | Nei, takk. Þetta er allt. | Odmów: to już wszystko. | „To wszystko” to þetta er allt.
 w ekkert | nic
 w þakka | dziękować
-e Ekkert að þakka! | Nie ma za co!
+w Ertu | czy jesteś (ert + þú)
+w einhverjum | na kogoś (celownik od einhver)
+w vini | przyjacielowi (celownik od vinur)
+w mínum | mojemu (celownik)
+w Gunnari | Gunnarowi (celownik od Gunnar)
+w Gunnar | Gunnar (imię)
+w þín | ciebie (dopełniacz od þú; til þín = do ciebie)
+t Ertu að bíða eftir einhverjum? | Czy na kogoś czekasz? | Já, ég er að bíða eftir vini mínum, Gunnari. | Powiedz, że czekasz na kolegę Gunnara. | Po „eftir” stoi celownik: Gunnari. | Já, ég er að bíða eftir Gunnari.
+e Gunnar? Þetta bréf er til þín! | Gunnar? Ten list jest dla ciebie!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Gunnarem
 scene Następnego ranka. Gunnar czeka już przy stoliku, a kelner przyjmuje zamówienia. Gunnar prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Gunnar się śmieje: „Þú talar eins og Reykvíkingur!” Ciasto dla mamy zapakowane, a Gunnar obiecuje pokazać ci jutro miasto.
+win Gunnar się śmieje: „Þú talar eins og Reykvíkingur!” Ciasto dla mamy zapakowane, a Gunnar przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Gunnar musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Gunnar dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w morgunmat | śniadanie (morgunmatur w bierniku)
@@ -115,7 +123,7 @@ e Ekkert að þakka! | Nie ma za co!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Gunnar pracuje, więc umówiłeś się z jego siostrą Katrín. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Katrín jest zachwycona: „Nú skil ég af hverju Gunnar talar svona mikið um þig!” Zaprasza cię na wieczór do znajomych Gunnara.
 partial Obiad się udał, ale Katrín musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Katrín patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Kannski seinna.”
@@ -148,7 +156,7 @@ w auðvitað | oczywiście
 w annað | inny, jeszcze jeden (r. nijaki)
 w nóg | dość
 t Auðvitað. Viltu annað glas af vatni? | Oczywiście. Czy chcesz jeszcze szklankę wody? | Nei, takk. Þetta er nóg. | Grzecznie odmów: masz dość. | „To wystarczy” to þetta er nóg.
-e Með ánægju! Ég kem strax. | Chętnie! Zaraz przyjdę.
+e Auðvitað. Verði þér að góðu! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Sigríður | S
@@ -198,8 +206,8 @@ e Með ánægju! | Chętnie!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Reykjavíku. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę autobus, a Gunnar ma pojawić się na przystanku.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na autobus.
+scene Ostatni dzień w Reykjavíku. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę autobus, a Gunnar ma pojawić się na przystanku.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na autobus.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od pani Sigríður”. Biegniesz na przystanek, a tam czeka Gunnar.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na przystanek w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Autobus odjechał bez ciebie.
@@ -300,7 +308,7 @@ desc Rozdział 3: Kierowca
 partner Bílstjóri | B
 scene Autobus ruszył. Kierowca zerka na bilety wsiadających, a Gunnar siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Akureyri bez kłopotów.
-win Kierowca oddaje bilet z uśmiechem: „Allt í lagi!” Gunnar robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Reykjavíku.
+win Kierowca oddaje bilet z uśmiechem: „Allt í lagi!” Gunnar przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Reykjavíku.
 partial Kierowca w końcu skasował bilet, ale musiał kilka razy powtarzać. Gunnar pomaga ci usiąść.
 fail Kierowca uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Gunnar, a ty dostajesz upomnienie.
 w miðann | ten bilet (miði w bierniku, z rodzajnikiem)
@@ -340,7 +348,7 @@ w heiti | nazywam się (heita)
 w Gerða | Gerða (imię)
 w heitir | nazywa się (heita)
 w Páll | Páll (imię; Paweł)
-t Ekki satt? Ég heiti Gerða. Hvað heitir þú? | Prawda? Ja mam na imię Gerða. A ty jak masz na imię? | Ég heiti Páll. | Powiedz, jak masz na imię. | „Mam na imię” to ég heiti. | Ég er Páll.
+t Ekki satt? Ég heiti Gerða. Hvað heitir þú? | Prawda? Ja mam na imię Gerða. A ty jak masz na imię? | Ég heiti Páll. | Przedstaw się: masz na imię Páll. | „Mam na imię” to ég heiti. | Ég er Páll.
 w Býrðu | mieszkasz (býr þú; búa)
 w nágrenninu | okolicy (nágrenni + -nu; í nágrenninu = w okolicy)
 t Páll! Fallegt nafn. Býrðu hér í nágrenninu? | Páll! Ładne imię. Mieszkasz tu w okolicy? | Nei, ég bý ekki hér. Ég kem frá Póllandi. | Zaprzecz i powiedz, że jesteś z Polski. | „Nie” przy czasowniku to ekki po czasowniku: ég bý ekki. „Z Polski” to frá Póllandi (celownik). | Nei, ég bý ekki hér. Ég er frá Póllandi.
@@ -731,7 +739,7 @@ w orðið | stało się (verða)
 w áliðið | późno
 w hliðinu | bramie (celownik z rodzajnikiem)
 w tímavélinni | wehikule czasu (celownik z rodzajnikiem)
-k Gott. Það er orðið áliðið. Hvert ferð þú núna? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Ég fer aftur að hliðinu. | Ég fer að tímavélinni.; Ég fer að bílnum. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Ormur pomyślałby, że kłamiesz.
+k Gott. Hvert ferð þú núna? | Dobrze. Dokąd teraz idziesz? | Ég fer aftur að hliðinu. | Ég fer að tímavélinni.; Ég fer að bílnum. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Ormur pomyślałby, że kłamiesz.
 e Jæja, farðu þá. Góða ferð! | Dobrze, to idź. Szczęśliwej podróży!
 
 
@@ -813,7 +821,7 @@ w mútum | łapówki (celownik l. mn.)
 t Hefur þú einhvern tíma tekið við mútum? | Czy kiedykolwiek wziąłeś łapówkę? | Nei, ég hef aldrei tekið við mútum. | Zaprzecz, że kiedykolwiek brałeś łapówki. | „Łapówka” to múta (po „taka við” celownik: mútum); „nigdy” to aldrei. | | loss=2
 w Hanna | Hanna (imię)
 w mynd | zdjęcie, obraz
-t Hanna sýnir mynd. Þar ert þú, Arnarson og umslag. | Hanna pokazuje zdjęcie. Jesteś na nim ty, Arnarson i koperta. | Ég þekki ekki þetta fólk. | Powiedz, że nie znasz tych ludzi. | „Ci ludzie” to þetta fólk. | | shift=-2
+t Hanna sýnir mynd. Þar ert þú, Arnarson og umslag. | Hanna pokazuje zdjęcie. Jesteś na nim ty, Arnarson i koperta. | Þetta er ekki ég. | Powiedz, że na zdjęciu wcale nie ma ciebie. | „To nie ja” to þetta er ekki ég.
 w Myndin | zdjęcie (mynd + -in)
 w gömul | stare (r. żeński)
 w Kjósendur | wyborcy
@@ -973,7 +981,7 @@ desc Szczebel 6: premier
 partner Dagný | D
 scene Debata finałowa w telewizji. Kandydujesz na premiera (forsætisráðherra). Naprzeciw stoi Dagný z Uczciwej Partii (Heiðarlegi flokkurinn) i jej teczka z „Gaukamálinu”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Arnarsona leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Arnarsona leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Dagný kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Frambjóðandinn lýgur.”
 w Velkomin | witajcie
@@ -1113,7 +1121,7 @@ t Afsakið! Ert þú farþegi í flugið til Varsjár? | Przepraszam! Jesteś pa
 w fluginu | lotowi (celownik z rodzajnikiem)
 w seinkar | opóźnia się (seinka)
 w Farið | idzie się (fara)
-t Já, fluginu seinkar um fjörutíu mínútur. Farið verður um borð klukkan ellefu. | Tak, lot jest spóźniony o czterdzieści minut. Wejście na pokład będzie o jedenastej. | Hvenær verður farið um borð? Ég er að fara í brúðkaup. | Zapytaj, kiedy jest wejście na pokład, i dodaj, że jedziesz na ślub. | Pytanie o czas zaczyna się od hvenær; „um borð” = na pokład.
+t Já, fluginu seinkar um fjörutíu mínútur. | Tak, lot jest spóźniony o czterdzieści minut. | Hvenær verður farið um borð? Ég er að fara í brúðkaup. | Zapytaj, kiedy jest wejście na pokład, i dodaj, że jedziesz na ślub. | Pytanie o czas zaczyna się od hvenær; „um borð” = na pokład.
 w skipta | zmieniać (skipta um flug = przesiadać się)
 w flug | lot
 t Brúðkaup, hvað það er gaman! Farið er um borð klukkan ellefu. Þarftu að skipta um flug í Varsjá? | Ślub, jak miło! Wejście na pokład jest o jedenastej. Musisz się przesiadać w Warszawie? | Nei, ég flýg beint til Varsjár. | Odpowiedz, że nie, lecisz bezpośrednio. | „Bezpośrednio” to beint.
@@ -1152,7 +1160,8 @@ w lendum | lądujemy (lenda)
 t Hér er kaffið þitt. Viltu spyrja um eitthvað fleira? | Oto twoja kawa. Chcesz jeszcze o coś zapytać? | Hvenær lendum við í Varsjá? | Zapytaj, kiedy lądujecie w Warszawie. | „Kiedy” to hvenær, a „lądujemy” to lendum við.
 w Lendingin | lądowanie (lending + -in)
 w vegabréfaskoðunin | kontrola paszportowa (z rodzajnikiem)
-t Við lendum eftir tíu mínútur. Velkominn til Varsjár! Lendingin er á áætlun. | Lądujemy za dziesięć minut. Witaj w Warszawie! Lądowanie jest zgodne z planem. | Takk! Hvar er vegabréfaskoðunin, takk? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od hvar.
+t Við lendum eftir tíu mínútur. | Lądujemy za dziesięć minut. | Takk! | Podziękuj stewardesie.
+t Velkominn til Varsjár! Lendingin er á áætlun. | Witaj w Warszawie! Lądowanie jest zgodne z planem. | Takk! Hvar er vegabréfaskoðunin, takk? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od hvar. |  | who=Kapitan
 w farangursbandið | taśma bagażowa (z rodzajnikiem)
 w tollurinn | cło (tollur + -inn)
 w fyrst | najpierw

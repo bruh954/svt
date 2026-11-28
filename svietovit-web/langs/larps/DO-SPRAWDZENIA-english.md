@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: thinking = myślący, myślę (think; I am thinking = zastanawiam się), of = z, od (a piece of cake = kawałek ciasta)
+Nowe słowa: thinking = myślący, myślę (think; I am thinking = zastanawiam się), of = z, od (a piece of cake = kawałek ciasta), waiting = czekający (wait; I am waiting = czekam), Graham = Graham (imię)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,7 +30,8 @@ Nowe słowa: thinking = myślący, myślę (think; I am thinking = zastanawiam s
 | 8 | Would you like a piece of cake too? *(Czy chce pan też kawałek ciasta?)* | **Yes, a piece of cake, please.** *(Zgódź się na kawałek ciasta.)* | „Kawałek ciasta” to a piece of cake. |
 | 9 | Here is your coffee and your roll. Enjoy your meal! *(Oto pana kawa i bułka. Smacznego!)* | **Thank you very much!** *(Podziękuj kelnerowi.)* | Dziękujesz: thank you very much. |
 | 10 | Would you like anything else? *(Czy coś jeszcze?)* | **No, thank you. That is all.** *(Odmów: to już wszystko.)* | „To wszystko” to that is all. |
-| 11 | You are welcome! *(Proszę bardzo!)* | — |  |
+| 11 | Are you waiting for somebody? *(Czy czeka pan na kogoś?)* | **Yes, I am waiting for my friend Graham.** *(Powiedz, że czekasz na kolegę Grahama.)* · warianty: Yes, I am waiting for Graham. | „Czekać na” to wait for. |
+| 12 | Graham? This letter is for you! *(Graham? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
@@ -41,7 +42,7 @@ Nowe słowa: rolls = bułki (liczba mnoga od roll), eggs = jajka (liczba mnoga o
 
 *Scena:* Następnego ranka. Graham czeka już przy stoliku, a kelner przyjmuje zamówienia. Graham prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Graham się śmieje: „You speak like a Londoner!” Ciasto dla mamy zapakowane, a Graham obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Graham musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Graham dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Graham się śmieje: „You speak like a Londoner!” Ciasto dla mamy zapakowane, a Graham przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Graham musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Graham dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Good morning! Would you like breakfast? *(Dzień dobry! Czy chce pan zjeść śniadanie?)* | **Yes, I would like breakfast.** *(Powiedz, że chcesz zjeść śniadanie.)* | Po „would like” stoi rzeczownik albo to + czasownik: I would like breakfast. |
 | 2 | We have rolls, eggs and cheese. What will you have? *(Mamy bułki, jajka i ser. Co pan weźmie?)* | **I will have two rolls and an egg.** *(Zamów dwie bułki i jajko.)* | Przed samogłoską stoi an: an egg; liczba mnoga od roll to rolls. |
@@ -63,7 +64,7 @@ Nowe słowa: (brak)
 |---|---|---|---|
 
 *Scena:* Po południu. Graham pracuje, więc umówiłeś się z jego siostrą Fioną. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Fiona jest zachwycona: „Now I understand why Graham talks about you!” Zaprasza cię na wieczór do znajomych Grahama. · partial: Obiad się udał, ale Fiona musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Fiona patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Maybe another time.”
 
 | 1 | Good afternoon! Would you like a table for two? *(Dzień dobry! Czy chce pan stolik dla dwóch osób?)* | **Yes, a table for two, please.** *(Zgódź się: stolik dla dwóch osób.)* | „Stolik dla dwóch” to a table for two. |
@@ -76,7 +77,7 @@ Nowe słowa: (brak)
 | 8 | The cake is four pounds. *(Ciasto kosztuje cztery funty.)* | **That is not too expensive. I will have a piece.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „Za drogo” to too expensive, a „nie za drogo” to not too expensive. |
 | 9 | Would you like the cake now or later? *(Czy chce pan ciasto teraz, czy później?)* | **I would like the cake later, please.** *(Powiedz, że ciasto chcesz później.)* | „Później” to later. |
 | 10 | Of course. Another glass of water? *(Oczywiście. Jeszcze szklankę wody?)* | **No, thank you. I have enough.** *(Grzecznie odmów: masz dość.)* | „Mam dość” to I have enough. |
-| 11 | Gladly! One minute, please. *(Chętnie! Chwileczkę.)* | — |  |
+| 11 | Of course. Enjoy your meal! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -98,7 +99,7 @@ Nowe słowa: been = był (have been), learning = uczący się, uczenie (learn), 
 | 7 | How do you like the soup? *(Jak panu smakuje zupa?)* | **The soup is very good, but a little hot.** *(Pochwal zupę, ale zaznacz, że jest gorąca.)* | „Trochę” to a little. |
 | 8 | Would you like another beer? *(Czy chce pan jeszcze piwo?)* | **No, thank you, I would like a coffee now.** *(Odmów i powiedz, że teraz chcesz kawę.)* | „Teraz” to now, na końcu zdania. |
 | 9 | Are you a student? *(Czy jest pan studentem?)* | **No, I am a teacher.** *(Zaprzecz: jesteś nauczycielem.)* | Przed zawodem stoi a: I am a teacher. |
-| 10 | Of course. Anything else? *(Oczywiście. Czy coś jeszcze?)* | **No, thank you, that is all.** *(Odmów: to wszystko.)* | „To wszystko” to that is all. |
+| 10 | That is nice! Anything else? *(To ładnie! Czy coś jeszcze?)* | **No, thank you, that is all.** *(Odmów: to wszystko.)* | „To wszystko” to that is all. |
 | 11 | One minute, please! *(Chwileczkę!)* | — |  |
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
@@ -108,8 +109,8 @@ Nowe słowa: by = przy, obok
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Londynie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Graham ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Londynie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Graham ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Mrs Campbell”. Biegniesz na dworzec, a tam czeka Graham. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Good morning! What would you like to drink? *(Dzień dobry! Co podać do picia?)* | **Good morning! I would like a coffee with milk, but without sugar, please.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | „Bez” to without, a „z” to with. |
@@ -168,7 +169,7 @@ Nowe słowa: (brak)
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Graham siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Edynburga bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „All in order!” Graham robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Londynu. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Graham pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Graham, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „All in order!” Graham przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Londynu. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Graham pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Graham, a ty dostajesz upomnienie.
 
 | 1 | Good afternoon! Your ticket, please. *(Dzień dobry! Pański bilet, proszę.)* | **Here is my ticket.** *(Pokaż bilet.)* | „Oto” przy liczbie pojedynczej to here is. |
 | 2 | Thank you. Would you like to sit by the window? *(Dziękuję. Czy chce pan siedzieć przy oknie?)* | **Yes, by the window, please.** (dobra); złe: No, thank you, I do not like the window.; Yes, I would like to pay. | Konduktor pyta o miejsce, nie o płacenie.; Przy oknie to by the window. |
@@ -194,7 +195,7 @@ Nowe słowa: isn't = nie jest (isn't it? = prawda?), Edith = Edith (imię), Paul
 *Zakończenia:* win: Granny Edith klepie ławkę obok siebie: „Sit down, Paul!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Granny Edith zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Granny Edith nigdy się nie zniechęca.
 
 | 1 | Good afternoon, young man! The weather is lovely today, isn't it? *(Dzień dobry, młody człowieku! Pogoda jest dziś piękna, prawda?)* | **Yes, the weather is lovely.** *(Zgódź się, że pogoda jest piękna.)* · warianty: Yes, it is lovely.; Yes, the weather is nice. | „Piękna” to lovely; „prawda?” na końcu zdania to isn't it? |
-| 2 | Yes, and the sun is so warm! What is your name? I am Edith. *(Tak, a słońce jest takie ciepłe! Jak masz na imię? Ja jestem Edith.)* | **My name is Paul.** *(Powiedz, jak masz na imię.)* · warianty: I am Paul. | „Mam na imię” to my name is. |
+| 2 | Yes, and the sun is so warm! What is your name? I am Edith. *(Tak, a słońce jest takie ciepłe! Jak masz na imię? Ja jestem Edith.)* | **My name is Paul.** *(Przedstaw się: masz na imię Paul.)* · warianty: I am Paul. | „Mam na imię” to my name is. |
 | 3 | Paul! That is a nice name. Do you live here? *(Paul! To ładne imię. Mieszkasz tutaj?)* | **No, I do not live here. I am from Poland.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: No, I do not live here. I come from Poland.; No, I don't live here. I am from Poland. | „Nie mieszkam” to I do not live; „jestem z” to I am from. |
 | 4 | From Poland! That is far. Would you like to sit down? *(Z Polski! To daleko. Chcesz usiąść?)* | **Yes, please. Thank you very much!** *(Zgódź się i podziękuj.)* · warianty: Yes, I would like to sit down. Thank you! | „Thank you very much” to „dziękuję bardzo”. |
 | 5 | You are welcome! There is room here. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -398,7 +399,7 @@ Nowe słowa: bracelet = bransoleta, wristwatch = zegarek na rękę, haven't = ni
 | 3 | Only a bracelet? What time is it? You have a watch, haven't you? *(Tylko bransoleta? Która godzina? Masz przecież zegarek.)* | **I do not have a watch. The sun shows noon.** (dobra); złe: It is half past two.; I look at my phone. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. Burmistrz uznałby ją za czarodziejską. |
 | 4 | Noon, good. What year is it? *(Południe, dobrze. Który mamy rok?)* | **It is the year fourteen fifty.** (dobra); złe: It is the year two thousand.; I do not know. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Gospodarz dał ci wskazówkę wczoraj. Burmistrz uznałby, że coś ukrywasz. |
 | 5 | Good. People say you have a magic box. Is that true? *(Dobrze. Ludzie mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **No, I do not have a magic box.** (dobra); złe: Yes, it is a phone.; Yes, I come from the future. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Good. It is late now. Where are you going? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **I am going back to the gate.** (dobra); złe: I am going to the time machine.; I am going to the car. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
+| 6 | Good. Where are you going? *(Dobrze. Dokąd teraz idziesz?)* | **I am going back to the gate.** (dobra); złe: I am going to the time machine.; I am going to the car. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
 | 7 | Good, then go. Have a good journey! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -443,7 +444,7 @@ Nowe słowa: councillor = radny, acquaintance = znajomy, bribes = łapówki, too
 | 2 | You know the businessman Mr Finch. Is he your friend? *(Zna Pan biznesmena pana Fincha. Czy to Pana przyjaciel?)* | **No, he is only an acquaintance.** *(Zaprzecz: to tylko znajomy.)* · warianty: No, he is just an acquaintance. | „Only” = tylko; „an acquaintance” = znajomy. |
 | 3 | An acquaintance, I see. You have a new car. Where did you get the money? *(Znajomy, rozumiem. Ma Pan nowy samochód. Skąd Pan miał pieniądze?)* | **I bought it honestly.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: I bought the car honestly. | Past simple: I bought (od buy). |
 | 4 | Did you take bribes? *(Czy brał Pan łapówki?)* | **No, I never took a bribe.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: No, I never took bribes. | „Never” + past simple: I never took. |
-| 5 | Really? Then look at this photo. You, Mr Finch and an envelope. *(Naprawdę? W takim razie proszę spojrzeć na to zdjęcie. Pan, pan Finch i koperta.)* | **I do not know these people.** *(Powiedz, że nie znasz tych ludzi.)* | „These people” = ci ludzie; „do not know” = nie znam. |
+| 5 | Really? Then look at this photo. You, Mr Finch and an envelope. *(Naprawdę? W takim razie proszę spojrzeć na to zdjęcie. Pan, pan Finch i koperta.)* | **That is not me.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | Po „that is not” stoi me: that is not me. |
 | 6 | Hm. The photo is very old. Voters forget these things soon. *(Hm. To zdjęcie jest bardzo stare. Wyborcy szybko o takich rzeczach zapominają.)* | **The photo is not important.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Important” = ważny; przeczenie: not important. |
 | 7 | A witness says you took money. *(Świadek twierdzi, że brał Pan pieniądze.)* | **That is not true. The witness is lying.** (dobra); złe: Yes, the witness is right.; I am a witness. | Przyznajesz się, więc przegrywasz.; Nie jesteś świadkiem, więc ta odpowiedź nie ma sensu. |
 | 8 | Thank you for the interview. Do you want to add anything? *(Dziękuję za wywiad. Czy chce Pan coś dodać?)* | **Yes, I am innocent.** *(Powiedz na koniec, że jesteś niewinny.)* | „Innocent” = niewinny. |
@@ -466,7 +467,7 @@ Nowe słowa: Hartley = Hartley (nazwisko prokuratora), interrogation = przesłuc
 | 4 | Hm. Without evidence there is no suspicion. We both know that. *(Hm. Bez dowodów nie ma podejrzenia. Oboje o tym wiemy.)* | **You have no evidence.** *(Powiedz prokuratorowi, że nie ma dowodów.)* · warianty: You have no proof. | „Evidence” jest niepoliczalne: no evidence (bez „s”). |
 | 5 | There may be an indictment. What do you say? *(Być może będzie akt oskarżenia. Co Pan na to?)* | **I am innocent.** (dobra); złe: I am guilty.; It was me. | „Guilty” = winny, a to przyznanie.; „It was me” = to byłem ja, czyli przyznanie się. |
 | 6 | Mr Finch says he gave you an envelope. *(Pan Finch mówi, że dał Panu kopertę.)* | **That is a lie! I never took an envelope.** *(Zaprzecz: to kłamstwo, nigdy nie wziąłeś koperty.)* · warianty: That is a lie! I never took an envelope. | „Never” + past simple: I never took. |
-| 7 | Then say it again, under oath. Did you take any money from Mr Finch? *(A więc powiedz to jeszcze raz pod przysięgą: czy wziął Pan jakiekolwiek pieniądze od pana Fincha?)* | **No, I did not take any money from Mr Finch.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego żadnych pieniędzy.)* · ŚMIERTELNE | „Any” w przeczeniu = żadnych: did not take any money. Jedna wpadka i koniec. |
+| 7 | Then say it again, under oath. Did you take any money from Mr Finch? *(Proszę więc powtórzyć pod przysięgą: czy wziął Pan jakiekolwiek pieniądze od pana Fincha?)* | **No, I did not take any money from Mr Finch.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego żadnych pieniędzy.)* · ŚMIERTELNE | „Any” w przeczeniu = żadnych: did not take any money. Jedna wpadka i koniec. |
 | 8 | Good. You are the mayor. I have no more questions. *(Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.)* | — |  |
 
 ### Poziom 4: MP  (typed=0.6, hint=letters, cierpliwość 4)
@@ -485,7 +486,7 @@ Nowe słowa: telling = mówiący; I am telling = mówię, As = jako, MP = poseł
 | 3 | Your testimony does not agree with the file. How do you explain that? *(Pana zeznanie nie zgadza się z aktami. Jak Pan to wyjaśni?)* | **I have nothing to hide.** *(Powiedz, że nie masz nic do ukrycia.)* | „Nothing to hide” = nic do ukrycia. |
 | 4 | Hm. That was a long time ago. The voters do not think about it any more. *(Hm. To było dawno. Wyborcy już o tym nie myślą.)* | **That is the past.** *(Machnij ręką: to przeszłość.)* · warianty: That is in the past. | „The past” = przeszłość. |
 | 5 | Here is a letter from Mr Finch. Do you know it? *(Oto list od pana Fincha. Zna go Pan?)* | **I do not know the letter.** (dobra); złe: Yes, I wrote the letter.; My lawyer wrote the letter. | Przyznajesz się, że to ty napisałeś list: to błąd.; Zwalanie na adwokata nie jest wiarygodne. |
-| 6 | Then a witness. A witness says you got an envelope with money. *(A więc świadek. Świadek mówi, że dostał Pan kopertę z pieniędzmi.)* | **The witness is lying. I did not get any money.** *(Nazwij świadka kłamcą i zaprzecz, że dostałeś pieniądze.)* | „Is lying” = kłamie; „any money” = żadnych pieniędzy. |
+| 6 | Then a witness. A witness says you got an envelope with money. *(Przejdźmy do świadka. Świadek mówi, że dostał Pan kopertę z pieniędzmi.)* | **The witness is lying. I did not get any money.** *(Nazwij świadka kłamcą i zaprzecz, że dostałeś pieniądze.)* | „Is lying” = kłamie; „any money” = żadnych pieniędzy. |
 | 7 | In the council you said you hardly know Mr Finch. Is that still true? *(W radzie powiedział Pan, że ledwo zna pana Fincha. Czy to nadal prawda?)* | **Yes, I hardly know him.** (dobra); złe: No, he is my friend.; No, I never saw him. · ŚMIERTELNE | Przyznajesz, że to twój przyjaciel: sprzeczność i koniec.; Wcześniej mówiłeś „hardly”, a nie „nigdy go nie widziałem”. |
 | 8 | Thank you. You may go. We will see each other again soon. *(Dziękuję. Może Pan iść. Wkrótce znów się zobaczymy.)* | — |  |
 
@@ -590,7 +591,7 @@ Nowe słowa: delayed = opóźniony, starts = zaczyna się (start), planes = samo
 *Zakończenia:* win: Biegniesz do nowej bramki i wsiadasz jako jeden z ostatnich. Pracownik zamyka drzwi: „That was close!” · partial: Znalazłeś w końcu właściwą bramkę, choć po drodze kilka razy musiałeś dopytywać. Wchodzisz na pokład spocony. · fail: Zrozumiałeś komunikat na opak i czekasz przy złej bramce. Kiedy orientujesz się w błędzie, drzwi samolotu są już zamknięte.
 
 | 1 | Excuse me! Are you a passenger on the flight to Warsaw? *(Przepraszam! Czy jest Pan pasażerem lotu do Warszawy?)* | **Yes, my flight is delayed, isn't it?** *(Potwierdź i zapytaj, czy twój lot jest opóźniony.)* | „Opóźniony” to delayed; „isn't it?” na końcu znaczy „prawda?”. |
-| 2 | Yes, the flight is forty minutes late. Boarding starts at eleven o'clock. *(Tak, lot ma czterdzieści minut opóźnienia. Wejście na pokład zacznie się o jedenastej.)* | **When is boarding? I have to go to a wedding.** *(Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub.)* · warianty: When is the boarding? I am going to a wedding. | Pytanie o czas zaczyna się od when: when is boarding? |
+| 2 | Yes, the flight is forty minutes late. *(Tak, lot ma czterdzieści minut opóźnienia.)* | **When is boarding? I have to go to a wedding.** *(Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub.)* · warianty: When is the boarding? I am going to a wedding. | Pytanie o czas zaczyna się od when: when is boarding? |
 | 3 | A wedding, how nice! Boarding is at eleven. Do you have to change planes in Warsaw? *(Ślub, jak miło! Boarding jest o jedenastej. Czy musi Pan przesiadać się w Warszawie?)* | **No, I am flying direct to Warsaw.** *(Odpowiedz, że nie, lecisz bezpośrednio.)* · warianty: No, I fly direct to Warsaw. | „Bezpośrednio” to direct. |
 | 4 | Good, direct. Attention, please! The flight to Warsaw now leaves from gate five. Gate twelve is closed. Did you understand? Where are you going? *(Dobrze, bezpośrednio. Uwaga, ogłoszenie! Lot do Warszawy odlatuje teraz z bramki 5. Bramka 12 jest zamknięta. Czy Pan zrozumiał? Dokąd Pan idzie?)* | **I am going to gate five.** (dobra); złe: I am staying at gate twelve.; I am going to the exit. · ŚMIERTELNE | Bramka 12 jest zamknięta, więc czekanie tam kończy się spóźnieniem.; Wyjście to wyjście z lotniska, nie bramka na pokład. |
 | 5 | Then hurry! Your boarding pass, please. You can board now. *(W takim razie szybko! Karta pokładowa, proszę. Może Pan już wsiadać.)* | **Here is my boarding pass. I am boarding now.** *(Podaj kartę i powiedz, że już wsiadasz.)* · warianty: Here is my boarding pass. I am getting on now. | „Wsiadać do samolotu” to board. |
@@ -612,8 +613,9 @@ Nowe słowa: fasten = zapiąć, fastening = zapinający; I am fastening = zapina
 | 3 | Thank you. Please fasten your seat belt. We take off soon. *(Dziękuję. Proszę zapiąć pasy. Za chwilę startujemy.)* | **Yes, I am fastening my seat belt.** *(Powiedz, że zapinasz pas.)* · warianty: Yes, I fasten my seat belt. | „Zapinam pas” to I am fastening my seat belt. |
 | 4 | Thank you. Would you like a drink? *(Dziękuję. Czy chce Pan coś do picia?)* | **Yes, a coffee, please.** *(Poproś o kawę.)* | Prośba: a coffee, please. |
 | 5 | Here is your coffee. Do you have any questions? *(Oto Pana kawa. Czy ma Pan jakieś pytania?)* | **Yes, when do we land in Warsaw?** *(Zapytaj, kiedy lądujecie w Warszawie.)* · warianty: Yes, when are we landing in Warsaw? | „Kiedy” to when, a „lądujemy” to do we land. |
-| 6 | We land in ten minutes. Welcome to Warsaw! The arrival is on time. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **Thank you! Where is passport control, please?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od where: where is passport control? |
-| 7 | Passport control is on the left. After that comes baggage reclaim and then customs. Where do you go first? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **First I go to passport control.** (dobra); złe: First I go to customs.; First I go to baggage reclaim. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Exactly! And after that to baggage reclaim. Your suitcase comes on belt four. *(Dokładnie! A potem do odbioru bagażu. Pana walizka przyjedzie na taśmie czwartej.)* | **Thank you very much! I will take the suitcase from the belt.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Thank you! I take my suitcase from the belt. | „Z taśmy” to from the belt. |
-| 9 | Do you have anything to declare? Customs will ask that. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, I have nothing to declare.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to nothing: nothing to declare. |
-| 10 | Then everything is fine. Welcome to Poland and enjoy the wedding! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+| 6 | We land in ten minutes. *(Lądujemy za dziesięć minut.)* | **Thank you!** *(Podziękuj stewardesie.)* |  |
+| 7 | Welcome to Warsaw! The arrival is on time. *(Witamy w Warszawie! Przylot jest punktualny.)* | **Thank you! Where is passport control, please?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od where: where is passport control? |
+| 8 | Passport control is on the left. After that comes baggage reclaim and then customs. Where do you go first? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **First I go to passport control.** (dobra); złe: First I go to customs.; First I go to baggage reclaim. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Exactly! And after that to baggage reclaim. Your suitcase comes on belt four. *(Dokładnie! A potem do odbioru bagażu. Pana walizka przyjedzie na taśmie czwartej.)* | **Thank you very much! I will take the suitcase from the belt.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Thank you! I take my suitcase from the belt. | „Z taśmy” to from the belt. |
+| 10 | Do you have anything to declare? Customs will ask that. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, I have nothing to declare.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to nothing: nothing to declare. |
+| 11 | Then everything is fine. Welcome to Poland and enjoy the wedding! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |

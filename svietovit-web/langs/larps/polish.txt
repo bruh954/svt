@@ -38,13 +38,22 @@ t Czy podać też kawałek ciasta? | Shall I also bring a piece of cake? | Tak, 
 w smacznego | enjoy your meal (literally: of tasty)
 t Oto kawa i bułka. Smacznego! | Here are your coffee and roll. Enjoy! | Dziękuję bardzo! | Thank the waiter. | „Dziękuję bardzo” means “thank you very much”.
 t Czy coś jeszcze? | Anything else? | Nie, dziękuję. To wszystko. | Decline: that is everything. | „To wszystko” means “that is all”.
-e Proszę bardzo! | You are welcome!
+w czeka | waits, is waiting (czekać)
+w pan | you (polite, to a man)
+w kogoś | somebody (accusative of ktoś)
+w czekam | I am waiting (czekać)
+w kolegę | friend, colleague (accusative of kolega)
+w Marka | Marek (accusative)
+w Marek | Marek (first name)
+w pana | you (polite: dla pana = for you)
+t Czy czeka pan na kogoś? | Are you waiting for somebody? | Tak, czekam na kolegę Marka. | Say that you are waiting for your friend Marek. | „Czekać na” takes the accusative: na Marka. | Tak, czekam na Marka.
+e Marek? Ten list jest dla pana! | Marek? This letter is for you!
 
 @level 2 | Breakfast | patience=6 typed=0.25 extra=3 hint=bank
 desc Chapter 2: Breakfast with Marek
 scene The next morning. Marek is already waiting at the table, and the waiter is taking orders. Marek asks you to order for yourself and to buy a cake to take to your mother.
 goal Order breakfast and buy a cake for your mother.
-win Marek laughs: „Mówi pan jak krakowianin!” The cake for your mother is wrapped, and Marek promises to show you the city tomorrow.
+win Marek laughs: „Mówi pan jak krakowianin!” The cake for your mother is wrapped, and Marek apologises that he has to work tomorrow, but he will set you up with his sister.
 partial You got breakfast and the cake, but Marek had to help you several times. He says next time you will order on your own.
 fail You mixed up the orders and Marek got something completely different. He ate in silence and left for work.
 w pan | sir, you (polite, to a man)
@@ -85,7 +94,7 @@ e Proszę bardzo! | You are welcome!
 @level 3 | A table, questions and the price | patience=5 typed=0.5 extra=3 hint=bank
 desc Chapter 3: A table for two
 scene The afternoon. Marek is at work, so you have arranged to meet his sister Kasia. The waiter asks about a table, and you must choose the seat, the food and find out how much it costs.
-goal Get a table for two, order lunch for both of you and do not overpay.
+goal Get a table for two, order lunch for yourself and do not overpay. Kasia has already eaten at work and is only joining you for a chat.
 win Kasia is delighted: „Teraz rozumiem, dlaczego Marek tyle o panu mówi!” She invites you to a gathering of Marek's friends in the evening.
 partial Lunch was a success, but Kasia had to explain several times to the waiter what you wanted. The evening gathering is still on.
 fail You could not get along with the waiter, and Kasia watched in disbelief. In the evening you get a short message from her: „Może innym razem.”
@@ -108,7 +117,7 @@ t Ciasto kosztuje dwanaście złotych. | The cake costs twelve zloty. | To nie j
 t Czy podać ciasto teraz, czy później? | Shall I bring the cake now or later? | Poproszę ciasto później. | Say you want the cake later. | „Później” means “later”.
 t Oczywiście. Jeszcze szklankę wody? | Of course. Another glass of water? | Nie, dziękuję. Mam dość. | Politely decline: you have had enough. | „Mam dość” means “I have had enough”.
 w chętnie | gladly
-e Chętnie! Chwileczkę. | Gladly! Just a moment.
+e Oczywiście. Smacznego! | Of course. Enjoy your meal!
 
 @level 4 | A chat at the table | patience=5 typed=0.75 extra=4 hint=letters
 partner Pani Zofia | Z
@@ -140,13 +149,13 @@ w smakuje | tastes good, is tasty (smakować)
 t Jak panu smakuje zupa? | How do you like the soup? | Zupa jest bardzo dobra, ale trochę gorąca. | Praise the soup but mention that it is a little hot. | „Trochę” means “a little”.
 t Czy podać jeszcze piwo? | Shall I bring another beer? | Nie, dziękuję, poproszę teraz kawę. | Decline and say you would like a coffee now. | „Teraz” means “now”.
 t Czy jest pan studentem? | Are you a student? | Nie, jestem nauczycielem. | Say no: you are a teacher. | After „jestem” a profession takes the instrumental: nauczyciel → nauczycielem.
-t Oczywiście. Coś jeszcze? | Of course. Anything else? | Nie, dziękuję, to wszystko. | Decline: that is everything. | „To wszystko” means “that is all”.
+t To miło! Coś jeszcze? | That is nice! Anything else? | Nie, dziękuję, to wszystko. | Decline: that is everything. | „To wszystko” means “that is all”.
 e Chwileczkę! | Just a moment!
 
 @level 5 | The full visit and the bill | patience=4 typed=1 extra=0 hint=none reward=25
 desc Chapter 5: The bill and goodbye
-scene The last day in Kraków. Early in the morning you sit in the café to have a farewell breakfast and pay. The train leaves in an hour, and Marek is to appear on the platform.
-goal Order a full breakfast, sit by the window, pay and say goodbye. You must not miss the train.
+scene The last day in Kraków. Early in the morning you walk into the café for a farewell breakfast. The waiter takes your order at the counter, and only then do you choose a table. The train leaves in an hour, and Marek is to appear on the platform.
+goal Order a full breakfast at the counter, then sit by the window, pay and say goodbye. You must not miss the train.
 win The waiter wishes you a good trip and hands you a box of cake „na drogę od pani Zofii”. You run to the station, and Marek is waiting there.
 partial You paid, but lost a lot of time on corrections. You run to the station at the last moment.
 fail The bill became a problem, and the waiter did not understand how much you had to pay. The train left without you.
@@ -224,7 +233,7 @@ desc Chapter 3: The conductor
 partner Konduktor | K
 scene The train has started. The conductor walks through the carriage checking tickets, and Marek sits a few rows away, waving at you.
 goal Show your ticket, choose a seat and get to Gdańsk without trouble.
-win The conductor returns your ticket with a smile: „Wszystko w porządku!” Marek makes room for you by the window and asks about your first impressions of Kraków.
+win The conductor returns your ticket with a smile: „Wszystko w porządku!” Marek moves to the free seat next to you and asks about your first impressions of Kraków.
 partial The conductor finally validated your ticket, but had to repeat himself several times. Marek helps you sit down.
 fail The conductor decided that you do not understand what is said to you. Only Marek checked your ticket, and you get a reprimand.
 t Dzień dobry! Pański bilet, proszę. | Hello! Your ticket, please. | Oto mój bilet. | Show your ticket. | „Oto” means “here is”; „mój” is “my” for a masculine noun.
@@ -261,7 +270,7 @@ w nazywa | calls; się nazywa = is called
 w Halina | Halina (first name)
 w nazywam | I call (nazywam się = my name is)
 w Paweł | Paweł (first name, Paul)
-t Tak, a słońce jest takie ciepłe! Jak się pan nazywa? Ja jestem Halina. | Yes, and the sun is so warm! What is your name? I am Halina. | Nazywam się Paweł. | Say what your name is. | „Nazywam się” means “my name is” (literally “I call myself”). | Jestem Paweł.
+t Tak, a słońce jest takie ciepłe! Jak się pan nazywa? Ja jestem Halina. | Yes, and the sun is so warm! What is your name? I am Halina. | Nazywam się Paweł. | Introduce yourself: your name is Paweł. | „Nazywam się” means “my name is” (literally “I call myself”). | Jestem Paweł.
 w ładne | pretty, nice (neuter)
 w mieszka | lives (mieszkać)
 w przyjechałem | I came, I arrived (male speaker)
@@ -646,7 +655,7 @@ w powrotem | return (instrumental: z powrotem = back)
 w bramy | gate (genitive of brama: do bramy = to the gate)
 w wehikułu | vehicle (genitive of wehikuł: wehikuł czasu = time machine)
 w samochodu | car (genitive of samochód)
-k Dobrze. Już jest późno. Dokąd teraz idziesz? | Good. It is late now. Where are you going now? | Idę z powrotem do bramy. | Idę do wehikułu czasu.; Idę do samochodu. | A time machine is the worst answer.; There is no car in 1450. The mayor would think you are lying.
+k Dobrze. Dokąd teraz idziesz? | Good. Where are you going now? | Idę z powrotem do bramy. | Idę do wehikułu czasu.; Idę do samochodu. | A time machine is the worst answer.; There is no car in 1450. The mayor would think you are lying.
 w idź | go! (imperative)
 e Dobrze, to idź. Szczęśliwej drogi! | Good, then go. Have a safe journey!
 
@@ -732,7 +741,7 @@ t Czy brał pan łapówki? | Did you take bribes? | Nie, nigdy nie brałem łap�
 w spojrzeć | to look
 w tych | these (genitive/locative plural)
 w ludzi | people (genitive plural)
-t Naprawdę? W takim razie proszę spojrzeć na to zdjęcie. Pan, pan Wróbel i koperta. | Really? Then look at this photo. You, Mr Wróbel and an envelope. | Nie znam tych ludzi. | Say you do not know these people. | „Tych ludzi” means “these people” (genitive after negation). |  | shift=-2
+t Naprawdę? W takim razie proszę spojrzeć na to zdjęcie. Pan, pan Wróbel i koperta. | Really? Then look at this photo. You, Mr Wróbel and an envelope. | To nie jestem ja. | Say that the person in the photo is not you. | „To nie jestem ja” means “that is not me”. |  | shift=-2
 w stare | old (neuter)
 w wyborcy | voters
 w zapominają | they forget (zapominać)
@@ -1020,7 +1029,7 @@ t Przepraszam! Czy jest pan pasażerem lotu do Warszawy? | Excuse me! Are you a 
 w zacznie | will begin (perfective)
 w zdążyć | to make it in time
 w zaczyna | begins
-t Tak, lot ma czterdzieści minut opóźnienia. Wejście na pokład zacznie się o jedenastej. | Yes, the flight is forty minutes late. Boarding begins at eleven. | Kiedy jest wejście na pokład? Muszę zdążyć na ślub. | Ask when boarding is and add that you are going to a wedding. | „Kiedy” means “when”; „muszę zdążyć” means “I must make it in time”. | Kiedy zaczyna się wejście na pokład? Lecę na ślub.
+t Tak, lot ma czterdzieści minut opóźnienia. | Yes, the flight is forty minutes late. | Kiedy jest wejście na pokład? Muszę zdążyć na ślub. | Ask when boarding is and add that you are going to a wedding. | „Kiedy” means “when”; „muszę zdążyć” means “I must make it in time”. | Kiedy zaczyna się wejście na pokład? Lecę na ślub.
 w musi | must (he/she/it; musi pan = you must)
 w przesiadać | to change (trains, planes); przesiadać się = to transfer
 w Warszawie | Warsaw (locative: w Warszawie = in Warsaw)
@@ -1067,7 +1076,8 @@ w będziemy | we will be
 t Oto pana kawa. Czy ma pan jakieś pytania? | Here is your coffee. Do you have any questions? | Tak, kiedy lądujemy w Warszawie? | Ask when you land in Warsaw. | „Kiedy” means “when”; „lądujemy” means “we land”. | Tak, kiedy będziemy w Warszawie?
 w przylot | arrival (of a flight)
 w paszportowa | passport (adjective, feminine)
-t Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualnie. | We land in ten minutes. Welcome to Warsaw! The arrival is on time. | Dziękuję! Gdzie jest kontrola paszportowa? | Thank her and ask where passport control is. | „Gdzie” means “where”.
+t Lądujemy za dziesięć minut. | We land in ten minutes. | Dziękuję! | Thank the flight attendant.
+t Witamy w Warszawie! Przylot jest punktualnie. | Welcome to Warsaw! The arrival is on time. | Dziękuję! Gdzie jest kontrola paszportowa? | The plane has landed. Say thank you and ask the flight attendant where passport control is. | „Gdzie” means “where”. |  | who=Captain
 w odbiór | pickup, collection
 w bagażu | luggage (genitive of bagaż)
 w cło | customs

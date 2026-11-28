@@ -9,7 +9,7 @@ Plik larps/<kurs>.txt (puste linie i # ignorowane):
   w Kellner | kelner | der | die Kellner | z czego składa się   nowe słowo (jak w bulk.py); samo „w słowo” = słowo już jest w kursie
   t bot | bot po polsku | odpowiedź ucznia | odpowiedź po polsku | dlaczego (opcjonalnie) | wariant ; wariant
   e bot | bot po polsku                                                              (zakończenie sceny)
-  opcje węzła (ostatnie pole t/d, przedostatnie o/k): gain=1 (dobra odpowiedź podnosi wiarygodność) loss=2 (zła obniża o 2) shift=-1 (zmiana po wejściu do węzła, niezależna od odpowiedzi)
+  opcje węzła (ostatnie pole t/d, przedostatnie o/k): gain=1 (dobra odpowiedź podnosi wiarygodność) loss=2 (zła obniża o 2) shift=-1 (zmiana po wejściu do węzła, niezależna od odpowiedzi) who=Graham (kwestię mówi inna osoba niż rozmówca poziomu; „_” zamiast spacji)
 Poziom może używać słów z poprzednich poziomów i z kursu. Pisze też plik DO-SPRAWDZENIA-larpy-<kurs>.md.
 """
 import os, re, sys
@@ -220,6 +220,8 @@ def build(cid):
                 for kv in (optp or "").split():
                     if "=" in kv and kv.split("=")[0] in ("gain", "loss", "shift"):
                         node[kv.split("=")[0]] = int(kv.split("=")[1])
+                    elif kv.startswith("who="):        # inna osoba w scenie: who=Graham, who=Mrs_Campbell („_” = spacja)
+                        node["who"] = kv[4:].replace("_", " ")
                 nodes[key] = node; order.append(key)
             if not order or not nodes[order[-1]].get("end"):
                 errors.append("poziom %d larpa %s: ostatni wiersz musi być „e” (zakończenie)" % (lv["n"], lp["id"]))

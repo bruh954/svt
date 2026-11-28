@@ -62,13 +62,21 @@ w valamit | coś (valami + -t: biernik)
 w ennyi | tyle, to wszystko
 t Kér még valamit? | Czy pan(i) chce jeszcze coś? | Nem, köszönöm, ennyi. | Odmów: to już wszystko. | „To wszystko” to ennyi.
 w szívesen | proszę bardzo; chętnie
-e Szívesen! | Proszę bardzo!
+w Vár | czeka (várni)
+w valakit | kogoś (valaki + -t)
+w barátomat | mojego przyjaciela (barát + -om + -at)
+w Gábort | Gábora (biernik)
+w várom | czekam na niego (várni, odmiana określona)
+w Gábor | Gábor (imię)
+w öné | pana, pani (dzierżawczo: az öné = pana)
+t Vár valakit? | Czy czeka pan(i) na kogoś? | Igen, a barátomat, Gábort várom. | Powiedz, że czekasz na kolegę Gábora. | Po „vár” stoi biernik: Gábort. | Igen, Gábort várom.
+e Gábor? Ez a levél az öné! | Gábor? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Gáborem
 scene Następnego ranka. Gábor czeka już przy stoliku, a kelner przyjmuje zamówienia. Gábor prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Gábor się śmieje: „Úgy beszélsz, mint egy budapesti!” Ciasto dla mamy zapakowane, a Gábor obiecuje pokazać ci jutro miasto.
+win Gábor się śmieje: „Úgy beszélsz, mint egy budapesti!” Ciasto dla mamy zapakowane, a Gábor przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Gábor musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Gábor dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w reggelizni | jeść śniadanie
@@ -108,7 +116,7 @@ e Szívesen! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Gábor pracuje, więc umówiłeś się z jego siostrą Réką. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Réka jest zachwycona: „Most már értem, miért beszél rólad Gábor annyit!” Zaprasza cię na wieczór do znajomych Gábora.
 partial Obiad się udał, ale Réka musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Réka patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Talán máskor.”
@@ -141,7 +149,7 @@ t Most kéri a tortát vagy később? | Czy chce pan(i) ciasto teraz, czy późn
 w rendben | dobrze, w porządku
 w elég | dość
 t Rendben. Még egy pohár vizet? | Dobrze. Jeszcze szklankę wody? | Nem, köszönöm. Elég lesz. | Grzecznie odmów: masz dość. | „Wystarczy” to elég lesz.
-e Szívesen! Mindjárt hozom. | Chętnie! Zaraz przyniosę.
+e Rendben. Jó étvágyat! | Dobrze. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Kovács asszony | K
@@ -191,8 +199,8 @@ e Szívesen! | Chętnie!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Budapeszcie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Gábor ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Budapeszcie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Gábor ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od pani Kovács”. Biegniesz na dworzec, a tam czeka Gábor.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -288,7 +296,7 @@ desc Rozdział 3: Konduktor
 partner Kalauz | K
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Gábor siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Debreczyna bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Minden rendben!” Gábor robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Budapesztu.
+win Konduktor oddaje bilet z uśmiechem: „Minden rendben!” Gábor przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Budapesztu.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Gábor pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Gábor, a ty dostajesz upomnienie.
 w jegyét | pana(i) bilet (jegy + -ét: biernik)
@@ -327,7 +335,7 @@ w Ilona | Ilona (imię)
 w hívják | nazywają (hívni); hogy hívják = jak się nazywa
 w nevem | moje imię (név + -em)
 w Pál | Pál (imię; Paweł)
-t Ugye? Én Ilona vagyok. Hogy hívják? | Prawda? Ja jestem Ilona. Jak Pan(i) się nazywa? | A nevem Pál. | Powiedz, jak się nazywasz. | „Nazywam się” to a nevem …, czyli „moje imię to …”. | Pál vagyok.
+t Ugye? Én Ilona vagyok. Hogy hívják? | Prawda? Ja jestem Ilona. Jak Pan(i) się nazywa? | A nevem Pál. | Przedstaw się: masz na imię Pál. | „Nazywam się” to a nevem …, czyli „moje imię to …”. | Pál vagyok.
 w név | imię; nazwa
 w lakik | mieszka (lakni)
 w közelben | w pobliżu
@@ -692,7 +700,7 @@ w polgármester | burmistrz; wójt
 w akar | chce (akarni)
 w téged | ciebie
 w veled | z tobą
-t Keleti divat, értem. A polgármester látni akar téged. Jössz velem? | Z Wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną? | Igen, megyek veled. | Zgódź się i idź z nią. | „Idę z tobą” to megyek veled (końcówka -vel + osoba: veled).
+t Keleti divat, értem. A polgármester látni akar téged. Jössz velem? | Ze wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną? | Igen, megyek veled. | Zgódź się i idź z nią. | „Idę z tobą” to megyek veled (końcówka -vel + osoba: veled).
 w gyere | chodź (jönni)
 w városháza | ratusz
 e Akkor gyere! A városháza ott van. | No to chodź! Ratusz jest tam.
@@ -736,7 +744,7 @@ w Visszamegyek | wracam (visszamenni)
 w kapuhoz | do bramy (kapu + -hoz)
 w időgéphez | do wehikułu czasu (időgép + -hez)
 w autóhoz | do samochodu (autó + -hoz)
-k Jó. Már késő van. Hová mész most? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Visszamegyek a kapuhoz. | Az időgéphez megyek.; Az autóhoz megyek. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
+k Jó. Hová mész most? | Dobrze. Dokąd teraz idziesz? | Visszamegyek a kapuhoz. | Az időgéphez megyek.; Az autóhoz megyek. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
 w menj | idź (menni)
 e Jó, akkor menj. Jó utat! | Dobrze, to idź. Szczęśliwej podróży!
 
@@ -823,7 +831,7 @@ w látható | widać; widoczny
 w rajta | na nim, na tym
 w ezeket | te (biernik l. mn. od ez)
 w embereket | ludzi (ember + -eket: biernik l. mn.)
-t Lovas asszony mutat egy fényképet. Ön, Madarász úr és egy boríték látható rajta. | Pani Lovas pokazuje zdjęcie. Widać na nim Pana(ią), pana Madarásza i kopertę. | Nem ismerem ezeket az embereket. | Powiedz, że nie znasz tych ludzi. | „Ci ludzie” to ezek az emberek, w bierniku ezeket az embereket. | | shift=-2
+t Lovas asszony mutat egy fényképet. Ön, Madarász úr és egy boríték látható rajta. | Pani Lovas pokazuje zdjęcie. Widać na nim Pana(ią), pana Madarásza i kopertę. | Ez nem én vagyok. | Powiedz, że na zdjęciu wcale nie ma ciebie. | „Nem” stoi przed tym, co przeczysz: nem én.
 w szavazók | wyborcy
 w hamar | szybko
 w elfelejtik | zapomną to (elfelejteni)
@@ -989,7 +997,7 @@ desc Szczebel 6: premier
 partner Mezei asszony | M
 scene Debata finałowa w telewizji. Kandydujesz na premiera (miniszterelnök). Naprzeciw stoi pani Mezei z partii „Új Őszinteség” i jej teczka z „Kakukk-akta”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Madarásza leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Madarásza leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Pani Mezei kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „A jelölt hazudik.”
 w vitán | na debacie (vita + -n)
@@ -1133,7 +1141,7 @@ w járatom | mój lot (járat + -om)
 t Elnézést! Ön a varsói járat utasa? | Przepraszam! Czy jest Pan(i) pasażerem lotu do Warszawy? | Igen, késik a járatom, ugye? | Potwierdź i zapytaj, czy twój lot jest spóźniony. | „Spóźnia się” to késik; „ugye?” na końcu znaczy „prawda?”.
 w beszállás | wejście na pokład, boarding
 w kezdődik | zaczyna się (kezdődni)
-t Igen, a járat negyven percet késik. A beszállás tizenegykor kezdődik. | Tak, lot ma czterdzieści minut spóźnienia. Wejście na pokład zacznie się o jedenastej. | Mikor kezdődik a beszállás? Esküvőre megyek. | Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub. | Pytanie o czas zaczyna się od mikor: mikor kezdődik a beszállás?
+t Igen, a járat negyven percet késik. | Tak, lot ma czterdzieści minut spóźnienia. | Mikor kezdődik a beszállás? Esküvőre megyek. | Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub. | Pytanie o czas zaczyna się od mikor: mikor kezdődik a beszállás?
 w szállnia | że musi się przesiąść (szállni + -nia)
 w Varsóban | w Warszawie (Varsó + -ban)
 w közvetlenül | bezpośrednio
@@ -1186,7 +1194,8 @@ w leszállunk | wylądujemy, wysiądziemy (leszállni)
 w érkezés | przylot, przyjazd
 w pontos | punktualny
 w útlevél-ellenőrzés | kontrola paszportowa
-t Tíz perc múlva leszállunk. Üdvözöljük Varsóban! Az érkezés pontos. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Köszönöm! Hol van az útlevél-ellenőrzés, kérem? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od hol: hol van az útlevél-ellenőrzés?
+t Tíz perc múlva leszállunk. | Lądujemy za dziesięć minut. | Köszönöm! | Podziękuj stewardesie.
+t Üdvözöljük Varsóban! Az érkezés pontos. | Witamy w Warszawie! Przylot jest punktualny. | Köszönöm! Hol van az útlevél-ellenőrzés, kérem? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od hol: hol van az útlevél-ellenőrzés? |  | who=Kapitan
 w Utána | potem, po tym
 w poggyászkiadó | odbiór bagażu
 w aztán | potem

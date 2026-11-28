@@ -63,13 +63,18 @@ w Tasse | filiżanka | die | die Tassen
 t Hier ist Ihr Kaffee und Ihr Brötchen. Guten Appetit! | Oto Pana kawa i bułka. Smacznego! | Danke schön! | Podziękuj kelnerowi. | Dziękujesz: danke schön.
 w alles | wszystko
 t Möchten Sie noch etwas? | Czy coś jeszcze? | Nein, danke, das ist alles. | Odmów: to już wszystko. | „To wszystko” to das ist alles.
-e Bitte schön! | Proszę bardzo!
+w jemanden | kogoś (biernik od jemand)
+w warte | czekam (warten)
+w meinen | mojego (biernik r. męskiego)
+w Klaus | Klaus (imię)
+t Warten Sie auf jemanden? | Czy czeka Pan na kogoś? | Ja, ich warte auf meinen Freund Klaus. | Powiedz, że czekasz na kolegę Klausa. | „Czekać na” to warten auf + biernik. | Ja, ich warte auf Klaus.
+e Klaus? Dieser Brief ist für Sie! | Klaus? Ten list jest dla Pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank
 desc Rozdział 2: Śniadanie z Klausem
 scene Następnego ranka. Klaus czeka już przy stoliku, a kelner przyjmuje zamówienia. Klaus prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.
 goal Zamów śniadanie i kup ciasto dla swojej mamy.
-win Klaus się śmieje: „Du sprichst ja wie ein Berliner!” Ciasto dla mamy zapakowane, a Klaus obiecuje pokazać ci jutro miasto.
+win Klaus się śmieje: „Du sprichst ja wie ein Berliner!” Ciasto dla mamy zapakowane, a Klaus przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą.
 partial Śniadanie jest, ciasto też, ale Klaus musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam.
 fail Pomyliłeś zamówienia i Klaus dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 w frühstücken | jeść śniadanie
@@ -103,7 +108,7 @@ e Bitte schön! | Proszę bardzo!
 @level 3 | Stolik, pytania i cena | patience=5 typed=0.5 extra=3 hint=bank
 desc Rozdział 3: Stolik dla dwóch
 scene Po południu. Klaus pracuje, więc umówiłeś się z jego siostrą Anną. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.
-goal Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.
+goal Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.
 win Anna jest zachwycona: „Jetzt verstehe ich, warum Klaus so von dir spricht!” Zaprasza cię na wieczór do znajomych Klausa.
 partial Obiad się udał, ale Anna musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne.
 fail Nie dogadałeś się z kelnerem, a Anna patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Vielleicht ein anderes Mal.”
@@ -134,7 +139,7 @@ w später | później
 t Möchten Sie den Kuchen jetzt oder später? | Czy chce Pan ciasto teraz, czy później? | Ich möchte den Kuchen später. | Powiedz, że ciasto chcesz później. | Po „möchte” biernik: den Kuchen.
 w genug | dość
 t Natürlich. Noch ein Glas Wasser? | Oczywiście. Jeszcze szklankę wody? | Nein, danke. Ich habe genug. | Grzecznie odmów: masz dość. | „Mam dość” to ich habe genug.
-e Gern! Einen Moment, bitte. | Chętnie! Chwileczkę.
+e Natürlich. Guten Appetit! | Oczywiście. Smacznego!
 
 @level 4 | Rozmowa przy stole | patience=5 typed=0.75 extra=4 hint=letters
 partner Frau Weber | W
@@ -166,13 +171,13 @@ w heiß | gorący
 t Wie finden Sie die Suppe? | Jak Panu smakuje zupa? | Die Suppe ist sehr gut, aber ein bisschen heiß. | Pochwal zupę, ale zaznacz, że jest gorąca. | „Trochę” to ein bisschen.
 t Möchten Sie noch ein Bier? | Czy chce Pan jeszcze piwo? | Nein, danke, ich trinke jetzt einen Kaffee. | Odmów i powiedz, że teraz pijesz kawę. | Kaffee jest męski, więc biernik: einen Kaffee.
 t Sind Sie Student? | Czy jest Pan studentem? | Nein, ich bin Lehrer. | Zaprzecz: jesteś nauczycielem. | Po „sein” (bin) w niemieckim nie ma rodzajnika przy zawodzie: ich bin Lehrer.
-t Natürlich. Sonst noch etwas? | Oczywiście. Czy coś jeszcze? | Nein, danke, das ist alles. | Odmów: to wszystko. | „To wszystko” to das ist alles.
+t Das ist schön! Sonst noch etwas? | To ładnie! Czy coś jeszcze? | Nein, danke, das ist alles. | Odmów: to wszystko. | „To wszystko” to das ist alles.
 e Einen Moment, bitte! | Chwileczkę!
 
 @level 5 | Pełna wizyta i rachunek | patience=4 typed=1 extra=0 hint=none reward=25
 desc Rozdział 5: Rachunek i pożegnanie
-scene Ostatni dzień w Berlinie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Klaus ma pojawić się na peronie.
-goal Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
+scene Ostatni dzień w Berlinie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Klaus ma pojawić się na peronie.
+goal Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.
 win Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Frau Weber”. Biegniesz na dworzec, a tam czeka Klaus.
 partial Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili.
 fail Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
@@ -272,7 +277,7 @@ desc Rozdział 3: Konduktor
 partner Schaffner | S
 scene Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Klaus siedzi kilka rzędów dalej i macha do ciebie.
 goal Pokaż bilet, wybierz miejsce i dojedź do Monachium bez kłopotów.
-win Konduktor oddaje bilet z uśmiechem: „Alles in Ordnung!” Klaus robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Berlina.
+win Konduktor oddaje bilet z uśmiechem: „Alles in Ordnung!” Klaus przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Berlina.
 partial Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Klaus pomaga ci usiąść.
 fail Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Klaus, a ty dostajesz upomnienie.
 w Verspätung | spóźnienie | die | die Verspätungen
@@ -313,7 +318,7 @@ t Guten Tag, junger Mann! Das Wetter ist heute schön, nicht wahr? | Dzień dobr
 w Gerda | Gerda (imię)
 w heiße | nazywam się (heißen)
 w Paul | Paweł (imię)
-t Sehr schön! Wie heißen Sie? Ich bin Gerda. | Bardzo ładnie! Jak się Pan nazywa? Ja jestem Gerda. | Ich heiße Paul. | Powiedz, jak się nazywasz. | „Nazywam się” to ich heiße. | Ich bin Paul.
+t Sehr schön! Wie heißen Sie? Ich bin Gerda. | Bardzo ładnie! Jak się Pan nazywa? Ja jestem Gerda. | Ich heiße Paul. | Przedstaw się: masz na imię Paul. | „Nazywam się” to ich heiße. | Ich bin Paul.
 w schöner | ładne (schön)
 w wohne | mieszkam (wohnen)
 t Paul! Das ist ein schöner Name. Wohnen Sie hier? | Paul! To ładne imię. Mieszka Pan tutaj? | Nein, ich wohne nicht hier. Ich komme aus Polen. | Zaprzecz i powiedz, że jesteś z Polski. | „Nie” przed czasownikiem to nein, a „nicht” zaprzecza czasownikowi: ich wohne nicht hier.
@@ -652,7 +657,7 @@ w Bürgermeister | burmistrz | der | die Bürgermeister
 w Rathaus | ratusz | das | die Rathäuser
 w mitkommen | iść razem
 w komm | chodź, idę (kommen)
-t Aus dem Osten, so. Der Bürgermeister möchte dich sehen. Kommst du mit? | Z Wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną? | Ja, ich komme mit. | Zgódź się i idź z nią. | „Idę z tobą” to ich komme mit (cząstka mit na końcu).
+t Aus dem Osten, so. Der Bürgermeister möchte dich sehen. Kommst du mit? | Ze wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną? | Ja, ich komme mit. | Zgódź się i idź z nią. | „Idę z tobą” to ich komme mit (cząstka mit na końcu).
 e Dann komm! Das Rathaus ist dort. | No to chodź! Ratusz jest tam. | 
 
 @level 4 | Burmistrz | patience=4 typed=0.5 extra=4 hint=letters reward=25
@@ -697,7 +702,7 @@ k Gut. Man sagt, du hast einen Zauberkasten. Ist das wahr? | Dobrze. Mówią, ż
 w zurück | z powrotem
 w gehen
 w Zeit | czas | die | die Zeiten
-k Gut. Es ist schon spät. Wohin gehst du jetzt? | Dobrze. Jest już późno. Dokąd teraz idziesz? | Ich gehe zurück zum Tor. | Ich gehe zur Zeitmaschine.; Ich gehe zum Auto. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
+k Gut. Wohin gehst du jetzt? | Dobrze. Dokąd teraz idziesz? | Ich gehe zurück zum Tor. | Ich gehe zur Zeitmaschine.; Ich gehe zum Auto. | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz.
 w geh | idź (gehen)
 e Gut, dann geh. Gute Reise! | Dobrze, to idź. Szczęśliwej podróży! | 
 
@@ -784,7 +789,7 @@ w Leute | ludzie | die | –
 w Ritter | Ritter (nazwisko dziennikarki)
 w zeigt | pokazuje (zeigen)
 w diese | te, ci
-t Frau Ritter zeigt ein Foto. Dort sind Sie, Herr Vogel und ein Umschlag. | Frau Ritter pokazuje zdjęcie. Widać na nim Pana, pana Vogla i kopertę. | Ich kenne diese Leute nicht. | Powiedz, że nie znasz tych ludzi. | „Diese Leute” = ci ludzie; „nicht” stoi na końcu. | | shift=-2
+t Frau Ritter zeigt ein Foto. Dort sind Sie, Herr Vogel und ein Umschlag. | Frau Ritter pokazuje zdjęcie. Widać na nim Pana, pana Vogla i kopertę. | Das bin ich nicht. | Powiedz, że na zdjęciu wcale nie ma ciebie. | Czasownik zgadza się z ich: das bin ich.
 t Das Foto ist alt. Die Wähler vergessen das bald. | Zdjęcie jest stare. Wyborcy szybko o tym zapomną. | Das Foto ist nicht wichtig. | Zlekceważ zdjęcie: nie jest ważne. | „Wichtig” = ważny; zaprzeczenie przymiotnika: nicht wichtig. | | shift=+2
 w Zeuge | świadek | der | die Zeugen
 w Zeugin | świadkini | die | die Zeuginnen
@@ -840,7 +845,7 @@ w Bestechung | przekupstwo, korupcja | die | –
 t Herr Vogel sagt, er hat Ihnen einen Umschlag gegeben. | Pan Vogel mówi, że dał Panu kopertę. | Das ist eine Lüge! Ich habe nie einen Umschlag genommen. | Zaprzecz: to kłamstwo, nigdy nie wziąłeś koperty. | Biernik: einen Umschlag (męski). Perfekt: ich habe … genommen. | Das ist eine Lüge! Ich habe nie einen Umschlag genommen. | shift=-2 loss=2
 w einmal | raz
 w Eid | przysięga | der | die Eide
-d Dann sagen Sie es noch einmal, unter Eid. Haben Sie Geld von Herrn Vogel genommen? | A więc powiedz to jeszcze raz pod przysięgą: czy wziął Pan pieniądze od pana Vogla? | Nein, ich habe kein Geld von Herrn Vogel genommen. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy. | „Kein Geld” = żadnych pieniędzy; „von Herrn Vogel” = od pana Vogla (celownik: Herrn). Jedna wpadka i koniec.
+d Dann sagen Sie es noch einmal, unter Eid. Haben Sie Geld von Herrn Vogel genommen? | Proszę więc powtórzyć pod przysięgą: czy wziął Pan pieniądze od pana Vogla? | Nein, ich habe kein Geld von Herrn Vogel genommen. | Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy. | „Kein Geld” = żadnych pieniędzy; „von Herrn Vogel” = od pana Vogla (celownik: Herrn). Jedna wpadka i koniec.
 e Gut. Sie sind Bürgermeister. Ich habe keine Fragen mehr. | Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.
 
 @level 4 | Abgeordneter | patience=4 cap=6 typed=0.6 extra=2 hint=letters
@@ -938,7 +943,7 @@ desc Szczebel 6: kanclerz
 partner Frau Eichhorn | E
 scene Debata finałowa w telewizji. Kandydujesz na kanclerza (Kanzler). Naprzeciw stoi Frau Eichhorn z partii „Neue Ehrlichkeit” i jej teczka z „Akte Kuckuck”. Cały kraj ogląda.
 goal Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.
-win Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz kanclerzem, a koperta pana Vogla leży gdzieś na dnie szuflady.
+win Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz kanclerzem, a koperta pana Vogla leży gdzieś na dnie szuflady.
 partial Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”.
 fail Frau Eichhorn kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Der Kandidat lügt.”
 w Kanzler | kanclerz | der | die Kanzler
@@ -1091,7 +1096,7 @@ t Entschuldigung! Sind Sie Passagier von dem Flug nach Warschau? | Przepraszam! 
 w Boarding | wejście na pokład | das | –
 w Minute | minuta | die | die Minuten
 w beginnt | zaczyna się (beginnen)
-t Ja, der Flug hat vierzig Minuten Verspätung. Das Boarding beginnt um elf Uhr. | Tak, lot ma czterdzieści minut spóźnienia. Wejście na pokład zacznie się o jedenastej. | Wann ist das Boarding? Ich muss zu einer Hochzeit. | Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub. | Pytanie o czas zaczyna się od wann: wann ist das Boarding?
+t Ja, der Flug hat vierzig Minuten Verspätung. | Tak, lot ma czterdzieści minut spóźnienia. | Wann ist das Boarding? Ich muss zu einer Hochzeit. | Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub. | Pytanie o czas zaczyna się od wann: wann ist das Boarding?
 w umsteigen | przesiadać się
 w direkt | bezpośrednio
 t Eine Hochzeit, wie schön! Das Boarding ist um elf Uhr. Müssen Sie in Warschau umsteigen? | Ślub, jak miło! Boarding jest o jedenastej. Czy musi Pan się przesiadać w Warszawie? | Nein, ich fliege direkt nach Warschau. | Odpowiedz, że nie, lecisz bezpośrednio. | „Bezpośrednio” to direkt.
@@ -1141,7 +1146,8 @@ t Hier ist Ihr Kaffee. Bitte, was möchten Sie noch wissen? | Oto Pana kawa. Czy
 w Passkontrolle | kontrola paszportowa | die | die Passkontrollen | Pass (paszport) + Kontrolle (kontrola)
 w Gepäckband | taśma bagażowa | das | die Gepäckbänder | Gepäck (bagaż) + Band (taśma)
 w Zoll | cło, urząd celny | der | –
-t Wir landen in zehn Minuten. Willkommen in Warschau! Die Ankunft ist pünktlich. | Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny. | Danke! Wo ist die Passkontrolle, bitte? | Podziękuj i zapytaj, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od wo: wo ist die Passkontrolle?
+t Wir landen in zehn Minuten. | Lądujemy za dziesięć minut. | Danke! | Podziękuj stewardesie.
+t Willkommen in Warschau! Die Ankunft ist pünktlich. | Witamy w Warszawie! Przylot jest punktualny. | Danke! Wo ist die Passkontrolle, bitte? | Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa. | Pytanie o miejsce zaczyna się od wo: wo ist die Passkontrolle? |  | who=Kapitan
 w Danach | potem
 w zuerst | najpierw
 k Die Passkontrolle ist links. Danach kommt das Gepäckband und dann der Zoll. Wohin gehen Sie zuerst? | Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw? | Zuerst gehe ich zur Passkontrolle. | Zuerst gehe ich zum Zoll.; Zuerst gehe ich zum Gepäckband. | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej.
@@ -1896,7 +1902,7 @@ w deinen|twoją, twojego (biernik)
 w Augen|oczy (liczba mnoga od Auge)
 w verschwiegen|zataiłam, zatajony (od verschweigen)
 w gar|wcale (gar nicht)
-o Hm. Und doch bist du nicht ehrlich zu mir, oder? Ich sehe es in deinen Augen. | Hm. A jednak nie jesteś ze mną szczera, prawda? Widzę to w twoich oczach. jesteś ze mną szczera, prawda? Widzę to w twoich oczach. | Doch, ich bin nur sehr müde. | Ja, ich habe dir etwas verschwiegen.; Nein, ich bin gar nicht müde. | Spokojnie powtarzasz wersję ze zmęczeniem.; Przyznanie się teraz zdradziłoby wszystko.; Przeczysz sama sobie, bo przed chwilą mówiłaś, że jesteś zmęczona. | gain=1
+o Hm. Und doch bist du nicht ehrlich zu mir, oder? Ich sehe es in deinen Augen. | Hm. A jednak nie jesteś ze mną szczera, prawda? Widzę to w twoich oczach. | Doch, ich bin nur sehr müde. | Ja, ich habe dir etwas verschwiegen.; Nein, ich bin gar nicht müde. | Spokojnie powtarzasz wersję ze zmęczeniem.; Przyznanie się teraz zdradziłoby wszystko.; Przeczysz sama sobie, bo przed chwilą mówiłaś, że jesteś zmęczona. | gain=1
 w Lukas|Lukas (imię męża)
 w Schlaf|sen|der|–
 t Gut, ich glaube dir. Gute Nacht, Clara. Schlaf gut. | Dobrze, wierzę ci. Dobranoc, Claro. Śpij dobrze. | Gute Nacht, Lukas. Komm bald wieder. | Życz mu dobrej nocy i poproś, by szybko wrócił. | „Bald” = wkrótce; „wieder” = z powrotem. | | shift=+1
@@ -1989,10 +1995,13 @@ w dorthin|tam (kierunek)
 o Danke, Clara. Morgen zeige ich dir den Keller. Wir gehen zusammen. Möchtest du das? | Dziękuję, Claro. Jutro pokażę ci piwnicę. Pójdziemy razem. Chcesz tego? | Ja, aber mit dir und mit einer Lampe. | Nein, ich gehe nie wieder dorthin.; Nein, ich möchte lieber allein gehen. | Razem z Lukasem i z lampą to rozsądny plan.; Całkowita odmowa pokazuje, że nadal się boisz.; Sama w piwnicy to dokładnie to, przed czym Lukas cię ostrzegał. | gain=1
 w verschwunden|zniknął (od verschwinden)
 w andere|inna, inny
-t Natürlich, mit einer Lampe. Der Arzt ist seit gestern verschwunden. Aber das ist eine andere Geschichte. | Oczywiście, z lampą. Lekarz zniknął od wczoraj. Ale to inna historia. | Gut. Jetzt bin ich nicht mehr allein. | Powiedz, że teraz nie jesteś już sama. | „Nicht mehr” = już nie. | | shift=+2
+w flieht | ucieka (fliehen)
+t Natürlich, mit einer Lampe. Und ich bleibe bei dir. | Oczywiście, z lampą. I zostanę przy tobie. | Gut. Jetzt bin ich nicht mehr allein. | Powiedz, że teraz nie jesteś już sama. | „Nicht mehr” = już nie. | | shift=+2
+t Gnädige Frau! Herr von Hohenstein! Der Doktor ist verschwunden. Er flieht im Regen! | Łaskawa Pani! Panie von Hohenstein! Doktor zniknął. Ucieka w deszczu! | Lukas, wir müssen ihn finden! | Do biblioteki wbiega Greta. Powiedz Lukasowi, że musicie znaleźć lekarza. | „Musimy” to wir müssen; czasownik finden idzie na koniec. |  | who=Greta
 w des | tego (dopełniacz, np. des Morgens)
 w Morgens | poranka (dopełniacz od Morgen)
-e Der Sturm ist vorbei. Im Fenster siehst du das erste Licht des Morgens. | Burza ustała. W oknie widać pierwsze światło poranka.
+w seinen | swój, jego (biernik r. męskiego)
+e Lukas nimmt seinen Mantel. Der Sturm ist vorbei, und im Fenster siehst du das erste Licht des Morgens. | Lukas bierze płaszcz. Burza ustała, a w oknie widać pierwsze światło poranka.
 
 
 @level 21 | Prawda o lekarzu | after=20 patience=3 cap=6 typed=1 extra=2 hint=none reward=40
@@ -2640,7 +2649,7 @@ t Das ist unmöglich. Die Tore sind zu. Wie ist das geschehen? | To niemożliwe.
 w Wunder | cud | das | die Wunder
 w Göttin | bogini | die | die Göttinnen
 w Sünde | grzech | die | die Sünden
-o Nein, es war Žemyna! Die Erde hat dich gerettet, Wojciech! | Nie, to była Žemyna! Ziemia cię uratowała, Wojciechu! | Ich weiß nicht, wer es war. Ich danke Gott und der Erde. | Es gibt keine Wunder, Aldona.; Žemyna ist eine Göttin, das ist Sünde. | Nie obrażasz ani Aldony, ani księdza.; Aldona wierzy w cud, więc nie wolno z niej drwić.; Ksiądz Andrzej by się zagniewał. | gain=1
+o Nein, es war Žemyna! Die Erde hat dich gerettet, Wojciech! | Nie, to była Žemyna! Ziemia cię uratowała, Wojciechu! | Ich weiß nicht, wer es war. Ich danke Gott und der Erde. | Es gibt keine Wunder, Aldona.; Žemyna ist eine Göttin, das ist Sünde. | Nie obrażasz ani Aldony, ani księdza.; Aldona wierzy w cud, więc nie wolno z niej drwić.; Ksiądz Andrzej by się zagniewał. | gain=1 who=Aldona
 w angenommen | przyjęła (annehmen)
 w geboren | urodzoną (gebären)
 w Gedanke | myśl | der | die Gedanken
@@ -2651,12 +2660,12 @@ w sagte | powiedział (sagen)
 w Schau | spójrz (schauen)
 w geschaut | wyjrzałaś, spojrzałaś (schauen)
 w finde | uważam, uznaję (finden)
-t Ja, das finde ich auch. Ich glaube dir, Wojciech. Ich habe geträumt, dass ein Engel kam und sagte: Schau aus dem Fenster. | Tak, ja też tak uważam. Wierzę ci, Wojciechu. Śniło mi się, że przyszedł anioł i powiedział: Wyjrzyj przez okno. | Danke, dass du aus dem Fenster geschaut hast. | Podziękuj jej, że wyjrzała przez okno.
+t Ja, das finde ich auch. Ich glaube dir, Wojciech. Ich habe geträumt, dass ein Engel kam und sagte: Schau aus dem Fenster. | Tak, ja też tak uważam. Wierzę ci, Wojciechu. Śniło mi się, że przyszedł anioł i powiedział: Wyjrzyj przez okno. | Danke, dass du aus dem Fenster geschaut hast. | Podziękuj jej, że wyjrzała przez okno. |  |  | who=Aldona
 w Heiligkeit | świętość | die | –
 w Firmung | bierzmowanie | die | die Firmungen
 w freue | cieszę się (sich freuen)
 w helfe | pomagam (helfen)
-t Gern, Wojciech. Ich weiß, dass dich die Heiligkeit gerettet hat. Ich möchte die Firmung bekommen. | Proszę bardzo, Wojciechu. Wiem, że uratowała cię świętość. Chcę przyjąć bierzmowanie. | Ich freue mich für dich, Aldona. Ich helfe dir. | Powiedz, że cieszysz się z jej planu, i zaoferuj pomoc.
+t Gern, Wojciech. Ich weiß, dass dich die Heiligkeit gerettet hat. Ich möchte die Firmung bekommen. | Proszę bardzo, Wojciechu. Wiem, że uratowała cię świętość. Chcę przyjąć bierzmowanie. | Ich freue mich für dich, Aldona. Ich helfe dir. | Powiedz, że cieszysz się z jej planu, i zaoferuj pomoc. |  |  | who=Aldona
 e Andrzej geht zum Hochmeister. Du bleibst mit Aldona im Hof und wartest. Die Sonne steht schon hoch über der Nogat. | Andrzej idzie do Wielkiego Mistrza. Ty zostajesz z Aldoną na dziedzińcu i czekasz. Słońce stoi już wysoko nad Nogatem.
 
 @level 17 | Zgoda Wielkiego Mistrza | patience=3 cap=6 typed=0.65 extra=2 hint=letters
@@ -3224,16 +3233,16 @@ e Denre schließt die Augen. Draußen schlagen die Soldaten die Trommeln. | Denr
 
 @level 4 | Lato: bogowie odchodzą | patience=4 cap=6 typed=0.2 extra=2 hint=bank
 desc Rozdział 3: Mika i odchodzący bogowie
-scene Lato, upał. Mika siedzi pod starą lipą, tak jak mówił Denre. Jaśmina przychodzi do niej, żeby poznać prawdę o bogach.
+scene Lato, upał. Mika siedzi pod starą lipą, tak jak mówiła Denre. Jaśmina przychodzi do niej, żeby poznać prawdę o bogach.
 goal Wysłuchaj Miki i zapytaj o to, czego nie rozumiesz.
 partner Mika | M
 win Mika patrzy w niebo, a liście lipy drżą. Wiesz już, że bogowie odchodzą, i nie boisz się pytać dalej.
 partial Zrozumiałaś tylko część słów Miki, ale to wystarczy, żeby się niepokoić. Wrócisz do niej jeszcze.
 fail Mika milknie i odwraca wzrok. Jeszcze nie jesteś gotowa na tę rozmowę.
 w gestorben | umarł (sterben)
-t Du bist gekommen, wie Denre gesagt hat. Setz dich. | Przyszłaś, jak mówił Denre. Usiądź. | Ich bin hier, Mika. Denre ist gestorben. | Powiedz, że jesteś, i że Denre umarł. | „Umarł” to ist gestorben.
+t Du bist gekommen, wie Denre gesagt hat. Setz dich. | Przyszłaś, jak mówiła Denre. Usiądź. | Ich bin hier, Mika. Denre ist gestorben. | Powiedz, że jesteś, i że Denre umarła. | „Umarła” to ist gestorben.
 w gespürt | poczułam (spüren)
-t Ich weiß. Ich habe es gespürt. Er war ein guter Mensch. | Wiem. Poczułam to. Był dobrym człowiekiem. | Ja, er war immer gut zu mir. | Przytaknij: zawsze był dla ciebie dobry. | „Był” to er war. | | gain=1
+t Ich weiß. Ich habe es gespürt. Sie war eine gute Göttin. | Wiem. Poczułam to. Była dobrą boginią. | Ja, sie war immer gut zu mir. | Przytaknij: zawsze była dla ciebie dobra. | „Była” to sie war. | | gain=1
 w verlassen | opuszczają (verlassen)
 t Das glaube ich dir. Hör zu. Die Götter verlassen unser Land. Viele sind schon weg. | Wierzę ci. Posłuchaj: bogowie opuszczają naszą ziemię. Wielu już odeszło. | Wie bitte? Warum gehen sie? | Zdziw się i zapytaj, dlaczego odchodzą. | „Jak?” to wie bitte?
 w betet | modli się (beten)
@@ -3342,10 +3351,10 @@ t Sehr gut! Es ist ein Junge! Er lebt! Wie soll er heißen? | Bardzo dobrze! To 
 w starker | mocny (stark)
 w Bruders | brata (Bruder)
 w Segen | błogosławieństwo | der | –
-t Ein starker Name. Er hat die Augen meines Bruders. Rehen sagt leise. Dieses Kind ist ein Segen für das Land. | Mocne imię. Ma oczy mojego brata. Rehen mówi cicho. To dziecko jest błogosławieństwem dla ziemi. | Danke, Rehen. Bleib bei uns. | Podziękuj i poproś Rehena, żeby został z wami. | „Zostań z nami” to bleib bei uns.
+t Ein starker Name. Dieses Kind ist ein Segen für das Land. | Mocne imię. To dziecko jest błogosławieństwem dla ziemi. | Danke, Rehen. Bleib bei uns. | Podziękuj i poproś Rehena, żeby został z wami. | „Zostań z nami” to bleib bei uns. |  | who=Rehen
 w pass | uważaj (aufpassen)
 w Jungen | chłopca (Junge)
-t Rehen ist alt. Er sagt leise. Ich kann nicht bleiben. Meine Zeit ist gekommen. Pass auf den Jungen auf. | Rehen jest stary. Mówi cicho. Nie mogę zostać. Moja pora nadeszła. Pilnuj chłopca. | Ich verspreche es dir, Rehen. | Obiecaj mu, że będziesz pilnować syna. | „Obiecuję ci” to ich verspreche es dir. | | gain=1
+t Ich bin alt. Ich kann nicht bleiben. Meine Zeit ist gekommen. Pass auf den Jungen auf. | Jestem stary. Nie mogę zostać. Moja pora nadeszła. Pilnuj chłopca. | Ich verspreche es dir, Rehen. | Obiecaj mu, że będziesz pilnować syna. | „Obiecuję ci” to ich verspreche es dir. | | gain=1 | who=Rehen
 w friedlich | spokojnie
 t Er ist ruhig. Rehen hat die Augen geschlossen. Er ist friedlich gegangen. | Jest spokojny. Rehen zamknął oczy. Odszedł spokojnie. | Ich bin froh, dass ihr beide bei mir seid. | Powiedz, że cieszysz się, że oboje jesteście przy tobie. | „Cieszę się, że” to ich bin froh, dass. | | shift=-1
 w Herbstwind | jesienny wiatr | der | –
@@ -3399,13 +3408,13 @@ w verloren | zgubiony (verlieren)
 w Hilfe | pomoc | die | –
 k Das ist gut. Aber hörst du das? Jemand folgt uns. Das ist Tammuz. Wenn er uns findet, sind wir verloren. | To dobrze. Ale słyszysz to? Ktoś nas śledzi. To Tammuz. Jeśli nas znajdzie, jesteśmy zgubieni. | Wir müssen uns verstecken. Hinter die Felsen! | Wir rufen laut um Hilfe.; Wir bleiben auf dem Weg stehen. | Za skałami da się schować; głośne wołanie albo stanie na ścieżce zdradzi was Tammuzowi.
 w Landes | ziemi (Land, dopełniacz)
-k Ja, schnell hinter die Felsen! Er ist ganz nah! Er ruft laut. Das Kind ist der König des Landes! | Tak, szybko za skały! Jest bardzo blisko! Woła głośno. Dziecko jest królem tej ziemi! | Still! Wir bewegen uns nicht. | Hier sind wir! Nimm uns!; Er soll ruhig kommen. | W ukryciu ruch i hałas zdradzają. Najlepiej milczeć.; Jeśli pozwolisz mu przyjść, znajdzie dziecko.
+k Ja, schnell hinter die Felsen! Er ist ganz nah! Er ruft laut: Das Kind ist der König des Landes! | Tak, szybko za skały! Jest bardzo blisko! Woła głośno: Dziecko jest królem tej ziemi! | Still! Wir bewegen uns nicht. | Hier sind wir! Nimm uns!; Er soll ruhig kommen. | W ukryciu ruch i hałas zdradzają. Najlepiej milczeć.; Jeśli pozwolisz mu przyjść, znajdzie dziecko.
 w wegen | z powodu
 t Ja, ganz still. Warum will er dein Kind? Was weißt du? | Tak, zupełnie cicho. Dlaczego on chce twoje dziecko? Co wiesz? | Ich verstehe es nicht. Vielleicht wegen Mika. | Powiedz, że nie rozumiesz, i że może to przez Mikę. | „Może” to vielleicht, „przez kogoś” to wegen. | | shift=-1
 w euch | wam
 w niemals | nigdy
 w bekommst | dostajesz (bekommen)
-d Ich höre euch! Mika kann euch nicht helfen. Ihr könnt nicht fliehen. Gib mir das Kind, dann lasse ich euch leben. | Słyszę was! Mika nie może wam pomóc. Nie uciekniecie. Oddaj mi dziecko, a pozwolę wam żyć. | Niemals! Du bekommst meinen Sohn nicht! | Odmów stanowczo: nie dostanie twojego syna. | Matka broni dziecka do końca. Tylko stanowcza odmowa pasuje do Jaśminy. | Nie! Du bekommst meinen Sohn nie!
+d Ich höre euch! Mika kann euch nicht helfen. Ihr könnt nicht fliehen. Gib mir das Kind, dann lasse ich euch leben. | Słyszę was! Mika nie może wam pomóc. Nie uciekniecie. Oddaj mi dziecko, a pozwolę wam żyć. | Niemals! Du bekommst meinen Sohn nicht! | Odmów stanowczo: nie dostanie twojego syna. | Matka broni dziecka do końca. Tylko stanowcza odmowa pasuje do Jaśminy. | Nie! Du bekommst meinen Sohn nie! | who=Tammuz
 t Du warst stark, aber er war zu stark. Er hat ihn genommen! Wir müssen ihn suchen. Aber wo? | Byłaś silna, ale on był zbyt silny. Zabrał go! Musimy go szukać. Ale gdzie? | Wir gehen zusammen weiter. Wir finden ihn, ich verspreche es. | Powiedz, że idziecie razem dalej i znajdziecie go. | „Znajdziemy go” to wir finden ihn. | | gain=1
 w verschluckt | pochłonął (verschlucken)
 w eure | wasze
@@ -3458,7 +3467,7 @@ w schau | spójrz (schauen)
 w Schwestern | siostry (Schwester)
 o Dort sind sie. Schau sie an. Kennst du sie? | Tam są. Spójrz na nie. Znasz je? | Ja, sie sehen aus wie Mika. | Nein, ich habe sie nie gesehen.; Ja, sie sind meine Schwestern. | Bliźnięta mają twarz Miki, więc „wyglądają jak Mika” to prawda.; Nigdy ich nie widziałaś? Przecież mają twarz Miki.; To nie są twoje siostry, tylko sobowtóry Miki. | gain=1
 w zweit | we dwoje (zu zweit)
-t Wir sind ihr Spiegel. Wir sind zu zweit, sie ist allein. Wir bringen euch zurück. | Jesteśmy jej odbiciem. Jest nas dwoje, ona jest sama. Odprowadzimy was z powrotem. | Ja, bitte. Wir haben einen Sohn, Amarylis. Er braucht uns. | Powiedz Amarylisowi, że macie syna, który was potrzebuje. | „Mamy syna” to wir haben einen Sohn.
+t Wir sind ihr Spiegel. Wir sind zu zweit, sie ist allein. Wir bringen euch zurück. | Jesteśmy jej odbiciem. Jest nas dwoje, ona jest sama. Odprowadzimy was z powrotem. | Ja, bitte. Wir haben einen Sohn, Amarylis. Er braucht uns. | Powiedz Amarylisowi, że macie syna, który was potrzebuje. | „Mamy syna” to wir haben einen Sohn. |  | who=Ulgen_i_Perun
 t Wir haben einen Sohn? Dann müssen wir zu ihm. Chaber und Dariusz wollen auch zurück ins Land. Kommst du mit uns? | Mamy syna? Więc musimy do niego iść. Chaber i Dariusz też chcą wrócić do Krainy. Idziesz z nami? | Ja, wir gehen alle zusammen. | Zgódź się: idziecie wszyscy razem. | „Wszyscy razem” to alle zusammen. | | shift=-1
 t Das freut mich. Ich weiß nicht, wer ich war. Aber ich vertraue dir. | Cieszę się. Nie wiem, kim byłem. Ale ci ufam. | Danke, Amarylis. Du wirst dich erinnern. | Podziękuj i powiedz, że sobie przypomni. | „Przypomnisz sobie” to du wirst dich erinnern. | | gain=1
 e Sie gehen durch die Berge zurück. Vor ihnen liegt das Land, still und grün. | Idą z powrotem przez góry. Przed nimi leży Kraina, cicha i zielona.
@@ -3801,8 +3810,9 @@ t Ich dachte das auch. Nach deinem Abschied ist Rahim an einer seltsamen Krankhe
 w Sklavin | niewolnica | die | die Sklavinnen
 w Prinz | książę | der | die Prinzen
 w geheiratet | ożenił się (od heiraten)
+w Zayir | Zayir (imię)
 w schweres | ciężkie (schwer)
-t Danke, Alihan. Danach hat man mich als Sklavin verkauft. Prinz Asif hat mich frei gemacht und geheiratet. Ich habe zwei Kinder von ihm. | Dziękuję, Alihanie. Potem sprzedano mnie jako niewolnicę. Książę Asif uwolnił mnie i ożenił się ze mną. Mam z nim dwoje dzieci. | Du bist sehr stark, Jamila. Das war ein schweres Leben. | Powiedz, że jest bardzo silna i że jej życie było ciężkie. | „Sehr stark” to „bardzo silna”. | | gain=1
+t Danke, Alihan. Danach hat man mich als Sklavin verkauft. Prinz Asif hat mich frei gemacht und geheiratet. Ich habe einen Sohn von ihm, Zayir. | Dziękuję, Alihanie. Potem sprzedano mnie jako niewolnicę. Książę Asif uwolnił mnie i ożenił się ze mną. Mam z nim syna, Zayira. | Du bist sehr stark, Jamila. Das war ein schweres Leben. | Powiedz, że jest bardzo silna i że jej życie było ciężkie. | „Sehr stark” to „bardzo silna”. | | gain=1
 w Wunder | cud | das | die Wunder
 t Ja, es war schwer. Aber jetzt bin ich deine Frau. Das ist wie ein Wunder. Ich bin glücklich. | Tak, było ciężko. Ale teraz jestem twoją żoną. To jak cud. Jestem szczęśliwa. | Ich auch. Jetzt habe ich dir etwas zu geben: ein Haus und mein Herz. | Powiedz, że teraz masz jej co dać: dom i serce. | „Etwas zu geben” to „coś do dania”. | | gain=1
 w schönste | najpiękniejsza (schön)
@@ -3810,7 +3820,6 @@ t Du hast mir schon viel gegeben. Und es kommt noch mehr. Alihan, ich bekomme ei
 w halte | trzymam (halten)
 w hole | przyprowadzę (holen)
 o Ich bin auch glücklich. Aber jetzt ist die Zeit gekommen. Alihan! Es tut weh. Ich habe Angst. | Ja też jestem szczęśliwa. Ale teraz nadszedł czas. Alihanie! To boli. Boję się. | Ich bin hier, Jamila. Ich halte deine Hand. | Ich hole den Koch.; Ich muss jetzt arbeiten. | Jesteś przy niej i trzymasz jej dłoń.; Teraz liczy się tylko ona, a nie kuchnia czy praca. | gain=1 loss=2
-w Zayir | Zayir (imię)
 w verlass | opuść (verlassen)
 t Deine Hand gibt mir Kraft. Pass auf Zayir auf. Ich liebe dich, Alihan. | Twoja dłoń daje mi siłę. Zaopiekuj się Zayirem. Kocham cię, Alihanie. | Ich liebe dich auch. Bitte verlass mich nicht. | Powiedz, że też ją kochasz, i błagaj, by cię nie opuszczała. | „Verlass mich nicht” to „nie opuszczaj mnie”.
 w stirbt | umiera (sterben)
@@ -3822,7 +3831,7 @@ desc Rozdział 11: Krew na piasku
 scene Pustynia nocą, wypalone ognisko. Najemnicy Kara Faruqa leżą w piasku, a nad nimi stoi Alihan z zakrwawionym mieczem. Przed nim, sama, jego macocha.
 goal Rozmawiaj z macochą i zdecyduj, jaka będzie jej kara.
 partner Stiefmutter | S
-win Zostawiasz ją przy życiu i odchodzisz z jedną decyzją: nie będziesz już zabijał z żalu. Jedziesz do Elsąda i Gulnar, by zawrzeć sojusz przeciwko Ramizowi.
+win Zostawiasz ją przy życiu i odchodzisz z jedną decyzją: nie będziesz już zabijał z żalu. Jedziesz do Elsąda i Elmiry, by zawrzeć sojusz przeciwko Ramizowi.
 partial Zostawiasz ją, ale gniew w tobie jeszcze się nie uspokoił. Droga na zachód jest długa i ciężka.
 fail Gniew bierze nad tobą górę i zabijasz też macochę. Wina rośnie, a ty ruszasz dalej z jeszcze cięższym sercem.
 t Du hast sie alle getötet. Auch meinen Mann. Was willst du von mir? | Zabiłeś ich wszystkich. Także mojego męża. Czego ode mnie chcesz? | Ich will nichts von dir. Ich will nur Ruhe. | Powiedz, że niczego od niej nie chcesz, tylko spokoju. | „Nichts von dir” to „niczego od ciebie”. | | shift=-1
@@ -3834,10 +3843,9 @@ o Und du? Du bist auch ein Mörder, wie ich. | A ty? Ty też jesteś mordercą, 
 w lässt | zostawiasz (lassen)
 w Strafe | kara | die | die Strafen
 t Dann sind wir gleich. Warum lässt du mich leben? | Więc jesteśmy tacy sami. Dlaczego zostawiasz mnie przy życiu? | Das Leben ist deine Strafe. Du gehst jetzt allein durch die Wüste. | Powiedz, że życie jest jej karą i że idzie teraz sama przez pustynię. | „Strafe” to „kara”. | | shift=-1
-w Gulnar | Gulnar (imię)
-t Das ist hart, aber ich verstehe. Und was machst du jetzt? | To surowe, ale rozumiem. A co teraz zrobisz? | Ich reite zu Elsąd Han und zu Gulnar. Wir gehen gegen Ramiz Han in den Krieg. | Powiedz, że jedziesz do Elsąda i Gulnar i razem pójdziecie na wojnę z Ramizem. | „Gegen” to „przeciw”. | | gain=1
+t Das ist hart, aber ich verstehe. Und was machst du jetzt? | To surowe, ale rozumiem. A co teraz zrobisz? | Ich reite zu Elsąd Han und zu Elmira. Wir gehen gegen Ramiz Han in den Krieg. | Powiedz, że jedziesz do Elsąda i Elmiry i razem pójdziecie na wojnę z Ramizem. | „Gegen” to „przeciw”. | | gain=1
 w bleibt | zostaje (bleiben)
-e Die Stiefmutter bleibt allein im Sand. Alihan reitet nach Westen, zu Elsąd und Gulnar. | Macocha zostaje sama w piasku. Alihan jedzie na zachód, do Elsąda i Gulnar.
+e Die Stiefmutter bleibt allein im Sand. Alihan reitet nach Westen, zu Elsąd und Elmira. | Macocha zostaje sama w piasku. Alihan jedzie na zachód, do Elsąda i Elmiry.
 
 @level 12 | Bohater legend | patience=4 cap=6 typed=0.7 extra=2 hint=letters
 desc Rozdział 12: Szaman i Rahim
@@ -3861,7 +3869,7 @@ w gekannt | znałem (od kennen)
 o Rahim weint um seine Schwester. Was sagst du ihm? | Rahim płacze po swojej siostrze. Co mu mówisz? | Jamila hat bis zum Ende an dich gedacht. Sie war sehr stark. | Sie ist nur weggegangen.; Ich habe sie nicht gekannt. | Mówisz prawdę i dajesz mu pociechę.; Kłamstwo o odejściu nie pocieszy go; a przecież znałeś Jamilę. | gain=1 loss=2
 w erkannt | rozpoznała (od erkennen)
 w heiratet | żeni się (heiraten)
-t Das tut ihm gut. Elmira hat ihn erkannt. Er ist ihr Cousin, der Neffe von Elsąd Han! | To mu dobrze robi. Elmira go rozpoznała. To jej kuzyn, bratanek hana Elsąda! | Dann wird er Han der Stadt der Stürme und heiratet Sevda. | Ogłoś, że Rahim zostanie hanem Miasta Burz i ożeni się z Sevdą. | „Wird … Han” to „zostanie hanem”. | | gain=1
+t Das tut ihm gut. Und noch etwas: Er ist der Cousin von Elmira, der Neffe von Elsąd Han! | To mu dobrze robi. I jeszcze jedno: to kuzyn Elmiry, bratanek hana Elsąda! | Dann wird er Han der Stadt der Stürme und heiratet Sevda. | Ogłoś, że Rahim zostanie hanem Miasta Burz i ożeni się z Sevdą. | „Wird … Han” to „zostanie hanem”. | | gain=1
 w vergangen | minęły (od vergehen)
 w anderen | innego (anderer)
 t Ein guter Plan, so soll es sein. Viele Jahre sind vergangen. Du bist sehr alt, Alihan. Wer wird nach dir Han? | Dobry plan, niech tak będzie. Minęło wiele lat. Jesteś bardzo stary, Alihanie. Kto zostanie hanem po tobie? | Zayir, der Sohn von Jamila. Ich habe keinen anderen Sohn. | Powiedz, że następcą będzie Zayir, syn Jamili, bo nie masz innego syna. | „Keinen anderen Sohn” to „żadnego innego syna”.

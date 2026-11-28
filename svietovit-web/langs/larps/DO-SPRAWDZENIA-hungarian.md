@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: mit = co (w pytaniu, biernik od mi), hozhatok = mogę przynieść (hozni), gondolkodom = zastanawiam się (gondolkodni), parancsol = życzy sobie pan(i) (grzecznie), gyümölcslevet = sok (biernik; gyümölcslé + -et), tejjel = z mlekiem (tej + -vel: „z”), cukorral = z cukrem (cukor + -ral: „z”), kér = chce, prosi (forma grzecznościowa „pan(i) chce”), zsemlét = bułkę (zsemle + -t: biernik), sajttal = z serem (sajt + -tal: „z”), sonkával = z szynką (sonka + -val: „z”), szelet = kawałek, plasterek, tortát = ciasto (torta + -t: biernik), szépen = pięknie (köszönöm szépen = dziękuję bardzo), parancsoljon = proszę bardzo (podając coś), étvágyat = apetyt (étvágy + -at: biernik; jó étvágyat = smacznego), valamit = coś (valami + -t: biernik), ennyi = tyle, to wszystko, szívesen = proszę bardzo; chętnie
+Nowe słowa: mit = co (w pytaniu, biernik od mi), hozhatok = mogę przynieść (hozni), gondolkodom = zastanawiam się (gondolkodni), parancsol = życzy sobie pan(i) (grzecznie), gyümölcslevet = sok (biernik; gyümölcslé + -et), tejjel = z mlekiem (tej + -vel: „z”), cukorral = z cukrem (cukor + -ral: „z”), kér = chce, prosi (forma grzecznościowa „pan(i) chce”), zsemlét = bułkę (zsemle + -t: biernik), sajttal = z serem (sajt + -tal: „z”), sonkával = z szynką (sonka + -val: „z”), szelet = kawałek, plasterek, tortát = ciasto (torta + -t: biernik), szépen = pięknie (köszönöm szépen = dziękuję bardzo), parancsoljon = proszę bardzo (podając coś), étvágyat = apetyt (étvágy + -at: biernik; jó étvágyat = smacznego), valamit = coś (valami + -t: biernik), ennyi = tyle, to wszystko, szívesen = proszę bardzo; chętnie, Vár = czeka (várni), valakit = kogoś (valaki + -t), barátomat = mojego przyjaciela (barát + -om + -at), Gábort = Gábora (biernik), várom = czekam na niego (várni, odmiana określona), Gábor = Gábor (imię), öné = pana, pani (dzierżawczo: az öné = pana)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,7 +30,8 @@ Nowe słowa: mit = co (w pytaniu, biernik od mi), hozhatok = mogę przynieść (
 | 8 | Kér egy szelet tortát is? *(Czy pan(i) chce też kawałek ciasta?)* | **Igen, egy szelet tortát kérek.** *(Zgódź się na kawałek ciasta.)* | Ciasto ma końcówkę biernika: torta → tortát; „kawałek” to szelet. |
 | 9 | Parancsoljon, itt a kávé és a zsemle. Jó étvágyat! *(Proszę, oto kawa i bułka. Smacznego!)* | **Köszönöm szépen!** *(Podziękuj kelnerowi.)* | Dziękujesz: köszönöm szépen. |
 | 10 | Kér még valamit? *(Czy pan(i) chce jeszcze coś?)* | **Nem, köszönöm, ennyi.** *(Odmów: to już wszystko.)* | „To wszystko” to ennyi. |
-| 11 | Szívesen! *(Proszę bardzo!)* | — |  |
+| 11 | Vár valakit? *(Czy czeka pan(i) na kogoś?)* | **Igen, a barátomat, Gábort várom.** *(Powiedz, że czekasz na kolegę Gábora.)* · warianty: Igen, Gábort várom. | Po „vár” stoi biernik: Gábort. |
+| 12 | Gábor? Ez a levél az öné! *(Gábor? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
@@ -41,7 +42,7 @@ Nowe słowa: reggelizni = jeść śniadanie, szeretnék = chciałbym, chciałaby
 
 *Scena:* Następnego ranka. Gábor czeka już przy stoliku, a kelner przyjmuje zamówienia. Gábor prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Gábor się śmieje: „Úgy beszélsz, mint egy budapesti!” Ciasto dla mamy zapakowane, a Gábor obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Gábor musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Gábor dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Gábor się śmieje: „Úgy beszélsz, mint egy budapesti!” Ciasto dla mamy zapakowane, a Gábor przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Gábor musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Gábor dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Jó reggelt! Reggelizni parancsol? *(Dzień dobry! Czy pan(i) chce zjeść śniadanie?)* | **Igen, reggelizni szeretnék.** *(Powiedz, że chcesz zjeść śniadanie.)* | Bezokolicznik (reggelizni) stoi przed szeretnék. |
 | 2 | Van zsemle, tojás és sajt. Mit parancsol? *(Są bułki, jajka i ser. Co pan(i) zamawia?)* | **Két zsemlét és egy tojást kérek.** *(Zamów dwie bułki i jajko.)* | Po liczebniku „két” rzeczownik zostaje w liczbie pojedynczej, z końcówką biernika: két zsemlét. |
@@ -63,7 +64,7 @@ Nowe słowa: asztalt = stolik (asztal + -t: biernik), kettőre = dla dwóch (ket
 |---|---|---|---|
 
 *Scena:* Po południu. Gábor pracuje, więc umówiłeś się z jego siostrą Réką. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Réka jest zachwycona: „Most már értem, miért beszél rólad Gábor annyit!” Zaprasza cię na wieczór do znajomych Gábora. · partial: Obiad się udał, ale Réka musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Réka patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Talán máskor.”
 
 | 1 | Jó napot! Asztalt kér kettőre? *(Dzień dobry! Stolik dla dwóch?)* | **Igen, asztalt kérek kettőre.** *(Zgódź się: stolik dla dwóch osób.)* | „Dla dwóch” to kettőre (końcówka -re). |
@@ -76,7 +77,7 @@ Nowe słowa: asztalt = stolik (asztal + -t: biernik), kettőre = dla dwóch (ket
 | 8 | A torta ezer forintba kerül. *(Ciasto kosztuje tysiąc forintów.)* | **Nem túl drága. Kérek egy szeletet.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „Nie za drogo” to nem túl drága. |
 | 9 | Most kéri a tortát vagy később? *(Czy chce pan(i) ciasto teraz, czy później?)* | **Később kérem.** *(Powiedz, że ciasto chcesz później.)* | „Później” to később. |
 | 10 | Rendben. Még egy pohár vizet? *(Dobrze. Jeszcze szklankę wody?)* | **Nem, köszönöm. Elég lesz.** *(Grzecznie odmów: masz dość.)* | „Wystarczy” to elég lesz. |
-| 11 | Szívesen! Mindjárt hozom. *(Chętnie! Zaraz przyniosę.)* | — |  |
+| 11 | Rendben. Jó étvágyat! *(Dobrze. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -108,8 +109,8 @@ Nowe słowa: reggelire = na śniadanie (reggeli + -re), ajánl = poleca (ajánla
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Budapeszcie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Gábor ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Budapeszcie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Gábor ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od pani Kovács”. Biegniesz na dworzec, a tam czeka Gábor. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Jó reggelt! Mit parancsol inni? *(Dzień dobry! Co podać do picia?)* | **Jó reggelt! Egy kávét kérek tejjel, de cukor nélkül.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | „Z mlekiem” to tejjel, a „bez cukru” to cukor nélkül. |
@@ -168,7 +169,7 @@ Nowe słowa: jegyét = pana(i) bilet (jegy + -ét: biernik), ablakot = okno (abl
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Gábor siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Debreczyna bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Minden rendben!” Gábor robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Budapesztu. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Gábor pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Gábor, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Minden rendben!” Gábor przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Budapesztu. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Gábor pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Gábor, a ty dostajesz upomnienie.
 
 | 1 | Jó napot! A jegyét kérem. *(Dzień dobry! Bilet proszę.)* | **Tessék, itt a jegyem.** *(Pokaż bilet.)* | „Oto mój bilet” to itt a jegyem (końcówka -em: „mój”). |
 | 2 | Köszönöm. Az ablak mellett szeretne ülni? *(Dziękuję. Czy chce pan(i) siedzieć przy oknie?)* | **Igen, az ablak mellett, kérem.** (dobra); złe: Nem, nem kérek ablakot.; Igen, fizetni szeretnék. | Konduktor pyta o miejsce, nie o płacenie.; Przy oknie to az ablak mellett, a „nem kérek ablakot” znaczy „nie chcę okna”. |
@@ -194,7 +195,7 @@ Nowe słowa: fiatalember = młody człowiek, idő = pogoda; czas, ugye = prawda?
 *Zakończenia:* win: Ilona néni klepie ławkę obok siebie: „Üljön le, Pál!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Ilona néni zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Ilona néni nigdy się nie zniechęca.
 
 | 1 | Jó napot, fiatalember! Szép idő van ma, ugye? *(Dzień dobry, młody człowieku! Dziś ładna pogoda, prawda?)* | **Igen, szép idő van.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Igen, nagyon szép idő van. | „Pogoda” to idő, a „jest ładna” to szép idő van. |
-| 2 | Ugye? Én Ilona vagyok. Hogy hívják? *(Prawda? Ja jestem Ilona. Jak Pan(i) się nazywa?)* | **A nevem Pál.** *(Powiedz, jak się nazywasz.)* · warianty: Pál vagyok. | „Nazywam się” to a nevem …, czyli „moje imię to …”. |
+| 2 | Ugye? Én Ilona vagyok. Hogy hívják? *(Prawda? Ja jestem Ilona. Jak Pan(i) się nazywa?)* | **A nevem Pál.** *(Przedstaw się: masz na imię Pál.)* · warianty: Pál vagyok. | „Nazywam się” to a nevem …, czyli „moje imię to …”. |
 | 3 | Pál! Milyen szép név. Itt lakik a közelben? *(Pál! Jakie ładne imię. Mieszka Pan(i) tu w pobliżu?)* | **Nem, nem itt lakom. Lengyelországból jöttem.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Nem, nem itt lakom. Lengyelországból vagyok. | Zaprzeczenie stoi przed czasownikiem: nem lakom. „Z Polski” to Lengyelországból. |
 | 4 | Lengyelországból! Ez messze van. Nem ül le egy kicsit? *(Z Polski! To daleko. Nie usiądzie Pan(i) na chwilę?)* | **Igen, szívesen. Köszönöm szépen!** *(Zgódź się i podziękuj.)* | „Chętnie” to szívesen. |
 | 5 | Parancsoljon! Itt van hely. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -281,7 +282,7 @@ Nowe słowa: üdvözöljük = witamy, nagykövetségen = w ambasadzie (nagyköve
 
 ### Poziom 3: Przesłuchanie  (typed=0.35, hint=bank, cierpliwość 1)
 
-Nowe słowa: Állj = stój!, csinál = robi (csinálni), mosdót = toaletę (mosdó + -t: biernik), keresem = szukam (keresni; z dopełnieniem określonym), Járt = był (jár = chodzi, bywa), irodában = w gabinecie (iroda + -ban), jártam = byłem, bywałem (járni), mosdóban = w toalecie (mosdó + -ban), Hm = hm, táskájában = w Pana(i) torbie, táskámban = w mojej torbie, Hívom = wołam, dzwonię po (hívni), asszonyt = panią (asszony + -t: biernik), vendéget = gościa (vendég + -et: biernik), Ismeri = zna go/ją (ismerni), asszony = pani (mężatka; po nazwisku), Látott = widział(a) (látni), valakit = kogoś (valaki + -t), láttam = widziałem (látni), senkit = nikogo (senki + -t), sem = też nie; nie, Na = no
+Nowe słowa: Állj = stój!, csinál = robi (csinálni), mosdót = toaletę (mosdó + -t: biernik), keresem = szukam (keresni; z dopełnieniem określonym), Járt = był (jár = chodzi, bywa), irodában = w gabinecie (iroda + -ban), jártam = byłem, bywałem (járni), mosdóban = w toalecie (mosdó + -ban), Hm = hm, táskájában = w Pana(i) torbie, táskámban = w mojej torbie, Hívom = wołam, dzwonię po (hívni), asszonyt = panią (asszony + -t: biernik), vendéget = gościa (vendég + -et: biernik), Ismeri = zna go/ją (ismerni), asszony = pani (mężatka; po nazwisku), Látott = widział(a) (látni), láttam = widziałem (látni), senkit = nikogo (senki + -t), sem = też nie; nie, Na = no
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -379,7 +380,7 @@ Nowe słowa: szeretnél = chciałbyś, chciałabyś, dénár = denar (dawna mone
 | 2 | Egy kenyér és egy sajt. A kenyér két dénár, a sajt három dénár. *(Chleb i ser. Chleb kosztuje dwa denary, a ser trzy denary.)* | **Mennyibe kerül ez együtt?** *(Zapytaj, ile to kosztuje razem.)* | „Razem” to együtt. |
 | 3 | Ez öt dénár. Mivel fizetsz? *(To będzie pięć denarów. Czym zapłacisz?)* | **Érmével fizetek.** (dobra); złe: Euróval fizetek.; Kártyával fizetek. · ŚMIERTELNE | Euro wprowadzono dopiero w 2002 roku.; Karty płatnicze to wynalazek XX wieku. W 1450 roku płaci się monetami. |
 | 4 | Jó, érmével. A ruhád furcsa. Mi ez? *(Dobrze, monetami. Twoje ubranie jest dziwne. Co to jest?)* | **Ez a keleti divat.** (dobra); złe: Ez egy póló.; Ez farmer és tornacipő. · ŚMIERTELNE | T-shirty z napisami pojawiły się w XX wieku, a Berta nigdy takiego nie widziała.; Dżinsy i adidasy to rzeczy z dwudziestego wieku. Berta zawołałaby straż. |
-| 5 | Keleti divat, értem. A polgármester látni akar téged. Jössz velem? *(Z Wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną?)* | **Igen, megyek veled.** *(Zgódź się i idź z nią.)* | „Idę z tobą” to megyek veled (końcówka -vel + osoba: veled). |
+| 5 | Keleti divat, értem. A polgármester látni akar téged. Jössz velem? *(Ze wschodu, tak. Burmistrz chce cię zobaczyć. Idziesz ze mną?)* | **Igen, megyek veled.** *(Zgódź się i idź z nią.)* | „Idę z tobą” to megyek veled (końcówka -vel + osoba: veled). |
 | 6 | Akkor gyere! A városháza ott van. *(No to chodź! Ratusz jest tam.)* | — |  |
 
 ### Poziom 4: Burmistrz  (typed=0.5, hint=letters, cierpliwość 4)
@@ -398,7 +399,7 @@ Nowe słowa: polgármestere = burmistrz (czegoś) (polgármester + -e), Üdvöz�
 | 3 | Csak karkötő? Hány óra van? Hiszen van egy órád. *(Tylko bransoleta? Która godzina? Przecież masz zegarek.)* | **Nincs órám. A nap delet mutat.** (dobra); złe: Tizennégy óra harminc van.; Ránézek a telefonomra. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. Burmistrz uznałby ją za czarodziejską. |
 | 4 | Dél, jó. Melyik évben vagyunk? *(Południe, dobrze. Który mamy rok?)* | **Ezernégyszázötvenben vagyunk.** (dobra); złe: Kétezerben vagyunk.; Nem tudom. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Karczmarz dał ci wskazówkę wczoraj. Burmistrz uznałby, że ukrywasz coś. |
 | 5 | Jó. Azt mondják, van egy varázsdobozod. Igaz ez? *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **Nem, nincs varázsdobozom.** (dobra); złe: Igen, ez egy telefon.; Igen, a jövőből jövök. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Jó. Már késő van. Hová mész most? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Visszamegyek a kapuhoz.** (dobra); złe: Az időgéphez megyek.; Az autóhoz megyek. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
+| 6 | Jó. Hová mész most? *(Dobrze. Dokąd teraz idziesz?)* | **Visszamegyek a kapuhoz.** (dobra); złe: Az időgéphez megyek.; Az autóhoz megyek. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
 | 7 | Jó, akkor menj. Jó utat! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politikus)
@@ -443,7 +444,7 @@ Nowe słowa: újságíró = dziennikarz, dziennikarka, képviselő = radny; pose
 | 2 | Ön ismeri Madarász urat, az üzletembert. A barátja? *(Zna Pan(i) pana Madarásza, biznesmena. Czy to Pana(i) przyjaciel?)* | **Nem, csak egy ismerős.** *(Zaprzecz: to tylko znajomy.)* | „Tylko” to csak; „ismerős” = znajomy. |
 | 3 | Önnek új autója van. Honnan van a pénze? *(Ma Pan(i) nowy samochód. Skąd ma Pan(i) pieniądze?)* | **Becsületesen vettem.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Az autót becsületesen vettem. | „Kupiłem” (coś określonego) to vettem; „uczciwie” to becsületesen. |
 | 4 | Elfogadott valaha kenőpénzt? *(Czy kiedykolwiek wziął/wzięła Pan(i) łapówkę?)* | **Nem, soha nem fogadtam el kenőpénzt.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Soha nem fogadtam el kenőpénzt. | „Soha nem” = nigdy; kenőpénz = łapówka (dosłownie „pieniądz do smarowania”). |
-| 5 | Lovas asszony mutat egy fényképet. Ön, Madarász úr és egy boríték látható rajta. *(Pani Lovas pokazuje zdjęcie. Widać na nim Pana(ią), pana Madarásza i kopertę.)* | **Nem ismerem ezeket az embereket.** *(Powiedz, że nie znasz tych ludzi.)* | „Ci ludzie” to ezek az emberek, w bierniku ezeket az embereket. |
+| 5 | Lovas asszony mutat egy fényképet. Ön, Madarász úr és egy boríték látható rajta. *(Pani Lovas pokazuje zdjęcie. Widać na nim Pana(ią), pana Madarásza i kopertę.)* | **Ez nem én vagyok.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | „Nem” stoi przed tym, co przeczysz: nem én. |
 | 6 | A fénykép régi. A szavazók hamar elfelejtik. *(Zdjęcie jest stare. Wyborcy szybko o tym zapomną.)* | **A fénykép nem fontos.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Ważny” to fontos; zaprzeczenie: nem fontos. |
 | 7 | Egy tanú azt mondja, hogy Ön pénzt fogadott el. *(Świadek twierdzi, że Pan(i) wziął/wzięła pieniądze.)* | **Ez nem igaz. A tanú hazudik.** (dobra); złe: Igen, a tanúnak igaza van.; Én vagyok a tanú. | Zaprzeczasz i nazywasz świadka kłamcą.; Przyznajesz się, więc przegrywasz.; Świadek to osoba, która widziała, a ty nią nie jesteś. |
 | 8 | Köszönöm az interjút. Szeretne még mondani valamit? *(Dziękuję za wywiad. Czy chce Pan(i) coś jeszcze dodać?)* | **Igen, ártatlan vagyok.** *(Powiedz na koniec, że jesteś niewinny.)* | „Ártatlan” = niewinny. |
@@ -519,7 +520,7 @@ Nowe słowa: vitán = na debacie (vita + -n), Mezei = Mezei (nazwisko), jelölt 
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera (miniszterelnök). Naprzeciw stoi pani Mezei z partii „Új Őszinteség” i jej teczka z „Kakukk-akta”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Madarásza leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Mezei kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „A jelölt hazudik.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Madarásza leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Mezei kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „A jelölt hazudik.”
 
 | 1 | Üdvözöljük a vitán! Mezei asszony, jelölt úr, tessék. *(Witamy na debacie! Pani Mezei, panie kandydacie, proszę.)* | **Jó estét. Miniszterelnök szeretnék lenni.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* | „Miniszterelnök” = premier. |
 | 2 | Az Új Őszinteség pártjából jöttem. Mondja az igazat, jelölt úr! *(Jestem z partii Új Őszinteség. Niech Pan(i) mówi prawdę, panie kandydacie!)* | **Én mindig az igazat mondom.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Zawsze” = mindig; „prawda” = igaz (az igazat = prawdę). |
@@ -590,7 +591,7 @@ Nowe słowa: Elnézést = przepraszam, varsói = warszawski, utasa = pasażer (c
 *Zakończenia:* win: Biegniesz do nowej bramki i wsiadasz jako jeden z ostatnich. Pracownik zamyka drzwi: „Ez szoros volt!” · partial: Znalazłeś w końcu właściwą bramkę, choć po drodze kilka razy musiałeś dopytywać. Wchodzisz na pokład spocony. · fail: Zrozumiałeś komunikat na opak i czekasz przy złej bramce. Kiedy orientujesz się w błędzie, drzwi samolotu są już zamknięte.
 
 | 1 | Elnézést! Ön a varsói járat utasa? *(Przepraszam! Czy jest Pan(i) pasażerem lotu do Warszawy?)* | **Igen, késik a járatom, ugye?** *(Potwierdź i zapytaj, czy twój lot jest spóźniony.)* | „Spóźnia się” to késik; „ugye?” na końcu znaczy „prawda?”. |
-| 2 | Igen, a járat negyven percet késik. A beszállás tizenegykor kezdődik. *(Tak, lot ma czterdzieści minut spóźnienia. Wejście na pokład zacznie się o jedenastej.)* | **Mikor kezdődik a beszállás? Esküvőre megyek.** *(Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub.)* | Pytanie o czas zaczyna się od mikor: mikor kezdődik a beszállás? |
+| 2 | Igen, a járat negyven percet késik. *(Tak, lot ma czterdzieści minut spóźnienia.)* | **Mikor kezdődik a beszállás? Esküvőre megyek.** *(Zapytaj, kiedy jest boarding, i dodaj, że lecisz na ślub.)* | Pytanie o czas zaczyna się od mikor: mikor kezdődik a beszállás? |
 | 3 | Esküvő, de szép! A beszállás tizenegykor van. Át kell szállnia Varsóban? *(Ślub, jak miło! Boarding jest o jedenastej. Czy musi się Pan(i) przesiadać w Warszawie?)* | **Nem, közvetlenül Varsóba repülök.** *(Odpowiedz, że nie, lecisz bezpośrednio.)* | „Bezpośrednio” to közvetlenül. |
 | 4 | Jó, közvetlen. Figyelem, hangosbemondás! A varsói járat most az ötös kapunál indul. A tizenkettes kapu zárva van. Megértette? Hová megy? *(Dobrze, bezpośrednio. Uwaga, ogłoszenie! Lot do Warszawy odlatuje teraz z bramki 5. Bramka 12 jest zamknięta. Czy Pan(i) zrozumiał(a)? Dokąd Pan(i) idzie?)* | **Az ötös kapuhoz megyek.** (dobra); złe: A tizenkettes kapunál maradok.; A kijárathoz megyek. · ŚMIERTELNE | Bramka 12 jest zamknięta, więc czekanie tam kończy się spóźnieniem.; Wyjście to wyjście z lotniska, nie bramka na pokład. |
 | 5 | Akkor gyorsan! A beszállókártyáját kérem. Már beszállhat. *(W takim razie szybko! Karta pokładowa, proszę. Może Pan(i) już wsiadać.)* | **Tessék a beszállókártyám. Most szállok be.** *(Podaj kartę i powiedz, że już wsiadasz.)* | „Wsiadam” to beszállok; „teraz” to most. |
@@ -612,8 +613,9 @@ Nowe słowa: fedélzeten = na pokładzie (fedélzet + -en), helye = Pana(i) miej
 | 3 | Köszönöm. Kérem, csatolja be az övet. Hamarosan felszállunk. *(Dziękuję. Proszę zapiąć pas. Za chwilę startujemy.)* | **Igen, becsatolom az övet.** *(Powiedz, że zapinasz pas.)* | „Zapinam pas” to becsatolom az övet. |
 | 4 | Köszönöm. Kér valamit inni? *(Dziękuję. Czy chce Pan(i) coś do picia?)* | **Igen, egy kávét kérek.** *(Poproś o kawę.)* | Kawa ma końcówkę biernika: kávét. |
 | 5 | Tessék a kávéja. Szeretne még valamit kérdezni? *(Oto Pana(i) kawa. Czy chce Pan(i) jeszcze o coś zapytać?)* | **Mikor szállunk le Varsóban?** *(Zapytaj, kiedy lądujecie w Warszawie.)* | „Kiedy” to mikor, a „lądujemy” to szállunk le. |
-| 6 | Tíz perc múlva leszállunk. Üdvözöljük Varsóban! Az érkezés pontos. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **Köszönöm! Hol van az útlevél-ellenőrzés, kérem?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od hol: hol van az útlevél-ellenőrzés? |
-| 7 | Az útlevél-ellenőrzés balra van. Utána a poggyászkiadó jön, aztán a vám. Hová megy először? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan(i) idzie najpierw?)* | **Először az útlevél-ellenőrzéshez megyek.** (dobra); złe: Először a vámhoz megyek.; Először a poggyászkiadóhoz megyek. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Pontosan! Utána a poggyászkiadóhoz. A bőröndje a négyes szalagon érkezik. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Köszönöm szépen! Leveszem a bőröndömet a szalagról.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Zdejmuję” to leveszem, a „z taśmy” to a szalagról (końcówka -ról: „z”). |
-| 9 | Van elvámolnivalója? Erről a vám kérdez. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Nem, nincs elvámolnivalóm.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic do oclenia” to nincs elvámolnivalóm. |
-| 10 | Akkor minden rendben. Üdvözöljük Lengyelországban, és jó mulatást az esküvőn! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+| 6 | Tíz perc múlva leszállunk. *(Lądujemy za dziesięć minut.)* | **Köszönöm!** *(Podziękuj stewardesie.)* |  |
+| 7 | Üdvözöljük Varsóban! Az érkezés pontos. *(Witamy w Warszawie! Przylot jest punktualny.)* | **Köszönöm! Hol van az útlevél-ellenőrzés, kérem?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od hol: hol van az útlevél-ellenőrzés? |
+| 8 | Az útlevél-ellenőrzés balra van. Utána a poggyászkiadó jön, aztán a vám. Hová megy először? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan(i) idzie najpierw?)* | **Először az útlevél-ellenőrzéshez megyek.** (dobra); złe: Először a vámhoz megyek.; Először a poggyászkiadóhoz megyek. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Pontosan! Utána a poggyászkiadóhoz. A bőröndje a négyes szalagon érkezik. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Köszönöm szépen! Leveszem a bőröndömet a szalagról.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Zdejmuję” to leveszem, a „z taśmy” to a szalagról (końcówka -ról: „z”). |
+| 10 | Van elvámolnivalója? Erről a vám kérdez. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Nem, nincs elvámolnivalóm.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic do oclenia” to nincs elvámolnivalóm. |
+| 11 | Akkor minden rendben. Üdvözöljük Lengyelországban, és jó mulatást az esküvőn! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |

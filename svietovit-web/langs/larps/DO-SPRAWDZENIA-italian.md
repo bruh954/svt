@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, rogalik i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: desidera = czego pan(i) sobie życzy (desiderare), momento = chwila, favore = uprzejmość (per favore = proszę), ecco = oto, lo = (rodzajnik męski przed z, s+spółgłoska); go (zaimek), vuole = chce pan(i) (volere), d'acqua = wody (di + acqua), cornetto = rogalik, marmellata = dżem, fetta = kawałek, plaster, suo = pana, pani (jego, jej), buon = dobry (buon appetito = smacznego), appetito = apetyt
+Nowe słowa: desidera = czego pan(i) sobie życzy (desiderare), momento = chwila, favore = uprzejmość (per favore = proszę), ecco = oto, lo = (rodzajnik męski przed z, s+spółgłoska); go (zaimek), vuole = chce pan(i) (volere), d'acqua = wody (di + acqua), cornetto = rogalik, marmellata = dżem, fetta = kawałek, plaster, suo = pana, pani (jego, jej), buon = dobry (buon appetito = smacznego), appetito = apetyt, Aspetta = czeka pan (aspettare), aspetto = czekam (aspettare), mio = mój, Marco = Marco (imię), Questa = ta, ten (r. żeński), Lei = pan, pani (forma grzecznościowa)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,18 +30,19 @@ Nowe słowa: desidera = czego pan(i) sobie życzy (desiderare), momento = chwila
 | 8 | Vuole anche una fetta di torta? *(Czy chce pan też kawałek ciasta?)* | **Sì, una fetta di torta, per favore.** *(Zgódź się na kawałek ciasta.)* | „Kawałek (plasterek) ciasta” to una fetta di torta. |
 | 9 | Ecco il suo caffè e il suo cornetto. Buon appetito! *(Oto pana kawa i rogalik. Smacznego!)* | **Grazie mille!** *(Podziękuj kelnerowi.)* | Dziękujesz: grazie mille. |
 | 10 | Desidera altro? *(Czy coś jeszcze?)* | **No, grazie, è tutto.** *(Odmów: to już wszystko.)* | „To wszystko” to è tutto. |
-| 11 | Prego! *(Proszę bardzo!)* | — |  |
+| 11 | Aspetta qualcuno? *(Czy czeka pan na kogoś?)* | **Sì, aspetto il mio amico Marco.** *(Powiedz, że czekasz na kolegę Marca.)* · warianty: Sì, aspetto Marco. | „Czekać na” to aspettare (bez przyimka). |
+| 12 | Marco? Questa lettera è per Lei! *(Marco? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
-Nowe słowa: abbiamo = mamy, cornetti = rogaliki, uova = jajka, prende = bierze pan(i) (prendere), prendo = biorę (prendere), cucchiaino = łyżeczka, crostata = tarta, placek, al = do, z (a + il), d'arancia = pomarańczowy; z pomarańczy, Lei = pan, pani (grzecznie), mia = moja, subito = od razu, nessun = żaden, altrettanto = nawzajem
+Nowe słowa: abbiamo = mamy, cornetti = rogaliki, uova = jajka, prende = bierze pan(i) (prendere), prendo = biorę (prendere), cucchiaino = łyżeczka, crostata = tarta, placek, al = do, z (a + il), d'arancia = pomarańczowy; z pomarańczy, mia = moja, subito = od razu, nessun = żaden, altrettanto = nawzajem
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
 *Scena:* Następnego ranka. Marco czeka już przy stoliku, a kelner przyjmuje zamówienia. Marco prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Marco się śmieje: „Parli proprio come un fiorentino!” Ciasto dla mamy zapakowane, a Marco obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Marco musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Marco dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Marco się śmieje: „Parli proprio come un fiorentino!” Ciasto dla mamy zapakowane, a Marco przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Marco musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Marco dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Buongiorno! Vuole fare colazione? *(Dzień dobry! Czy chce pan zjeść śniadanie?)* | **Sì, vorrei fare colazione.** *(Powiedz, że chcesz zjeść śniadanie.)* | Czasownik w bezokoliczniku stoi po vorrei: vorrei fare colazione. |
 | 2 | Abbiamo cornetti, uova e formaggio. Che cosa prende? *(Mamy rogaliki, jajka i ser. Co pan weźmie?)* | **Prendo due cornetti e un uovo.** *(Zamów dwa rogaliki i jajko.)* | Liczba mnoga: cornetti; „jajko” to un uovo, a „jajka” to uova. |
@@ -63,7 +64,7 @@ Nowe słowa: sedersi = usiąść, avete = macie, ma pan(i) (avere), l'insalata =
 |---|---|---|---|
 
 *Scena:* Po południu. Marco pracuje, więc umówiłeś się z jego siostrą Chiarą. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Chiara jest zachwycona: „Adesso capisco perché Marco parla tanto di te!” Zaprasza cię na wieczór do znajomych Marca. · partial: Obiad się udał, ale Chiara musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Chiara patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Forse un'altra volta.”
 
 | 1 | Buongiorno! Vuole un tavolo per due? *(Dzień dobry! Czy chce pan stolik dla dwóch osób?)* | **Sì, un tavolo per due, per favore.** *(Zgódź się: stolik dla dwóch osób.)* | Tavolo jest rodzaju męskiego: un tavolo. |
@@ -76,7 +77,7 @@ Nowe słowa: sedersi = usiąść, avete = macie, ma pan(i) (avere), l'insalata =
 | 8 | La torta costa quattro euro. *(Ciasto kosztuje cztery euro.)* | **Non è troppo cara. Prendo una fetta.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „Za droga” to troppo cara (torta jest żeńska). |
 | 9 | Vuole la torta adesso o più tardi? *(Czy chce pan ciasto teraz, czy później?)* | **Vorrei la torta più tardi.** *(Powiedz, że ciasto chcesz później.)* | „Później” to più tardi. |
 | 10 | Certo. Ancora un bicchiere d'acqua? *(Oczywiście. Jeszcze szklankę wody?)* | **No, grazie. Basta così.** *(Grzecznie odmów: to już dość.)* | „Basta così” to „wystarczy”. |
-| 11 | Volentieri! Un momento, per favore. *(Chętnie! Chwileczkę.)* | — |  |
+| 11 | Certo. Buon appetito! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -98,7 +99,7 @@ Nowe słowa: parla = mówi pan(i) (parlare), l'italiano = język włoski, vengo 
 | 7 | Come trova la zuppa? *(Jak panu smakuje zupa?)* | **La zuppa è molto buona, ma un po' calda.** *(Pochwal zupę, ale zaznacz, że jest gorąca.)* | „Trochę” to un po'; calda, bo la zuppa jest żeńska. |
 | 8 | Ancora una birra? *(Jeszcze piwo?)* | **No, grazie, adesso prendo un caffè.** *(Odmów i powiedz, że teraz pijesz kawę.)* | „Biorę kawę” to prendo un caffè. |
 | 9 | È studente? *(Czy jest pan studentem?)* | **No, sono insegnante.** *(Zaprzecz: jesteś nauczycielem.)* | We włoskim przy zawodzie po sono nie ma rodzajnika. |
-| 10 | Certo. Desidera altro? *(Oczywiście. Czy coś jeszcze?)* | **No, grazie, è tutto.** *(Odmów: to wszystko.)* | „To wszystko” to è tutto. |
+| 10 | Che bello! Desidera altro? *(Jak miło! Czy coś jeszcze?)* | **No, grazie, è tutto.** *(Odmów: to wszystko.)* | „To wszystko” to è tutto. |
 | 11 | Un momento, per favore! *(Chwileczkę!)* | — |  |
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
@@ -108,8 +109,8 @@ Nowe słowa: consiglia = poleca pan(i) (consigliare), stare = być, przebywać, 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień we Florencji. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Marco ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień we Florencji. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Marco ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od Signory Rossi”. Biegniesz na dworzec, a tam czeka Marco. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Buongiorno! Che cosa desidera da bere? *(Dzień dobry! Co podać do picia?)* | **Buongiorno! Vorrei un caffè con il latte, ma senza zucchero, per favore.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | „Z” to con, „bez” to senza. |
@@ -161,14 +162,14 @@ Nowe słowa: posso = mogę (potere), aiutarla = pomóc panu (aiutare), dal = z (
 
 ### Poziom 3: W pociągu  (typed=0.5, hint=bank, cierpliwość 4)
 
-Nowe słowa: mio = mój, posto = miejsce, finestrino = okno (w pociągu), libero = wolny, ritardo = spóźnienie
+Nowe słowa: posto = miejsce, finestrino = okno (w pociągu), libero = wolny, ritardo = spóźnienie
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Marco siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Rzymu bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Tutto in ordine!” Marco robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Florencji. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Marco pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Marco, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Tutto in ordine!” Marco przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Florencji. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Marco pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Marco, a ty dostajesz upomnienie.
 
 | 1 | Buongiorno! Il biglietto, per favore. *(Dzień dobry! Bilet, proszę.)* | **Ecco il mio biglietto.** *(Pokaż bilet.)* | „Oto” to ecco. |
 | 2 | Grazie. Vuole un posto vicino al finestrino? *(Dziękuję. Czy chce pan miejsce przy oknie?)* | **Sì, vicino al finestrino, per favore.** (dobra); złe: No, grazie, vado a Venezia.; Sì, vorrei pagare. | Jedziesz do Rzymu, nie do Wenecji.; Konduktor pyta o miejsce, nie o płacenie. |
@@ -194,7 +195,7 @@ Nowe słowa: giovanotto = młody człowiek, fa = robi (fare); fa bel tempo = jes
 *Zakończenia:* win: Nonna Rosa klepie ławkę obok siebie: „Si sieda, Paolo!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Nonna Rosa zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Nonna Rosa nigdy się nie zniechęca.
 
 | 1 | Buongiorno, giovanotto! Oggi fa bel tempo, vero? *(Dzień dobry, młody człowieku! Dziś jest ładna pogoda, prawda?)* | **Sì, fa proprio bel tempo.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Sì, fa bel tempo.; Sì, è una bella giornata. | „Pogoda jest ładna” to fa bel tempo. |
-| 2 | Che piacere! Come si chiama? Io sono Rosa. *(Jak miło! Jak się Pan nazywa? Ja jestem Rosa.)* | **Mi chiamo Paolo.** *(Powiedz, jak się nazywasz.)* · warianty: Sono Paolo.; Io sono Paolo. | „Nazywam się” to mi chiamo. |
+| 2 | Che piacere! Come si chiama? Io sono Rosa. *(Jak miło! Jak się Pan nazywa? Ja jestem Rosa.)* | **Mi chiamo Paolo.** *(Przedstaw się: masz na imię Paolo.)* · warianty: Sono Paolo.; Io sono Paolo. | „Nazywam się” to mi chiamo. |
 | 3 | Paolo! È un bel nome. Abita qui? *(Paolo! To ładne imię. Mieszka Pan tutaj?)* | **No, non abito qui. Vengo dalla Polonia.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: No, non sono di qui. Vengo dalla Polonia. | Przeczenie czasownika to non przed czasownikiem: non abito. |
 | 4 | Dalla Polonia! È lontano. Vuole sedersi? *(Z Polski! To daleko. Czy chce się Pan przysiąść?)* | **Sì, volentieri. Grazie mille!** *(Zgódź się i podziękuj.)* · warianty: Sì, con piacere. Grazie mille! | „Chętnie” to volentieri. |
 | 5 | Prego! Qui c'è posto. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -328,7 +329,7 @@ Nowe słowa: Corvo = Corvo (kruk; hasło), prenda = niech pan(i) weźmie (prende
 
 ### Poziom 1: Brama miasta  (typed=0, hint=none, cierpliwość 5)
 
-Nowe słowa: Questa = ta, Valtiglio = Valtiglio (fikcyjne miasto), viaggiatore = podróżnik, ti = ci, cię, chiami = nazywasz się (chiamarsi), Giovanni = Giovanni (imię), Kevin = Kevin (imię), Jessica = Jessica (imię), dall'America = z Ameryki, viaggi = podróżujesz (viaggiare), piedi = stopy (a piedi = pieszo), Mostrami = pokaż mi (mostrare), puoi = możesz (potere), fame = głód (ho fame = jestem głodny), l'oste = karczmarz, molta = dużo, locanda = gospoda, soggiorno = pobyt
+Nowe słowa: Valtiglio = Valtiglio (fikcyjne miasto), viaggiatore = podróżnik, ti = ci, cię, chiami = nazywasz się (chiamarsi), Giovanni = Giovanni (imię), Kevin = Kevin (imię), Jessica = Jessica (imię), dall'America = z Ameryki, viaggi = podróżujesz (viaggiare), piedi = stopy (a piedi = pieszo), Mostrami = pokaż mi (mostrare), puoi = możesz (potere), fame = głód (ho fame = jestem głodny), l'oste = karczmarz, molta = dużo, locanda = gospoda, soggiorno = pobyt
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -398,7 +399,7 @@ Nowe słowa: cos'hai = co masz, polso = nadgarstek, braccialetto = bransoletka, 
 | 3 | Un braccialetto? Che ore sono? Hai pure un orologio. *(Bransoletka? Która godzina? Masz przecież zegarek.)* | **Non ho un orologio. Il sole indica mezzogiorno.** (dobra); złe: Sono le quattordici e trenta.; Guardo il mio telefonino. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. Burmistrz uznałby ją za czarodziejską. |
 | 4 | Mezzogiorno, bene. Che anno è? *(Południe, dobrze. Który mamy rok?)* | **Siamo nell'anno millequattrocentocinquanta.** (dobra); złe: Siamo nell'anno duemila.; Non lo so. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Karczmarz dał ci wskazówkę wczoraj. Burmistrz uznałby, że ukrywasz coś. |
 | 5 | Bene. Dicono che hai una scatola magica. È vero? *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **No, non ho una scatola magica.** (dobra); złe: Sì, è un telefonino.; Sì, vengo dal futuro. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Bene. È già tardi. Dove vai ora? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Torno alla porta.** (dobra); złe: Vado alla macchina del tempo.; Vado alla macchina. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
+| 6 | Bene. Dove vai ora? *(Dobrze. Dokąd teraz idziesz?)* | **Torno alla porta.** (dobra); złe: Vado alla macchina del tempo.; Vado alla macchina. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
 | 7 | Bene, allora vai. Buon viaggio! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -443,7 +444,7 @@ Nowe słowa: giornalista = dziennikarz, dziennikarka, consigliere = radny, l'imp
 | 2 | Bene. Conosce l'imprenditore signor Passero. È un suo amico? *(Dobrze. Zna Pan przedsiębiorcę pana Passero. Czy to Pana przyjaciel?)* | **No, è solo un conoscente.** *(Zaprzecz: to tylko znajomy.)* | „Solo” = tylko; „un conoscente” = znajomy. |
 | 3 | Un conoscente, capisco. Ha una macchina nuova. Da dove vengono i soldi? *(Znajomy, rozumiem. Ma Pan nowy samochód. Skąd są pieniądze?)* | **L'ho comprata onestamente.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Ho comprato la macchina onestamente. | Passato prossimo: l'ho comprata (la macchina → comprata). |
 | 4 | Onestamente, certo. Ha preso tangenti? *(Uczciwie, oczywiście. Czy brał Pan łapówki?)* | **No, non ho mai preso tangenti.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Non ho mai preso tangenti. | „Mai” = nigdy; „tangenti” = łapówki. |
-| 5 | Mai? Guardi questa foto. C'è Lei con il signor Passero e una busta. *(Nigdy? Proszę spojrzeć na to zdjęcie. Jest na nim Pan z panem Passero i kopertą.)* | **Non conosco queste persone.** *(Powiedz, że nie znasz tych ludzi.)* | „Queste persone” = te osoby; non stoi przed czasownikiem. |
+| 5 | Mai? Guardi questa foto. C'è Lei con il signor Passero e una busta. *(Nigdy? Proszę spojrzeć na to zdjęcie. Jest na nim Pan z panem Passero i kopertą.)* | **Non sono io.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | Czasownik zgadza się z io: non sono io. |
 | 6 | La foto è vecchia. Gli elettori dimenticheranno presto. *(Zdjęcie jest stare. Wyborcy szybko zapomną.)* | **La foto non è importante.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Ważny” to importante; zaprzeczenie: non è importante. |
 | 7 | Un testimone dice che Lei ha preso dei soldi. *(Świadek mówi, że wziął Pan pieniądze.)* | **Non è vero. Il testimone mente.** (dobra); złe: Sì, il testimone ha ragione.; Sono un testimone. | Zaprzeczasz i mówisz, że świadek kłamie (mente).; Przyznajesz się, więc przegrywasz.; Testimone to „świadek”, a ty nim nie jesteś. |
 | 8 | Grazie per l'intervista. Vuole aggiungere altro? *(Dziękuję za wywiad. Czy chce Pan coś jeszcze dodać?)* | **Sì, sono innocente.** *(Powiedz na koniec, że jesteś niewinny.)* | „Innocente” = niewinny. |
@@ -519,7 +520,7 @@ Nowe słowa: Benvenuti = witamy (liczba mnoga), dibattito = debata, Serra = Serr
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera (presidente del Consiglio). Naprzeciw stoi pani Serra z partii „Nuova Onestà” i jej teczka z „caso Cuculo”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Passero leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Serra kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Il candidato mente.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Passero leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Serra kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Il candidato mente.”
 
 | 1 | Benvenuti al dibattito! Signora Serra, signor candidato, prego. *(Witamy na debacie! Pani Serra, panie kandydacie, proszę.)* | **Buonasera. Vorrei diventare presidente del Consiglio.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* | „Diventare presidente” = zostać prezydentem (tu: premierem). |
 | 2 | Sono del partito Nuova Onestà. Dica la verità, signor candidato! *(Jestem z partii Nuova Onestà. Niech Pan mówi prawdę, Panie kandydacie!)* | **Dico sempre la verità.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Sempre” = zawsze. |
@@ -612,8 +613,9 @@ Nowe słowa: accanto = obok (accanto al finestrino = przy oknie), cappelliera = 
 | 3 | Perfetto. Allacci la cintura, per favore. Decolliamo tra poco. *(Doskonale. Proszę zapiąć pas. Za chwilę startujemy.)* | **Sì, allaccio la cintura.** *(Powiedz, że zapinasz pas.)* · warianty: Sì, allaccio la cintura! | „Zapinam pas” to allaccio la cintura. |
 | 4 | Grazie. Desidera qualcosa da bere? *(Dziękuję. Czy chce Pan coś do picia?)* | **Sì, un caffè, per favore.** *(Poproś o kawę.)* · warianty: Sì, vorrei un caffè, per favore. | Caffè jest rodzaju męskiego, więc un caffè. |
 | 5 | Ecco il suo caffè. Ha un'altra domanda? *(Oto Pana kawa. Czy ma Pan jeszcze pytanie?)* | **Sì, quando atterriamo a Varsavia?** *(Zapytaj, kiedy lądujecie w Warszawie.)* · warianty: Sì, a che ora atterriamo a Varsavia? | „Kiedy” to quando, a „lądujemy” to atterriamo. |
-| 6 | Atterriamo tra dieci minuti. Benvenuto a Varsavia! L'arrivo è in orario. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **Grazie! Dov'è il controllo passaporti, per favore?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* · warianty: Grazie! Dov'è la dogana, per favore? | Pytanie o miejsce zaczyna się od dove: dov'è il controllo passaporti? |
-| 7 | Il controllo passaporti è a sinistra. Poi c'è il nastro dei bagagli e poi la dogana. Dove va prima? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Prima vado al controllo passaporti.** (dobra); złe: Prima vado alla dogana.; Prima vado al nastro dei bagagli. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Esatto! E poi al nastro dei bagagli. La sua valigia arriva sul nastro quattro. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Grazie mille! Prendo la valigia dal nastro.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Grazie! Prendo la mia valigia dal nastro. | „Zdejmuję” to w tym zdaniu prendo, a „z taśmy” to dal nastro. |
-| 9 | Ha qualcosa da dichiarare? Lo chiede la dogana. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, non ho niente da dichiarare.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: No, niente da dichiarare. | „Nic” to niente: niente da dichiarare. |
-| 10 | Allora va tutto bene. Benvenuto in Polonia e buon matrimonio! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+| 6 | Atterriamo tra dieci minuti. *(Lądujemy za dziesięć minut.)* | **Grazie!** *(Podziękuj stewardesie.)* |  |
+| 7 | Benvenuto a Varsavia! L'arrivo è in orario. *(Witamy w Warszawie! Przylot jest punktualny.)* | **Grazie! Dov'è il controllo passaporti, per favore?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* · warianty: Grazie! Dov'è la dogana, per favore? | Pytanie o miejsce zaczyna się od dove: dov'è il controllo passaporti? |
+| 8 | Il controllo passaporti è a sinistra. Poi c'è il nastro dei bagagli e poi la dogana. Dove va prima? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Prima vado al controllo passaporti.** (dobra); złe: Prima vado alla dogana.; Prima vado al nastro dei bagagli. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Esatto! E poi al nastro dei bagagli. La sua valigia arriva sul nastro quattro. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Grazie mille! Prendo la valigia dal nastro.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Grazie! Prendo la mia valigia dal nastro. | „Zdejmuję” to w tym zdaniu prendo, a „z taśmy” to dal nastro. |
+| 10 | Ha qualcosa da dichiarare? Lo chiede la dogana. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, non ho niente da dichiarare.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: No, niente da dichiarare. | „Nic” to niente: niente da dichiarare. |
+| 11 | Allora va tutto bene. Benvenuto in Polonia e buon matrimonio! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |

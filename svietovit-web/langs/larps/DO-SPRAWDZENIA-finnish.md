@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: mitä = co (w pytaniu; forma od mikä), saisi = mógłby być podany (mitä saisi olla = co podać), mietin = zastanawiam się (miettiä), haluatko = czy chcesz (haluat + -ko: pytanie), mehua = soku (mehu + -a: forma cząstkowa), maitoa = mleka (maito + -a: forma cząstkowa), sokeria = cukru (sokeri + -a: forma cząstkowa), vai = czy (w pytaniu z wyborem), sämpylän = bułkę (sämpylä + -n: biernik), juustoa = sera (juusto + -a: forma cząstkowa), juustolla = z serem (juusto + -lla: „z, na”), kinkulla = z szynką (kinkku + -lla), palan = kawałek (pala + -n: biernik), kakkua = ciasta (kakku + -a: forma cząstkowa), kahvisi = twoja kawa (kahvi + -si: „twój”), ruokahalua = apetytu (ruokahalu + -a: forma cząstkowa), jotain = czegoś (od jokin), se = to, ono, ole = bądź (ole hyvä = proszę bardzo)
+Nowe słowa: mitä = co (w pytaniu; forma od mikä), saisi = mógłby być podany (mitä saisi olla = co podać), mietin = zastanawiam się (miettiä), haluatko = czy chcesz (haluat + -ko: pytanie), mehua = soku (mehu + -a: forma cząstkowa), maitoa = mleka (maito + -a: forma cząstkowa), sokeria = cukru (sokeri + -a: forma cząstkowa), vai = czy (w pytaniu z wyborem), sämpylän = bułkę (sämpylä + -n: biernik), juustoa = sera (juusto + -a: forma cząstkowa), juustolla = z serem (juusto + -lla: „z, na”), kinkulla = z szynką (kinkku + -lla), palan = kawałek (pala + -n: biernik), kakkua = ciasta (kakku + -a: forma cząstkowa), kahvisi = twoja kawa (kahvi + -si: „twój”), ruokahalua = apetytu (ruokahalu + -a: forma cząstkowa), jotain = czegoś (od jokin), se = to, ono, ole = bądź (ole hyvä = proszę bardzo), Odotatko = czy czekasz (odottaa + -ko), jotakuta = kogoś (forma cząstkowa od joku), odotan = czekam (odottaa), ystävääni = mojego przyjaciela (ystävä, forma cząstkowa + -ni), Mikkoa = Mikka (forma cząstkowa od Mikko), Mikko = Mikko (imię), sinulle = dla ciebie (sinä + -lle)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,18 +30,19 @@ Nowe słowa: mitä = co (w pytaniu; forma od mikä), saisi = mógłby być podan
 | 8 | Haluatko myös palan kakkua? *(Czy chcesz też kawałek ciasta?)* | **Kyllä, haluan palan kakkua.** *(Zgódź się na kawałek ciasta.)* | Po „pala” rzecz, z której bierzemy kawałek, stoi w formie cząstkowej: kakkua. |
 | 9 | Tässä on kahvisi ja sämpylä. Hyvää ruokahalua! *(Oto twoja kawa i bułka. Smacznego!)* | **Kiitos paljon!** *(Podziękuj kelnerowi.)* | Dziękujesz: kiitos paljon. |
 | 10 | Haluatko vielä jotain? *(Czy chcesz jeszcze coś?)* | **Ei, kiitos. Se on kaikki.** *(Odmów: to już wszystko.)* | „To wszystko” to se on kaikki. |
-| 11 | Ole hyvä! *(Proszę bardzo!)* | — |  |
+| 11 | Odotatko jotakuta? *(Czy czekasz na kogoś?)* | **Kyllä, odotan ystävääni Mikkoa.** *(Powiedz, że czekasz na kolegę Mikka.)* · warianty: Kyllä, odotan Mikkoa. | Po „odottaa” stoi forma cząstkowa: Mikkoa. |
+| 12 | Mikko? Tämä kirje on sinulle! *(Mikko? Ten list jest dla ciebie!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
-Nowe słowa: aamiaista = śniadania (aamiainen + -a: forma cząstkowa), meillä = u nas (mamy), sämpylöitä = bułek (sämpylä, l. mnoga w formie cząstkowej), munia = jajek (muna, l. mnoga w formie cząstkowej), otat = bierzesz (ottaa), otan = biorę (ottaa), sämpylää = bułki (sämpylä + -ä: forma cząstkowa), munan = jajko (muna + -n: biernik), maidolla = z mlekiem (maito + -lla: „z”; t zmienia się w d), omenapiirakka = szarlotka (omena (jabłko) + piirakka (placek)), suklaakakku = ciasto czekoladowe (suklaa (czekolada) + kakku (ciasto)), omenapiirakan = szarlotkę (omenapiirakka + -n: biernik), lasin = szklankę (lasi + -n: biernik), appelsiinimehua = soku pomarańczowego (appelsiini (pomarańcza) + mehu (sok), forma cząstkowa), appelsiinimehu = sok pomarańczowy (appelsiini (pomarańcza) + mehu (sok)), todella = naprawdę, sitten = wtedy, w takim razie, mehun = sok (mehu + -n: biernik), onko = czy jest (on + -ko: pytanie), sinulle = dla ciebie (sinä + -lle), äidilleni = dla mojej mamy (äiti + -lle „dla” + -ni „mojej”), tulen = przyjdę (tulla), heti = od razu, odotan = czekam (odottaa), mielelläni = chętnie (dosłownie „z moją chęcią”), samoin = nawzajem
+Nowe słowa: aamiaista = śniadania (aamiainen + -a: forma cząstkowa), meillä = u nas (mamy), sämpylöitä = bułek (sämpylä, l. mnoga w formie cząstkowej), munia = jajek (muna, l. mnoga w formie cząstkowej), otat = bierzesz (ottaa), otan = biorę (ottaa), sämpylää = bułki (sämpylä + -ä: forma cząstkowa), munan = jajko (muna + -n: biernik), maidolla = z mlekiem (maito + -lla: „z”; t zmienia się w d), omenapiirakka = szarlotka (omena (jabłko) + piirakka (placek)), suklaakakku = ciasto czekoladowe (suklaa (czekolada) + kakku (ciasto)), omenapiirakan = szarlotkę (omenapiirakka + -n: biernik), lasin = szklankę (lasi + -n: biernik), appelsiinimehua = soku pomarańczowego (appelsiini (pomarańcza) + mehu (sok), forma cząstkowa), appelsiinimehu = sok pomarańczowy (appelsiini (pomarańcza) + mehu (sok)), todella = naprawdę, sitten = wtedy, w takim razie, mehun = sok (mehu + -n: biernik), onko = czy jest (on + -ko: pytanie), äidilleni = dla mojej mamy (äiti + -lle „dla” + -ni „mojej”), tulen = przyjdę (tulla), heti = od razu, mielelläni = chętnie (dosłownie „z moją chęcią”), samoin = nawzajem
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
 *Scena:* Następnego ranka. Mikko czeka już przy stoliku, a kelner przyjmuje zamówienia. Mikko prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Mikko się śmieje: „Puhut kuin helsinkiläinen!” Ciasto dla mamy zapakowane, a Mikko obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Mikko musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Mikko dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Mikko się śmieje: „Puhut kuin helsinkiläinen!” Ciasto dla mamy zapakowane, a Mikko przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Mikko musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Mikko dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Hyvää huomenta! Haluatko aamiaista? *(Dzień dobry! Czy chcesz śniadanie?)* | **Kyllä, haluan aamiaista.** *(Powiedz, że chcesz zjeść śniadanie.)* | „Chcę śniadania” to haluan aamiaista (forma cząstkowa). |
 | 2 | Meillä on sämpylöitä ja munia. Mitä otat? *(Mamy bułki i jajka. Co weźmiesz?)* | **Otan kaksi sämpylää ja munan.** *(Zamów dwie bułki i jajko.)* | Po liczebniku kaksi rzeczownik stoi w liczbie pojedynczej w formie cząstkowej: kaksi sämpylää. |
@@ -63,7 +64,7 @@ Nowe słowa: tervetuloa = witaj, witamy, kahdelle = dla dwojga (kaksi + -lle), t
 |---|---|---|---|
 
 *Scena:* Po południu. Mikko pracuje, więc umówiłeś się z jego siostrą Aino. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Aino jest zachwycona: „Nyt ymmärrän, miksi Mikko puhuu sinusta niin paljon!” Zaprasza cię na wieczór do znajomych Mikka. · partial: Obiad się udał, ale Aino musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Aino patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Ehkä joskus toiste.”
 
 | 1 | Tervetuloa! Pöytä kahdelle? *(Witamy! Stolik dla dwojga?)* | **Kyllä, pöytä kahdelle, kiitos.** *(Zgódź się: stolik dla dwóch osób.)* | „Dla dwojga” to kahdelle (kaksi + -lle). |
@@ -76,7 +77,7 @@ Nowe słowa: tervetuloa = witaj, witamy, kahdelle = dla dwojga (kaksi + -lle), t
 | 8 | Kakku maksaa neljä euroa. *(Ciasto kosztuje cztery euro.)* | **Se ei ole liian kallis. Otan palan.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „Za drogi” to liian kallis; przeczenie „nie jest” to ei ole. |
 | 9 | Haluatko kakun nyt vai myöhemmin? *(Czy chcesz ciasto teraz, czy później?)* | **Haluan kakun myöhemmin.** *(Powiedz, że ciasto chcesz później.)* | Dopełnienie „ciasto” ma końcówkę -n: kakun. |
 | 10 | Selvä. Vielä lasi vettä? *(Dobrze. Jeszcze szklankę wody?)* | **Ei kiitos, minulle riittää.** *(Grzecznie odmów: masz dość.)* | „Dla mnie wystarczy” to minulle riittää. |
-| 11 | Mielellään! Tulen heti. *(Chętnie! Zaraz przyjdę.)* | — |  |
+| 11 | Selvä. Hyvää ruokahalua! *(Dobrze. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -98,7 +99,7 @@ Nowe słowa: iltaa = wieczoru (ilta + -a: hyvää iltaa = dobry wieczór), oluen
 | 7 | Miltä keitto maistuu? *(Jak smakuje zupa?)* | **Keitto on hyvää, mutta vähän kuumaa.** *(Pochwal zupę, ale zaznacz, że jest gorąca.)* | „Trochę gorąca” to vähän kuumaa. |
 | 8 | Haluatko vielä oluen? *(Czy chcesz jeszcze piwo?)* | **Ei kiitos, nyt juon kahvin.** *(Odmów i powiedz, że teraz pijesz kawę.)* | „Piję kawę” to juon kahvin (biernik -n). |
 | 9 | Oletko opiskelija? *(Czy jesteś studentem?)* | **Ei, olen opettaja.** *(Zaprzecz: jesteś nauczycielem.)* | Po „olen” w fińskim nie ma rodzajnika: olen opettaja. |
-| 10 | Selvä. Haluatko vielä jotain? *(Dobrze. Czy chcesz jeszcze coś?)* | **Ei kiitos, se on kaikki.** *(Odmów: to wszystko.)* | „To wszystko” to se on kaikki. |
+| 10 | Hyvä! Haluatko vielä jotain? *(Dobrze! Czy chcesz jeszcze coś?)* | **Ei kiitos, se on kaikki.** *(Odmów: to wszystko.)* | „To wszystko” to se on kaikki. |
 | 11 | Mielellään! *(Chętnie!)* | — |  |
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
@@ -108,8 +109,8 @@ Nowe słowa: entä = a co z…, aamiaiseksi = na śniadanie, suosittelet = polec
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Helsinkach. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Mikko ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Helsinkach. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Mikko ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od rouvy Virtanen”. Biegniesz na dworzec, a tam czeka Mikko. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Hyvää huomenta! Mitä haluat juoda? *(Dzień dobry! Co chcesz pić?)* | **Hyvää huomenta! Haluan kahvia maidolla, mutta ilman sokeria.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | „Z mlekiem” to maidolla, a „bez cukru” to ilman sokeria. |
@@ -168,7 +169,7 @@ Nowe słowa: päivää = dnia (hyvää päivää = dzień dobry), lippuni = mój
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Mikko siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Tampere bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Kaikki kunnossa!” Mikko robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Helsinków. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Mikko pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Mikko, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Kaikki kunnossa!” Mikko przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Helsinków. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Mikko pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Mikko, a ty dostajesz upomnienie.
 
 | 1 | Hyvää päivää! Lippu, kiitos. *(Dzień dobry! Bilet, proszę.)* | **Tässä on lippuni.** *(Pokaż bilet.)* | „Oto mój bilet” to tässä on lippuni (końcówka -ni: „mój”). |
 | 2 | Kiitos. Haluatko istua ikkunan vieressä? *(Dziękuję. Czy chcesz siedzieć przy oknie?)* | **Kyllä, ikkunan vieressä, kiitos.** (dobra); złe: En halua ikkunaa.; Kyllä, haluan maksaa. | Konduktor pyta o miejsce, nie o płacenie.; Przy oknie to ikkunan vieressä, a „en halua ikkunaa” znaczy „nie chcę okna”. |
@@ -194,7 +195,7 @@ Nowe słowa: eikö = czyż nie (ei + -kö), niin = tak (eikö niin = prawda?), n
 *Zakończenia:* win: Mummo Aino klepie ławkę obok siebie: „Istu tähän, Paavo!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Mummo Aino zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Mummo Aino nigdy się nie zniechęca.
 
 | 1 | Hyvää päivää, nuori mies! Sää on tänään kaunis, eikö niin? *(Dzień dobry, młody człowieku! Pogoda jest dziś ładna, prawda?)* | **Kyllä, sää on kaunis.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Kyllä, aurinko paistaa. | „Pogoda” to sää. |
-| 2 | Niinpä! Mikä sinun nimesi on? Minä olen Aino. *(Właśnie! Jak masz na imię? Ja jestem Aino.)* | **Minun nimeni on Paavo.** *(Powiedz, jak się nazywasz.)* · warianty: Nimeni on Paavo.;Olen Paavo. | „Moje imię jest” to minun nimeni on. |
+| 2 | Niinpä! Mikä sinun nimesi on? Minä olen Aino. *(Właśnie! Jak masz na imię? Ja jestem Aino.)* | **Minun nimeni on Paavo.** *(Przedstaw się: masz na imię Paavo.)* · warianty: Nimeni on Paavo.;Olen Paavo. | „Moje imię jest” to minun nimeni on. |
 | 3 | Paavo! Kaunis nimi. Asutko sinä täällä? *(Paavo! Ładne imię. Mieszkasz tutaj?)* | **En asu täällä. Olen Puolasta.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: En, en asu täällä. Olen kotoisin Puolasta. | „Z Polski” to Puolasta (końcówka -sta: „z”). |
 | 4 | Puolasta! Se on kaukana. Haluatko istua alas? *(Z Polski! To daleko. Chcesz usiąść?)* | **Kyllä, mielellään. Kiitos paljon!** *(Zgódź się i podziękuj.)* | „Chętnie” to mielellään. |
 | 5 | Ole hyvä! Tässä on tilaa. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -398,7 +399,7 @@ Nowe słowa: kädessäsi = w twojej ręce (käsi → kädessä + -si), rannekoru
 | 3 | Vain rannekoru? Paljonko kello on? Sinullahan on kello. *(Tylko bransoleta? Która godzina? Przecież masz zegarek.)* | **Minulla ei ole kelloa. Aurinko osoittaa keskipäivää.** (dobra); złe: Kello on neljätoista kolmekymmentä.;Katson puhelinta. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. |
 | 4 | Keskipäivä, hyvä. Mikä vuosi nyt on? *(Południe, dobrze. Jaki jest teraz rok?)* | **Nyt on vuosi tuhat neljäsataaviisikymmentä.** (dobra); złe: Nyt on vuosi kaksituhatta.;En tiedä. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Burmistrz uznałby, że ukrywasz coś. |
 | 5 | Hyvä. Sanotaan, että sinulla on taikalaatikko. Onko se totta? *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **Ei, minulla ei ole taikalaatikkoa.** (dobra); złe: Kyllä, se on puhelin.;Kyllä, tulen tulevaisuudesta. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Hyvä. On jo myöhä. Minne sinä nyt menet? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Menen takaisin portille.** (dobra); złe: Menen aikakoneelle.;Menen autolle. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. |
+| 6 | Hyvä. Minne sinä nyt menet? *(Dobrze. Dokąd teraz idziesz?)* | **Menen takaisin portille.** (dobra); złe: Menen aikakoneelle.;Menen autolle. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. |
 | 7 | Hyvä, mene sitten. Hyvää matkaa! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -443,7 +444,7 @@ Nowe słowa: toimittaja = dziennikarz, kaupunginvaltuutetuksi = na radnego miejs
 | 2 | Selvä. Tunnet liikemies Lintusen. Onko hän ystäväsi? *(Jasne. Znasz biznesmena Lintunena. Czy to twój przyjaciel?)* | **Ei, hän on vain tuttava.** *(Zaprzecz: to tylko znajomy.)* | „Vain” = tylko; „tuttava” = znajomy. |
 | 3 | Vain tuttava, vai niin. Sinulla on uusi auto. Mistä sait rahat? *(Tylko znajomy, tak. Masz nowy samochód. Skąd masz pieniądze?)* | **Ostin sen rehellisesti.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Ostin auton rehellisesti. | „Kupiłem” to ostin (czas przeszły), „uczciwie” to rehellisesti. |
 | 4 | Rehellisesti, selvä. Oletko koskaan ottanut lahjusta? *(Uczciwie, jasne. Czy kiedykolwiek wziąłeś łapówkę?)* | **En ole koskaan ottanut lahjusta.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* | Przeczenie: en ole koskaan ottanut + forma cząstkowa. |
-| 5 | Mielenkiintoista. Tässä on valokuva. Siinä olet sinä, herra Lintunen ja kirjekuori. *(Ciekawe. Oto zdjęcie. Jesteś na nim ty, pan Lintunen i koperta.)* | **En tunne näitä ihmisiä.** *(Powiedz, że nie znasz tych ludzi.)* | „Näitä ihmisiä” = tych ludzi (forma cząstkowa po przeczeniu). |
+| 5 | Mielenkiintoista. Tässä on valokuva. Siinä olet sinä, herra Lintunen ja kirjekuori. *(Ciekawe. Oto zdjęcie. Jesteś na nim ty, pan Lintunen i koperta.)* | **Tuo en ole minä.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | Czasownik przeczący zgadza się z „minä”: en ole. |
 | 6 | Valokuva on vanha. Äänestäjät unohtavat sen pian. *(Zdjęcie jest stare. Wyborcy szybko o tym zapomną.)* | **Valokuva ei ole tärkeä.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Tärkeä” = ważny; „ei ole tärkeä” = nie jest ważne. |
 | 7 | Eräs todistaja sanoo, että otit rahaa. *(Pewien świadek twierdzi, że wziąłeś pieniądze.)* | **Se ei ole totta. Todistaja valehtelee.** (dobra); złe: Kyllä, todistaja on oikeassa.;Minä olen todistaja. | Zaprzeczasz i nazywasz świadka kłamcą.; Przyznajesz się, więc przegrywasz.; Świadkiem jest ona, a nie ty. |
 | 8 | Hyvä, kirjoitan sen muistiin. Haluatko vielä sanoa jotain? *(Dobrze, zapiszę to. Chcesz jeszcze coś dodać?)* | **Kyllä, olen syytön.** *(Powiedz na koniec, że jesteś niewinny.)* | „Syytön” = niewinny. |
@@ -519,7 +520,7 @@ Nowe słowa: vaaliväittelyyn = do debaty wyborczej (vaaliväittely + -yn), Orav
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera (pääministeri). Naprzeciw stoi pani Orava z partii „Uusi Rehellisyys” i jej teczka z „käkiskandaalilla”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Lintunena leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Orava kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Ehdokas valehtelee.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Lintunena leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Orava kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Ehdokas valehtelee.”
 
 | 1 | Tervetuloa vaaliväittelyyn! Rouva Orava, herra ehdokas, olkaa hyvä. *(Witamy w debacie wyborczej! Pani Orava, panie kandydacie, proszę.)* | **Hyvää iltaa. Haluan pääministeriksi.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* | „Na premiera” to pääministeriksi (końcówka -ksi). |
 | 2 | Minä olen Uusi Rehellisyys -puolueesta. Kerro totuus, herra ehdokas! *(Jestem z partii Nowa Szczerość. Mów prawdę, panie kandydacie!)* | **Kerron aina totuuden.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Zawsze” = aina; „totuus” = prawda. |
@@ -612,8 +613,9 @@ Nowe słowa: paikkasi = twoje miejsce (paikka + -si), ylös = do góry, lokeroon
 | 3 | Hyvä. Kiinnitä turvavyö, kiitos. Lähdemme kohta. *(Dobrze. Zapnij pas, proszę. Zaraz startujemy.)* | **Kyllä, kiinnitän turvavyön.** *(Powiedz, że zapinasz pas.)* | „Zapinam” to kiinnitän; pas w bierniku: turvavyön. |
 | 4 | Kiitos. Haluatko juotavaa? *(Dziękuję. Chcesz coś do picia?)* | **Kyllä, kahvia, kiitos.** *(Poproś o kawę.)* | Napój w formie cząstkowej: kahvia. |
 | 5 | Tässä on kahvisi. Mitä muuta haluat tietää? *(Oto twoja kawa. Co jeszcze chcesz wiedzieć?)* | **Milloin laskeudumme Varsovaan?** *(Zapytaj, kiedy lądujecie w Warszawie.)* | „Kiedy” to milloin, a „lądujemy” to laskeudumme. |
-| 6 | Laskeudumme kymmenen minuutin päästä. Tervetuloa Varsovaan! Saapuminen on ajoissa. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **Kiitos! Missä passintarkastus on?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od missä. |
-| 7 | Passintarkastus on vasemmalla. Sen jälkeen tulevat matkatavarahihna ja tulli. Mihin menet ensin? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa i cło. Dokąd idziesz najpierw?)* | **Menen ensin passintarkastukseen.** (dobra); złe: Menen ensin tulliin.;Menen ensin matkatavarahihnalle. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Aivan oikein! Ja sen jälkeen matkatavarahihnalle. Matkalaukkusi tulee hihnalle neljä. *(Zgadza się! A potem do taśmy bagażowej. Twoja walizka przyjedzie na taśmie czwartej.)* | **Kiitos paljon! Otan matkalaukun hihnalta.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to hihnalta. |
-| 9 | Onko sinulla tullattavaa? Sitä tulli kysyy. *(Masz coś do oclenia? O to zapyta cło.)* | **Ei, minulla ei ole mitään tullattavaa.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” w przeczeniu to mitään. |
-| 10 | Silloin kaikki on hyvin. Tervetuloa Puolaan ja hauskoja häitä! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |
+| 6 | Laskeudumme kymmenen minuutin päästä. *(Lądujemy za dziesięć minut.)* | **Kiitos!** *(Podziękuj stewardesie.)* |  |
+| 7 | Tervetuloa Varsovaan! Saapuminen on ajoissa. *(Witamy w Warszawie! Przylot jest punktualny.)* | **Kiitos! Missä passintarkastus on?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od missä. |
+| 8 | Passintarkastus on vasemmalla. Sen jälkeen tulevat matkatavarahihna ja tulli. Mihin menet ensin? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa i cło. Dokąd idziesz najpierw?)* | **Menen ensin passintarkastukseen.** (dobra); złe: Menen ensin tulliin.;Menen ensin matkatavarahihnalle. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Aivan oikein! Ja sen jälkeen matkatavarahihnalle. Matkalaukkusi tulee hihnalle neljä. *(Zgadza się! A potem do taśmy bagażowej. Twoja walizka przyjedzie na taśmie czwartej.)* | **Kiitos paljon! Otan matkalaukun hihnalta.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to hihnalta. |
+| 10 | Onko sinulla tullattavaa? Sitä tulli kysyy. *(Masz coś do oclenia? O to zapyta cło.)* | **Ei, minulla ei ole mitään tullattavaa.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” w przeczeniu to mitään. |
+| 11 | Silloin kaikki on hyvin. Tervetuloa Puolaan ja hauskoja häitä! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |

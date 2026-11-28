@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: soovite = chcecie, życzycie sobie (forma grzecznościowa od soovima), mida = co (w pytaniu; forma od mis), ma = ja (krótka, potoczna forma od „mina”), mõtlen = myślę, zastanawiam się (mõtlema), juua = pić (jooma, forma „da”), kas = czy (partykuła pytająca), piimaga = z mlekiem (piim + -ga: „z”), suhkruga = z cukrem (suhkur + -ga: „z”), suhkruta = bez cukru (suhkur + -ta: „bez”), süüa = jeść (sööma, forma „da”), saia = bułkę (sai + -a: forma cząstkowa), juustuga = z serem (juust + -ga: „z”), singiga = z szynką (sink + -ga: „z”), tüki = kawałek (tükk + -i), torti = ciasta (tort + -i: forma cząstkowa), teie = wasz, pański, isu = apetyt, midagi = czegoś
+Nowe słowa: soovite = chcecie, życzycie sobie (forma grzecznościowa od soovima), mida = co (w pytaniu; forma od mis), ma = ja (krótka, potoczna forma od „mina”), mõtlen = myślę, zastanawiam się (mõtlema), juua = pić (jooma, forma „da”), kas = czy (partykuła pytająca), piimaga = z mlekiem (piim + -ga: „z”), suhkruga = z cukrem (suhkur + -ga: „z”), suhkruta = bez cukru (suhkur + -ta: „bez”), süüa = jeść (sööma, forma „da”), saia = bułkę (sai + -a: forma cząstkowa), juustuga = z serem (juust + -ga: „z”), singiga = z szynką (sink + -ga: „z”), tüki = kawałek (tükk + -i), torti = ciasta (tort + -i: forma cząstkowa), teie = wasz, pański, isu = apetyt, midagi = czegoś, te = wy, pan (forma grzecznościowa), ootate = czekacie; czeka pan (ootama), kedagi = kogoś (forma cząstkowa), ootan = czekam (ootama), oma = swój, sõpra = przyjaciela (sõber, forma cząstkowa), Marti = Marta (forma cząstkowa od Mart), Mart = Mart (imię), teile = wam, panu (te + -le)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,18 +30,19 @@ Nowe słowa: soovite = chcecie, życzycie sobie (forma grzecznościowa od soovim
 | 8 | Kas soovite ka tüki torti? *(Czy chce pan też kawałek ciasta?)* | **Jah, ma tahan tüki torti.** *(Zgódź się na kawałek ciasta.)* | Po „tükk” rzecz, z której bierzemy kawałek, stoi w formie cząstkowej: torti. |
 | 9 | Siin on teie kohv ja sai. Head isu! *(Oto pana kawa i bułka. Smacznego!)* | **Aitäh väga!** *(Podziękuj kelnerowi.)* | Dziękujesz: aitäh väga. |
 | 10 | Kas soovite veel midagi? *(Czy chce pan jeszcze coś?)* | **Ei, aitäh. See on kõik.** *(Odmów: to już wszystko.)* | „To wszystko” to see on kõik. |
-| 11 | Palun väga! *(Proszę bardzo!)* | — |  |
+| 11 | Kas te ootate kedagi? *(Czy czeka pan na kogoś?)* | **Jah, ma ootan oma sõpra Marti.** *(Powiedz, że czekasz na kolegę Marta.)* · warianty: Jah, ma ootan Marti. | Po „ootama” stoi forma cząstkowa: sõpra Marti. |
+| 12 | Mart? See kiri on teile! *(Mart? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
-Nowe słowa: hommikusööki = śniadania (hommikusöök + -i: forma cząstkowa), meil = u nas (mamy), saiu = bułek (sai, l. mnoga w formie cząstkowej), mune = jajek (muna, l. mnoga w formie cząstkowej), te = wy; pan, pani (grzecznie), võtate = bierzecie, weźmie pan (võtma), võtan = biorę (võtma), ühe = jeden (üks + -e), suhkrut = cukru (suhkur + -t: forma cząstkowa), õunakook = szarlotka (õun (jabłko) + kook (ciasto, placek)), šokolaadikook = ciasto czekoladowe (šokolaad (czekolada) + kook (ciasto, placek)), õunakoogi = szarlotkę (õunakook + -i: dopełnienie w bierniku), klaasi = szklankę (klaas + -i), mahla = soku (mahl + -a: forma cząstkowa), apelsinimahla = soku pomarańczowego (apelsin (pomarańcza) + mahl (sok), forma cząstkowa), apelsinimahl = sok pomarańczowy (apelsin (pomarańcza) + mahl (sok)), teile = dla pana, dla pani (te + -le), emale = mamie (ema + -le: „dla”), hetk = chwila, toon = przyniosę (tooma), kohe = od razu, ootan = czekam (ootama), meelega = z chęcią (hea meelega = chętnie), samuti = nawzajem, również
+Nowe słowa: hommikusööki = śniadania (hommikusöök + -i: forma cząstkowa), meil = u nas (mamy), saiu = bułek (sai, l. mnoga w formie cząstkowej), mune = jajek (muna, l. mnoga w formie cząstkowej), võtate = bierzecie, weźmie pan (võtma), võtan = biorę (võtma), ühe = jeden (üks + -e), suhkrut = cukru (suhkur + -t: forma cząstkowa), õunakook = szarlotka (õun (jabłko) + kook (ciasto, placek)), šokolaadikook = ciasto czekoladowe (šokolaad (czekolada) + kook (ciasto, placek)), õunakoogi = szarlotkę (õunakook + -i: dopełnienie w bierniku), klaasi = szklankę (klaas + -i), mahla = soku (mahl + -a: forma cząstkowa), apelsinimahla = soku pomarańczowego (apelsin (pomarańcza) + mahl (sok), forma cząstkowa), apelsinimahl = sok pomarańczowy (apelsin (pomarańcza) + mahl (sok)), emale = mamie (ema + -le: „dla”), hetk = chwila, toon = przyniosę (tooma), kohe = od razu, meelega = z chęcią (hea meelega = chętnie), samuti = nawzajem, również
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
 *Scena:* Następnego ranka. Mart czeka już przy stoliku, a kelner przyjmuje zamówienia. Mart prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Mart się śmieje: „Sa räägid nagu tallinlane!” Ciasto dla mamy zapakowane, a Mart obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Mart musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Mart dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Mart się śmieje: „Sa räägid nagu tallinlane!” Ciasto dla mamy zapakowane, a Mart przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Mart musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Mart dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Tere hommikust! Kas soovite hommikusööki? *(Dzień dobry! Czy chce pan śniadanie?)* | **Jah, ma tahan hommikusööki.** *(Powiedz, że chcesz zjeść śniadanie.)* | „Chcę śniadania” to ma tahan hommikusööki (forma cząstkowa). |
 | 2 | Meil on saiu ja mune. Mida te võtate? *(Mamy bułki i jajka. Co pan weźmie?)* | **Ma võtan kaks saia ja ühe muna.** *(Zamów dwie bułki i jajko.)* | Po liczebniku kaks rzeczownik stoi w liczbie pojedynczej w formie cząstkowej: kaks saia. |
@@ -63,7 +64,7 @@ Nowe słowa: kahele = dla dwojga (kaks + -le), istuda = siedzieć (istuma, forma
 |---|---|---|---|
 
 *Scena:* Po południu. Mart pracuje, więc umówiłeś się z jego siostrą Liis. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Liis jest zachwycona: „Nüüd ma saan aru, miks Mart sinust nii palju räägib!” Zaprasza cię na wieczór do znajomych Marta. · partial: Obiad się udał, ale Liis musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Liis patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Võib-olla mõni teine kord.”
 
 | 1 | Tere! Laud kahele? *(Dzień dobry! Stolik dla dwojga?)* | **Jah, laud kahele, palun.** *(Zgódź się: stolik dla dwóch osób.)* | „Dla dwojga” to kahele (kaks + -le). |
@@ -76,7 +77,7 @@ Nowe słowa: kahele = dla dwojga (kaks + -le), istuda = siedzieć (istuma, forma
 | 8 | Tort maksab neli eurot. *(Ciasto kosztuje cztery euro.)* | **See ei ole liiga kallis. Ma võtan ühe tüki.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „Nie jest za drogi” to ei ole liiga kallis. |
 | 9 | Kas soovite torti praegu või hiljem? *(Czy chce pan ciasto teraz czy później?)* | **Ma tahan torti hiljem.** *(Powiedz, że ciasto chcesz później.)* | „Ciasto” po „soovite” i „tahan” stoi w formie cząstkowej: torti. |
 | 10 | Muidugi. Veel klaas vett? *(Oczywiście. Jeszcze szklankę wody?)* | **Ei, aitäh. Mul on küllalt.** *(Grzecznie odmów: masz dość.)* | „Mam dość” to mul on küllalt. |
-| 11 | Hea meelega! *(Chętnie!)* | — |  |
+| 11 | Muidugi. Head isu! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -98,7 +99,7 @@ Nowe słowa: õhtust = wieczoru (tere õhtust = dobry wieczór), õlut = piwa (�
 | 7 | Kuidas supp maitseb? *(Jak smakuje zupa?)* | **Supp on hea, aga natuke kuum.** *(Pochwal zupę, ale zaznacz, że jest gorąca.)* | „Trochę gorąca” to natuke kuum. |
 | 8 | Kas soovite veel õlut? *(Czy chce pan jeszcze piwo?)* | **Ei, aitäh, nüüd ma joon kohvi.** *(Odmów i powiedz, że teraz pijesz kawę.)* | „Piję kawę” to ma joon kohvi. |
 | 9 | Kas te olete õpilane? *(Czy pan jest studentem?)* | **Ei, ma olen õpetaja.** *(Zaprzecz: jesteś nauczycielem.)* | Po „olen” w estońskim nie ma rodzajnika: ma olen õpetaja. |
-| 10 | Muidugi. Kas soovite veel midagi? *(Oczywiście. Czy chce pan jeszcze coś?)* | **Ei, aitäh, see on kõik.** *(Odmów: to wszystko.)* | „To wszystko” to see on kõik. |
+| 10 | Tore! Kas soovite veel midagi? *(Świetnie! Czy chce pan jeszcze coś?)* | **Ei, aitäh, see on kõik.** *(Odmów: to wszystko.)* | „To wszystko” to see on kõik. |
 | 11 | Hea meelega! *(Chętnie!)* | — |  |
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
@@ -108,8 +109,8 @@ Nowe słowa: hommikusöögiks = na śniadanie (hommikusöök + -iks), soovitate 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Tallinie. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Mart ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Tallinie. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Mart ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od pani Tamm”. Biegniesz na dworzec, a tam czeka Mart. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Tere hommikust! Mida soovite juua? *(Dzień dobry! Co podać do picia?)* | **Tere hommikust! Ma tahan kohvi piimaga, aga ilma suhkruta.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | „Z mlekiem” to piimaga, a „bez cukru” to ilma suhkruta. |
@@ -168,7 +169,7 @@ Nowe słowa: päevast = dnia (tere päevast = dzień dobry), taha = chcieć (ei 
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Mart siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Tartu bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Kõik on korras!” Mart robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Tallina. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Mart pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Mart, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Kõik on korras!” Mart przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Tallina. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Mart pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Mart, a ty dostajesz upomnienie.
 
 | 1 | Tere päevast! Teie pilet, palun. *(Dzień dobry! Pański bilet, proszę.)* | **Siin on minu pilet.** *(Pokaż bilet.)* | „Oto mój bilet” to siin on minu pilet. |
 | 2 | Aitäh. Kas soovite istuda akna juures? *(Dziękuję. Czy chce pan siedzieć przy oknie?)* | **Jah, akna juures, palun.** (dobra); złe: Ei, ma ei taha akent.; Jah, ma tahan maksta. | Konduktor pyta o miejsce, nie o płacenie.; Przy oknie to akna juures, a „ma ei taha akent” znaczy „nie chcę okna”. |
@@ -194,7 +195,7 @@ Nowe słowa: noormees = młodzieniec, młody człowiek, pole = nie ma, nie jest 
 *Zakończenia:* win: Vanaema Helga klepie ławkę obok siebie: „Istu siia, Paul!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Vanaema Helga zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Vanaema Helga nigdy się nie zniechęca.
 
 | 1 | Tere päevast, noormees! Ilm on täna ilus, kas pole? *(Dzień dobry, młody człowieku! Pogoda jest dziś ładna, prawda?)* | **Jah, ilm on ilus.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Jah, ilm on tõesti ilus. | „Pogoda” to ilm. |
-| 2 | Nii ilus! Mis teie nimi on? Mina olen Helga. *(Taka ładna! Jak się Pan nazywa? Ja jestem Helga.)* | **Minu nimi on Paul.** *(Powiedz, jak się nazywasz.)* · warianty: Mina olen Paul. | „Moje imię jest” to minu nimi on. |
+| 2 | Nii ilus! Mis teie nimi on? Mina olen Helga. *(Taka ładna! Jak się Pan nazywa? Ja jestem Helga.)* | **Minu nimi on Paul.** *(Przedstaw się: masz na imię Paul.)* · warianty: Mina olen Paul. | „Moje imię jest” to minu nimi on. |
 | 3 | Paul! Ilus nimi. Kas te elate siin? *(Paul! Ładne imię. Czy Pan mieszka tutaj?)* | **Ei, ma ei ela siin. Ma olen Poolast.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Ei, ma ei ela siin. Ma olen pärit Poolast. | „Z Polski” to Poolast (końcówka -st: „z”). |
 | 4 | Poolast! See on kaugel. Kas soovite istuda? *(Z Polski! To daleko. Czy chce Pan usiąść?)* | **Jah, meelsasti. Suur aitäh!** *(Zgódź się i podziękuj.)* | „Chętnie” to meelsasti. |
 | 5 | Palun! Siin on ruumi. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -281,7 +282,7 @@ Nowe słowa: tulemast = z przybycia (tere tulemast = witamy), pean = muszę (pid
 
 ### Poziom 3: Przesłuchanie  (typed=0.35, hint=bank, cierpliwość 1)
 
-Nowe słowa: seis = stój!, teete = robicie; robi Pan (tegema), otsin = szukam (otsima), tualetti = toalety (forma cząstkowa), olite = byliście; był Pan (olema), kabinetis = w gabinecie (kabinet + -is), olnud = był (olema), olin = byłem (olema), tualetis = w toalecie (tualett + -is), hmm = hm, kotis = w torbie (kott + -s), toimik = teczka, akta, elan = mieszkam (elama), selge = jasne, kutsun = wołam (kutsuma), tunneb = zna (tundma), kõiki = wszystkich (forma cząstkowa od kõik), külalisi = gości (forma cząstkowa l. mn.), Tamm = Tamm (nazwisko), kutsuda = wołać, saatkonnas = w ambasadzie (saatkond + -s), kedagi = kogokolwiek, kogoś, näinud = widział (nägema), noh = no, minge = idźcie; niech Pan idzie
+Nowe słowa: seis = stój!, teete = robicie; robi Pan (tegema), otsin = szukam (otsima), tualetti = toalety (forma cząstkowa), olite = byliście; był Pan (olema), kabinetis = w gabinecie (kabinet + -is), olnud = był (olema), olin = byłem (olema), tualetis = w toalecie (tualett + -is), hmm = hm, kotis = w torbie (kott + -s), toimik = teczka, akta, elan = mieszkam (elama), selge = jasne, kutsun = wołam (kutsuma), tunneb = zna (tundma), kõiki = wszystkich (forma cząstkowa od kõik), külalisi = gości (forma cząstkowa l. mn.), Tamm = Tamm (nazwisko), kutsuda = wołać, saatkonnas = w ambasadzie (saatkond + -s), näinud = widział (nägema), noh = no, minge = idźcie; niech Pan idzie
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -328,7 +329,7 @@ Nowe słowa: koodsõna = hasło kodowe, Ronk = Ronk (kruk; hasło), võtke = we�
 
 ### Poziom 1: Brama miasta  (typed=0, hint=none, cierpliwość 5)
 
-Nowe słowa: Kaselinna = Kaselinna (gen. od Kaselinn, fikcyjne miasto), värav = brama, bramka, sa = ty, rändur = wędrowiec, podróżnik, Jaan = Jaan (imię, Jan), Kevin = Kevin (imię współczesne), Jessica = Jessica (imię współczesne), tuled = przychodzisz (tulema), tulen = przychodzę (tulema), tulevikust = z przyszłości (tulevik + -st), Ameerikast = z Ameryki (Ameerika + -st), reisid = podróżujesz (reisima), jalgsi = pieszo, hobusega = koniem, konno (hobune + -ga), reisin = podróżuję (reisima), autoga = samochodem (auto + -ga), rongiga = pociągiem (rong + -ga), näita = pokaż (näitama), oma = swój, kotti = torbę (forma cząstkowa od kott), krediitkaart = karta kredytowa, võid = możesz (võima), sisse = do środka, minna = iść, nälg = głód, kõrtsmik = karczmarz, kõrts = karczma, mõnusat = przyjemnego (forma cząstkowa od mõnus), viibimist = pobytu (forma cząstkowa od viibimine), Kaselinnas = w Kaselinnie (Kaselinn + -s)
+Nowe słowa: Kaselinna = Kaselinna (gen. od Kaselinn, fikcyjne miasto), värav = brama, bramka, sa = ty, rändur = wędrowiec, podróżnik, Jaan = Jaan (imię, Jan), Kevin = Kevin (imię współczesne), Jessica = Jessica (imię współczesne), tuled = przychodzisz (tulema), tulen = przychodzę (tulema), tulevikust = z przyszłości (tulevik + -st), Ameerikast = z Ameryki (Ameerika + -st), reisid = podróżujesz (reisima), jalgsi = pieszo, hobusega = koniem, konno (hobune + -ga), reisin = podróżuję (reisima), autoga = samochodem (auto + -ga), rongiga = pociągiem (rong + -ga), näita = pokaż (näitama), kotti = torbę (forma cząstkowa od kott), krediitkaart = karta kredytowa, võid = możesz (võima), sisse = do środka, minna = iść, nälg = głód, kõrtsmik = karczmarz, kõrts = karczma, mõnusat = przyjemnego (forma cząstkowa od mõnus), viibimist = pobytu (forma cząstkowa od viibimine), Kaselinnas = w Kaselinnie (Kaselinn + -s)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -398,7 +399,7 @@ Nowe słowa: käe = ręki (gen. od käsi), käevõru = bransoleta, selles = w ty
 | 3 | Ainult käevõru? Mis kell on? Sul on ju kell. *(Tylko bransoleta? Która godzina? Przecież masz zegarek.)* | **Mul ei ole kella. Päike näitab keskpäeva.** (dobra); złe: Kell on neliteist kolmkümmend.;Ma vaatan telefoni. · ŚMIERTELNE | Taka dokładna godzina z minutami to nowoczesny sposób liczenia czasu.; Telefon to rzecz z przyszłości. |
 | 4 | Keskpäev, hea. Mis aasta praegu on? *(Południe, dobrze. Jaki jest teraz rok?)* | **Praegu on aasta tuhat nelisada viiskümmend.** (dobra); złe: Praegu on aasta kaks tuhat.;Ma ei tea. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast.; Nie znać roku? Burmistrz uznałby, że ukrywasz coś. |
 | 5 | Hea. Räägitakse, et sul on võlukast. Kas see on tõsi? *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **Ei, mul ei ole võlukasti.** (dobra); złe: Jah, see on telefon.;Jah, ma tulen tulevikust. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę.; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Hea. On juba hilja. Kuhu sa nüüd lähed? *(Dobrze. Jest już późno. Dokąd teraz idziesz?)* | **Ma lähen tagasi värava juurde.** (dobra); złe: Ma lähen ajamasina juurde.;Ma lähen auto juurde. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. |
+| 6 | Hea. Kuhu sa nüüd lähed? *(Dobrze. Dokąd teraz idziesz?)* | **Ma lähen tagasi värava juurde.** (dobra); złe: Ma lähen ajamasina juurde.;Ma lähen auto juurde. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź.; Samochodu w 1450 roku nie ma. |
 | 7 | Hea, mine siis. Head teed! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -443,7 +444,7 @@ Nowe słowa: ajakirjanik = dziennikarz, volikogu = rada (miejska, gminna), liikm
 | 2 | Selge. Te tunnete ärimees härra Lindi. Kas ta on teie sõber? *(Jasne. Zna Pan biznesmena pana Linda. Czy to Pana przyjaciel?)* | **Ei, ta on ainult tuttav.** *(Zaprzecz: to tylko znajomy.)* | „Ainult” = tylko; „tuttav” = znajomy. |
 | 3 | Ainult tuttav, ahah. Teil on uus auto. Kust te raha saite? *(Tylko znajomy, tak. Ma Pan nowy samochód. Skąd ma Pan pieniądze?)* | **Ma ostsin selle ausalt.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Ma ostsin auto ausalt. | „Kupiłem” to ma ostsin (czas przeszły), „uczciwie” to ausalt. |
 | 4 | Ausalt, selge. Kas te olete kunagi altkäemaksu võtnud? *(Uczciwie, jasne. Czy kiedykolwiek wziął Pan łapówkę?)* | **Ei, ma ei ole kunagi altkäemaksu võtnud.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* | Przeczenie: ei ole kunagi võtnud. |
-| 5 | Huvitav. Siin on foto. Sellel on teie, härra Lind ja ümbrik. *(Ciekawe. Oto zdjęcie. Jest na nim Pan, pan Lind i koperta.)* | **Ma ei tunne neid inimesi.** *(Powiedz, że nie znasz tych ludzi.)* | „Neid inimesi” = tych ludzi (forma cząstkowa po przeczeniu). |
+| 5 | Huvitav. Siin on foto. Sellel on teie, härra Lind ja ümbrik. *(Ciekawe. Oto zdjęcie. Jest na nim Pan, pan Lind i koperta.)* | **See ei ole mina.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | „To nie jestem ja” to see ei ole mina. |
 | 6 | Foto on vana. Valijad unustavad selle varsti. *(Zdjęcie jest stare. Wyborcy szybko o tym zapomną.)* | **Foto ei ole tähtis.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Tähtis” = ważny; „ei ole tähtis” = nie jest ważne. |
 | 7 | Tunnistaja ütleb, et te võtsite raha. *(Pewien świadek twierdzi, że wziął Pan pieniądze.)* | **See ei ole tõsi. Tunnistaja valetab.** (dobra); złe: Jah, tunnistajal on õigus.;Mina olen tunnistaja. | Zaprzeczasz i nazywasz świadka kłamcą.; Przyznajesz się, więc przegrywasz.; Świadkiem jest ona, a nie Pan. |
 | 8 | Hea, ma panen selle kirja. Kas soovite veel midagi lisada? *(Dobrze, zapiszę to. Czy chce Pan jeszcze coś dodać?)* | **Jah, ma olen süütu.** *(Powiedz na koniec, że jesteś niewinny.)* | „Süütu” = niewinny. |
@@ -519,7 +520,7 @@ Nowe słowa: debatile = na debatę (debatt + -ile), Orav = Orav (nazwisko; orav 
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera (peaminister). Naprzeciw stoi pani Orav z partii „Uus Ausus” i jej teczka z „Kägu-afääriga”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Linda leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Orav kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidaat valetab.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Linda leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Orav kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidaat valetab.”
 
 | 1 | Tere tulemast debatile! Proua Orav, härra kandidaat, palun. *(Witamy w debacie! Pani Orav, panie kandydacie, proszę.)* | **Tere õhtust. Ma tahan saada peaministriks.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* | „Na premiera” to peaministriks (końcówka -ks). |
 | 2 | Mina olen erakonnast Uus Ausus. Rääkige tõtt, härra kandidaat! *(Jestem z partii Nowa Szczerość. Niech Pan mówi prawdę, Panie kandydacie!)* | **Ma räägin alati tõtt.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Zawsze” = alati; „tõde” = prawda. |
@@ -612,8 +613,9 @@ Nowe słowa: ääres = przy (akna ääres = przy oknie), pagasiriiulile = na pó
 | 3 | Hea. Kinnitage turvavöö, palun. Varsti startime. *(Dobrze. Proszę zapiąć pas. Za chwilę startujemy.)* | **Jah, ma kinnitan turvavöö.** *(Powiedz, że zapinasz pas.)* | „Zapinam” to ma kinnitan. |
 | 4 | Aitäh. Kas soovite midagi juua? *(Dziękuję. Czy chce Pan coś do picia?)* | **Jah, kohvi, palun.** *(Poproś o kawę.)* | Napój w formie cząstkowej: kohvi. |
 | 5 | Siin on teie kohv. Mida te veel soovite teada? *(Oto Pana kawa. O co jeszcze chce Pan zapytać?)* | **Millal me Varssavis maandume?** *(Zapytaj, kiedy lądujecie w Warszawie.)* | „Kiedy” to millal, a „lądujemy” to maandume. |
-| 6 | Maandume kümne minuti pärast. Tere tulemast Varssavisse! Saabumine on õigel ajal. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **Aitäh! Kus on passikontroll, palun?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od kus. |
-| 7 | Passikontroll on vasakul. Pärast seda tuleb pagasiliin ja siis toll. Kuhu te kõigepealt lähete? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Kõigepealt lähen passikontrolli.** (dobra); złe: Kõigepealt lähen tolli.;Kõigepealt lähen pagasiliinile. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Täpselt nii! Ja pärast seda pagasiliinile. Teie kohver tuleb lindile number neli. *(Właśnie tak! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie numer cztery.)* | **Suur aitäh! Ma võtan kohvri lindilt.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to lindilt. |
-| 9 | Kas teil on midagi deklareerida? Seda küsib toll. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Ei, mul ei ole midagi deklareerida.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to midagi: mul ei ole midagi. |
-| 10 | Siis on kõik hästi. Tere tulemast Poola ja head pulmapidu! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |
+| 6 | Maandume kümne minuti pärast. *(Lądujemy za dziesięć minut.)* | **Aitäh!** *(Podziękuj stewardesie.)* |  |
+| 7 | Tere tulemast Varssavisse! Saabumine on õigel ajal. *(Witamy w Warszawie! Przylot jest punktualny.)* | **Aitäh! Kus on passikontroll, palun?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zaczyna się od kus. |
+| 8 | Passikontroll on vasakul. Pärast seda tuleb pagasiliin ja siis toll. Kuhu te kõigepealt lähete? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Kõigepealt lähen passikontrolli.** (dobra); złe: Kõigepealt lähen tolli.;Kõigepealt lähen pagasiliinile. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Täpselt nii! Ja pärast seda pagasiliinile. Teie kohver tuleb lindile number neli. *(Właśnie tak! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie numer cztery.)* | **Suur aitäh! Ma võtan kohvri lindilt.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to lindilt. |
+| 10 | Kas teil on midagi deklareerida? Seda küsib toll. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Ei, mul ei ole midagi deklareerida.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to midagi: mul ei ole midagi. |
+| 11 | Siis on kõik hästi. Tere tulemast Poola ja head pulmapidu! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |

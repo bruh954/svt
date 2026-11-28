@@ -42,7 +42,7 @@ Nowe słowa: snídani = śniadanie (biernik od snídaně), máme = mamy, housky 
 
 *Scena:* Następnego ranka. Honza czeka już przy stoliku, a kelner przyjmuje zamówienia. Honza prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Honza się śmieje: „Mluvíš jako pravý Pražák!” Ciasto dla mamy zapakowane, a Honza obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Honza musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Honza dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Honza się śmieje: „Mluvíš jako pravý Pražák!” Ciasto dla mamy zapakowane, a Honza przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Honza musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Honza dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Dobrý den! Dáte si snídani? *(Dzień dobry! Czy zje pan śniadanie?)* | **Ano, dám si snídani.** *(Powiedz, że zjesz śniadanie.)* | „Dám si snídani” to „poproszę śniadanie”; snídani to biernik od snídaně. |
 | 2 | Máme housky, vejce a sýr. Co si dáte? *(Mamy bułki, jajka i ser. Co pan zamawia?)* | **Dám si dvě housky a jedno vejce.** *(Zamów dwie bułki i jajko.)* | Dwie bułki (rodzaj żeński) to dvě housky, a „jajko” (nijaki) to jedno vejce. |
@@ -64,7 +64,7 @@ Nowe słowa: rybí = rybny, polévku = zupę (biernik od polévka), nechci = nie
 |---|---|---|---|
 
 *Scena:* Po południu. Honza pracuje, więc umówiłeś się z jego siostrą Petrą. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Petra jest zachwycona: „Teď chápu, proč o tobě Honza tak básní!” Zaprasza cię na wieczór do znajomych Honzy. · partial: Obiad się udał, ale Petra musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Petra patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Možná někdy příště.”
 
 | 1 | Dobrý den! Chcete stůl pro dva? *(Dzień dobry! Czy chce pan stolik dla dwóch osób?)* | **Ano, stůl pro dva, prosím.** *(Zgódź się: stolik dla dwóch osób.)* | „Dla dwóch” to pro dva; stůl to rodzaj męski, ale po „chcete” biernik nieżywotny = mianownik. |
@@ -77,7 +77,7 @@ Nowe słowa: rybí = rybny, polévku = zupę (biernik od polévka), nechci = nie
 | 8 | Dort stojí devadesát korun. *(Ciasto kosztuje dziewięćdziesiąt koron.)* | **To není moc drahé. Dám si kousek.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | „To nie za drogo” to to není moc drahé (moc = zbyt, dużo). |
 | 9 | Chcete dort hned, nebo později? *(Czy chce pan ciasto od razu, czy później?)* | **Chci dort později.** *(Powiedz, że ciasto chcesz później.)* | „Później” to později; dort jest biernikiem (= mianownikowi). |
 | 10 | Samozřejmě. Ještě sklenici vody? *(Oczywiście. Jeszcze szklankę wody?)* | **Ne, děkuji. Už mám dost.** *(Grzecznie odmów: masz dość.)* | „Mam dość” to mám dost. |
-| 11 | Rád! Okamžik, prosím. *(Chętnie! Chwileczkę.)* | — |  |
+| 11 | Samozřejmě. Dobrou chuť! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -99,7 +99,7 @@ Nowe słowa: mluvíte = mówicie; mówi pan (mluvit), česky = po czesku, odkud 
 | 7 | Jak vám chutná polévka? *(Jak panu smakuje zupa?)* | **Polévka je velmi dobrá, ale trochu horká.** *(Pochwal zupę, ale zaznacz, że jest gorąca.)* | „Trochę” to trochu; horká to forma żeńska (polévka jest rodzaju żeńskiego). |
 | 8 | Dáte si ještě pivo? *(Czy poprosi pan jeszcze piwo?)* | **Ne, děkuji, teď si dám kávu.** *(Odmów i powiedz, że teraz zamawiasz kawę.)* | „Teraz” to teď; kávu to biernik od káva. |
 | 9 | Jste student? *(Czy jest pan studentem?)* | **Ne, jsem učitel.** *(Zaprzecz: jesteś nauczycielem.)* | W czeskim przy zawodzie nie ma przedimka: jsem učitel. |
-| 10 | Samozřejmě. Ještě něco? *(Oczywiście. Czy coś jeszcze?)* | **Ne, děkuji, to je všechno.** *(Odmów: to wszystko.)* | „To wszystko” to to je všechno. |
+| 10 | To je hezké! Ještě něco? *(To ładnie! Czy coś jeszcze?)* | **Ne, děkuji, to je všechno.** *(Odmów: to wszystko.)* | „To wszystko” to to je všechno. |
 | 11 | Okamžik, prosím! *(Chwileczkę!)* | — |  |
 
 ### Poziom 5: Pełna wizyta i rachunek  (typed=1, hint=none, cierpliwość 4)
@@ -109,8 +109,8 @@ Nowe słowa: ke = do, ku (ke snídani = na śniadanie), vejcem = jajkiem (s vejc
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Pradze. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Honza ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Pradze. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Honza ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od paní Novákové”. Biegniesz na dworzec, a tam czeka Honza. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Dobrý den! Co si dáte k pití? *(Dzień dobry! Co podać do picia?)* | **Dobrý den! Dám si kávu s mlékem, ale bez cukru, prosím.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | Po „s” i „bez” rzeczownik w odpowiednim przypadku: s mlékem, bez cukru. |
@@ -169,7 +169,7 @@ Nowe słowa: vaši = pana, pani (biernik: vaši jízdenku), toto = to (przed rze
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Honza siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Brna bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Všechno v pořádku!” Honza robi ci miejsce przy oknie i pyta o pierwsze wrażenia z Pragi. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Honza pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Honza, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Všechno v pořádku!” Honza przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia z Pragi. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Honza pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Honza, a ty dostajesz upomnienie.
 
 | 1 | Dobrý den! Vaši jízdenku, prosím. *(Dzień dobry! Pański bilet, proszę.)* | **Tady je moje jízdenka.** *(Pokaż bilet.)* | „Oto” przy liczbie pojedynczej to tady je. |
 | 2 | Děkuji. Chcete sedět u okna? *(Dziękuję. Czy chce pan siedzieć przy oknie?)* | **Ano, u okna, prosím.** (dobra); złe: Ne, děkuji, nechci okno.; Ano, chci zaplatit. | Konduktor pyta o miejsce, nie o płacenie.; Przy oknie to u okna, a nie „nechci okno”. |
@@ -196,7 +196,7 @@ Nowe słowa: muži = mężczyzno (wołacz od muž), hřeje = grzeje (hřát), Ma
 *Zakończenia:* win: Babcia Marta klepie ławkę obok siebie: „Posaďte se, Pavle!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Babcia Marta zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Babcia Marta nigdy się nie zniechęca.
 
 | 1 | Dobrý den, mladý muži! Dnes je hezké počasí, že? *(Dzień dobry, młody człowieku! Dziś jest ładna pogoda, prawda?)* | **Ano, dnes je hezké počasí.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Ano, počasí je dnes hezké.;Ano, je hezké počasí. |  |
-| 2 | Ano, slunce hřeje! Já jsem Marta. Jak se jmenujete? *(Tak, słońce grzeje! Jestem Marta. Jak się Pan nazywa?)* | **Jmenuji se Pavel.** *(Powiedz, jak się nazywasz.)* · warianty: Jsem Pavel.;Já jsem Pavel. |  |
+| 2 | Ano, slunce hřeje! Já jsem Marta. Jak se jmenujete? *(Tak, słońce grzeje! Jestem Marta. Jak się Pan nazywa?)* | **Jmenuji se Pavel.** *(Przedstaw się: masz na imię Pavel.)* · warianty: Jsem Pavel.;Já jsem Pavel. |  |
 | 3 | Pavle! To je hezké jméno. Bydlíte tady? *(Pavle! To ładne imię. Mieszka Pan tutaj?)* | **Ne, nebydlím tady. Jsem z Polska.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Ne, tady nebydlím. Jsem z Polska. | Najpierw krótko „nie”, potem „jestem z Polski”. |
 | 4 | Z Polska! To je daleko. Nechcete si sednout? *(Z Polski! To daleko. Nie usiądzie Pan?)* | **Ano, rád. Děkuji!** *(Zgódź się i podziękuj.)* · warianty: Ano, děkuji, rád. |  |
 | 5 | Prosím! Tady je místo. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -381,7 +381,7 @@ Nowe słowa: koupit = kupić, groše = grosze (dawna moneta; lm), dohromady = ra
 | 2 | Chléb stojí dva groše a sýr stojí tři groše. *(Chleb kosztuje dwa grosze, a ser trzy grosze.)* | **Kolik to stojí dohromady?** *(Zapytaj, ile to kosztuje razem.)* · warianty: Kolik to je dohromady? |  |
 | 3 | To je dohromady pět grošů. Jak chceš platit? *(To będzie pięć groszy. Jak chcesz zapłacić?)* | **Zaplatím mincemi.** (dobra); złe: Zaplatím eury.;Zaplatím kartou. · ŚMIERTELNE | Euro wprowadzono dopiero w 2002 roku. ; Karty płatnicze to wynalazek XX wieku. W 1450 roku płaci się monetami. |
 | 4 | Dobře, mince. Máš divné oblečení. Co to je? *(Dobrze, monety. Twoje ubranie jest dziwne. Co to jest?)* | **To je móda z východu.** (dobra); złe: To je tričko.;To jsou džíny a tenisky. · ŚMIERTELNE | T-shirty pojawiły się w XX wieku, a kupcowa nigdy takiego nie widziała. ; Dżinsy i adidasy to rzeczy z dwudziestego wieku. Kupcowa zawołałaby straż. |
-| 5 | Z východu, aha. Purkmistr tě chce vidět. Půjdeš se mnou? *(Z Wschodu, aha. Burmistrz chce cię zobaczyć. Pójdziesz ze mną?)* | **Ano, půjdu s tebou.** *(Zgódź się i idź z nią.)* · warianty: Ano, jdu s tebou. |  |
+| 5 | Z východu, aha. Purkmistr tě chce vidět. Půjdeš se mnou? *(Ze wschodu, aha. Burmistrz chce cię zobaczyć. Pójdziesz ze mną?)* | **Ano, půjdu s tebou.** *(Zgódź się i idź z nią.)* · warianty: Ano, jdu s tebou. |  |
 | 6 | Tak pojď! Radnice je támhle. *(No to chodź! Ratusz jest tam.)* | — |  |
 
 ### Poziom 4: Burmistrz  (typed=0.5, hint=letters, cierpliwość 4)
@@ -400,7 +400,7 @@ Nowe słowa: ruce = ręce (miejscownik od ruka), náramek = bransoleta, baterií
 | 3 | Jen náramek? Kolik je hodin? Ty přece máš hodinky. *(Tylko bransoleta? Która godzina? Przecież masz zegarek.)* | **Nemám hodinky. Slunce ukazuje poledne.** (dobra); złe: Je čtrnáct hodin třicet minut.;Podívám se do mobilu. · ŚMIERTELNE | Dokładna godzina z minutami to nowoczesny sposób liczenia czasu. ; Telefon to rzecz z przyszłości. Burmistrz uznałby ją za czarodziejską. |
 | 4 | Poledne, dobře. Který máme rok? *(Południe, dobrze. Który mamy rok?)* | **Máme rok tisíc čtyři sta padesát.** (dobra); złe: Máme rok dva tisíce.;Nevím. · ŚMIERTELNE | Jeśli podasz rok z przyszłości, zdradzisz się natychmiast. ; Wczoraj karczmarz powiedział ci, że jest rok 1450. Burmistrz uznałby, że coś ukrywasz. |
 | 5 | Dobře. Říká se, že máš kouzelnou skříňku. Je to pravda? *(Dobrze. Mówią, że masz magiczną skrzynkę. Czy to prawda?)* | **Ne, žádnou kouzelnou skříňku nemám.** (dobra); złe: Ano, je to mobil.;Ano, jsem z budoucnosti. · ŚMIERTELNE | Przyznanie się do telefonu zakończy rozmowę. Burmistrz nie wie, co to jest. ; Przyznanie się do podróży w czasie to najgorsza odpowiedź. |
-| 6 | Dobře. Už je pozdě. Kam teď jdeš? *(Dobrze. Już późno. Dokąd teraz idziesz?)* | **Jdu zpátky k bráně.** (dobra); złe: Jdu ke stroji času.;Jdu k autu. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź. ; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
+| 6 | Dobře. Kam teď jdeš? *(Dobrze. Dokąd teraz idziesz?)* | **Jdu zpátky k bráně.** (dobra); złe: Jdu ke stroji času.;Jdu k autu. · ŚMIERTELNE | Wehikuł czasu to najgorsza odpowiedź. ; Samochodu w 1450 roku nie ma. Burmistrz pomyślałby, że kłamiesz. |
 | 7 | Dobře, tak jdi. Šťastnou cestu! *(Dobrze, to idź. Szczęśliwej podróży!)* | — |  |
 
 ## Polityk (politiker)
@@ -445,7 +445,7 @@ Nowe słowa: novinářka = dziennikarka, zastupitelem = radnym (narzędnik od za
 | 2 | Rozumím. Znáte podnikatele pana Vrabce. Je to váš přítel? *(Rozumiem. Zna Pan biznesmena, pana Vrabca. Czy to Pana przyjaciel?)* | **Ne, je to jen známý.** *(Zaprzecz: to tylko znajomy.)* · warianty: Ne, jen ho trochu znám. |  |
 | 3 | Jen známý, dobře. Máte nové auto. Odkud máte peníze? *(Tylko znajomy, dobrze. Ma Pan nowy samochód. Skąd ma Pan pieniądze?)* | **Koupil jsem ho poctivě.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Koupil jsem to auto poctivě. |  |
 | 4 | Poctivě, aha. Vzal jste někdy úplatek? *(Uczciwie, aha. Czy kiedykolwiek wziął Pan łapówkę?)* | **Ne, nikdy jsem nevzal úplatek.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Ne, nikdy jsem nevzal žádný úplatek. | Zaprzeczenie ze słowem „nigdy” musi być stanowcze. |
-| 5 | Nikdy? Podívejte se, tady je fotka. Jste na ní vy, pan Vrabec a obálka. *(Nigdy? Proszę spojrzeć, oto zdjęcie. Widać na nim Pana, pana Vrabca i kopertę.)* | **Ty lidi neznám.** *(Powiedz, że nie znasz tych ludzi.)* · warianty: Ty lidi vůbec neznám. |  |
+| 5 | Nikdy? Podívejte se, tady je fotka. Jste na ní vy, pan Vrabec a obálka. *(Nigdy? Proszę spojrzeć, oto zdjęcie. Widać na nim Pana, pana Vrabca i kopertę.)* | **To nejsem já.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | „Ja” po czesku to já; „to nie jestem ja” to to nejsem já. |
 | 6 | Ta fotka je stará. Voliči na to brzy zapomenou. *(Zdjęcie jest stare. Wyborcy wkrótce o tym zapomną.)* | **Ta fotka není důležitá.** *(Zlekceważ zdjęcie: nie jest ważne.)* · warianty: Ta fotka vůbec není důležitá. |  |
 | 7 | Jedna svědkyně říká, že jste vzal peníze. *(Jedna świadkini twierdzi, że wziął Pan pieniądze.)* | **To není pravda. Svědkyně lže.** (dobra); złe: Ano, svědkyně má pravdu.;Já jsem svědek. | Zaprzeczasz i nazywasz świadkinię kłamczynią. ; Przyznajesz się, więc przegrywasz. ; Nie jesteś świadkiem, tylko podejrzanym. |
 | 8 | Děkuji za rozhovor. Chcete ještě něco dodat? *(Dziękuję za wywiad. Czy chce Pan jeszcze coś dodać?)* | **Ano, jsem nevinný.** *(Powiedz na koniec, że jesteś niewinny.)* · warianty: Ano, chci říct, že jsem nevinný. |  |
@@ -468,7 +468,7 @@ Nowe słowa: státní = państwowy (státní zástupce = prokurator), zástupce 
 | 4 | Máte právo mlčet. Bez důkazů není podezření. To víme oba. *(Ma Pan prawo milczeć. Bez dowodów nie ma podejrzenia. Wiemy to obaj.)* | **Nemáte žádné důkazy.** *(Powiedz prokuratorowi, że nie ma dowodów.)* · warianty: Vy nemáte žádné důkazy. |  |
 | 5 | Zatím ne. Ale možná bude obžaloba. Co na to říkáte? *(Jeszcze nie. Ale być może będzie akt oskarżenia. Co Pan na to?)* | **Jsem nevinný.** (dobra); złe: Jsem vinen.;To jsem byl já. | „Niewinny” to słowo, które chcesz tu powiedzieć. ; „Winny” to przyznanie się. ; „To byłem ja” to też przyznanie się. |
 | 6 | Nejste vinen, že? Pan Vrabec říká, že vám dal obálku. *(Nie jest Pan winny, tak? Pan Vrabec mówi, że dał Panu kopertę.)* | **To je lež! Nikdy jsem obálku nevzal.** *(Zaprzecz: to kłamstwo, nigdy nie wziąłeś koperty.)* · warianty: To je lež! Žádnou obálku jsem nevzal. |  |
-| 7 | Pak to řekněte ještě jednou pod přísahou. Vzal jste od pana Vrabce peníze? *(Powiedz to więc jeszcze raz, pod przysięgą. Czy wziął Pan pieniądze od pana Vrabca?)* | **Ne, nevzal jsem od pana Vrabce žádné peníze.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy.)* · warianty: Ne, od pana Vrabce jsem nevzal žádné peníze. · ŚMIERTELNE | Jedna wpadka i koniec. |
+| 7 | Pak to řekněte ještě jednou pod přísahou. Vzal jste od pana Vrabce peníze? *(Proszę więc powtórzyć pod przysięgą. Czy wziął Pan pieniądze od pana Vrabca?)* | **Ne, nevzal jsem od pana Vrabce žádné peníze.** *(Zaprzeczaj pod przysięgą: nie wziąłeś od niego pieniędzy.)* · warianty: Ne, od pana Vrabce jsem nevzal žádné peníze. · ŚMIERTELNE | Jedna wpadka i koniec. |
 | 8 | Dobře. Jste primátor. Už nemám žádné otázky. *(Dobrze. Jest Pan burmistrzem. Nie mam więcej pytań.)* | — |  |
 
 ### Poziom 4: Poslanec  (typed=0.6, hint=letters, cierpliwość 4)
@@ -500,7 +500,7 @@ Nowe słowa: živě = na żywo, televizi = telewizji (miejscownik od televize), 
 
 *Scena:* Studio telewizyjne, wywiad na żywo. Jesteś ministrem i siedzisz naprzeciw pana Zimy, prowadzącego wiadomości. Na ekranie nagle pojawia się stary dokument z afery „Kauza Kukačka”.  
 *Cel:* Wyjdź ze studia nadal jako minister: nie daj się zapędzić w pułapkę na żywo.  
-*Zakończenia:* win: Zima kończy wywiad: „Děkuji, pane ministře.” Sondaże rosną. Pan Vrabec dzwoni: „Dobrá práca!” · partial: Wywiad kończy się remisem. Opozycja domaga się dymisji, ale premier cię broni. · fail: Na wizji uciekasz od odpowiedzi, a widzowie wszystko widzą. Rano gazety krzyczą: „Demise!”
+*Zakończenia:* win: Zima kończy wywiad: „Děkuji, pane ministře.” Sondaże rosną. Pan Vrabec dzwoni: „Dobrá práce!” · partial: Wywiad kończy się remisem. Opozycja domaga się dymisji, ale premier cię broni. · fail: Na wizji uciekasz od odpowiedzi, a widzowie wszystko widzą. Rano gazety krzyczą: „Demise!”
 
 | 1 | Dobrý večer! Jsme živě v televizi. Jste připraven, pane ministře? *(Dobry wieczór! Jesteśmy na żywo w telewizji. Jest Pan gotów, panie ministrze?)* | **Ano, jsem připraven.** *(Potwierdź, że jesteś gotów.)* · warianty: Ano, jsem připravený. |  |
 | 2 | Dobře. Opozice tvrdí, že kolem kauzy Kukačka je skandál. *(Dobrze. Opozycja twierdzi, że wokół afery jest skandal.)* | **To není skandál. To je kampaň.** *(Zbagatelizuj: to nie skandal, tylko kampania.)* · warianty: To žádný skandál není. To je kampaň. |  |
@@ -521,7 +521,7 @@ Nowe słowa: debatě = debacie (miejscownik od debata), Medvědová = Medvědov�
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera. Naprzeciw stoi Pani Medvědová z partii „Nová upřímnost” i jej teczka z aferą „Kauza Kukačka”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Vrabca leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Medvědová kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidát lže.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Vrabca leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Medvědová kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Kandidát lže.”
 
 | 1 | Vítejte na debatě! Paní Medvědová, pane kandidáte, prosím. *(Witamy na debacie! Pani Medvědová, panie kandydacie, proszę.)* | **Dobrý večer. Chci být premiérem.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* · warianty: Dobrý večer. Chci se stát premiérem. |  |
 | 2 | Jsem ze strany Nová upřímnost. Mluvte pravdu, pane kandidáte! *(Jestem z partii „Nová upřímnost”. Niech Pan mówi prawdę, panie kandydacie!)* | **Já mluvím vždy pravdu.** *(Zapewnij, że zawsze mówisz prawdę.)* · warianty: Já vždy mluvím pravdu. |  |
@@ -592,7 +592,7 @@ Nowe słowa: letu = lotu (dopełniacz od let), Nástup = wejście na pokład, za
 *Zakończenia:* win: Biegniesz do nowej bramki i wsiadasz jako jeden z ostatnich. Pracownik zamyka drzwi: „To bylo těsné!” · partial: Znalazłeś w końcu właściwą bramkę, choć po drodze kilka razy musiałeś dopytywać. Wchodzisz na pokład spocony. · fail: Zrozumiałeś komunikat na opak i czekasz przy złej bramce. Kiedy orientujesz się w błędzie, drzwi samolotu są już zamknięte.
 
 | 1 | Promiňte! Jste cestující letu do Varšavy? *(Przepraszam! Czy jest Pan pasażerem lotu do Warszawy?)* | **Ano. Můj let má zpoždění, že?** *(Potwierdź i zapytaj, czy twój lot jest spóźniony.)* · warianty: Ano, můj let má zpoždění, že? |  |
-| 2 | Ano, let má čtyřicet minut zpoždění. Nástup začne v jedenáct hodin. *(Tak, lot ma czterdzieści minut spóźnienia. Wejście na pokład zacznie się o jedenastej.)* | **Kdy je nástup? Letím na svatbu.** *(Zapytaj, kiedy jest wejście na pokład, i dodaj, że lecisz na ślub.)* · warianty: Kdy je nástup? Letím tam na svatbu. |  |
+| 2 | Ano, let má čtyřicet minut zpoždění. *(Tak, lot ma czterdzieści minut spóźnienia.)* | **Kdy je nástup? Letím na svatbu.** *(Zapytaj, kiedy jest wejście na pokład, i dodaj, że lecisz na ślub.)* · warianty: Kdy je nástup? Letím tam na svatbu. |  |
 | 3 | Svatba, to je krásné! Nástup je v jedenáct hodin. Musíte ve Varšavě přestupovat? *(Ślub, jak pięknie! Wejście na pokład jest o jedenastej. Czy musi Pan przesiadać się w Warszawie?)* | **Ne, letím přímo do Varšavy.** *(Odpowiedz, że nie, lecisz bezpośrednio.)* · warianty: Ne, letím do Varšavy přímo. |  |
 | 4 | Dobře, přímo. Pozor, hlášení! Let do Varšavy nyní odlétá z gate pět. Gate dvanáct je uzavřen. Rozuměl jste? Kam jdete? *(Dobrze, bezpośrednio. Uwaga, ogłoszenie! Lot do Warszawy odlatuje teraz z bramki 5. Bramka 12 jest zamknięta. Czy Pan zrozumiał? Dokąd Pan idzie?)* | **Jdu k gate pět.** (dobra); złe: Zůstanu u gate dvanáct.;Jdu ven z letiště. · ŚMIERTELNE | Bramka 12 jest zamknięta, więc czekanie tam kończy się spóźnieniem. ; To wyjście z lotniska, a nie bramka do samolotu. |
 | 5 | Tak honem! Vaši palubní vstupenku, prosím. Můžete nastoupit. *(Więc szybko! Karta pokładowa, proszę. Może Pan już wsiadać.)* | **Tady je moje palubní vstupenka. Nastupuji.** *(Podaj kartę i powiedz, że już wsiadasz.)* · warianty: Tady je moje palubní vstupenka. Už nastupuji. |  |
@@ -614,8 +614,9 @@ Nowe słowa: palubě = pokładzie (miejscownik od paluba), nahoru = do góry, p�
 | 3 | Výborně. Zapněte si prosím pás. Za chvíli startujeme. *(Doskonale. Proszę zapiąć pasy. Za chwilę startujemy.)* | **Ano, zapínám si pás.** *(Powiedz, że zapinasz pas.)* · warianty: Ano, už si zapínám pás. |  |
 | 4 | Pás je zapnutý, výborně. Dáte si něco k pití? *(Pas zapięty, świetnie. Czy chce Pan coś do picia?)* | **Ano, kávu, prosím.** *(Poproś o kawę.)* · warianty: Ano, dám si kávu, prosím. |  |
 | 5 | Tady je vaše káva. Chcete se ještě na něco zeptat? *(Oto Pana kawa. Czy chce Pan jeszcze o coś zapytać?)* | **Kdy přistaneme ve Varšavě?** *(Zapytaj, kiedy lądujecie w Warszawie.)* · warianty: Kdy budeme ve Varšavě? |  |
-| 6 | Přistaneme za deset minut. Přílet je včas. *(Lądujemy za dziesięć minut. Przylot jest punktualny.)* | **Děkuji! Kde je pasová kontrola, prosím?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* · warianty: Děkuji! Kde je tady pasová kontrola? |  |
-| 7 | Pasová kontrola je vlevo. Potom je pás na zavazadla a pak celnice. Kam půjdete nejdřív? *(Kontrola paszportowa jest po lewej. Potem jest taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Nejdřív půjdu na pasovou kontrolu.** (dobra); złe: Nejdřív půjdu na celnici.;Nejdřív půjdu k pásu na zavazadla. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki. ; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Přesně tak! A potom k pásu na zavazadla. Váš kufr přijede na pásu čtyři. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Děkuji! Vezmu kufr z pásu.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Děkuji! Z pásu vezmu kufr. |  |
-| 9 | Dobře. Máte něco k proclení? Na to se ptá celník. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Ne, nemám nic k proclení.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Ne, nic k proclení nemám. |  |
-| 10 | Pak je všechno v pořádku. Vítejte v Polsku a hezkou zábavu na svatbě! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+| 6 | Přistaneme za deset minut. *(Lądujemy za dziesięć minut.)* | **Děkuji!** *(Podziękuj stewardesie.)* |  |
+| 7 | Přílet je včas. *(Przylot jest punktualny.)* | **Děkuji! Kde je pasová kontrola, prosím?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* · warianty: Děkuji! Kde je tady pasová kontrola? |  |
+| 8 | Pasová kontrola je vlevo. Potom je pás na zavazadla a pak celnice. Kam půjdete nejdřív? *(Kontrola paszportowa jest po lewej. Potem jest taśma bagażowa, a potem cło. Dokąd Pan idzie najpierw?)* | **Nejdřív půjdu na pasovou kontrolu.** (dobra); złe: Nejdřív půjdu na celnici.;Nejdřív půjdu k pásu na zavazadla. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki. ; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Přesně tak! A potom k pásu na zavazadla. Váš kufr přijede na pásu čtyři. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Děkuji! Vezmu kufr z pásu.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Děkuji! Z pásu vezmu kufr. |  |
+| 10 | Dobře. Máte něco k proclení? Na to se ptá celník. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Ne, nemám nic k proclení.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Ne, nic k proclení nemám. |  |
+| 11 | Pak je všechno v pořádku. Vítejte v Polsku a hezkou zábavu na svatbě! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |

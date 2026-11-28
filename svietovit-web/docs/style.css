@@ -111,6 +111,7 @@ canvas.pad{width:min(100%,340px);aspect-ratio:1;background:#fff;border:2px solid
 .msg{max-width:78%;padding:10px 14px;border-radius:18px;background:var(--bubble);font-size:calc(21px*var(--k));align-self:flex-start;text-align:left}
 .msg small{display:block;font-size:calc(12px*var(--k));color:var(--sub);font-style:italic;margin-top:2px}
 .msg.me{align-self:flex-end;background:var(--mebg);color:var(--mefg)}.msg.me small{color:var(--mesub)}.msg.me.wrong{background:var(--red)}
+.msg .who{font-size:calc(12px*var(--k));font-weight:700;color:var(--sub);margin-bottom:2px}
 .msg .en{display:none;font-size:calc(13px*var(--k));color:var(--sub);margin-top:4px;font-style:normal}.msg.open .en{display:block}
 .note{align-self:center;text-align:center;font-size:calc(13px*var(--k));color:var(--sub);background:var(--purl);padding:6px 12px;border-radius:12px;white-space:pre-line}
 .reply{flex:none;background:var(--bubble);border-top:2px solid var(--line);padding:12px 14px calc(14px + var(--safe-b));display:flex;flex-direction:column;gap:8px}

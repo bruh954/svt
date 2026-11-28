@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: buyurun = proszę (zapraszam; „słucham pana/panią”), alırsınız = weźmie pan(i), zamówi pan(i) (almak), ve = i, düşünüyorum = zastanawiam się, myślę (düşünmek), ister = chce (istemek), istersiniz = chce pan(i) (istemek), misiniz = czy pan(i) (partykuła pytająca), meyve = owoc, suyu = sok (su + -yu: „sok z…”; meyve suyu = sok owocowy), şekersiz = bez cukru (şeker + -siz: „bez”), da = też, i, yiyecek = do jedzenia, simit = simit (obwarzanek z sezamem; rodzaj bułki), peynirli = z serem (peynir + -li: „z”), tereyağlı = z masłem (tereyağı + -lı: „z”), mi = czy (partykuła pytająca), mı = czy (partykuła pytająca), dilim = kawałek, plaster, işte = oto, siparişiniz = zamówienie pana(i) (sipariş + -iniz), afiyet = smakowitość, olsun = niech będzie (afiyet olsun = smacznego), isteğiniz = życzenie pana(i) (istek + -iniz), hepsi = wszystko, kadar = tyle, aż (hepsi bu kadar = to wszystko), rica = prośba, ederim = robię (rica ederim = proszę bardzo, nie ma za co)
+Nowe słowa: buyurun = proszę (zapraszam; „słucham pana/panią”), alırsınız = weźmie pan(i), zamówi pan(i) (almak), ve = i, düşünüyorum = zastanawiam się, myślę (düşünmek), ister = chce (istemek), istersiniz = chce pan(i) (istemek), misiniz = czy pan(i) (partykuła pytająca), meyve = owoc, suyu = sok (su + -yu: „sok z…”; meyve suyu = sok owocowy), şekersiz = bez cukru (şeker + -siz: „bez”), da = też, i, yiyecek = do jedzenia, simit = simit (obwarzanek z sezamem; rodzaj bułki), peynirli = z serem (peynir + -li: „z”), tereyağlı = z masłem (tereyağı + -lı: „z”), mi = czy (partykuła pytająca), mı = czy (partykuła pytająca), dilim = kawałek, plaster, işte = oto, siparişiniz = zamówienie pana(i) (sipariş + -iniz), afiyet = smakowitość, olsun = niech będzie (afiyet olsun = smacznego), isteğiniz = życzenie pana(i) (istek + -iniz), hepsi = wszystko, kadar = tyle, aż (hepsi bu kadar = to wszystko), rica = prośba, ederim = robię (rica ederim = proszę bardzo, nie ma za co), Birini = kogoś (biri + biernik), bekliyorsunuz = czekacie; czeka pan(i) (beklemek), Emre'yi = Emre (biernik), bekliyorum = czekam (beklemek), Emre = Emre (imię), sizin = pana, pani, wasz (siz, dopełniacz)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -30,18 +30,19 @@ Nowe słowa: buyurun = proszę (zapraszam; „słucham pana/panią”), alırsı
 | 8 | Bir dilim pasta ister misiniz? *(Czy chce pan(i) kawałek ciasta?)* | **Evet, bir dilim pasta istiyorum.** *(Zgódź się na kawałek ciasta.)* | „Kawałek” to dilim: bir dilim pasta. |
 | 9 | işte siparişiniz. Afiyet olsun! *(Oto pana(i) zamówienie. Smacznego!)* | **Çok teşekkürler!** *(Podziękuj kelnerowi.)* | Dziękujesz: çok teşekkürler. |
 | 10 | Başka bir isteğiniz var mı? *(Czy jest coś jeszcze?)* | **Hayır, teşekkürler. Hepsi bu kadar.** *(Odmów: to już wszystko.)* | „To wszystko” to hepsi bu kadar. |
-| 11 | Rica ederim! *(Proszę bardzo!)* | — |  |
+| 11 | Birini mi bekliyorsunuz? *(Czy czeka pan(i) na kogoś?)* | **Evet, arkadaşım Emre'yi bekliyorum.** *(Powiedz, że czekasz na kolegę Emre.)* · warianty: Evet, Emre'yi bekliyorum. | Po „beklemek” stoi biernik: Emre'yi. |
+| 12 | Emre mi? Bu mektup sizin için! *(Emre? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
-Nowe słowa: günaydın = dzień dobry (rano), limonlu = z cytryną (limon + -lu: „z”), elmalı = jabłkowy (elma + -lı: „z jabłkiem”), turta = placek, çikolatalı = czekoladowy (çikolata + -lı: „z czekoladą”), zaman = czas (o zaman = wtedy, w takim razie), alayım = wezmę (almak; „niech wezmę”), sizin = wasz, pana(i), hemen = zaraz, getiriyorum = przynoszę (getirmek), memnuniyetle = z przyjemnością, chętnie, bekliyorum = czekam (beklemek), size = wam, panu(i)
+Nowe słowa: günaydın = dzień dobry (rano), limonlu = z cytryną (limon + -lu: „z”), elmalı = jabłkowy (elma + -lı: „z jabłkiem”), turta = placek, çikolatalı = czekoladowy (çikolata + -lı: „z czekoladą”), zaman = czas (o zaman = wtedy, w takim razie), alayım = wezmę (almak; „niech wezmę”), hemen = zaraz, getiriyorum = przynoszę (getirmek), memnuniyetle = z przyjemnością, chętnie, size = wam, panu(i)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
 *Scena:* Następnego ranka. Emre czeka już przy stoliku, a kelner przyjmuje zamówienia. Emre prosi, żebyś zamówił sam, a przy okazji kupił ciasto, które zabierzesz mamie.  
 *Cel:* Zamów śniadanie i kup ciasto dla swojej mamy.  
-*Zakończenia:* win: Emre się śmieje: „İstanbullu gibi konuşuyorsun!” Ciasto dla mamy zapakowane, a Emre obiecuje pokazać ci jutro miasto. · partial: Śniadanie jest, ciasto też, ale Emre musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Emre dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
+*Zakończenia:* win: Emre się śmieje: „İstanbullu gibi konuşuyorsun!” Ciasto dla mamy zapakowane, a Emre przeprasza, że jutro pracuje, ale umówi cię ze swoją siostrą. · partial: Śniadanie jest, ciasto też, ale Emre musiał pomóc ci kilka razy. Obiecuje, że następnym razem zamówisz sam. · fail: Pomyliłeś zamówienia i Emre dostał coś zupełnie innego. Zjadł w milczeniu i wyszedł do pracy.
 
 | 1 | Günaydın! Kahvaltı yapmak ister misiniz? *(Dzień dobry! Czy chce pan(i) zjeść śniadanie?)* | **Evet, kahvaltı yapmak istiyorum.** *(Powiedz, że chcesz zjeść śniadanie.)* | „Zjeść śniadanie” to kahvaltı yapmak (dosłownie „zrobić śniadanie”). |
 | 2 | Peynir, yumurta ve simit var. Ne istersiniz? *(Jest ser, jajka i simit. Co pan(i) zamawia?)* | **iki simit ve bir yumurta istiyorum.** *(Zamów dwa simity i jajko.)* | Po liczebniku rzeczownik zostaje w liczbie pojedynczej: iki simit. |
@@ -63,7 +64,7 @@ Nowe słowa: kişilik = -osobowy, istiyorsunuz = chce pan(i) (istemek), salataya
 |---|---|---|---|
 
 *Scena:* Po południu. Emre pracuje, więc umówiłeś się z jego siostrą Elif. Kelner pyta o stolik, a ty musisz wybrać miejsce, jedzenie i dowiedzieć się, ile to kosztuje.  
-*Cel:* Zajmij stolik dla dwóch, zamów obiad dla was obu i nie przepłać.  
+*Cel:* Zajmij stolik dla dwóch, zamów sobie obiad i nie przepłać. Siostra kolegi zjadła już w pracy i przysiądzie się tylko na rozmowę.  
 *Zakończenia:* win: Elif jest zachwycona: „Şimdi Emre'nin senden neden bu kadar bahsettiğini anlıyorum!” Zaprasza cię na wieczór do znajomych Emrego. · partial: Obiad się udał, ale Elif musiała kilka razy tłumaczyć kelnerowi, co chcesz. Wieczorne spotkanie nadal aktualne. · fail: Nie dogadałeś się z kelnerem, a Elif patrzyła na to z niedowierzaniem. Wieczorem dostajesz od niej krótką wiadomość: „Belki başka bir zaman.”
 
 | 1 | Merhaba! iki kişilik masa mı istiyorsunuz? *(Dzień dobry! Czy chce pan(i) stolik dla dwóch osób?)* | **Evet, iki kişilik masa lütfen.** *(Zgódź się: stolik dla dwóch osób.)* | „Dwuosobowy” to iki kişilik (kişi = osoba, -lik = „dla”). |
@@ -76,7 +77,7 @@ Nowe słowa: kişilik = -osobowy, istiyorsunuz = chce pan(i) (istemek), salataya
 | 8 | Pasta yüz elli lira. *(Ciasto kosztuje sto pięćdziesiąt lir.)* | **Çok pahalı değil. Bir dilim alayım.** *(Powiedz, że cena ci pasuje, i weź kawałek.)* | Słowo yüz znaczy tu „sto” (to samo słowo co „twarz”); „nie za drogo” to çok pahalı değil. |
 | 9 | Pastayı şimdi mi, sonra mı getirelim? *(Przynieść ciasto teraz czy później?)* | **Pastayı sonra istiyorum.** *(Powiedz, że ciasto chcesz później.)* | Dopełnienie określone ma końcówkę -yı: pastayı. |
 | 10 | Tabii. Bir bardak su daha? *(Oczywiście. Jeszcze szklankę wody?)* | **Hayır, teşekkürler. Yeterli.** *(Grzecznie odmów: masz dość.)* | „Wystarczy” to yeterli. |
-| 11 | Memnuniyetle! Hemen geliyorum. *(Chętnie! Zaraz przyjdę.)* | — |  |
+| 11 | Tabii. Afiyet olsun! *(Oczywiście. Smacznego!)* | — |  |
 
 ### Poziom 4: Rozmowa przy stole  (typed=0.75, hint=letters, cierpliwość 5)
 
@@ -108,8 +109,8 @@ Nowe słowa: sütlü = z mlekiem (süt + -lü: „z”), kahvaltıda = na śniad
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
 
-*Scena:* Ostatni dzień w Stambule. Z samego rana siadasz w kawiarni, żeby zjeść pożegnalne śniadanie i zapłacić. Za godzinę pociąg, a Emre ma pojawić się na peronie.  
-*Cel:* Zamów pełne śniadanie, usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
+*Scena:* Ostatni dzień w Stambule. Z samego rana wchodzisz do kawiarni na pożegnalne śniadanie. Kelner przyjmuje zamówienie jeszcze przy ladzie, a dopiero potem wybierzesz stolik. Za godzinę pociąg, a Emre ma pojawić się na peronie.  
+*Cel:* Zamów przy ladzie pełne śniadanie, potem usiądź przy oknie, zapłać i pożegnaj się. Nie możesz się spóźnić na pociąg.  
 *Zakończenia:* win: Kelner życzy ci dobrej podróży i wręcza paczkę ciasta „na drogę od pani Ayşe”. Biegniesz na dworzec, a tam czeka Emre. · partial: Zapłaciłeś, ale straciłeś sporo czasu na poprawki. Biegniesz na dworzec w ostatniej chwili. · fail: Rachunek zrobił się kłopotliwy, kelner nie rozumiał, ile masz zapłacić. Pociąg odjechał bez ciebie.
 
 | 1 | Günaydın! Ne içmek istersiniz? *(Dzień dobry! Co pan(i) chce pić?)* | **Günaydın! Sütlü bir kahve istiyorum ama şekersiz.** *(Przywitaj się i zamów kawę z mlekiem, ale bez cukru.)* | „Z mlekiem” to sütlü, a „bez cukru” to şekersiz. |
@@ -168,7 +169,7 @@ Nowe słowa: biletinizi = bilet pana(i) (bilet + -iniz + -i: biernik), alabilir 
 
 *Scena:* Pociąg ruszył. Konduktor idzie przez wagon i sprawdza bilety, a Emre siedzi kilka rzędów dalej i macha do ciebie.  
 *Cel:* Pokaż bilet, wybierz miejsce i dojedź do Ankary bez kłopotów.  
-*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Her şey yolunda!” Emre robi ci miejsce przy oknie i pyta o pierwsze wrażenia ze Stambułu. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Emre pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Emre, a ty dostajesz upomnienie.
+*Zakończenia:* win: Konduktor oddaje bilet z uśmiechem: „Her şey yolunda!” Emre przesiada się na wolne miejsce obok ciebie i pyta o pierwsze wrażenia ze Stambułu. · partial: Konduktor w końcu skasował bilet, ale musiał kilka razy powtarzać. Emre pomaga ci usiąść. · fail: Konduktor uznał, że nie rozumiesz, co się do ciebie mówi. Bilet skontrolował dopiero Emre, a ty dostajesz upomnienie.
 
 | 1 | iyi günler! Biletinizi alabilir miyim? *(Dzień dobry! Czy mogę prosić o bilet?)* | **Buyurun, işte biletim.** *(Pokaż bilet.)* | „Oto mój bilet” to işte biletim. |
 | 2 | Teşekkürler. Pencerenin yanında oturmak ister misiniz? *(Dziękuję. Czy chce pan(i) siedzieć przy oknie?)* | **Evet, pencerenin yanında lütfen.** (dobra); złe: Hayır, pencere istemiyorum.; Evet, hesap lütfen. | Kondüktor pyta o miejsce, nie o rachunek.; Przy oknie to pencerenin yanında, a „pencere istemiyorum” znaczy „nie chcę okna”. |
@@ -194,7 +195,7 @@ Nowe słowa: delikanlı = młodzieniec, Hatice = Hatice (imię), adınız = Pana
 *Zakończenia:* win: Hatice Teyze klepie ławkę obok siebie: „Otur, Pavel!” Zostajesz na dłużej. · partial: Rozmowa się udała, mimo kilku pomyłek. Hatice Teyze zachowuje cierpliwość i robi ci miejsce na ławce. · fail: Hatice Teyze nigdy się nie zniechęca.
 
 | 1 | Merhaba, delikanlı! Hava bugün çok güzel, değil mi? *(Dzień dobry, młody człowieku! Pogoda jest dziś bardzo ładna, prawda?)* | **Evet, hava çok güzel.** *(Zgódź się, że pogoda jest ładna.)* · warianty: Evet, hava güzel. | „Pogoda” to hava, a „ładna” to güzel. |
-| 2 | Değil mi? Ben Hatice. Sizin adınız ne? *(Prawda? Ja jestem Hatice. Jak Pan(i) ma na imię?)* | **Benim adım Pavel.** *(Powiedz, jak się nazywasz.)* · warianty: Adım Pavel. | „Moje imię to…” to benim adım …. |
+| 2 | Değil mi? Ben Hatice. Sizin adınız ne? *(Prawda? Ja jestem Hatice. Jak Pan(i) ma na imię?)* | **Benim adım Pavel.** *(Przedstaw się: masz na imię Pavel.)* · warianty: Adım Pavel. | „Moje imię to…” to benim adım …. |
 | 3 | Pavel! Ne güzel bir isim. Burada mı oturuyorsunuz? *(Pavel! Jakie ładne imię. Mieszka Pan(i) tutaj?)* | **Hayır, burada oturmuyorum. Polonya'danım.** *(Zaprzecz i powiedz, że jesteś z Polski.)* · warianty: Hayır, burada oturmuyorum. Polonya'dan geldim. | Zaprzeczenie czasownika to końcówka -mu-: oturmuyorum. „Z Polski” to Polonya'dan. |
 | 4 | Polonya'dan! Çok uzak. Biraz oturmak ister misiniz? *(Z Polski! To daleko. Czy chce Pan(i) na chwilę usiąść?)* | **Evet, memnuniyetle. Çok teşekkürler!** *(Zgódź się i podziękuj.)* · warianty: Evet, isterim. Çok teşekkür ederim! | „Chętnie” to memnuniyetle. |
 | 5 | Buyurun! Burada yer var. *(Proszę bardzo! Tu jest miejsce.)* | — |  |
@@ -379,7 +380,7 @@ Nowe słowa: satın = (satın almak = kupować), akçe = akcze (dawna moneta), �
 | 2 | Bir ekmek ve bir peynir. Ekmek iki akçe, peynir üç akçe. *(Chleb i ser. Chleb kosztuje dwa akcze, ser trzy akcze.)* | **Hepsi ne kadar?** *(Zapytaj, ile to kosztuje razem.)* | „Razem, wszystko” to hepsi; „ile” to ne kadar. |
 | 3 | Beş akçe. Nasıl ödeyeceksin? *(Pięć akczy. Jak zapłacisz?)* | **Akçeyle ödeyeceğim.** (dobra); złe: Euroyla ödeyeceğim.; Kartla ödeyeceğim. · ŚMIERTELNE | Euro wprowadzono dopiero w 2002 roku.; Karty płatnicze to wynalazek XX wieku. W 1450 roku płaci się monetami. |
 | 4 | Tamam, akçe. Kıyafetin çok garip. Bu ne? *(Dobrze, akcze. Twoje ubranie jest bardzo dziwne. Co to jest?)* | **Bu doğu modası.** (dobra); złe: Bu bir tişört.; Bunlar kot pantolon ve spor ayakkabı. · ŚMIERTELNE | T-shirty z napisami pojawiły się w XX wieku, a Fatma nigdy takiego nie widziała.; Dżinsy i adidasy to rzeczy z dwudziestego wieku. Fatma zawołałaby straż. |
-| 5 | Doğu modası, öyle mi. Kadı efendi seni görmek istiyor. Benimle gelir misin? *(Z Wschodu, tak. Kadi chce cię zobaczyć. Idziesz ze mną?)* | **Evet, seninle geliyorum.** *(Zgódź się i idź z nią.)* | „Idę z tobą” to seninle geliyorum (końcówka -le: „z”). |
+| 5 | Doğu modası, öyle mi. Kadı efendi seni görmek istiyor. Benimle gelir misin? *(Ze wschodu, tak. Kadi chce cię zobaczyć. Idziesz ze mną?)* | **Evet, seninle geliyorum.** *(Zgódź się i idź z nią.)* | „Idę z tobą” to seninle geliyorum (końcówka -le: „z”). |
 | 6 | O zaman gel! Kadı efendi orada. *(No to chodź! Kadi jest tam.)* | — |  |
 
 ### Poziom 4: Kadi  (typed=0.5, hint=letters, cierpliwość 4)
@@ -443,7 +444,7 @@ Nowe słowa: gazeteciyim = jestem dziennikarzem (gazeteci + -yim), Belediye = gm
 | 2 | Siz iş insanı Bay Kuşçu'yu tanıyorsunuz. O sizin arkadaşınız mı? *(Zna Pan(i) biznesmena pana Kuşçu. Czy to Pana(i) przyjaciel?)* | **Hayır, sadece bir tanıdık.** *(Zaprzecz: to tylko znajomy.)* | „Tylko” to sadece; „tanıdık” = znajomy. |
 | 3 | Yeni bir arabanız var. Parayı nereden buldunuz? *(Ma Pan(i) nowy samochód. Skąd ma Pan(i) pieniądze?)* | **Arabayı dürüstçe satın aldım.** *(Powiedz, że kupiłeś go uczciwie.)* · warianty: Dürüstçe satın aldım. | „Kupiłem” to satın aldım; „uczciwie” to dürüstçe. |
 | 4 | Hiç rüşvet aldınız mı? *(Czy kiedykolwiek wziął/wzięła Pan(i) łapówkę?)* | **Hayır, hiç rüşvet almadım.** *(Zaprzecz, że kiedykolwiek brałeś łapówki.)* · warianty: Ben hiç rüşvet almadım. | „Rüşvet” = łapówka; „hiç … almadım” = nigdy nie wziąłem. |
-| 5 | Bayan Arslan bir fotoğraf gösteriyor. Fotoğrafta siz, Bay Kuşçu ve bir zarf var. *(Pani Arslan pokazuje zdjęcie. Na zdjęciu jest Pan(i), pan Kuşçu i koperta.)* | **Bu insanları tanımıyorum.** *(Powiedz, że nie znasz tych ludzi.)* | „Ci ludzie” w bierniku to bu insanları. |
+| 5 | Bayan Arslan bir fotoğraf gösteriyor. Fotoğrafta siz, Bay Kuşçu ve bir zarf var. *(Pani Arslan pokazuje zdjęcie. Na zdjęciu jest Pan(i), pan Kuşçu i koperta.)* | **O ben değilim.** *(Powiedz, że na zdjęciu wcale nie ma ciebie.)* | „Değilim” = nie jestem. |
 | 6 | Fotoğraf eski. Seçmenler çabuk unutur. *(Zdjęcie jest stare. Wyborcy szybko zapominają.)* | **Fotoğraf önemli değil.** *(Zlekceważ zdjęcie: nie jest ważne.)* | „Ważny” to önemli; zaprzeczenie: önemli değil. |
 | 7 | Bir tanık, sizin para aldığınızı söylüyor. *(Świadek mówi, że wziął/wzięła Pan(i) pieniądze.)* | **Bu doğru değil. Tanık yalan söylüyor.** (dobra); złe: Evet, tanık haklı.; Ben tanığım. | Zaprzeczasz i nazywasz świadka kłamcą.; Przyznajesz się, więc przegrywasz.; Świadek to osoba, która widziała, a ty nią nie jesteś. |
 | 8 | Röportaj için teşekkürler. Eklemek istediğiniz bir şey var mı? *(Dziękuję za wywiad. Czy chce Pan(i) coś jeszcze dodać?)* | **Evet, ben masumum.** *(Powiedz na koniec, że jesteś niewinny.)* | „Masum” = niewinny. |
@@ -519,7 +520,7 @@ Nowe słowa: Münazaraya = na debatę (münazara + -ya), Ekinci = Ekinci (nazwis
 
 *Scena:* Debata finałowa w telewizji. Kandydujesz na premiera (başbakan). Naprzeciw stoi pani Ekinci z partii „Yeni Dürüstlük” i jej teczka z „Guguk dosyası”. Cały kraj ogląda.  
 *Cel:* Wygraj debatę, zachowaj spokój i nie przyznaj się do niczego do samego końca.  
-*Zakończenia:* win: Przegrywa nawet sondaż: 52 procent mówi, że chce ciebie. Zostajesz premierem, a koperta pana Kuşçu leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Ekinci kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Aday yalan söylüyor.”
+*Zakończenia:* win: Sondaż nie zostawia wątpliwości: 52 procent chce ciebie. Zostajesz premierem, a koperta pana Kuşçu leży gdzieś na dnie szuflady. · partial: Debata kończy się remisem. Wybory wygrywasz minimalnie i obiecujesz „więcej przejrzystości”. · fail: Pani Ekinci kładzie na stoliku teczkę. Kraj widzi sprzeczność w twoich słowach i na ekranie pojawia się napis: „Aday yalan söylüyor.”
 
 | 1 | Münazaraya hoş geldiniz! Bayan Ekinci, sayın aday, buyurun. *(Witamy na debacie! Pani Ekinci, panie kandydacie, proszę.)* | **iyi akşamlar. Başbakan olmak istiyorum.** *(Przywitaj się i powiedz, że chcesz zostać premierem.)* | „Başbakan” = premier. |
 | 2 | Ben Yeni Dürüstlük Partisi'ndenim. Doğruyu söyleyin, sayın aday! *(Jestem z partii Yeni Dürüstlük. Niech Pan(i) mówi prawdę, panie kandydacie!)* | **Ben her zaman doğruyu söylerim.** *(Zapewnij, że zawsze mówisz prawdę.)* | „Zawsze” = her zaman; „doğruyu söylerim” = mówię prawdę. |
@@ -590,7 +591,7 @@ Nowe słowa: uçuşunun = lotu (uçuş + -un), yolcusu = pasażer (yolcu + -su),
 *Zakończenia:* win: Biegniesz do nowej bramki i wsiadasz jako jeden z ostatnich. Pracownik zamyka drzwi: „Az kalsın kaçırıyordunuz!” · partial: Znalazłeś w końcu właściwą bramkę, choć po drodze kilka razy musiałeś dopytywać. Wchodzisz na pokład spocony. · fail: Zrozumiałeś komunikat na opak i czekasz przy złej bramce. Kiedy orientujesz się w błędzie, drzwi samolotu są już zamknięte.
 
 | 1 | Pardon! Varşova uçuşunun yolcusu musunuz? *(Przepraszam! Czy jest Pan(i) pasażerem lotu do Warszawy?)* | **Evet, uçuşum gecikmeli, değil mi?** *(Potwierdź i zapytaj, czy twój lot jest spóźniony.)* | „Spóźniony” to gecikmeli; „değil mi?” na końcu znaczy „prawda?”. |
-| 2 | Evet, uçuş kırk dakika gecikmeli. Biniş saat on birde başlıyor. *(Tak, lot ma czterdzieści minut opóźnienia. Wejście na pokład zacznie się o jedenastej.)* | **Biniş ne zaman başlıyor? Bir düğüne gidiyorum.** *(Zapytaj, kiedy jest boarding, i dodaj, że jedziesz na ślub.)* | „Kiedy” to ne zaman: biniş ne zaman başlıyor? |
+| 2 | Evet, uçuş kırk dakika gecikmeli. *(Tak, lot ma czterdzieści minut opóźnienia.)* | **Biniş ne zaman başlıyor? Bir düğüne gidiyorum.** *(Zapytaj, kiedy jest boarding, i dodaj, że jedziesz na ślub.)* | „Kiedy” to ne zaman: biniş ne zaman başlıyor? |
 | 3 | Düğün, ne güzel! Biniş on birde. Varşova'da aktarma yapmanız gerekiyor mu? *(Ślub, jak miło! Boarding jest o jedenastej. Czy musi się Pan(i) przesiadać w Warszawie?)* | **Hayır, doğrudan Varşova'ya uçuyorum.** *(Odpowiedz, że nie, lecisz bezpośrednio.)* | „Bezpośrednio” to doğrudan. |
 | 4 | Tamam, doğrudan. Dikkat, anons! Varşova uçuşu şimdi beş numaralı kapıdan kalkıyor. On iki numaralı kapı kapalı. Anladınız mı? Nereye gidiyorsunuz? *(Dobrze, bezpośrednio. Uwaga, ogłoszenie! Lot do Warszawy odlatuje teraz z bramki 5. Bramka 12 jest zamknięta. Czy Pan(i) zrozumiał(a)? Dokąd Pan(i) idzie?)* | **Beş numaralı kapıya gidiyorum.** (dobra); złe: On iki numaralı kapıda kalıyorum.; Çıkışa gidiyorum. · ŚMIERTELNE | Bramka 12 jest zamknięta, więc czekanie tam kończy się spóźnieniem.; Wyjście to wyjście z lotniska, nie bramka na pokład. |
 | 5 | O zaman çabuk! Biniş kartınızı alabilir miyim? Artık binebilirsiniz. *(W takim razie szybko! Mogę prosić o kartę pokładową? Może Pan(i) już wsiadać.)* | **işte biniş kartım. Şimdi biniyorum.** *(Podaj kartę i powiedz, że już wsiadasz.)* | „Wsiadam” to biniyorum; „teraz” to şimdi. |
@@ -612,8 +613,9 @@ Nowe słowa: uçağımıza = do naszego samolotu (uçak + -ımız + -a), Koltuğ
 | 3 | Teşekkürler. Lütfen kemerinizi bağlayın. Birazdan kalkıyoruz. *(Dziękuję. Proszę zapiąć pas. Za chwilę startujemy.)* | **Evet, kemerimi bağlıyorum.** *(Powiedz, że zapinasz pas.)* | „Zapinam pas” to kemerimi bağlıyorum. |
 | 4 | Teşekkürler. içecek ister misiniz? *(Dziękuję. Czy chce Pan(i) coś do picia?)* | **Evet, bir kahve lütfen.** *(Poproś o kawę.)* | „Poproszę” to lütfen. |
 | 5 | işte kahveniz. Başka bir şey sormak ister misiniz? *(Oto Pana(i) kawa. Czy chce Pan(i) jeszcze o coś zapytać?)* | **Varşova'ya ne zaman ineceğiz?** *(Zapytaj, kiedy lądujecie w Warszawie.)* | „Kiedy” to ne zaman, a „wylądujemy” to ineceğiz. |
-| 6 | On dakika sonra ineceğiz. Varşova'ya hoş geldiniz! Varış zamanında. *(Lądujemy za dziesięć minut. Witamy w Warszawie! Przylot jest punktualny.)* | **Teşekkürler! Pasaport kontrolü nerede, lütfen?** *(Podziękuj i zapytaj, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zawiera nerede: pasaport kontrolü nerede? |
-| 7 | Pasaport kontrolü solda. Sonra bagaj bandı, sonra gümrük. Önce nereye gidiyorsunuz? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, potem cło. Dokąd Pan(i) idzie najpierw?)* | **Önce pasaport kontrolüne gidiyorum.** (dobra); złe: Önce gümrüğe gidiyorum.; Önce bagaj bandına gidiyorum. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
-| 8 | Aynen! Sonra bagaj bandına. Bavulunuz dört numaralı bantta gelecek. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Çok teşekkürler! Bavulumu banttan alıyorum.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to banttan (końcówka -tan: „z”); „moją walizkę” to bavulumu. |
-| 9 | Beyan edecek bir şeyiniz var mı? Gümrük bunu soracak. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Hayır, beyan edecek bir şeyim yok.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic do oclenia” to beyan edecek bir şeyim yok. |
-| 10 | O zaman her şey tamam. Polonya'ya hoş geldiniz, düğünde iyi eğlenceler! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na weselu!)* | — |  |
+| 6 | On dakika sonra ineceğiz. *(Lądujemy za dziesięć minut.)* | **Teşekkürler!** *(Podziękuj stewardesie.)* |  |
+| 7 | Varşova'ya hoş geldiniz! Varış zamanında. *(Witamy w Warszawie! Przylot jest punktualny.)* | **Teşekkürler! Pasaport kontrolü nerede, lütfen?** *(Samolot wylądował. Podziękuj i zapytaj stewardesę, gdzie jest kontrola paszportowa.)* | Pytanie o miejsce zawiera nerede: pasaport kontrolü nerede? |
+| 8 | Pasaport kontrolü solda. Sonra bagaj bandı, sonra gümrük. Önce nereye gidiyorsunuz? *(Kontrola paszportowa jest po lewej. Potem taśma bagażowa, potem cło. Dokąd Pan(i) idzie najpierw?)* | **Önce pasaport kontrolüne gidiyorum.** (dobra); złe: Önce gümrüğe gidiyorum.; Önce bagaj bandına gidiyorum. · ŚMIERTELNE | Do cła idziesz na końcu, po odbiorze walizki.; Walizkę odbierasz dopiero po kontroli paszportowej. |
+| 9 | Aynen! Sonra bagaj bandına. Bavulunuz dört numaralı bantta gelecek. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Çok teşekkürler! Bavulumu banttan alıyorum.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to banttan (końcówka -tan: „z”); „moją walizkę” to bavulumu. |
+| 10 | Beyan edecek bir şeyiniz var mı? Gümrük bunu soracak. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Hayır, beyan edecek bir şeyim yok.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic do oclenia” to beyan edecek bir şeyim yok. |
+| 11 | O zaman her şey tamam. Polonya'ya hoş geldiniz, düğünde iyi eğlenceler! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na weselu!)* | — |  |
