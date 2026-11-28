@@ -50,7 +50,7 @@ const TX = {
     placeholder_type: "wpisz odpowiedź…", clear_pad: "Wyczyść", show_guide: "Pokaż wzór", hide_guide: "Ukryj wzór",
     draw_hint: "Porównaj swoje pociągnięcia z czerwonym wzorem. Bądź uczciwy!", listen: "Posłuchaj", play_pitch: "Odtwórz wysokość",
     hum_hint: "Brzęczenie, które idzie za melodią tonu. Bez słowa, sama melodia.", loading: "Ładuję silnik kursów…",
-    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj", pin: "Przypnij na górze listy", unpin: "Odepnij", yomi_t: "Czytania kanji", yomi_d: "Sinoczytanie (on) czy japoczytanie (kun)? Jak przeczytać znak w danym słowie?", yomi_none: "Najpierw poznaj kilka słów z kanji na ścieżce.", hz_phon: "wymowa", hz_note: "Na czerwono: część, która podpowiada wymowę. Pozostałe kolory to inne składniki.",
+    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj", start_from: "Na start", start_last: "ostatni kurs", start_list: "lista kursów", pin: "Przypnij na górze listy", unpin: "Odepnij", yomi_t: "Czytania kanji", yomi_d: "Sinoczytanie (on) czy japoczytanie (kun)? Jak przeczytać znak w danym słowie?", yomi_none: "Najpierw poznaj kilka słów z kanji na ścieżce.", hz_phon: "wymowa", hz_note: "Na czerwono: część, która podpowiada wymowę. Pozostałe kolory to inne składniki.",
     insight_note: "Nie ucz się tego na pamięć. Zauważ to, a potem użyj w kolejnych krokach.", offline_ready: "Gotowe do pracy offline.",
     installed: "Dodaj do ekranu głównego, żeby uruchamiać jak aplikację.", err: "Coś poszło nie tak:", retry: "Spróbuj ponownie",
   },
@@ -80,7 +80,7 @@ const TX = {
     placeholder_type: "type your answer…", clear_pad: "Clear", show_guide: "Show guide", hide_guide: "Hide guide",
     draw_hint: "Compare your strokes with the red model. Be honest!", listen: "Listen", play_pitch: "Play pitch",
     hum_hint: "A hum that follows the tone's pitch. No word, just the melody.", loading: "Loading the course engine…",
-    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember", pin: "Pin to the top", unpin: "Unpin", yomi_t: "Kanji readings", yomi_d: "On or kun reading? How is the kanji read in this word?", yomi_none: "Learn a few words with kanji on the path first.", hz_phon: "sound", hz_note: "Red: the part that hints at the pronunciation. Other colours mark the other components.",
+    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember", start_from: "On start", start_last: "last course", start_list: "course list", pin: "Pin to the top", unpin: "Unpin", yomi_t: "Kanji readings", yomi_d: "On or kun reading? How is the kanji read in this word?", yomi_none: "Learn a few words with kanji on the path first.", hz_phon: "sound", hz_note: "Red: the part that hints at the pronunciation. Other colours mark the other components.",
     insight_note: "Don't memorise this. Notice it, then use it in the next steps.", offline_ready: "Ready to work offline.",
     installed: "Add it to your home screen to launch it like an app.", err: "Something went wrong:", retry: "Try again",
   },
@@ -301,6 +301,8 @@ function showHub() {
     h("div", { class: "theme-row" }, t("theme"),
       ...[["navy", t("th_navy")], ["sky", t("th_sky")]].map(([k, n]) => h("button", { class: "chip" + (k === THEME ? " on" : ""), onclick: () => { setTheme(k); showHub(); } }, n))),
     sizeRow(),
+    h("div", { class: "theme-row" }, t("start_from"),
+      ...[["1", t("start_last")], ["0", t("start_list")]].map(([k, n]) => h("button", { class: "chip" + (store.get("sv_startlast", "1") === k ? " on" : ""), onclick: () => { store.set("sv_startlast", k); showHub(); } }, n))),
     h("div", { class: "langs" }, t("learn_in"),
       ...["pl", "en"].map(l => h("button", { class: "chip" + (l === LANG ? " on" : ""), onclick: () => { LANG = l; store.set("sv_lang", l); showHub(); } }, l.toUpperCase()))),
     ...cards, adSlot(CFG.ads && CFG.ads.slotHome), h("div", { class: "hub-foot" }, t("foot")),
@@ -337,6 +339,7 @@ function navbar() {
   return h("div", { class: "nav" }, items.map(([k, ic, lb]) => h("button", { class: cur.tab === k ? "on" : "", onclick: () => { cur.tab = k; renderHome(); } }, h("b", {}, ic), lb)));
 }
 function renderHome() {
+  if (cur.cid) store.set("sv_last", cur.cid);   // ostatni kurs (start od niego), dopiero po powitaniu
   refreshHome();
   const H = cur.home, m = BYID[cur.cid];
   if (cur.tab === "grammar" && !(H.paradigms || []).length) cur.tab = "path";
@@ -403,7 +406,8 @@ function showWelcome() {
   const scr = show(h("div", { class: "scroll res" },
     h("div", { class: "big", style: `color:${m.accent}`, dir: "auto" }, m.glyph),
     h("h2", {}, t("welcome") + " " + m.native), h("p", {}, t("welcome_d")),
-    ...H.goals.map(([n, v]) => h("button", { class: "btn", onclick: () => { B.onboard(v); renderHome(); } }, `${n} · ${v} XP`))), "course");
+    ...H.goals.map(([n, v]) => h("button", { class: "btn", onclick: () => { B.onboard(v); renderHome(); } }, `${n} · ${v} XP`)),
+    h("button", { class: "btn ghost", onclick: () => showHub() }, "‹ " + t("start_list"))), "course");
   scr.style.cssText = themeStyle();
 }
 
@@ -809,7 +813,12 @@ async function main() {
       navigator.serviceWorker.register("sw.js").catch(() => {});
     }
     showHub();
-    if (anConfigured() && anConsent() === "") consentSheet(); else if (anConsent() === "1") track("app_open", {});
+    if (anConfigured() && anConsent() === "") consentSheet();
+    else {
+      if (anConsent() === "1") track("app_open", {});
+      const last = store.get("sv_last", "");   // „Zaczynaj od: ostatni kurs” (domyślnie włączone); lista kursów: strzałka ‹ w kursie
+      if (store.get("sv_startlast", "1") === "1" && BYID[last]) enterCourse(last);
+    }
     window.__ready = true;
   } catch (e) {
     console.error(e);
