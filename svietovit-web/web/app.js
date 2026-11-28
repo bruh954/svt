@@ -50,7 +50,7 @@ const TX = {
     placeholder_type: "wpisz odpowiedź…", clear_pad: "Wyczyść", show_guide: "Pokaż wzór", hide_guide: "Ukryj wzór",
     draw_hint: "Porównaj swoje pociągnięcia z czerwonym wzorem. Bądź uczciwy!", listen: "Posłuchaj", play_pitch: "Odtwórz wysokość",
     hum_hint: "Brzęczenie, które idzie za melodią tonu. Bez słowa, sama melodia.", loading: "Ładuję silnik kursów…",
-    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj", yomi_t: "Czytania kanji", yomi_d: "Sinoczytanie (on) czy japoczytanie (kun)? Jak przeczytać znak w danym słowie?", yomi_none: "Najpierw poznaj kilka słów z kanji na ścieżce.", hz_phon: "wymowa", hz_note: "Na czerwono: część, która podpowiada wymowę. Pozostałe kolory to inne składniki.",
+    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj", pin: "Przypnij na górze listy", unpin: "Odepnij", yomi_t: "Czytania kanji", yomi_d: "Sinoczytanie (on) czy japoczytanie (kun)? Jak przeczytać znak w danym słowie?", yomi_none: "Najpierw poznaj kilka słów z kanji na ścieżce.", hz_phon: "wymowa", hz_note: "Na czerwono: część, która podpowiada wymowę. Pozostałe kolory to inne składniki.",
     insight_note: "Nie ucz się tego na pamięć. Zauważ to, a potem użyj w kolejnych krokach.", offline_ready: "Gotowe do pracy offline.",
     installed: "Dodaj do ekranu głównego, żeby uruchamiać jak aplikację.", err: "Coś poszło nie tak:", retry: "Spróbuj ponownie",
   },
@@ -80,7 +80,7 @@ const TX = {
     placeholder_type: "type your answer…", clear_pad: "Clear", show_guide: "Show guide", hide_guide: "Hide guide",
     draw_hint: "Compare your strokes with the red model. Be honest!", listen: "Listen", play_pitch: "Play pitch",
     hum_hint: "A hum that follows the tone's pitch. No word, just the melody.", loading: "Loading the course engine…",
-    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember", yomi_t: "Kanji readings", yomi_d: "On or kun reading? How is the kanji read in this word?", yomi_none: "Learn a few words with kanji on the path first.", hz_phon: "sound", hz_note: "Red: the part that hints at the pronunciation. Other colours mark the other components.",
+    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember", pin: "Pin to the top", unpin: "Unpin", yomi_t: "Kanji readings", yomi_d: "On or kun reading? How is the kanji read in this word?", yomi_none: "Learn a few words with kanji on the path first.", hz_phon: "sound", hz_note: "Red: the part that hints at the pronunciation. Other colours mark the other components.",
     insight_note: "Don't memorise this. Notice it, then use it in the next steps.", offline_ready: "Ready to work offline.",
     installed: "Add it to your home screen to launch it like an app.", err: "Something went wrong:", retry: "Try again",
   },
@@ -279,13 +279,21 @@ const rtl = () => (cur.cid === "abba");
 /* ---------------- ekran główny (arka) ---------------- */
 function showHub() {
   cur.cid = null; document.body.classList.remove("rtl-course", "tone-bg"); SOUND_ON = true;
-  const cards = META.filter(m => m.id === "polish" ? LANG === "en" : m.id === "english" ? LANG === "pl" : true).map(m => {
+  // przypięte kursy (📌) idą na górę listy; kolejność przypinania zachowana
+  let pins = []; try { pins = JSON.parse(store.get("sv_pins", "[]")) || []; } catch (e) { pins = []; }
+  const togglePin = (id) => { pins = pins.includes(id) ? pins.filter(x => x !== id) : [...pins, id]; store.set("sv_pins", JSON.stringify(pins)); showHub(); };
+  const visible = META.filter(m => m.id === "polish" ? LANG === "en" : m.id === "english" ? LANG === "pl" : true);
+  const ordered = [...pins.map(id => visible.find(m => m.id === id)).filter(Boolean), ...visible.filter(m => !pins.includes(m.id))];
+  const cards = ordered.map(m => {
     const pr = J(B.course_progress(m.id, store.get(SAVE_PREFIX + m.id, "")));
     const info = pr.xp ? `${pr.xp} ${t("xp")} · ${"●".repeat(Math.min(pr.crowns, 5))}${pr.crowns > 5 ? "+" + (pr.crowns - 5) : ""}` : t("new");
-    return h("button", { class: "cc", onclick: () => enterCourse(m.id) },
+    const pinned = pins.includes(m.id);
+    return h("div", { class: "ccw" + (pinned ? " pinned" : "") }, h("button", { class: "cc", onclick: () => enterCourse(m.id) },
       h("div", { class: "gl", style: `background:${m.paper};color:${m.accent};font-family:"F-${m.id}-x","F-${m.id}",serif` }, m.glyph),
       h("div", {}, h("div", { class: "nm", style: `font-family:"F-${m.id}-x","F-${m.id}",serif`, dir: "auto" }, m.native),
-        ["han", "kana"].includes(m.id) ? h("div", { class: "sb" }, t("signs")) : null, h("div", { class: "pr" }, info)));
+        ["han", "kana"].includes(m.id) ? h("div", { class: "sb" }, t("signs")) : null, h("div", { class: "pr" }, info))),
+      h("button", { class: "pin" + (pinned ? " on" : ""), title: pinned ? t("unpin") : t("pin"), "aria-label": pinned ? t("unpin") : t("pin"),
+        onclick: (e) => { e.stopPropagation(); togglePin(m.id); } }, "📌"));
   });
   const reps = persistReports();
   show(h("div", { class: "scroll hubscroll" },
