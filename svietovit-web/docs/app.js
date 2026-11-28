@@ -50,7 +50,7 @@ const TX = {
     placeholder_type: "wpisz odpowiedź…", clear_pad: "Wyczyść", show_guide: "Pokaż wzór", hide_guide: "Ukryj wzór",
     draw_hint: "Porównaj swoje pociągnięcia z czerwonym wzorem. Bądź uczciwy!", listen: "Posłuchaj", play_pitch: "Odtwórz wysokość",
     hum_hint: "Brzęczenie, które idzie za melodią tonu. Bez słowa, sama melodia.", loading: "Ładuję silnik kursów…",
-    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj",
+    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj", hz_phon: "wymowa", hz_note: "Na czerwono: część, która podpowiada wymowę. Pozostałe kolory to inne składniki.",
     insight_note: "Nie ucz się tego na pamięć. Zauważ to, a potem użyj w kolejnych krokach.", offline_ready: "Gotowe do pracy offline.",
     installed: "Dodaj do ekranu głównego, żeby uruchamiać jak aplikację.", err: "Coś poszło nie tak:", retry: "Spróbuj ponownie",
   },
@@ -80,7 +80,7 @@ const TX = {
     placeholder_type: "type your answer…", clear_pad: "Clear", show_guide: "Show guide", hide_guide: "Hide guide",
     draw_hint: "Compare your strokes with the red model. Be honest!", listen: "Listen", play_pitch: "Play pitch",
     hum_hint: "A hum that follows the tone's pitch. No word, just the melody.", loading: "Loading the course engine…",
-    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember",
+    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember", hz_phon: "sound", hz_note: "Red: the part that hints at the pronunciation. Other colours mark the other components.",
     insight_note: "Don't memorise this. Notice it, then use it in the next steps.", offline_ready: "Ready to work offline.",
     installed: "Add it to your home screen to launch it like an app.", err: "Something went wrong:", retry: "Try again",
   },
@@ -304,6 +304,7 @@ async function enterCourse(cid) {
   if (!loadedCourses.has(cid)) { const m = BYID[cid]; show(h("div", { class: "boot", style: "color:" + m.accent }, h("div", { class: "boot-glyph", dir: "auto" }, m.glyph), h("div", {}, m.native))); try { await ensureCourse(cid); } catch (e) { toast(t("err") + " " + e); return showHub(); } }
   track("course_open", { course: cid });
   cur.cid = cid; cur.tab = "path";
+  if (HZ_COURSES.has(cid)) loadHZ();
   B.open_course(cid, LANG, store.get(SAVE_PREFIX + cid, ""));
   document.body.classList.toggle("rtl-course", rtl());
   refreshHome();
@@ -517,6 +518,45 @@ function setReady(v) { cur.L.ready = v; cur.L.main.disabled = !v; }
 const hookEl = (txt) => txt ? h("div", { class: "hook", dir: "auto" }, h("b", {}, t("remember")), txt) : null;
 const speakBtn = (txt) => canSpeak() ? h("button", { class: "btn ghost", style: "width:auto;margin:0 auto;padding:8px 18px", onclick: () => speak(txt) }, "🔊 " + t("listen")) : null;
 
+// Kafelki znaków chińskich: każdy składnik w innym kolorze, część fonetyczna zawsze czerwona (dane: py/hz.json)
+const HZ_COURSES = new Set(["han", "hanzi_hero"]);
+const HZ_COL = ["#2A6FB0", "#3E8A3A", "#7B4FA0", "#B7791F", "#1E8A8A", "#8A5A3C", "#4A5A9A", "#6A8A2A", "#9A4A7A", "#3A6A6A"];
+const HZ_RED = "#C0392B";
+let HZ = null, HZ_P = null;
+function loadHZ() {
+  if (!HZ_P) HZ_P = fetch("py/hz.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (HZ = d));
+  return HZ_P;
+}
+function hzColors(comps) {
+  let k = 0;
+  return comps.map(c => c[1] === "p" ? HZ_RED : HZ_COL[k++ % HZ_COL.length]);
+}
+function hzTile(ch, d) {
+  const [paths, comps, asg] = d, col = hzColors(comps);
+  const svg = '<svg viewBox="0 0 1024 1024" class="hz-svg" role="img" aria-label="' + ch + '"><g transform="scale(1,-1) translate(0,-900)">' +
+    paths.map((p, i) => { const k = asg[i]; return '<path d="' + p + '" fill="' + (k && k !== "-" ? col[+k] : "var(--ink)") + '"/>'; }).join("") + "</g></svg>";
+  const pic = h("div", { class: "hz-pic" }); pic.innerHTML = svg;
+  const chips = comps.map((c, i) => {
+    const mean = LANG === "pl" ? c[3] : (c[4] || c[3]);
+    return h("div", { class: "hz-chip" + (c[1] === "p" ? " phon" : ""), style: "--c:" + col[i] },
+      h("div", { class: "hz-g" }, c[0] || "·"),
+      h("div", { class: "hz-m" }, c[1] === "p" ? "🔊 " + t("hz_phon") + (c[2] ? ": " + c[2] : "") : [c[2], mean].filter(Boolean).join(" · ")));
+  });
+  return h("div", { class: "hz-tile" }, pic, h("div", { class: "hz-chips" }, chips));
+}
+function hzTiles(form) {
+  if (!HZ_COURSES.has(cur.cid) || !form) return null;
+  const box = h("div", { class: "hz-tiles" });
+  const fill = () => {
+    const chars = [...new Set([...String(form)])].filter(c => HZ && HZ[c] && HZ[c][1].length > 1);
+    if (!chars.length) { box.remove(); return; }
+    put(box, chars.map(c => hzTile(c, HZ[c])));
+    if (chars.some(c => HZ[c][1].some(x => x[1] === "p"))) put(box, h("div", { class: "hz-note" }, t("hz_note")));
+  };
+  if (HZ) fill(); else loadHZ().then(fill);
+  return box;
+}
+
 const SPEAK_OPT = new Set(["form", "hanzi", "listen"]);
 const AUTO_PROMPT = new Set(["meaning", "reading", "sentence", "cognate"]);
 const RENDER = {
@@ -529,7 +569,7 @@ const RENDER = {
         h("div", { style: "font-size:calc(19px*var(--k));margin-top:6px", dir: "auto" }, ex.meaning)),
       speakBtn(ex.audio || ex.form),
       ex.cog ? h("div", { class: "cog" }, h("b", {}, t("know_pl") + " "), ex.cog) : null,
-      ex.parts ? h("div", { class: "cog" }, h("b", {}, t("parts") + " "), ex.parts) : null, hookEl(ex.hook));
+      ex.parts ? h("div", { class: "cog" }, h("b", {}, t("parts") + " "), ex.parts) : null, ex.letter ? null : hzTiles(ex.form), hookEl(ex.hook));
     setTimeout(() => speak(ex.audio || ex.form, true), 200);
   },
   insight(ex, L) {

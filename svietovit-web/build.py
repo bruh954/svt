@@ -18,6 +18,8 @@ mkzip("core.zip", lambda p: len(p) == 2 and p[1] in ("__init__.py", "config.py")
 for cid in ("hanzi_hero","glagol","ave","logos","abba","kaszeby","hangeul","han","kana","nihon","greek","german","french","italian","spanish","russian","turkish","norse","estonian","serbian","finnish","czech","slovak","slovenian","thai","english","icelandic","polish","hungarian"):
     mkzip(cid + ".zip", lambda p, cid=cid: len(p) == 3 and p[1] == cid and not p[2].startswith(("ui", "audio")))
 shutil.copy(os.path.join(HERE, "src", "bridge.py"), os.path.join(OUT, "py", "bridge.py"))
+# kafelki znaków chińskich (python3 langs/hanzi_tiles.py); ładowane po wejściu w kurs han / hanzi_hero
+shutil.copy(os.path.join(HERE, "langs", "hz.json"), os.path.join(OUT, "py", "hz.json"))
 for f in ("pyodide.js", "pyodide.asm.js", "pyodide.asm.wasm", "python_stdlib.zip", "pyodide-lock.json"):
     shutil.copy(os.path.join(HERE, "node_modules", "pyodide", f), os.path.join(OUT, "pyodide", f))
 for f in ("index.html", "style.css", "app.js", "config.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"):

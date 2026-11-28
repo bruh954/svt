@@ -205,3 +205,13 @@ textarea.input{font-size:calc(16px*var(--k));min-height:90px}
 .gr-body .opt{min-height:52px}
 
 .narr{align-self:center;text-align:center;font-style:italic;color:var(--ink);background:transparent;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 8px;margin:8px 4px;font-size:calc(17px*var(--k));line-height:1.5}.narr small{display:block;font-style:normal;color:var(--sub);font-size:calc(14px*var(--k));margin-top:4px}.narr .en{display:block;font-style:normal;color:var(--sub);font-size:calc(14px*var(--k));margin-top:4px}
+
+.hz-tiles{display:flex;flex-direction:column;gap:10px}
+.hz-tile{display:flex;align-items:center;gap:12px;background:var(--white);border:2px solid var(--line);border-radius:14px;padding:10px}
+.hz-pic{flex:none;width:calc(92px*var(--k));height:calc(92px*var(--k))}.hz-svg{width:100%;height:100%;display:block}
+.hz-chips{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.hz-chip{display:flex;align-items:center;gap:8px;border:2px solid var(--c);border-radius:12px;padding:4px 10px 4px 6px;background:color-mix(in srgb,var(--c) 10%,var(--white))}
+.hz-chip.phon{border-width:3px}
+.hz-g{font-size:calc(30px*var(--k));line-height:1.1;color:var(--c);font-family:var(--cfont,var(--font))}
+.hz-m{font-size:calc(14px*var(--k));color:var(--ink);overflow-wrap:anywhere}.hz-chip.phon .hz-m{color:var(--c);font-weight:700}
+.hz-note{font-size:calc(13px*var(--k));color:var(--sub2)}
