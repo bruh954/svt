@@ -22,6 +22,9 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;paddin
 .cc{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:12px 14px;margin:0 0 10px;width:100%;text-align:left}
 .cc .gl{width:58px;height:58px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none;font-size:calc(34px*var(--k))}
 .cc .nm{font-size:calc(19px*var(--k));color:var(--bone)}.cc .sb{font-size:calc(12.5px*var(--k));color:var(--muted);margin-top:2px}.cc .pr{font-size:calc(12.5px*var(--k));color:var(--gold);margin-top:4px}
+.ccw{position:relative}.ccw .cc{padding-right:52px}
+.pin{position:absolute;top:50%;right:8px;transform:translateY(-50%);width:40px;height:40px;border-radius:12px;background:transparent;font-size:calc(18px*var(--k));opacity:.35;filter:grayscale(1)}.pin.on{opacity:1;filter:none}
+.sec-h{color:var(--muted);font-size:calc(12.5px*var(--k));text-transform:uppercase;letter-spacing:.08em;margin:10px 2px 6px}
 .hub-foot{color:var(--muted);font-size:calc(12.5px*var(--k));text-align:center;margin:14px 0 4px}
 .rep-box{background:var(--card);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:calc(13px*var(--k));color:var(--muted)}
 .rep-box button{margin:8px 8px 0 0;padding:6px 12px;border-radius:10px;background:var(--card2);color:var(--bone);font-size:calc(13px*var(--k))}
@@ -143,8 +146,9 @@ textarea.input{font-size:calc(16px*var(--k));min-height:90px}
   html,body{background:var(--night)}
   #app{max-width:1180px;box-shadow:0 0 0 1px var(--rule),0 12px 60px rgba(0,0,0,.35)}
   .scroll.hubscroll{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 14px;align-content:start;padding:18px 28px 28px}
-  .hubscroll>.hub-head,.hubscroll>.theme-row,.hubscroll>.size-row,.hubscroll>.langs,.hubscroll>.hub-foot,.hubscroll>.rep-box,.hubscroll>.adbox{grid-column:1/-1}
+  .hubscroll>.hub-head,.hubscroll>.theme-row,.hubscroll>.size-row,.hubscroll>.langs,.hubscroll>.hub-foot,.hubscroll>.sec-h,.hubscroll>.rep-box,.hubscroll>.adbox{grid-column:1/-1}
   .hubscroll .cc{margin:0 0 6px}
+  .pin:hover{opacity:.8}.pin.on:hover{opacity:1}
   .cc:hover,.unit:hover,.chat-item:hover{filter:brightness(1.08)}
   .cc,.unit,.chat-item,.opt,.tile,.btn,.chip{cursor:pointer;transition:filter .12s,transform .12s}
   .opt:hover:not(:disabled),.tile:hover{filter:brightness(1.08);transform:translateY(-1px)}
