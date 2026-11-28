@@ -1,0 +1,11 @@
+# Zasady zgłaszane przez użytkownika
+- Rodzajniki (der/die/das) bez koloru; kolor tylko rzeczowniki (także formy zależne: Herrn, Menschen…).
+- Tylko pierwszy wyraz zdania w kafelkach pisany małą literą, chyba że to rzeczownik/nazwa.
+- Kwestie rozmówcy muszą nawiązywać do poprzedniej odpowiedzi gracza.
+- Zwrot do postaci po imieniu/tytule jest opcjonalny w odpowiedzi gracza.
+- Polskie tłumaczenia: „Pan/Pani” wielką literą, gdy bot mówi DO gracza; małą, gdy o kimś.
+- Za krótka odpowiedź: rozmówca myśli, że gracz się stresuje (nie „patrzy krzywo”). Nieuprzejma: „patrzy krzywo”.
+- Zadanie (4. pole `t`) opisuje CO powiedzieć, nigdy nie zawiera gotowego zdania; musi zgadzać się z odpowiedzią.
+- Ostatni węzeł `e` to narracja (kursywa, wyśrodkowana), nie dymek.
+- Larpy z drastyczną treścią mają `warning`.
+- Niemiecki: Marienburg → „Mariograd”.
