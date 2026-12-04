@@ -30,7 +30,7 @@ const TX = {
     reports: "Zgłoszone błędy: %d", copy: "SKOPIUJ", clear: "WYCZYŚĆ", copied: "Skopiowano. Wklej zgłoszenia w rozmowie z Claude'em.",
     rep_title: "Zgłoś błąd w ćwiczeniu", rep_hint: "Opis (nie musisz nic pisać)", rep_send: "ZAPISZ", rep_cancel: "ANULUJ",
     rep_saved: "Dziękuję! Zgłoszenie zapisane.", path: "Ścieżka", chats: "Rozmowy", practice: "Powtórka", profile: "Profil",
-    goal_day: "Cel dnia", locked: "zamknięty", repeat: "warto powtórzyć", start_here: "▸ zacznij tutaj",
+    goal_day: "Cel dnia", locked: "zamknięty", repeat: "warto powtórzyć", start_here: "▸ zacznij tutaj", rec_t: "Polecane dla Ciebie", rec_d: "Lekcje, w których ostatnio najczęściej się mylisz.", rec_w: "Mylą się: ", rec_hint: "dużo błędów: warto powtórzyć",
     unlock_after: "Odblokujesz po dziale: ", start_lesson: "Zacznij lekcję", close: "Zamknij", check: "Sprawdź", next: "Dalej",
     got_it: "Rozumiem", skip: "Dalej", praise: ["Świetnie!", "Dobrze!", "Tak jest!", "Brawo!", "Znakomicie!"],
     correct_answer: "Poprawna odpowiedź:", think: "Pomyśl:", how_went: "Jak ci poszło?", not_quite: "Nie całkiem", did_it: "Udało się",
@@ -60,7 +60,7 @@ const TX = {
     reports: "Reported mistakes: %d", copy: "COPY", clear: "CLEAR", copied: "Copied. Paste the reports into your chat with Claude.",
     rep_title: "Report a mistake in this exercise", rep_hint: "Description (optional)", rep_send: "SAVE", rep_cancel: "CANCEL",
     rep_saved: "Thank you! Report saved.", path: "Path", chats: "Chats", practice: "Practice", profile: "Profile",
-    goal_day: "Daily goal", locked: "locked", repeat: "worth a review", start_here: "▸ start here",
+    goal_day: "Daily goal", locked: "locked", repeat: "worth a review", start_here: "▸ start here", rec_t: "Recommended for you", rec_d: "Lessons where you have made the most mistakes lately.", rec_w: "Mix-ups: ", rec_hint: "many mistakes: worth a review",
     unlock_after: "Unlocks after: ", start_lesson: "Start lesson", close: "Close", check: "Check", next: "Continue",
     got_it: "Got it", skip: "Continue", praise: ["Great!", "Nice!", "That's it!", "Well done!", "Excellent!"],
     correct_answer: "Correct answer:", think: "Think:", how_went: "How did it go?", not_quite: "Not quite", did_it: "I got it",
@@ -343,7 +343,11 @@ function renderHome() {
   scr.style.cssText = themeStyle();
 }
 function pathTab() {
-  const H = cur.home, out = [];
+  const H = cur.home, out = [], recs = H.recommend || [], recI = new Set(recs.map(r => r.i));
+  if (recs.length) out.push(h("div", { class: "card rec" }, h("h4", {}, t("rec_t")), h("p", {}, t("rec_d")),
+    ...recs.map(r => { const u = H.units.find(x => x.i === r.i); return h("button", { class: "unit", onclick: () => u && unitSheet(u) },
+      h("div", { class: "node" }, r.icon || (r.i + 1)),
+      h("div", {}, h("div", { class: "nm", dir: "auto" }, r.title), r.words.length ? h("div", { class: "hint warn", dir: "auto" }, t("rec_w") + r.words.join(", ")) : null)); })));
   H.units.forEach((u, i) => {
     if (i === 0 || u.track !== H.units[i - 1].track) {
       out.push(h("div", { class: "track" }, "· " + (H.tracks[u.track] || "") + " ·", !u.unlocked ? h("small", {}, t("unlock_after") + u.reason) : null));
@@ -352,7 +356,7 @@ function pathTab() {
     out.push(h("button", { class: "unit" + (u.unlocked ? "" : " locked"), onclick: () => u.unlocked && unitSheet(u) },
       h("div", { class: "node" }, u.icon || (u.i + 1)),
       h("div", {}, h("div", { class: "nm", dir: "auto" }, u.title), h("div", { class: "cr" }, u.unlocked ? marks : t("locked")),
-        u.cracked ? h("div", { class: "hint warn" }, t("repeat")) : (u.i === H.current ? h("div", { class: "hint" }, t("start_here")) : null))));
+        recI.has(u.i) ? h("div", { class: "hint warn" }, t("rec_hint")) : u.cracked ? h("div", { class: "hint warn" }, t("repeat")) : (u.i === H.current ? h("div", { class: "hint" }, t("start_here")) : null))));
   });
   return out;
 }
