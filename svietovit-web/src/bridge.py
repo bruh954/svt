@@ -295,7 +295,7 @@ def home():
                       "fee": lp["fee"], "scene": lp["scene"], "goal": lp["goal"], "unlocked": un,
                       "best": d.get("larps", {}).get(lp["id"]), "can_pay": d["xp_total"] >= lp["fee"],
                       "levels": _larp_levels_view(lp), "has_hidden": any(c.get("hidden") for c in (lp.get("levels") or [])), "story": bool(lp.get("story")), "disclaimer": lp.get("disclaimer"), "warning": lp.get("warning"), "reward": lp.get("reward")})
-    return json.dumps({"larps": larps, "paradigms": _paradigm_list(),
+    return json.dumps({"larps": larps, "paradigms": _paradigm_list(), "recommend": _recommend(units),
         "units": units, "tracks": getattr(C, "TRACKS", {}), "current": current, "chats": chats,
         "hearts": st.hearts(), "heart_max": E.HEART_MAX, "next_heart": st.seconds_to_next_heart(),
         "gems": d["gems"], "streak": d["streak"], "longest": d["longest_streak"], "freezes": d["freezes"],
@@ -695,11 +695,79 @@ def _check_raw(payload_json):
                       ensure_ascii=False)
 
 
+def _ex_units(ex, s):
+    """Lekcje (indeksy UNITS), których dotyczy ćwiczenie: w lekcji ta lekcja, w powtórce lekcje jego słów."""
+    E = _cur["E"]
+    if getattr(s, "kind", None) == "lesson" and s.unit_idx is not None:
+        return {s.unit_idx}
+    ws = [ex["word"]] if ex.get("word") else []
+    ws += [w for w in (ex.get("words") or []) if isinstance(w, str)]
+    out = set()
+    for w in ws:
+        u = (E.WORDS.get(w) or {}).get("unit")
+        if isinstance(u, int) and not E.UNITS[u].get("hidden"):
+            out.add(u)
+    return out
+
+
+def _note_errors(ok):
+    """Licznik błędów lekcji do sekcji „Polecane”: błąd +1, dobra odpowiedź −1/3 (nie mniej niż 0)."""
+    try:
+        s, st, E = _cur["session"], _cur["state"], _cur["E"]
+        ex = s.current
+        if ex["type"] in ("intro", "insight"):
+            return
+        rec = st.data.setdefault("unit_err", {})
+        for u in _ex_units(ex, s):
+            uid = E.UNITS[u]["id"]
+            e = rec.get(uid, {"e": 0.0, "t": st.now()})
+            e["e"] = _err_now(e, st) + 1.0 if not ok else max(0.0, _err_now(e, st) - 1 / 3)
+            e["t"] = st.now()
+            rec[uid] = e
+    except Exception:
+        pass
+
+
+def _err_now(e, st):
+    """Błędy z czasem bledną: po tygodniu bez ćwiczeń liczą się w połowie."""
+    days = max(0.0, (st.now() - e.get("t", st.now())) / 86400.0)
+    return e.get("e", 0.0) * 0.5 ** (days / 7)
+
+
+def _recommend(units):
+    """Do 3 lekcji z największą liczbą świeżych błędów, z przykładowymi mylonymi słowami."""
+    E, st = _cur["E"], _cur["state"]
+    rec, words = st.data.get("unit_err", {}), st.data.get("words", {})
+    out = []
+    for u in units:
+        if not u["unlocked"] or not (u["crowns"] or u["lessons"]):
+            continue
+        e = rec.get(u["id"])
+        score = _err_now(e, st) if e else 0.0
+        bad = []
+        try:
+            items = E.unit_items(u["i"]) if hasattr(E, "unit_items") else [w[0] for w in E.UNITS[u["i"]].get("words", [])]
+            for h in items:
+                w = words.get(h)
+                if w and w.get("wrong") and w["wrong"] >= w.get("right", 0) / 2 and h in E.WORDS:
+                    bad.append((w["wrong"], E.WORDS[h].get("form", h)))
+        except Exception:
+            pass
+        score += 0.5 * len(bad)
+        if score >= 1.5:
+            out.append({"i": u["i"], "title": u["title"], "icon": u.get("icon"), "score": round(score, 1),
+                        "words": [f for _, f in sorted(bad, key=lambda x: -x[0])][:3]})
+    out.sort(key=lambda x: -x["score"])
+    return out[:3]
+
+
 def check(payload_json):
     """Sprawdza odpowiedź i zapamiętuje, co poszło źle (gramatyka, słówka, zdania) do podpowiedzi na ekranie wyniku."""
     out = _check_raw(payload_json)
     try:
         r = json.loads(out)
+        if r.get("ok") in (True, False):
+            _note_errors(r["ok"])
         if r.get("ok") is False:
             ex = _cur["session"].current
             miss = _cur.setdefault("miss", {"grammar": 0, "words": {}, "sentences": 0})
