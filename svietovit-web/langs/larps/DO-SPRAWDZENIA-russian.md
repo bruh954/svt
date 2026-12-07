@@ -50,11 +50,10 @@ Nowe słowa: до́брое = dobre (rodzaj nijaki; до́брое у́тро = 
 | 4 | Вы хоти́те са́хар? *(Czy chce pan cukier?)* | **Да, пожа́луйста, одну́ ло́жку са́хара.** *(Zgódź się na łyżeczkę cukru.)* | Ложка jest rodzaju żeńskiego, więc biernik: одну ложку; po niej dopełniacz: сахара. |
 | 5 | У нас есть я́блочный пирог и шокола́дный торт. *(Mamy szarlotkę i ciasto czekoladowe.)* | **Я возьму́ я́блочный пирог.** *(Wybierz szarlotkę.)* | Rzeczowniki męskie nieżywotne mają w bierniku taką samą formę jak w mianowniku. |
 | 6 | Хоти́те стакан со́ка? *(Czy chce pan szklankę soku?)* | **Да, стакан апельси́нового со́ка, пожа́луйста.** *(Zgódź się na sok pomarańczowy.)* | Po „стакан” dopełniacz: стакан апельсинового сока. |
-| 7 | Апельси́новый сок сего́дня о́чень вкусный. *(Sok pomarańczowy jest dziś bardzo smaczny.)* | **Хорошо́, тогда́ я возьму́ апельси́новый сок.** *(Zdecyduj się na sok pomarańczowy.)* | „Тогда” znaczy „w takim razie”. |
-| 8 | Пирог для вас? *(Czy ciasto jest dla pana?)* | **Нет, пирог для мое́й ма́мы.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „для” dopełniacz: моя мама → для моей мамы. |
-| 9 | Мину́точку, пожа́луйста. Я сейча́с принесу́. *(Chwileczkę. Zaraz to przyniosę.)* | **Спаси́бо, я подожду́.** *(Podziękuj i powiedz, że poczekasz.)* | „Poczekam” to я подожду. |
-| 10 | Вот всё. Прия́тного аппети́та! *(Oto wszystko. Smacznego!)* | **Спаси́бо, и вам!** *(Podziękuj i odwzajemnij życzenia.)* | „I wzajemnie” to и вам. |
-| 11 | Пожа́луйста! *(Proszę bardzo!)* | — |  |
+| 7 | Пирог для вас? *(Czy ciasto jest dla pana?)* | **Нет, пирог для мое́й ма́мы.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „для” dopełniacz: моя мама → для моей мамы. |
+| 8 | Мину́точку, пожа́луйста. Я сейча́с принесу́. *(Chwileczkę. Zaraz to przyniosę.)* | **Спаси́бо, я подожду́.** *(Podziękuj i powiedz, że poczekasz.)* | „Poczekam” to я подожду. |
+| 9 | Вот всё. Прия́тного аппети́та! *(Oto wszystko. Smacznego!)* | **Спаси́бо, и вам!** *(Podziękuj i odwzajemnij życzenia.)* | „I wzajemnie” to и вам. |
+| 10 | Пожа́луйста! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 
@@ -198,7 +197,7 @@ Nowe słowa: И-Уан = I-Uan (imię carewicza), спишь = śpisz (спат�
 | 2 | Хорошо́. Давно здесь жила́ пти́ца. Она́ постро́ила наш город. *(Dobrze. Dawno temu mieszkał tu ptak. Zbudował nasz gród.)* | **Кака́я пти́ца?** *(Zapytaj, jaki to był ptak.)* | „Птица” jest rodzaju żeńskiego, więc „jaka”: какая. |
 | 3 | Э́то о́гненная пти́ца. Она́ короле́ва не́ба. *(To ognisty ptak. To królowa nieba.)* | **Она́ кра́сная?** *(Zapytaj, czy jest czerwona.)* | W rosyjskim w czasie teraźniejszym nie ma „jest”: она красная? |
 | 4 | Да, она́ кра́сная, как ого́нь. Поэ́тому наш город красный. *(Tak, jest czerwona jak ogień. Dlatego nasz gród jest czerwony.)* | **Как краси́во!** *(Zachwyć się: jak ładnie!)* | „Как” w okrzyku znaczy „jak”: как красиво! |
-| 5 | Твой оте́ц царь. Лю́ди говоря́т: он злой. *(Twój ojciec jest carem. Ludzie mówią, że jest zły.)* | **Нет, мой оте́ц не злой. Он добрый.** *(Zaprzecz: twój ojciec jest dobry.)* | Przeczenie to не: не злой. |
+| 5 | Но сего́дня наш город гру́стный. Твой оте́ц царь. Лю́ди говоря́т: он злой. *(Ale dziś nasz gród jest smutny. Twój ojciec jest carem. Ludzie mówią, że jest zły.)* | **Нет, мой оте́ц не злой. Он добрый.** *(Zaprzecz: twój ojciec jest dobry.)* | Przeczenie to не: не злой. |
 | 6 | Но в го́роде нет хле́ба. Лю́ди о́чень голо́дные. Что ты хо́чешь? *(Ale w mieście nie ma chleba. Ludzie są bardzo głodni. Czego chcesz?)* | **Я хочу́ помочь лю́дям.** (dobra); złe: Я хочу́ спать.; Я хочу́ торт. | Ludzie są głodni, a ty chcesz spać? Trzeba im pomóc.; Ludzie głodują, a ty myślisz o torcie? |
 | 7 | Ты добрый ма́льчик. Теперь спи. *(Jesteś dobrym chłopcem. Teraz śpij.)* | **Споко́йной но́чи, ня́ня.** *(Życz niani dobrej nocy.)* | „Dobranoc” to спокойной ночи. |
 | 8 | Спи, мой царе́вич. За́втра бу́дет трудный день. *(Śpij, mój carewiczu. Jutro będzie ciężki dzień.)* | — |  |
@@ -245,7 +244,7 @@ Nowe słowa: Коу-Сие-И = Kou-Sje-I (diabeł), зна́ешь = znasz (з�
 
 ### Poziom 4: Wybór klątwy  (typed=0.25, hint=bank, cierpliwość 3)
 
-Nowe słowa: короле́вы = królowej (dopełniacz od короле́ва), ви́дишь = widzisz (ви́деть), ви́жу = widzę (ви́деть), бойся = bój się (боя́ться), пришёл = przyszedł (прийти́), бо́лен = chory (krótka forma od больно́й), мо́жет = może (мочь), нём = nim (miejscownik od он: в нём), перейдёт = przejdzie (перейти́), так = tak, w ten sposób, говори́т = mówi (говори́ть), возьмёт = weźmie (взять), бу́дут = będą (быть), возьму́т = wezmą (взять), умру́т = umrą (умере́ть), возьмёшь = weźmiesz (взять), сказа́л = powiedział (сказа́ть), тобо́й = tobą, оста́влю = zostawię (оста́вить), жди = czekaj (ждать), придёт = przyjdzie (прийти́), умира́ет = umiera (умира́ть), по́мни = pamiętaj (по́мнить)
+Nowe słowa: короле́вы = królowej (dopełniacz od короле́ва), ви́дишь = widzisz (ви́деть), ви́жу = widzę (ви́деть), бойся = bój się (боя́ться), пришёл = przyszedł (прийти́), бо́лен = chory (krótka forma od больно́й), мо́жет = może (мочь), нём = nim (miejscownik od он: в нём), перейдёт = przejdzie (перейти́), так = tak, w ten sposób, говори́т = mówi (говори́ть), возьмёт = weźmie (взять), бу́дут = będą (быть), возьму́т = wezmą (взять), умру́т = umrą (умере́ть), возьмёшь = weźmiesz (взять), сказа́л = powiedział (сказа́ть), тобо́й = tobą, оста́влю = zostawię (оста́вить), живу́т = żyją (жить), жди = czekaj (ждать), придёт = przyjdzie (прийти́), умира́ет = umiera (умира́ть), по́мни = pamiętaj (по́мнить)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -259,7 +258,7 @@ Nowe słowa: короле́вы = królowej (dopełniacz od короле́ва),
 | 3 | Твой оте́ц мо́жет взять прокля́тье. Тогда́ народ бу́дет жить. Но голод бу́дет жить в нём. *(Twój ojciec może przyjąć klątwę. Wtedy lud będzie żył. Ale głód będzie żył w nim.)* | **Что бу́дет потом?** *(Zapytaj, co będzie potem.)* | „Potem” to потом. |
 | 4 | Потом прокля́тье перейдёт на тебя́. Так говори́т закон. Кто возьмёт прокля́тье сейча́с? *(Potem klątwa przejdzie na ciebie. Tak mówi prawo. Kto weźmie klątwę teraz?)* | **Пусть возьмёт оте́ц. Лю́ди бу́дут жить.** (dobra); złe: Пусть возьму́т лю́ди. Я не хочу́.; Пусть никто́ не возьмёт. Пусть лю́ди умру́т. · ŚMIERTELNE | Ludzie nie mogą przyjąć klątwy, od tego jest car.; Gdyby nikt nie wziął klątwy, lud by zginął. |
 | 5 | Ты возьмёшь прокля́тье потом? То́лько пра́вду! *(Weźmiesz klątwę potem? Tylko prawdę!)* | **Да, я возьму́ прокля́тье потом.** *(Zgódź się, że weźmiesz klątwę później.)* · warianty: Да, я возьму́ потом.; Да, потом возьму́ я. · ŚMIERTELNE | Przyjmujesz ją, żeby uratować lud. |
-| 6 | Хорошо́. Твой оте́ц тоже сказа́л да. Теперь голод бу́дет жить в нём. *(Dobrze. Twój ojciec też powiedział tak. Teraz głód będzie żył w nim.)* | **Оте́ц, я с тобо́й. Я тебя́ не оста́влю.** *(Powiedz ojcu, że jesteś z nim.)* | „Nie zostawię cię” to я тебя не оставлю. |
+| 6 | Я возьму́ прокля́тье сейча́с. Пусть лю́ди живу́т. *(Wezmę klątwę teraz. Niech ludzie żyją.)* | **Оте́ц, я с тобо́й. Я тебя́ не оста́влю.** *(Ojciec przyjmuje klątwę. Powiedz mu, że jesteś z nim.)* | „Nie zostawię cię” to я тебя не оставлю. |
 | 7 | Иди́ в город и жди. Придёт время. *(Idź do miasta i czekaj. Przyjdzie czas.)* | **Спаси́бо, ангел. Я бу́ду ждать.** *(Podziękuj aniołowi.)* | „Będę czekał” to я буду ждать. |
 | 8 | Ого́нь не умира́ет. По́мни э́то. *(Ogień nie umiera. Pamiętaj o tym.)* | — |  |
 

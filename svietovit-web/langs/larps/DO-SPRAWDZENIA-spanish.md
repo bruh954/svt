@@ -50,11 +50,10 @@ Nowe słowa: desayunar = jeść śniadanie, tenemos = mamy, tostadas = tosty, hu
 | 4 | ¿Quiere azúcar? *(Czy chce pan cukier?)* | **Sí, una cucharadita de azúcar, por favor.** *(Zgódź się na łyżeczkę cukru.)* | „Łyżeczka cukru” to una cucharadita de azúcar. |
 | 5 | Tenemos tarta de manzana y tarta de chocolate. *(Mamy szarlotkę i ciasto czekoladowe.)* | **Tomo la tarta de manzana.** *(Wybierz szarlotkę.)* | „Tarta de manzana” to dosłownie „tarta z jabłka”. |
 | 6 | ¿Quiere también un vaso de zumo? *(Czy chce pan też szklankę soku?)* | **Sí, un vaso de zumo de naranja, por favor.** *(Zgódź się na sok pomarańczowy.)* | „Sok pomarańczowy” to zumo de naranja. |
-| 7 | El zumo de naranja está muy bueno hoy. *(Sok pomarańczowy jest dziś bardzo dobry.)* | **Bien, entonces tomo el zumo de naranja.** *(Zdecyduj się na sok pomarańczowy.)* | Entonces to „więc”, stoi na początku. |
-| 8 | ¿La tarta es para usted? *(Czy ciasto jest dla pana?)* | **No, la tarta es para mi madre.** *(Odmów: ciasto jest dla twojej mamy.)* | „Moja mama” to mi madre. |
-| 9 | Un momento, por favor. Lo traigo enseguida. *(Chwileczkę. Zaraz to przyniosę.)* | **No hay problema, gracias.** *(Powiedz, że to nie problem, i podziękuj.)* | „Nie ma problemu” to no hay problema. |
-| 10 | ¡Aquí tiene! ¡Buen provecho! *(Proszę bardzo! Smacznego!)* | **Gracias, ¡igualmente!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to igualmente. |
-| 11 | ¡De nada! *(Proszę bardzo!)* | — |  |
+| 7 | ¿La tarta es para usted? *(Czy ciasto jest dla pana?)* | **No, la tarta es para mi madre.** *(Odmów: ciasto jest dla twojej mamy.)* | „Moja mama” to mi madre. |
+| 8 | Un momento, por favor. Lo traigo enseguida. *(Chwileczkę. Zaraz to przyniosę.)* | **No hay problema, gracias.** *(Powiedz, że to nie problem, i podziękuj.)* | „Nie ma problemu” to no hay problema. |
+| 9 | ¡Aquí tiene! ¡Buen provecho! *(Proszę bardzo! Smacznego!)* | **Gracias, ¡igualmente!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to igualmente. |
+| 10 | ¡De nada! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

@@ -50,11 +50,10 @@ Nowe słowa: reggelizni = jeść śniadanie, szeretnék = chciałbym, chciałaby
 | 4 | Kér cukrot? *(Czy pan(i) chce cukier?)* | **Igen, egy kicsit, kérem.** *(Zgódź się na odrobinę cukru.)* | „Troszkę” to egy kicsit. |
 | 5 | Van almás pite és csokitorta. *(Jest szarlotka i ciasto czekoladowe.)* | **Az almás pitét kérem.** *(Wybierz szarlotkę.)* | Dopełnienie ma końcówkę biernika: pite → pitét; a przed samogłoską: az almás. |
 | 6 | Kér egy pohár gyümölcslevet is? *(Czy pan(i) chce też szklankę soku?)* | **Igen, egy pohár narancslevet kérek.** *(Zgódź się na sok pomarańczowy.)* | Sok ma końcówkę biernika; w mianowniku jest gyümölcslé, a w bierniku gyümölcslevet. |
-| 7 | A narancslé ma nagyon finom. *(Sok pomarańczowy jest dziś bardzo smaczny.)* | **Jó, akkor azt kérem.** *(Zdecyduj się na sok pomarańczowy.)* | „Akkor” znaczy „w takim razie”, a azt to „to” (jako dopełnienie). |
-| 8 | Kinek lesz a torta? *(Dla kogo będzie ciasto?)* | **Az anyámnak lesz.** *(Odpowiedz: ciasto będzie dla twojej mamy.)* | „Dla mamy” to anyámnak (końcówka -nak). |
-| 9 | Egy pillanat, mindjárt hozom. *(Chwileczkę, zaraz przyniosę.)* | **Köszönöm, szívesen várok.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to szívesen, stoi przed czasownikiem. |
-| 10 | Parancsoljon, itt van minden. Jó étvágyat! *(Proszę, oto wszystko. Smacznego!)* | **Köszönöm, viszont!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to viszont. |
-| 11 | Szívesen! *(Proszę bardzo!)* | — |  |
+| 7 | Kinek lesz a torta? *(Dla kogo będzie ciasto?)* | **Az anyámnak lesz.** *(Odpowiedz: ciasto będzie dla twojej mamy.)* | „Dla mamy” to anyámnak (końcówka -nak). |
+| 8 | Egy pillanat, mindjárt hozom. *(Chwileczkę, zaraz przyniosę.)* | **Köszönöm, szívesen várok.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to szívesen, stoi przed czasownikiem. |
+| 9 | Parancsoljon, itt van minden. Jó étvágyat! *(Proszę, oto wszystko. Smacznego!)* | **Köszönöm, viszont!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to viszont. |
+| 10 | Szívesen! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

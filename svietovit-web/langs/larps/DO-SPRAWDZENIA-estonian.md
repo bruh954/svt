@@ -50,11 +50,10 @@ Nowe słowa: hommikusööki = śniadania (hommikusöök + -i: forma cząstkowa),
 | 4 | Kas soovite suhkrut? *(Czy chce pan cukru?)* | **Jah, natuke suhkrut, palun.** *(Zgódź się na odrobinę cukru.)* | „Trochę cukru” to natuke suhkrut (forma cząstkowa). |
 | 5 | Meil on õunakook ja šokolaadikook. *(Mamy szarlotkę i ciasto czekoladowe.)* | **Ma võtan õunakoogi.** *(Wybierz szarlotkę.)* | Dopełnienie „szarlotkę” ma tu formę õunakoogi (k zmienia się w g). |
 | 6 | Kas soovite ka klaasi mahla? *(Czy chce pan też szklankę soku?)* | **Jah, klaasi apelsinimahla.** *(Zgódź się na sok pomarańczowy.)* | Po „klaas” zawartość stoi w formie cząstkowej: klaasi apelsinimahla. |
-| 7 | Apelsinimahl on täna väga maitsev. *(Sok pomarańczowy jest dziś bardzo smaczny.)* | **Hea, siis ma võtan apelsinimahla.** *(Zdecyduj się na sok pomarańczowy.)* | Po „siis” (wtedy) mówimy: siis ma võtan. |
-| 8 | Kas tort on teile? *(Czy ciasto jest dla pana?)* | **Ei, tort on minu emale.** *(Odmów: ciasto jest dla twojej mamy.)* | „Dla mamy” to emale (końcówka -le). |
-| 9 | Hetk, toon kohe. *(Chwileczkę, zaraz przyniosę.)* | **Aitäh, ootan hea meelega.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to hea meelega. |
-| 10 | Siin on kõik. Head isu! *(Oto wszystko. Smacznego!)* | **Aitäh, samuti!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to samuti. |
-| 11 | Palun väga! *(Proszę bardzo!)* | — |  |
+| 7 | Kas tort on teile? *(Czy ciasto jest dla pana?)* | **Ei, tort on minu emale.** *(Odmów: ciasto jest dla twojej mamy.)* | „Dla mamy” to emale (końcówka -le). |
+| 8 | Hetk, toon kohe. *(Chwileczkę, zaraz przyniosę.)* | **Aitäh, ootan hea meelega.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to hea meelega. |
+| 9 | Siin on kõik. Head isu! *(Oto wszystko. Smacznego!)* | **Aitäh, samuti!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to samuti. |
+| 10 | Palun väga! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

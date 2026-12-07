@@ -29,10 +29,9 @@ Nowe słowa: izbiram = wybieram (izbirati), boste = będziecie; będzie pan (kaj
 | 7 | Z maslom ali s sirom? *(Z masłem czy z serem?)* | **S sirom, prosim.** *(Wybierz ser do bułki.)* | Przyimek s/z: s stoi przed głoskami bezdźwięcznymi (s sirom), z przed dźwięcznymi (z maslom). |
 | 8 | Boste tudi kos torte? *(Czy będzie pan też kawałek tortu?)* | **Da, kos torte, prosim.** *(Zgódź się na kawałek ciasta.)* | Po „kos” dopełniacz: torta → torte. |
 | 9 | Izvolite, vaša kava, žemlja in torta. Dober tek! *(Proszę, pana kawa, bułka i ciasto. Smacznego!)* | **Hvala!** *(Podziękuj kelnerowi.)* | Dziękujesz: hvala. |
-| 10 | Koga čakate? *(Na kogo pan czeka?)* | **Čakam prijatelja.** *(Powiedz, że czekasz na kolegę.)* | „Czekać na kogoś” to po prostu čakati koga (biernik): čakam prijatelja. |
-| 11 | Želite še kaj? *(Czy życzy pan sobie coś jeszcze?)* | **Ne, hvala, to je vse.** *(Odmów: to już wszystko.)* | „To wszystko” to to je vse. |
-| 12 | Ali koga čakate? *(Czy czeka pan na kogoś?)* | **Da, čakam prijatelja Mateja.** *(Powiedz, że czekasz na kolegę Mateja.)* · warianty: Da, čakam Mateja. | Po „čakati” stoi biernik: prijatelja Mateja. |
-| 13 | Matej? To pismo je za vas! *(Matej? Ten list jest dla pana!)* | — |  |
+| 10 | Želite še kaj? *(Czy życzy pan sobie coś jeszcze?)* | **Ne, hvala, to je vse.** *(Odmów: to już wszystko.)* | „To wszystko” to to je vse. |
+| 11 | Ali koga čakate? *(Czy czeka pan na kogoś?)* | **Da, čakam prijatelja Mateja.** *(Powiedz, że czekasz na kolegę Mateja.)* · warianty: Da, čakam Mateja. | Po „čakati” stoi biernik: prijatelja Mateja. |
+| 12 | Matej? To pismo je za vas! *(Matej? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
@@ -51,11 +50,10 @@ Nowe słowa: imamo = mamy, žemlje = bułki, jajca = jajka (l. mn. od jajce), vz
 | 4 | Želite sladkor? *(Czy życzy pan sobie cukier?)* | **Da, prosim, eno žličko sladkorja.** *(Zgódź się na łyżeczkę cukru.)* | Žlička jest rodzaju żeńskiego, więc biernik: eno žličko; potem dopełniacz: sladkorja. |
 | 5 | Imamo jabolčni zavitek in čokoladno torto. *(Mamy strudel jabłkowy i tort czekoladowy.)* | **Vzel bom jabolčni zavitek.** *(Wybierz szarlotkę (strudel jabłkowy).)* | Zavitek jest rodzaju męskiego nieżywotnego, więc biernik = mianownik: jabolčni zavitek. |
 | 6 | Boste tudi kozarec soka? *(Czy będzie pan też szklankę soku?)* | **Da, kozarec pomarančnega soka, prosim.** *(Zgódź się na sok pomarańczowy.)* | Po „kozarec” dopełniacz: sok → soka, pomarančni → pomarančnega. |
-| 7 | Pomarančni sok je danes odličen. *(Sok pomarańczowy jest dziś znakomity.)* | **Dobro, vzel bom sok.** *(Zdecyduj się na sok.)* | Po „vzel bom” biernik: sok (nieżywotny, bez zmian). |
-| 8 | Je torta za vas? *(Czy to ciasto jest dla pana?)* | **Ne, torta je za mojo mamo.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „za” biernik: mama → mamo; „mojo” to biernik od moja. |
-| 9 | Trenutek, prosim. *(Chwileczkę.)* | **Hvala, rad počakam.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to rad (mężczyzna mówi o sobie: rad). |
-| 10 | Izvolite, vse je tukaj. Dober tek! *(Proszę, wszystko jest tutaj. Smacznego!)* | **Hvala, enako!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to enako. |
-| 11 | Prosim! *(Proszę bardzo!)* | — |  |
+| 7 | Je torta za vas? *(Czy to ciasto jest dla pana?)* | **Ne, torta je za mojo mamo.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „za” biernik: mama → mamo; „mojo” to biernik od moja. |
+| 8 | Trenutek, prosim. *(Chwileczkę.)* | **Hvala, rad počakam.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to rad (mężczyzna mówi o sobie: rad). |
+| 9 | Izvolite, vse je tukaj. Dober tek! *(Proszę, wszystko jest tutaj. Smacznego!)* | **Hvala, enako!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to enako. |
+| 10 | Prosim! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

@@ -49,7 +49,6 @@ w spoonful | łyżeczka (pełna łyżeczka) | | | spoon (łyżka) + -ful (pełen
 t Would you like sugar? | Czy chce pan cukier? | Yes, please, one spoonful of sugar. | Zgódź się na łyżeczkę cukru. | Po „spoonful” stoi of: a spoonful of sugar.
 t We have apple cake and chocolate cake. | Mamy szarlotkę i ciasto czekoladowe. | I will have the apple cake. | Wybierz szarlotkę. | Wybieramy konkretną rzecz, więc the: the apple cake.
 t Would you like a glass of juice too? | Czy chce pan też szklankę soku? | Yes, a glass of orange juice, please. | Zgódź się na sok pomarańczowy. | „Szklanka soku” to a glass of juice.
-t The orange juice is very tasty today. | Sok pomarańczowy jest dziś bardzo smaczny. | Good, then I will have the orange juice. | Zdecyduj się na sok pomarańczowy. | „Then” to „w takim razie”.
 t Is the cake for you? | Czy ciasto jest dla pana? | No, the cake is for my mother. | Odmów: ciasto jest dla twojej mamy. | „Dla” to for, a „moja” przed rzeczownikiem to my.
 w minute | chwila, minuta
 w bring | przynosić

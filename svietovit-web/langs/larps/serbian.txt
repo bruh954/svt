@@ -52,7 +52,6 @@ w čekate | czekacie; czeka pan (čekati)
 w nekoga | kogoś
 w čekam | czekam (čekati)
 w prijatelja | kolegę, kolegi (biernik od prijatelj)
-t Čekate li nekoga? | Czy na kogoś pan czeka? | Da, čekam prijatelja. | Powiedz, że czekasz na kolegę. | „Czekać na kogoś” to čekati nekoga (biernik, bez przyimka): čekam prijatelja.
 w to | to
 t Želite li još nešto? | Czy życzy pan sobie coś jeszcze? | Ne, hvála, to je sve. | Odmów: to już wszystko. | „To wszystko” to to je sve.
 w Marka | Marka (biernik od Marko)
@@ -85,7 +84,6 @@ t Imamo pitu od jabuka i čokoladnu tortu. | Mamy szarlotkę i tort czekoladowy.
 w soka | soku (dopełniacz od sok)
 w pomorandže | pomarańczy (dopełniacz od pomorandža)
 t Želite li i čašu soka? | Czy życzy pan sobie też szklankę soku? | Da, čašu soka od pomorandže, mólim. | Zgódź się na sok pomarańczowy. | Po „čašu” dopełniacz: sok → soka; „sok pomarańczowy” to sok od pomorandže (dosł. „sok z pomarańczy”).
-t Sok od pomorandže je danas odličan. | Sok pomarańczowy jest dziś znakomity. | Dobro, uzeću sok. | Zdecyduj się na sok. | Po „uzeću” biernik: sok (nieżywotny, bez zmian).
 w vas | pana, pani, was (dopełniacz/biernik)
 w moju | moją (biernik żeński)
 w majku | matkę, mamę (biernik od majka)

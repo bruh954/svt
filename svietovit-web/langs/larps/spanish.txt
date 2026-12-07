@@ -70,7 +70,6 @@ t ¿Quiere azúcar? | Czy chce pan cukier? | Sí, una cucharadita de azúcar, po
 w tarta | tarta, ciasto
 t Tenemos tarta de manzana y tarta de chocolate. | Mamy szarlotkę i ciasto czekoladowe. | Tomo la tarta de manzana. | Wybierz szarlotkę. | „Tarta de manzana” to dosłownie „tarta z jabłka”.
 t ¿Quiere también un vaso de zumo? | Czy chce pan też szklankę soku? | Sí, un vaso de zumo de naranja, por favor. | Zgódź się na sok pomarańczowy. | „Sok pomarańczowy” to zumo de naranja.
-t El zumo de naranja está muy bueno hoy. | Sok pomarańczowy jest dziś bardzo dobry. | Bien, entonces tomo el zumo de naranja. | Zdecyduj się na sok pomarańczowy. | Entonces to „więc”, stoi na początku.
 w usted | pan, pani (grzecznie)
 w mi | mój, moja
 t ¿La tarta es para usted? | Czy ciasto jest dla pana? | No, la tarta es para mi madre. | Odmów: ciasto jest dla twojej mamy. | „Moja mama” to mi madre.

@@ -50,11 +50,10 @@ Nowe słowa: nous = my, avons = mamy, des = (liczba mnoga) jakieś, croissants =
 | 4 | Voulez-vous du sucre ? *(Czy chce pan cukier?)* | **Oui, une cuillère de sucre, s'il vous plaît.** *(Zgódź się na łyżeczkę cukru.)* | „Łyżeczka cukru” to une cuillère de sucre. |
 | 5 | Nous avons une tarte aux pommes et un gâteau au chocolat. *(Mamy szarlotkę i ciasto czekoladowe.)* | **Je prends la tarte aux pommes.** *(Wybierz szarlotkę.)* | „Tarte aux pommes” to dosłownie „tarta z jabłkami”. |
 | 6 | Voulez-vous aussi un verre de jus ? *(Czy chce pan też szklankę soku?)* | **Oui, un verre de jus d'orange, s'il vous plaît.** *(Zgódź się na sok pomarańczowy.)* | „Sok pomarańczowy” to jus d'orange. |
-| 7 | Le jus d'orange est très bon aujourd'hui. *(Sok pomarańczowy jest dziś bardzo dobry.)* | **Alors, je prends le jus d'orange.** *(Zdecyduj się na sok pomarańczowy.)* | Alors to „więc”, stoi na początku. |
-| 8 | Le gâteau est pour vous ? *(Czy ciasto jest dla pana?)* | **Non, le gâteau est pour ma mère.** *(Odmów: ciasto jest dla twojej mamy.)* | „Moja mama” to ma mère (ma przed rzeczownikiem żeńskim). |
-| 9 | Un instant, s'il vous plaît. J'apporte ça tout de suite. *(Chwileczkę. Zaraz to przyniosę.)* | **Pas de problème, merci !** *(Powiedz, że to nie problem, i podziękuj.)* | „Pas de problème” to „żaden problem”. |
-| 10 | Voilà ! Bon appétit ! *(Proszę! Smacznego!)* | **Merci, à vous aussi !** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to à vous aussi. |
-| 11 | De rien ! *(Proszę bardzo!)* | — |  |
+| 7 | Le gâteau est pour vous ? *(Czy ciasto jest dla pana?)* | **Non, le gâteau est pour ma mère.** *(Odmów: ciasto jest dla twojej mamy.)* | „Moja mama” to ma mère (ma przed rzeczownikiem żeńskim). |
+| 8 | Un instant, s'il vous plaît. J'apporte ça tout de suite. *(Chwileczkę. Zaraz to przyniosę.)* | **Pas de problème, merci !** *(Powiedz, że to nie problem, i podziękuj.)* | „Pas de problème” to „żaden problem”. |
+| 9 | Voilà ! Bon appétit ! *(Proszę! Smacznego!)* | **Merci, à vous aussi !** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to à vous aussi. |
+| 10 | De rien ! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

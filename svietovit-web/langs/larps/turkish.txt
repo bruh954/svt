@@ -102,7 +102,6 @@ t Elmalı turta ve çikolatalı pasta var. | Jest szarlotka i ciasto czekoladowe
 t Bir bardak meyve suyu ister misiniz? | Czy chce pan(i) szklankę soku? | Evet, bir bardak portakal suyu istiyorum. | Zgódź się na sok pomarańczowy. | „Sok pomarańczowy” to portakal suyu (dwa słowa, drugie z końcówką -u).
 w zaman | czas (o zaman = wtedy, w takim razie)
 w alayım | wezmę (almak; „niech wezmę”)
-t Portakal suyu bugün çok lezzetli. | Sok pomarańczowy jest dziś bardzo smaczny. | Tamam, o zaman portakal suyu alayım. | Zdecyduj się na sok pomarańczowy. | „O zaman” znaczy „w takim razie”, a alayım to „wezmę”.
 w sizin | wasz, pana(i)
 w için | dla
 t Pasta sizin için mi? | Czy ciasto jest dla pana(i)? | Hayır, pasta annem için. | Odmów: ciasto jest dla twojej mamy. | „Dla” to için, a „moja mama” to annem.

@@ -106,7 +106,6 @@ w mahla | soku (mahl + -a: forma cząstkowa)
 w apelsinimahla | soku pomarańczowego (apelsin (pomarańcza) + mahl (sok), forma cząstkowa)
 t Kas soovite ka klaasi mahla? | Czy chce pan też szklankę soku? | Jah, klaasi apelsinimahla. | Zgódź się na sok pomarańczowy. | Po „klaas” zawartość stoi w formie cząstkowej: klaasi apelsinimahla.
 w apelsinimahl | sok pomarańczowy (apelsin (pomarańcza) + mahl (sok))
-t Apelsinimahl on täna väga maitsev. | Sok pomarańczowy jest dziś bardzo smaczny. | Hea, siis ma võtan apelsinimahla. | Zdecyduj się na sok pomarańczowy. | Po „siis” (wtedy) mówimy: siis ma võtan.
 w teile | dla pana, dla pani (te + -le)
 w emale | mamie (ema + -le: „dla”)
 t Kas tort on teile? | Czy ciasto jest dla pana? | Ei, tort on minu emale. | Odmów: ciasto jest dla twojej mamy. | „Dla mamy” to emale (końcówka -le).

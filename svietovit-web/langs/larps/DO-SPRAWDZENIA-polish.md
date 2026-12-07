@@ -50,11 +50,10 @@ Nowe słowa: zjeść = to eat up, to have (a meal), mamy = we have, bułki = rol
 | 4 | Czy podać cukier? *(Shall I bring some sugar?)* | **Tak, poproszę łyżeczkę cukru.** *(Say yes to a teaspoon of sugar.)* | After „łyżeczka” comes the genitive: cukier → cukru. |
 | 5 | Mamy szarlotkę i tort czekoladowy. *(We have apple cake and chocolate cake.)* | **Poproszę szarlotkę.** *(Choose the apple cake.)* | Accusative of a feminine noun: szarlotka → szarlotkę. |
 | 6 | Czy podać szklankę soku? *(Shall I bring a glass of juice?)* | **Tak, szklankę soku pomarańczowego, poproszę.** *(Say yes to orange juice.)* | After „szklanka” comes the genitive: sok pomarańczowy → soku pomarańczowego. |
-| 7 | Sok pomarańczowy jest dziś bardzo smaczny. *(The orange juice is very tasty today.)* | **Dobrze, w takim razie poproszę sok pomarańczowy.** *(Decide on the orange juice.)* | „W takim razie” means “in that case”. |
-| 8 | Czy ciasto jest dla pana? *(Is the cake for you?)* | **Nie, ciasto jest dla mojej mamy.** *(Say no: the cake is for your mother.)* | After „dla” comes the genitive: moja mama → mojej mamy. |
-| 9 | Chwileczkę. Zaraz przyniosę. *(Just a moment. I will bring it right away.)* | **Dziękuję, poczekam.** *(Thank him and say you will wait.)* | „Poczekam” means “I will wait”. |
-| 10 | Oto wszystko. Smacznego! *(Here is everything. Enjoy!)* | **Dziękuję, nawzajem!** *(Thank him and return the wish.)* | „Nawzajem” means “likewise”. |
-| 11 | Proszę bardzo! *(You are welcome!)* | — |  |
+| 7 | Czy ciasto jest dla pana? *(Is the cake for you?)* | **Nie, ciasto jest dla mojej mamy.** *(Say no: the cake is for your mother.)* | After „dla” comes the genitive: moja mama → mojej mamy. |
+| 8 | Chwileczkę. Zaraz przyniosę. *(Just a moment. I will bring it right away.)* | **Dziękuję, poczekam.** *(Thank him and say you will wait.)* | „Poczekam” means “I will wait”. |
+| 9 | Oto wszystko. Smacznego! *(Here is everything. Enjoy!)* | **Dziękuję, nawzajem!** *(Thank him and return the wish.)* | „Nawzajem” means “likewise”. |
+| 10 | Proszę bardzo! *(You are welcome!)* | — |  |
 
 ### Poziom 3: A table, questions and the price  (typed=0.5, hint=bank, cierpliwość 5)
 

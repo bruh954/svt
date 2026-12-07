@@ -50,11 +50,10 @@ Nowe słowa: aamiaista = śniadania (aamiainen + -a: forma cząstkowa), meillä 
 | 4 | Haluatko sokeria? *(Czy chcesz cukru?)* | **Kyllä, vähän sokeria, kiitos.** *(Zgódź się na odrobinę cukru.)* | „Trochę cukru” to vähän sokeria (forma cząstkowa). |
 | 5 | Meillä on omenapiirakka ja suklaakakku. *(Mamy szarlotkę i ciasto czekoladowe.)* | **Otan omenapiirakan.** *(Wybierz szarlotkę.)* | Dopełnienie „szarlotkę” ma końcówkę -n: omenapiirakan. |
 | 6 | Haluatko myös lasin mehua? *(Czy chcesz też szklankę soku?)* | **Kyllä, lasin appelsiinimehua.** *(Zgódź się na sok pomarańczowy.)* | Po „lasi” (szklanka) zawartość stoi w formie cząstkowej: lasin appelsiinimehua. |
-| 7 | Appelsiinimehu on tänään todella hyvää. *(Sok pomarańczowy jest dziś naprawdę dobry.)* | **Hyvä, sitten otan mehun.** *(Zdecyduj się na sok.)* | Po „sitten” czasownik stoi przed podmiotem: sitten otan. |
-| 8 | Onko kakku sinulle? *(Czy ciasto jest dla ciebie?)* | **Ei, kakku on äidilleni.** *(Odmów: ciasto jest dla twojej mamy.)* | „Dla mamy” to äidille, a końcówka -ni znaczy „mojej”. |
-| 9 | Tulen heti! *(Zaraz przyjdę!)* | **Kiitos, odotan mielelläni.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to mielelläni (z końcówką -ni „mój”). |
-| 10 | Tässä on kaikki. Hyvää ruokahalua! *(Oto wszystko. Smacznego!)* | **Kiitos, samoin!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to samoin. |
-| 11 | Ole hyvä! *(Proszę bardzo!)* | — |  |
+| 7 | Onko kakku sinulle? *(Czy ciasto jest dla ciebie?)* | **Ei, kakku on äidilleni.** *(Odmów: ciasto jest dla twojej mamy.)* | „Dla mamy” to äidille, a końcówka -ni znaczy „mojej”. |
+| 8 | Tulen heti! *(Zaraz przyjdę!)* | **Kiitos, odotan mielelläni.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to mielelläni (z końcówką -ni „mój”). |
+| 9 | Tässä on kaikki. Hyvää ruokahalua! *(Oto wszystko. Smacznego!)* | **Kiitos, samoin!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to samoin. |
+| 10 | Ole hyvä! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

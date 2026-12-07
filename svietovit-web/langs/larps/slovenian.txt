@@ -43,7 +43,6 @@ t Izvolite, vaša kava, žemlja in torta. Dober tek! | Proszę, pana kawa, bułk
 w koga | kogo (biernik od kdo)
 w čakate | czekacie; czeka pan (čakati)
 w čakam | czekam (čakati)
-t Koga čakate? | Na kogo pan czeka? | Čakam prijatelja. | Powiedz, że czekasz na kolegę. | „Czekać na kogoś” to po prostu čakati koga (biernik): čakam prijatelja.
 w želite | życzycie; życzy pan (želite še kaj? = czy życzy pan sobie coś jeszcze?)
 w to | to
 t Želite še kaj? | Czy życzy pan sobie coś jeszcze? | Ne, hvala, to je vse. | Odmów: to już wszystko. | „To wszystko” to to je vse.
@@ -81,7 +80,6 @@ w pomarančnega | pomarańczowego (dopełniacz)
 t Boste tudi kozarec soka? | Czy będzie pan też szklankę soku? | Da, kozarec pomarančnega soka, prosim. | Zgódź się na sok pomarańczowy. | Po „kozarec” dopełniacz: sok → soka, pomarančni → pomarančnega.
 w pomarančni | pomarańczowy
 w odličen | znakomity
-t Pomarančni sok je danes odličen. | Sok pomarańczowy jest dziś znakomity. | Dobro, vzel bom sok. | Zdecyduj się na sok. | Po „vzel bom” biernik: sok (nieżywotny, bez zmian).
 w mojo | moją (biernik żeński)
 w mamo | mamę (biernik od mama)
 t Je torta za vas? | Czy to ciasto jest dla pana? | Ne, torta je za mojo mamo. | Odmów: ciasto jest dla twojej mamy. | Po „za” biernik: mama → mamo; „mojo” to biernik od moja.

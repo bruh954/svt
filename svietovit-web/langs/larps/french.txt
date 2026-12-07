@@ -69,7 +69,6 @@ w aux | z (au + liczba mnoga)
 t Nous avons une tarte aux pommes et un gâteau au chocolat. | Mamy szarlotkę i ciasto czekoladowe. | Je prends la tarte aux pommes. | Wybierz szarlotkę. | „Tarte aux pommes” to dosłownie „tarta z jabłkami”.
 w d'orange | pomarańczowy; z pomarańczy
 t Voulez-vous aussi un verre de jus ? | Czy chce pan też szklankę soku? | Oui, un verre de jus d'orange, s'il vous plaît. | Zgódź się na sok pomarańczowy. | „Sok pomarańczowy” to jus d'orange.
-t Le jus d'orange est très bon aujourd'hui. | Sok pomarańczowy jest dziś bardzo dobry. | Alors, je prends le jus d'orange. | Zdecyduj się na sok pomarańczowy. | Alors to „więc”, stoi na początku.
 w ma | moja
 t Le gâteau est pour vous ? | Czy ciasto jest dla pana? | Non, le gâteau est pour ma mère. | Odmów: ciasto jest dla twojej mamy. | „Moja mama” to ma mère (ma przed rzeczownikiem żeńskim).
 w j'apporte | przynoszę

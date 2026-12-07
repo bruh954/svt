@@ -48,7 +48,6 @@ w čakáte | czekacie; czeka pan (čakať)
 w niekoho | kogoś
 w čakám | czekam (čakať)
 w kamaráta | kolegę, kolegi (biernik od kamarát)
-t Čakáte na niekoho? | Czy na kogoś pan czeka? | Áno, čakám na kamaráta. | Powiedz, że czekasz na kolegę. | „Czekać na” to čakať na + biernik: na kamaráta (przyjaciel, kolega).
 w želáte | życzycie; życzy pan (želáte si = czy życzy pan sobie)
 w to | to
 t Želáte si ešte niečo? | Czy życzy pan sobie coś jeszcze? | Nie, ďakujem, to je všetko. | Odmów: to już wszystko. | „To wszystko” to to je všetko.
@@ -89,7 +88,6 @@ t Dáte si aj pohár šťavy? | Czy poprosi pan też szklankę soku? | Áno, poh
 w pomarančová | pomarańczowy (żeński)
 w výborná | doskonała, wyśmienita
 w šťavu | sok (biernik od šťava)
-t Pomarančová šťava je dnes výborná. | Sok pomarańczowy jest dziś doskonały. | Dobre, dám si šťavu. | Zdecyduj się na sok. | Po „dám si” biernik: šťava → šťavu.
 w tá | ta (rodzaj żeński: tá torta)
 w vás | pana, pani, was (dopełniacz/biernik)
 w moju | moją (biernik żeński)

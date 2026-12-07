@@ -50,11 +50,10 @@ Nowe słowa: abbiamo = mamy, cornetti = rogaliki, uova = jajka, prende = bierze 
 | 4 | Vuole lo zucchero? *(Czy chce pan cukier?)* | **Sì, un cucchiaino di zucchero, per favore.** *(Zgódź się na łyżeczkę cukru.)* | „Łyżeczka cukru” to un cucchiaino di zucchero. |
 | 5 | Abbiamo la crostata di mele e la torta al cioccolato. *(Mamy szarlotkę i ciasto czekoladowe.)* | **Prendo la crostata di mele.** *(Wybierz szarlotkę.)* | „Crostata di mele” to dosłownie „tarta z jabłek”. |
 | 6 | Vuole anche un bicchiere di succo? *(Czy chce pan też szklankę soku?)* | **Sì, un bicchiere di succo d'arancia, per favore.** *(Zgódź się na sok pomarańczowy.)* | „Sok pomarańczowy” to succo d'arancia. |
-| 7 | Il succo d'arancia è molto buono oggi. *(Sok pomarańczowy jest dziś bardzo dobry.)* | **Bene, allora prendo il succo d'arancia.** *(Zdecyduj się na sok pomarańczowy.)* | Allora to „więc”, stoi na początku. |
-| 8 | La torta è per Lei? *(Czy ciasto jest dla pana?)* | **No, la torta è per mia madre.** *(Odmów: ciasto jest dla twojej mamy.)* | „Moja mama” to mia madre. |
-| 9 | Un momento, per favore. Porto subito tutto. *(Chwileczkę. Zaraz wszystko przyniosę.)* | **Nessun problema, grazie!** *(Powiedz, że to nie problem, i podziękuj.)* | „Nessun problema” to „żaden problem”. |
-| 10 | Ecco a Lei! Buon appetito! *(Proszę bardzo! Smacznego!)* | **Grazie, altrettanto!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to altrettanto. |
-| 11 | Prego! *(Proszę bardzo!)* | — |  |
+| 7 | La torta è per Lei? *(Czy ciasto jest dla pana?)* | **No, la torta è per mia madre.** *(Odmów: ciasto jest dla twojej mamy.)* | „Moja mama” to mia madre. |
+| 8 | Un momento, per favore. Porto subito tutto. *(Chwileczkę. Zaraz wszystko przyniosę.)* | **Nessun problema, grazie!** *(Powiedz, że to nie problem, i podziękuj.)* | „Nessun problema” to „żaden problem”. |
+| 9 | Ecco a Lei! Buon appetito! *(Proszę bardzo! Smacznego!)* | **Grazie, altrettanto!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to altrettanto. |
+| 10 | Prego! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

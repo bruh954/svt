@@ -99,7 +99,6 @@ w narancslevet | sok pomarańczowy (narancslé + biernik)
 t Kér egy pohár gyümölcslevet is? | Czy pan(i) chce też szklankę soku? | Igen, egy pohár narancslevet kérek. | Zgódź się na sok pomarańczowy. | Sok ma końcówkę biernika; w mianowniku jest gyümölcslé, a w bierniku gyümölcslevet.
 w narancslé | sok pomarańczowy (narancs (pomarańcza) + lé (sok))
 w azt | to (biernik od az)
-t A narancslé ma nagyon finom. | Sok pomarańczowy jest dziś bardzo smaczny. | Jó, akkor azt kérem. | Zdecyduj się na sok pomarańczowy. | „Akkor” znaczy „w takim razie”, a azt to „to” (jako dopełnienie).
 w kinek | komu, dla kogo (ki + -nek)
 w lesz | będzie
 w anyámnak | mojej mamie (anyám + -nak: „dla”)

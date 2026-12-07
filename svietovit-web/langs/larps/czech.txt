@@ -86,7 +86,6 @@ t Dáte si také sklenici šťávy? | Czy poprosi pan też szklankę soku? | Ano
 w pomerančová | pomarańczowy (żeński)
 w výborná | doskonała, wyśmienita
 w šťávu | sok (biernik od šťáva)
-t Pomerančová šťáva je dnes výborná. | Sok pomarańczowy jest dziś doskonały. | Dobře, dám si šťávu. | Zdecyduj się na sok. | Po „dám si” biernik: šťáva → šťávu.
 w vás | pana, pani, was (dopełniacz/biernik)
 w mou | moją (biernik żeński)
 w maminku | mamusię (biernik od maminka)

@@ -68,7 +68,6 @@ w al | do, z (a + il)
 t Abbiamo la crostata di mele e la torta al cioccolato. | Mamy szarlotkę i ciasto czekoladowe. | Prendo la crostata di mele. | Wybierz szarlotkę. | „Crostata di mele” to dosłownie „tarta z jabłek”.
 w d'arancia | pomarańczowy; z pomarańczy
 t Vuole anche un bicchiere di succo? | Czy chce pan też szklankę soku? | Sì, un bicchiere di succo d'arancia, per favore. | Zgódź się na sok pomarańczowy. | „Sok pomarańczowy” to succo d'arancia.
-t Il succo d'arancia è molto buono oggi. | Sok pomarańczowy jest dziś bardzo dobry. | Bene, allora prendo il succo d'arancia. | Zdecyduj się na sok pomarańczowy. | Allora to „więc”, stoi na początku.
 w Lei | pan, pani (grzecznie)
 w mia | moja
 t La torta è per Lei? | Czy ciasto jest dla pana? | No, la torta è per mia madre. | Odmów: ciasto jest dla twojej mamy. | „Moja mama” to mia madre.
