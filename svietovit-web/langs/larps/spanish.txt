@@ -632,7 +632,6 @@ w Será | będzie (ser, przyszły)
 w nosotros | my
 w seré | będę (ser, przyszły)
 w ustedes | państwo, wy (liczba mnoga)
-t Muy bien. ¿Será honesto con nosotros? | Bardzo dobrze. Czy będzie Pan wobec nas uczciwy? | Sí, siempre seré honesto con ustedes. | Obiecaj uczciwość wobec wyborców. | „Con ustedes” to „wobec państwa” (liczba mnoga, grzecznościowo). | Sí, siempre soy honesto con ustedes. | gain=1
 w votamos | głosujemy (votar)
 e ¡Entonces votamos por usted! ¡Bienvenido, señor alcalde! | Głosujemy więc na Pana! Witamy, Panie wójcie!
 

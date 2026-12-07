@@ -423,8 +423,7 @@ Nowe słowa: γίνετε = zostańcie; zostać (γίνομαι; po „να”),
 | 4 | Ο κύριος Πουλίδης σας έδωσε ένα φακελάκι! Κάποιος το είδε! *(Pan Pulidis dał Panu kopertę! Ktoś to widział!)* | **Αυτό είναι ψέμα! Δεν ξέρω σχεδόν καθόλου τον κύριο Πουλίδη.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Pulidisa.)* · warianty: Αυτό είναι ψέμα! Δεν ξέρω σχεδόν καθόλου τον κύριο Πουλίδη. | „Σχεδόν καθόλου” znaczy „prawie wcale”; po „ξέρω” biernik: τον κύριο Πουλίδη. |
 | 5 | Αυτό έγινε πριν από πολύ καιρό. Το ξεχάσαμε. *(No cóż… to było dawno. Zapomnieliśmy o tym.)* | **Ευχαριστώ, σας είμαι ευγνώμων.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* | „Ευγνώμων” to wdzięczny. |
 | 6 | Έχουμε πολλά χρέη στην κοινότητα. Τι θα κάνετε; *(Mamy w gminie wiele długów. Co Pan zrobi?)* | **Θα κάνω οικονομία και θα είμαι τίμιος.** (dobra); złe: Θα πάρω περισσότερα χρήματα.; Δεν ξέρω. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie. |
-| 7 | Θα είστε τίμιος μαζί μας; *(Czy będzie Pan wobec nas uczciwy?)* | **Ναι, θα είμαι πάντα τίμιος μαζί σας.** *(Obiecaj uczciwość wobec wyborców.)* | „Μαζί σας” = z państwem, wobec państwa. |
-| 8 | Τότε σας ψηφίζουμε! Καλώς ήρθατε, κύριε πρόεδρε! *(Wybieramy więc Pana! Witamy, Panie przewodniczący!)* | — |  |
+| 7 | Τότε σας ψηφίζουμε! Καλώς ήρθατε, κύριε πρόεδρε! *(Wybieramy więc Pana! Witamy, Panie przewodniczący!)* | — |  |
 
 ### Poziom 2: Radny miejski  (typed=0.2, hint=bank, cierpliwość 4)
 

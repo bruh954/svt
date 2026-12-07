@@ -798,7 +798,6 @@ w säästan | oszczędzam (säästma)
 w rohkem | więcej
 o Pole tänu väärt. Vallas on palju võlgu. Mida te teete? | Nie ma za co. W gminie jest dużo długów. Co Pan zrobi? | Ma säästan raha ja olen aus. | Ma võtan rohkem raha.;Ma ei tea. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. | gain=1
 w meie | nasz; my
-t Kas te olete meie vastu aus? | Czy będzie Pan wobec nas uczciwy? | Jah, ma olen alati teie vastu aus. | Obiecaj uczciwość wobec wyborców. | „Wobec was” to teie vastu. |  | gain=1
 w valime | wybieramy (valima)
 w külavanem | sołtys
 e Siis valime teid! Tere tulemast, külavanem! | Wybieramy więc Pana! Witamy, Panie sołtysie!

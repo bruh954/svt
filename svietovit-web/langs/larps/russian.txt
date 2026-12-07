@@ -1118,7 +1118,6 @@ o В селе́ мно́го долго́в. Что вы сде́лаете? | W
 w бу́дете | będzie pan(i)
 w на́ми | nami (с нами = z nami)
 w честны́ | uczciwi (forma krótka, l. mnoga)
-t Хорошо́. Вы бу́дете с на́ми честны́? | Dobrze. Czy będzie Pan wobec nas uczciwy? | Да, я всегда́ бу́ду че́стен с ва́ми. | Obiecaj uczciwość wobec wyborców. | „С ва́ми” = z wami, wobec państwa. | Да, я всегда́ че́стен с ва́ми. | gain=1
 w голосу́ем | głosujemy (голосовать)
 e Тогда́ мы голосу́ем за вас! Добро пожаловать, господин ста́роста! | Wybieramy więc Pana! Witamy, Panie sołtysie!
 

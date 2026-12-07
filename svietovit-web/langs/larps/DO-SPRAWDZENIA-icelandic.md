@@ -425,8 +425,7 @@ Nowe słowa: oddviti = wójt, przewodniczący gminy, heiðarlegur = uczciwy, Veg
 | 4 | Arnarson gaf þér umslag! Einhver sá það! *(Arnarson dał ci kopertę! Ktoś to widział!)* | **Þetta er lygi! Ég þekki Arnarson varla.** *(Zaprzecz: to kłamstwo, ledwo znasz Arnarsona.)* | „Ledwo” to varla; „kłamstwo” to lygi. |
 | 5 | Það var fyrir löngu. Við höfum gleymt því. *(To było dawno. Zapomnieliśmy o tym.)* | **Takk, ég er ykkur þakklátur.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* | „Wdzięczny” to þakklátur; „wam” to ykkur. |
 | 6 | Hreppurinn á miklar skuldir. Hvað gerir þú? *(Gmina ma duże długi. Co zrobisz?)* | **Ég spara og er heiðarlegur.** (dobra); złe: Ég tek meiri peninga.; Ég veit það ekki. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Verður þú heiðarlegur við okkur? *(Czy będziesz wobec nas uczciwy?)* | **Já, ég verð alltaf heiðarlegur við ykkur.** *(Obiecaj uczciwość wobec wyborców.)* | „Wobec” to við (+ biernik); „wobec was” to við ykkur. |
-| 8 | Þá kjósum við þig! Velkominn, oddviti! *(Wybieramy więc ciebie! Witaj, wójcie!)* | — |  |
+| 7 | Þá kjósum við þig! Velkominn, oddviti! *(Wybieramy więc ciebie! Witaj, wójcie!)* | — |  |
 
 ### Poziom 2: Bæjarfulltrúi  (typed=0.2, hint=bank, cierpliwość 4)
 

@@ -426,8 +426,7 @@ Nowe słowa: starostom = starostą (narzędnik od starosta), obce = gminy (dope�
 | 4 | Opravíte cestu, to je dobre. Ale pán Vrabec vám dal obálku! Niekto to videl! *(Naprawi Pan drogę, to dobrze. Ale pan Vrabec dał Panu kopertę! Ktoś to widział!)* | **To je lož! Pána Vrabca sotva poznám.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Vrabca.)* · warianty: To je lož! Pána Vrabca skoro nepoznám. |  |
 | 5 | No, to už je dávno. Zabudli sme na to. *(No… to było dawno. Zapomnieliśmy o tym.)* | **Ďakujem, som vám vďačný.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* · warianty: Ďakujem vám, som vďačný. |  |
 | 6 | Rado sa stalo. V obci máme veľké dlhy. Čo urobíte? *(Nie ma za co. W gminie mamy duże długi. Co Pan zrobi?)* | **Budem šetriť a byť úprimný.** (dobra); złe: Vezmem viac peňazí.;Neviem. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość. ; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie. ; „Nie wiem” nie przekona wyborców. |
-| 7 | To je dobre. Budete k nám úprimný? *(To dobrze. Czy będzie Pan wobec nas uczciwy?)* | **Áno, k vám budem vždy úprimný.** *(Obiecaj uczciwość wobec wyborców.)* · warianty: Áno, budem k vám vždy úprimný. |  |
-| 8 | Tak vás zvolíme! Vitajte, pán starosta! *(Wybieramy więc Pana! Witamy, Panie wójcie!)* | — |  |
+| 7 | Tak vás zvolíme! Vitajte, pán starosta! *(Wybieramy więc Pana! Witamy, Panie wójcie!)* | — |  |
 
 ### Poziom 2: Mestský poslanec  (typed=0.2, hint=bank, cierpliwość 4)
 

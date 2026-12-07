@@ -426,8 +426,7 @@ Nowe słowa: postanete = zostaniecie; zostanie Pan (da postanete), mesne = lokal
 | 4 | Gospodin Orlović vam je dao kovertu! To je neko video! *(Pan Orlović dał Panu kopertę! Ktoś to widział!)* | **To je laž! Jedva poznajem gospodina Orlovića.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Orlovicia.)* | Po „poznavati” biernik osoby: Orlović → Orlovića. „Jedva” znaczy „ledwo”. |
 | 5 | To je odavno bilo. Mi smo to zaboravili. *(No cóż… to było dawno. Zapomnieliśmy o tym.)* | **Hvála, zahvalan sam vam.** *(Podziękuj wyborcom za wyrozumiałość.)* | „Zahvalan” to wdzięczny; vam = wam. |
 | 6 | Nema na čemu. Imamo mnogo dugova u opštini. Šta ćete uraditi? *(Nie ma za co. Mamy w gminie wiele długów. Co Pan zrobi?)* | **Štedeću novac i biću pošten.** (dobra); złe: Uzeću više novca.;Ne znam. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Hoćete li biti pošteni prema nama? *(Czy będzie Pan wobec nas uczciwy?)* | **Da, uvek ću biti pošten prema vama.** *(Obiecaj uczciwość wobec wyborców.)* | „Wobec państwa” to prema vama (celownik). |
-| 8 | Onda glasamo za vas! Dobro došli, predsedniče! *(Wybieramy więc Pana! Witamy, Panie przewodniczący!)* | — |  |
+| 7 | Onda glasamo za vas! Dobro došli, predsedniče! *(Wybieramy więc Pana! Witamy, Panie przewodniczący!)* | — |  |
 
 ### Poziom 2: Odbornik  (typed=0.2, hint=bank, cierpliwość 4)
 

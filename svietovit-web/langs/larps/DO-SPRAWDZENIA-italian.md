@@ -425,8 +425,7 @@ Nowe słowa: diventare = zostać, stać się, sindaco = burmistrz, wójt, onesta
 | 4 | Bene. Ma il signor Passero Le ha dato una busta! Qualcuno l'ha visto! *(Dobrze. Ale pan Passero dał Panu kopertę! Ktoś to widział!)* | **È una bugia! Conosco appena il signor Passero.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Passero.)* | „Appena” znaczy „ledwo”; „conoscere” to znać osobę. |
 | 5 | Mah... è passato tanto tempo. L'abbiamo dimenticato. *(Hm... to było dawno. Zapomnieliśmy o tym.)* | **Grazie, Le sono grato.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* | „Grato” to wdzięczny. |
 | 6 | Prego. Ma abbiamo molti debiti in comune. Che cosa farà? *(Nie ma za co. Ale mamy w gminie wiele długów. Co Pan zrobi?)* | **Risparmio i soldi e sono onesto.** (dobra); złe: Prendo più soldi.; Non lo so. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Molto bene. Sarà onesto con noi? *(Bardzo dobrze. Czy będzie Pan wobec nas uczciwy?)* | **Sì, sono sempre onesto con voi.** *(Obiecaj uczciwość wobec wyborców.)* | „Con voi” to „z wami, wobec was”. |
-| 8 | Allora votiamo per Lei! Benvenuto, signor sindaco! *(Głosujemy więc na Pana! Witamy, Panie wójcie!)* | — |  |
+| 7 | Allora votiamo per Lei! Benvenuto, signor sindaco! *(Głosujemy więc na Pana! Witamy, Panie wójcie!)* | — |  |
 
 ### Poziom 2: Consigliere comunale  (typed=0.2, hint=bank, cierpliwość 4)
 

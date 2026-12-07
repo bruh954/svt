@@ -729,7 +729,6 @@ o Nema na čemu. Imamo mnogo dugova u opštini. Šta ćete uraditi? | Nie ma za 
 w hoćete | czy chcecie; czy będzie Pan (hoćete li = czy będzie Pan)
 w prema | wobec, do
 w nama | nam, nas
-t Hoćete li biti pošteni prema nama? | Czy będzie Pan wobec nas uczciwy? | Da, uvek ću biti pošten prema vama. | Obiecaj uczciwość wobec wyborców. | „Wobec państwa” to prema vama (celownik). |  | gain=1
 w glasamo | głosujemy (glasati)
 w predsedniče | przewodniczący (wołacz od predsednik)
 e Onda glasamo za vas! Dobro došli, predsedniče! | Wybieramy więc Pana! Witamy, Panie przewodniczący!

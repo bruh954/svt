@@ -425,8 +425,7 @@ Nowe słowa: devenir = zostać, stać się, délégué = delegowany (maire dél�
 | 4 | Très bien. Mais monsieur Pinson vous a donné une enveloppe ! Quelqu'un l'a vu ! *(Dobrze. Ale pan Pinson dał Panu kopertę! Ktoś to widział!)* | **C'est un mensonge ! Je connais à peine monsieur Pinson.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Pinsona.)* | „À peine” znaczy „ledwo”; „connaître” to znać osobę. |
 | 5 | Hum, c'était il y a longtemps, de toute façon. Nous avons oublié ça. *(Hm… to było dawno, tak czy inaczej. Zapomnieliśmy o tym.)* | **Merci, je vous en suis reconnaissant.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* | „Reconnaissant” to wdzięczny. |
 | 6 | Pas de quoi. Mais nous avons beaucoup de dettes dans la commune. Que ferez-vous ? *(Nie ma za co. Ale mamy w gminie wiele długów. Co Pan zrobi?)* | **J'économise l'argent et je suis honnête.** (dobra); złe: Je prends plus d'argent.; Je ne sais pas. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Très bien. Serez-vous honnête avec nous ? *(Bardzo dobrze. Czy będzie Pan wobec nas uczciwy?)* | **Oui, je suis toujours honnête avec vous.** *(Obiecaj uczciwość wobec wyborców.)* | „Avec vous” to „wobec państwa, z państwem”. |
-| 8 | Alors nous votons pour vous ! Bienvenue, monsieur le maire délégué ! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
+| 7 | Alors nous votons pour vous ! Bienvenue, monsieur le maire délégué ! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
 
 ### Poziom 2: Conseil municipal  (typed=0.2, hint=bank, cierpliwość 4)
 

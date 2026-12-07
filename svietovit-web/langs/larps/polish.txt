@@ -710,7 +710,6 @@ o W wiosce jest dużo długów. Co pan zrobi? | There are many debts in the vill
 w wobec | towards, in front of
 w nas | us (genitive/accusative/locative)
 w was | you (genitive/accusative plural)
-t Dobrze. Czy będzie pan wobec nas uczciwy? | Good. Will you be honest with us? | Tak, zawsze będę wobec was uczciwy. | Promise honesty towards the voters. | „Wobec was” means “towards you” (genitive of „wy”). | Tak, zawsze jestem wobec was uczciwy. | gain=1
 w głosujemy | we vote (głosować)
 w sołtysie | village head (vocative of sołtys)
 e Więc głosujemy na pana! Witamy, panie sołtysie! | Then we vote for you! Welcome, Mr Village Head!

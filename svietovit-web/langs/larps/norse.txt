@@ -732,7 +732,6 @@ w veit
 o Vér hǫfum margar skuldir í sveitinni. Hvat gerir þú? | Mamy w gminie wiele długów. Co Pan zrobi? | Ek spara silfr ok em heiðarligr. | Ek tek meira silfr.; Ek veit eigi. | Polityk, który mówi „zabiorę więcej srebra”, nie brzmi wiarygodnie.;„Nie wiem” nie przekona wyborców. | gain=1
 w Munt | czy będziesz (munu)
 w yðr | wam, was
-t Munt þú vera heiðarligr við oss? | Czy będzie Pan wobec nas uczciwy? | Já, ek em ávallt heiðarligr við yðr. | Obiecaj uczciwość wobec wyborców. | „Wobec was” to við yðr. | | gain=1
 w kjósum | wybieramy (kjósa)
 e Þá kjósum vér þik! Velkominn, hreppstjóri! | Wybieramy więc Pana! Witamy, wójcie!
 
@@ -899,9 +898,9 @@ w stendr | stoi (standa)
 w innsigli | pieczęć
 w minnumk | pamiętam (minnask)
 w þess | tego (dopełniacz)
-t Á rúnum stendr nafn þitt. Þat er innsigli þitt. | Na runach jest Pańskie imię. To Pański pieczęć. | Ek minnumk þess ekki. | Powiedz, że tego nie pamiętasz. | „Pamiętać” to minnask; „nie pamiętam tego” to ek minnumk þess ekki. | | shift=-2 loss=2
+t Á rúnum stendr nafn þitt. Þat er innsigli þitt. | Na runach jest Pańskie imię. To Pańska pieczęć. | Ek minnumk þess ekki. | Powiedz, że tego nie pamiętasz. | „Pamiętać” to minnask; „nie pamiętam tego” to ek minnumk þess ekki. | | shift=-2 loss=2
 w fǫlsun | fałszerstwo
-t Þetta er innsigli þitt. Hvé skýrir þú þat? | To jest Pański pieczęć. Jak Pan to wyjaśni? | Þat er fǫlsun. | Zaprzecz: to fałszerstwo. | „Fałszerstwo” to fǫlsun. | | gain=1
+t Þetta er innsigli þitt. Hvé skýrir þú þat? | To jest Pańska pieczęć. Jak Pan to wyjaśni? | Þat er fǫlsun. | Zaprzecz: to fałszerstwo. | „Fałszerstwo” to fǫlsun. | | gain=1
 w Fylgi | poparcie
 w vex | rośnie (vaxa)
 w traust | zaufanie
@@ -1079,7 +1078,7 @@ w nón | nón (pora dnia, ok. 15)
 w ferðin | rejs (z rodzajnikiem)
 w Hvenær
 w skál
-t Já, skipit er fjórar stundir seint. Ferðin hefst um nón. | Tak, okręt jest spóźniony o cztery godziny. Rejs zacznie się o nón. | Hvenær hefst ferðin? Ek skal til brúðlaups. | Zapytaj, kiedy rejs, i dodaj, że płyniesz na wesele. | Pytanie o czas zaczyna się od hvenær: hvenær hefst ferðin?
+t Já, skipit er fjórar stundir seint. | Tak, okręt jest spóźniony o cztery godziny. | Hvenær hefst ferðin? Ek skal til brúðlaups. | Zapytaj, kiedy rejs, i dodaj, że płyniesz na wesele. | Pytanie o czas zaczyna się od hvenær: hvenær hefst ferðin?
 w Þarf | musi (þurfa)
 w Niðarósi | Niðaróss (celownik)
 t Brúðlaup, hvé gott! Ferðin hefst um nón. Þarf þú at skipta um skip í Niðarósi? | Wesele, jak miło! Rejs zaczyna się o nón. Czy musi Pan zmienić okręt w Niðaróss? | Nei, ek fer beint til Niðaróss. | Odpowiedz, że nie, płyniesz bezpośrednio. | „Bezpośrednio” to beint.

@@ -425,8 +425,7 @@ Nowe słowa: pedáneo = wiejski (alcalde pedáneo = wójt wsi), gustaría = podo
 | 4 | Bien. ¡Pero el señor Palomo le dio un sobre! ¡Alguien lo vio! *(Dobrze. Ale pan Palomo dał Panu kopertę! Ktoś to widział!)* | **¡Es mentira! Apenas conozco al señor Palomo.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Palomo.)* | „Apenas” znaczy „ledwo”; przed osobą stoi a: conozco al señor Palomo. |
 | 5 | Mmm... eso fue hace mucho tiempo. Ya lo hemos olvidado. *(Hm... to było dawno temu. Już o tym zapomnieliśmy.)* | **Gracias, se lo agradezco.** *(Podziękuj wyborcom za wyrozumiałość.)* | „Agradecer” = dziękować, być wdzięcznym. |
 | 6 | De nada. Pero tenemos muchas deudas en el municipio. ¿Qué hará? *(Nie ma za co. Ale mamy w gminie wiele długów. Co Pan zrobi?)* | **Ahorro dinero y soy honesto.** (dobra); złe: Me llevo más dinero.; No lo sé. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Muy bien. ¿Será honesto con nosotros? *(Bardzo dobrze. Czy będzie Pan wobec nas uczciwy?)* | **Sí, siempre seré honesto con ustedes.** *(Obiecaj uczciwość wobec wyborców.)* · warianty: Sí, siempre soy honesto con ustedes. | „Con ustedes” to „wobec państwa” (liczba mnoga, grzecznościowo). |
-| 8 | ¡Entonces votamos por usted! ¡Bienvenido, señor alcalde! *(Głosujemy więc na Pana! Witamy, Panie wójcie!)* | — |  |
+| 7 | ¡Entonces votamos por usted! ¡Bienvenido, señor alcalde! *(Głosujemy więc na Pana! Witamy, Panie wójcie!)* | — |  |
 
 ### Poziom 2: Concejal  (typed=0.2, hint=bank, cierpliwość 4)
 
