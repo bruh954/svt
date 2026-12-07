@@ -93,7 +93,6 @@ w Saft | sok | der | die Säfte
 w Orangensaft | sok pomarańczowy | der | – | Orange (pomarańcza) + Saft (sok)
 t Möchten Sie auch ein Glas Saft? | Czy chce Pan też szklankę soku? | Ja, ein Glas Orangensaft, bitte. | Zgódź się na sok pomarańczowy. | Po „Glas” rzeczownik bez rodzajnika: ein Glas Orangensaft.
 w lecker | pyszny
-t Der Orangensaft ist heute sehr lecker. | Sok pomarańczowy jest dziś bardzo smaczny. | Gut, dann nehme ich den Orangensaft. | Zdecyduj się na sok pomarańczowy. | Po „dann” czasownik jest przed podmiotem: dann nehme ich.
 t Ist der Kuchen für Sie? | Czy ciasto jest dla Pana? | Nein, der Kuchen ist für meine Mutter. | Odmów: ciasto jest dla twojej mamy. | Po „für” biernik, ale „meine Mutter” (żeńskie) wygląda tak samo w mianowniku i bierniku.
 w Moment | chwila | der | die Momente
 w bringe | przynoszę (bringen)

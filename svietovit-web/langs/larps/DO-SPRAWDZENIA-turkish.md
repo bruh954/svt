@@ -50,11 +50,10 @@ Nowe słowa: günaydın = dzień dobry (rano), limonlu = z cytryną (limon + -lu
 | 4 | Şeker ister misiniz? *(Czy chce pan(i) cukier?)* | **Evet, biraz şeker lütfen.** *(Zgódź się na odrobinę cukru.)* | „Trochę” to biraz. |
 | 5 | Elmalı turta ve çikolatalı pasta var. *(Jest szarlotka i ciasto czekoladowe.)* | **Elmalı turta istiyorum.** *(Wybierz szarlotkę.)* | „Szarlotka” to elmalı turta (dosłownie „placek z jabłkiem”). |
 | 6 | Bir bardak meyve suyu ister misiniz? *(Czy chce pan(i) szklankę soku?)* | **Evet, bir bardak portakal suyu istiyorum.** *(Zgódź się na sok pomarańczowy.)* | „Sok pomarańczowy” to portakal suyu (dwa słowa, drugie z końcówką -u). |
-| 7 | Portakal suyu bugün çok lezzetli. *(Sok pomarańczowy jest dziś bardzo smaczny.)* | **Tamam, o zaman portakal suyu alayım.** *(Zdecyduj się na sok pomarańczowy.)* | „O zaman” znaczy „w takim razie”, a alayım to „wezmę”. |
-| 8 | Pasta sizin için mi? *(Czy ciasto jest dla pana(i)?)* | **Hayır, pasta annem için.** *(Odmów: ciasto jest dla twojej mamy.)* | „Dla” to için, a „moja mama” to annem. |
-| 9 | Bir dakika, hemen getiriyorum. *(Chwileczkę, zaraz przyniosę.)* | **Teşekkürler, memnuniyetle bekliyorum.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to memnuniyetle. |
-| 10 | işte hepsi. Afiyet olsun! *(Oto wszystko. Smacznego!)* | **Teşekkürler, size de!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to size de („i panu/pani”). |
-| 11 | Rica ederim! *(Proszę bardzo!)* | — |  |
+| 7 | Pasta sizin için mi? *(Czy ciasto jest dla pana(i)?)* | **Hayır, pasta annem için.** *(Odmów: ciasto jest dla twojej mamy.)* | „Dla” to için, a „moja mama” to annem. |
+| 8 | Bir dakika, hemen getiriyorum. *(Chwileczkę, zaraz przyniosę.)* | **Teşekkürler, memnuniyetle bekliyorum.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to memnuniyetle. |
+| 9 | işte hepsi. Afiyet olsun! *(Oto wszystko. Smacznego!)* | **Teşekkürler, size de!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to size de („i panu/pani”). |
+| 10 | Rica ederim! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

@@ -104,7 +104,6 @@ t Viltu líka glas af safa? | Czy chcesz też szklankę soku? | Já, glas af app
 w appelsínusafinn | sok pomarańczowy (z rodzajnikiem) (appelsína (pomarańcza) + safi (sok) + -nn (rodzajnik))
 w mjög | bardzo
 w þá | wtedy, w takim razie
-t Appelsínusafinn er mjög góður í dag. | Sok pomarańczowy jest dziś bardzo dobry. | Gott, þá tek ég appelsínusafa. | Zdecyduj się na sok pomarańczowy. | Po „þá” czasownik stoi przed podmiotem: þá tek ég.
 w kakan | to ciasto (kaka + -n: rodzajnik)
 w þig | ciebie (biernik od þú)
 w mömmu | mamę (mamma w bierniku)

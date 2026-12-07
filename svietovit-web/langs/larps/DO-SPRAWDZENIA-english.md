@@ -50,11 +50,10 @@ Nowe słowa: rolls = bułki (liczba mnoga od roll), eggs = jajka (liczba mnoga o
 | 4 | Would you like sugar? *(Czy chce pan cukier?)* | **Yes, please, one spoonful of sugar.** *(Zgódź się na łyżeczkę cukru.)* | Po „spoonful” stoi of: a spoonful of sugar. |
 | 5 | We have apple cake and chocolate cake. *(Mamy szarlotkę i ciasto czekoladowe.)* | **I will have the apple cake.** *(Wybierz szarlotkę.)* | Wybieramy konkretną rzecz, więc the: the apple cake. |
 | 6 | Would you like a glass of juice too? *(Czy chce pan też szklankę soku?)* | **Yes, a glass of orange juice, please.** *(Zgódź się na sok pomarańczowy.)* | „Szklanka soku” to a glass of juice. |
-| 7 | The orange juice is very tasty today. *(Sok pomarańczowy jest dziś bardzo smaczny.)* | **Good, then I will have the orange juice.** *(Zdecyduj się na sok pomarańczowy.)* | „Then” to „w takim razie”. |
-| 8 | Is the cake for you? *(Czy ciasto jest dla pana?)* | **No, the cake is for my mother.** *(Odmów: ciasto jest dla twojej mamy.)* | „Dla” to for, a „moja” przed rzeczownikiem to my. |
-| 9 | One minute, please. I will bring it now. *(Chwileczkę. Zaraz to przyniosę.)* | **Thank you, I will wait.** *(Podziękuj i powiedz, że poczekasz.)* | „Poczekam” to I will wait. |
-| 10 | Here is everything. Enjoy your meal! *(Oto wszystko. Smacznego!)* | **Thank you, you too!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to you too. |
-| 11 | You are welcome! *(Proszę bardzo!)* | — |  |
+| 7 | Is the cake for you? *(Czy ciasto jest dla pana?)* | **No, the cake is for my mother.** *(Odmów: ciasto jest dla twojej mamy.)* | „Dla” to for, a „moja” przed rzeczownikiem to my. |
+| 8 | One minute, please. I will bring it now. *(Chwileczkę. Zaraz to przyniosę.)* | **Thank you, I will wait.** *(Podziękuj i powiedz, że poczekasz.)* | „Poczekam” to I will wait. |
+| 9 | Here is everything. Enjoy your meal! *(Oto wszystko. Smacznego!)* | **Thank you, you too!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to you too. |
+| 10 | You are welcome! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

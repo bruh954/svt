@@ -50,11 +50,10 @@ Nowe słowa: morgunmat = śniadanie (morgunmatur w bierniku), tekurðu = bierzes
 | 4 | Viltu sykur? *(Czy chcesz cukier?)* | **Já, smá sykur, takk.** *(Zgódź się na odrobinę cukru.)* | „Odrobina” to smá. |
 | 5 | Við erum með eplaköku og súkkulaðiköku. *(Mamy szarlotkę i ciasto czekoladowe.)* | **Ég tek eplaköku.** *(Wybierz szarlotkę.)* | Po „erum með” („mamy”) i „tek” rzeczownik stoi w bierniku: eplaka → eplaköku. |
 | 6 | Viltu líka glas af safa? *(Czy chcesz też szklankę soku?)* | **Já, glas af appelsínusafa.** *(Zgódź się na sok pomarańczowy.)* | Po „af” rzeczownik stoi w celowniku: safi → safa. |
-| 7 | Appelsínusafinn er mjög góður í dag. *(Sok pomarańczowy jest dziś bardzo dobry.)* | **Gott, þá tek ég appelsínusafa.** *(Zdecyduj się na sok pomarańczowy.)* | Po „þá” czasownik stoi przed podmiotem: þá tek ég. |
-| 8 | Er kakan fyrir þig? *(Czy ciasto jest dla ciebie?)* | **Nei, kakan er fyrir mömmu mína.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „fyrir” rzeczownik stoi w bierniku: mamma → mömmu, a „moją” to mína. |
-| 9 | Augnablik, ég kem strax. *(Chwileczkę, zaraz przyjdę.)* | **Takk, ég bíð með ánægju.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to með ánægju. |
-| 10 | Gjörðu svo vel! Verði þér að góðu! *(Proszę bardzo! Smacznego!)* | **Takk, sömuleiðis!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to sömuleiðis. |
-| 11 | Ekkert að þakka! *(Nie ma za co!)* | — |  |
+| 7 | Er kakan fyrir þig? *(Czy ciasto jest dla ciebie?)* | **Nei, kakan er fyrir mömmu mína.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „fyrir” rzeczownik stoi w bierniku: mamma → mömmu, a „moją” to mína. |
+| 8 | Augnablik, ég kem strax. *(Chwileczkę, zaraz przyjdę.)* | **Takk, ég bíð með ánægju.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to með ánægju. |
+| 9 | Gjörðu svo vel! Verði þér að góðu! *(Proszę bardzo! Smacznego!)* | **Takk, sömuleiðis!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to sömuleiðis. |
+| 10 | Ekkert að þakka! *(Nie ma za co!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

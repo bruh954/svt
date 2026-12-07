@@ -29,10 +29,9 @@ Nowe słowa: jedálny = jadalny (jedálny lístok = karta dań, menu), lístok =
 | 7 | S maslom, alebo so syrom? *(Z masłem czy z serem?)* | **So syrom, prosím.** *(Wybierz ser do bułki.)* | Przed zbitką spółgłosek przyimek s przyjmuje formę so: so syrom. |
 | 8 | Dáte si aj kúsok torty? *(Czy poprosi pan też kawałek tortu?)* | **Áno, kúsok torty, prosím.** *(Zgódź się na kawałek ciasta.)* | Po „kúsok” dopełniacz: torta → torty. |
 | 9 | Tu je vaša káva, žemľa aj torta. Dobrú chuť! *(Oto pana kawa, bułka i ciasto. Smacznego!)* | **Ďakujem!** *(Podziękuj kelnerowi.)* | Dziękujesz: ďakujem. |
-| 10 | Čakáte na niekoho? *(Czy na kogoś pan czeka?)* | **Áno, čakám na kamaráta.** *(Powiedz, że czekasz na kolegę.)* | „Czekać na” to čakať na + biernik: na kamaráta (przyjaciel, kolega). |
-| 11 | Želáte si ešte niečo? *(Czy życzy pan sobie coś jeszcze?)* | **Nie, ďakujem, to je všetko.** *(Odmów: to już wszystko.)* | „To wszystko” to to je všetko. |
-| 12 | Čakáte na niekoho? *(Czy czeka pan na kogoś?)* | **Áno, čakám na kamaráta Mareka.** *(Powiedz, że czekasz na kolegę Marka.)* · warianty: Áno, čakám na Mareka. | „Czekać na” to čakať na + biernik. |
-| 13 | Marek? Tento list je pre vás! *(Marek? Ten list jest dla pana!)* | — |  |
+| 10 | Želáte si ešte niečo? *(Czy życzy pan sobie coś jeszcze?)* | **Nie, ďakujem, to je všetko.** *(Odmów: to już wszystko.)* | „To wszystko” to to je všetko. |
+| 11 | Čakáte na niekoho? *(Czy czeka pan na kogoś?)* | **Áno, čakám na kamaráta Mareka.** *(Powiedz, że czekasz na kolegę Marka.)* · warianty: Áno, čakám na Mareka. | „Czekać na” to čakať na + biernik. |
+| 12 | Marek? Tento list je pre vás! *(Marek? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
 
@@ -51,11 +50,10 @@ Nowe słowa: máme = mamy, žemle = bułki, vajcia = jajka (l. mn. od vajce), dv
 | 4 | Chcete cukor? *(Czy chce pan cukier?)* | **Áno, prosím, jednu lyžičku cukru.** *(Zgódź się na łyżeczkę cukru.)* | Lyžička jest rodzaju żeńskiego, więc biernik: jednu lyžičku; potem dopełniacz: cukru. |
 | 5 | Máme jablkovú štrúdľu a čokoládovú tortu. *(Mamy strudel jabłkowy i tort czekoladowy.)* | **Dám si jablkovú štrúdľu.** *(Wybierz szarlotkę (strudel jabłkowy).)* | Štrúdľa jest rodzaju żeńskiego, więc biernik: jablková štrúdľa → jablkovú štrúdľu. |
 | 6 | Dáte si aj pohár šťavy? *(Czy poprosi pan też szklankę soku?)* | **Áno, pohár pomarančovej šťavy, prosím.** *(Zgódź się na sok pomarańczowy.)* | Po „pohár” dopełniacz: šťava → šťavy, pomarančová → pomarančovej. |
-| 7 | Pomarančová šťava je dnes výborná. *(Sok pomarańczowy jest dziś doskonały.)* | **Dobre, dám si šťavu.** *(Zdecyduj się na sok.)* | Po „dám si” biernik: šťava → šťavu. |
-| 8 | Je tá torta pre vás? *(Czy to ciasto jest dla pana?)* | **Nie, tá torta je pre moju mamu.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „pre” biernik: mama → mamu; „moju” to biernik od moja. |
-| 9 | Moment, prosím. *(Chwileczkę.)* | **Ďakujem, rád počkám.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to rád (mężczyzna mówi o sobie: rád). |
-| 10 | Tu je všetko. Dobrú chuť! *(Oto wszystko. Smacznego!)* | **Ďakujem, navzájom!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to navzájom. |
-| 11 | Prosím! *(Proszę bardzo!)* | — |  |
+| 7 | Je tá torta pre vás? *(Czy to ciasto jest dla pana?)* | **Nie, tá torta je pre moju mamu.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „pre” biernik: mama → mamu; „moju” to biernik od moja. |
+| 8 | Moment, prosím. *(Chwileczkę.)* | **Ďakujem, rád počkám.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to rád (mężczyzna mówi o sobie: rád). |
+| 9 | Tu je všetko. Dobrú chuť! *(Oto wszystko. Smacznego!)* | **Ďakujem, navzájom!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to navzájom. |
+| 10 | Prosím! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

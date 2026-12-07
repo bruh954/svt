@@ -55,7 +55,9 @@ w Νίκο | Nikosa (biernik od Νίκος)
 w Νίκος | Nikos (imię)
 w Αυτό | to, ten
 w εσάς | pana, panią, was (forma grzecznościowa)
-t Περιμένετε κάποιον; | Czy czeka pan na kogoś? | Ναι, περιμένω τον φίλο μου τον Νίκο. | Powiedz, że czekasz na kolegę Nikosa. | Po περιμένω stoi biernik: τον Νίκο. | Ναι, περιμένω τον Νίκο.
+w λέγεται | nazywa się (λέγομαι)
+w λένε | mówią, nazywają (λέω; τον λένε = nazywa się)
+t Ο φίλος σας πώς λέγεται; | Jak się nazywa pana przyjaciel? | Τον λένε Νίκο. | Powiedz, że twój przyjaciel ma na imię Nikos. | „Nazywa się” to τον λένε (dosł. „nazywają go”). | Λέγεται Νίκος.
 e Ο Νίκος; Αυτό το γράμμα είναι για εσάς! | Nikos? Ten list jest dla pana!
 
 @level 2 | Śniadanie | patience=6 typed=0.25 extra=3 hint=bank

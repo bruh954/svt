@@ -50,11 +50,10 @@ Nowe słowa: frühstücken = jeść śniadanie, Eier = jajka · liczba mnoga od 
 | 4 | Möchten Sie Zucker? *(Czy chce Pan cukier?)* | **Ja, bitte, einen Löffel Zucker.** *(Zgódź się na łyżeczkę cukru.)* | Löffel jest rodzaju męskiego, więc biernik: einen Löffel. |
 | 5 | Wir haben Apfelkuchen und Schokoladenkuchen. *(Mamy szarlotkę i ciasto czekoladowe.)* | **Ich nehme den Apfelkuchen.** *(Wybierz szarlotkę.)* | Po „nehmen” biernik: der Apfelkuchen → den Apfelkuchen. |
 | 6 | Möchten Sie auch ein Glas Saft? *(Czy chce Pan też szklankę soku?)* | **Ja, ein Glas Orangensaft, bitte.** *(Zgódź się na sok pomarańczowy.)* | Po „Glas” rzeczownik bez rodzajnika: ein Glas Orangensaft. |
-| 7 | Der Orangensaft ist heute sehr lecker. *(Sok pomarańczowy jest dziś bardzo smaczny.)* | **Gut, dann nehme ich den Orangensaft.** *(Zdecyduj się na sok pomarańczowy.)* | Po „dann” czasownik jest przed podmiotem: dann nehme ich. |
-| 8 | Ist der Kuchen für Sie? *(Czy ciasto jest dla Pana?)* | **Nein, der Kuchen ist für meine Mutter.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „für” biernik, ale „meine Mutter” (żeńskie) wygląda tak samo w mianowniku i bierniku. |
-| 9 | Einen Moment, bitte. Ich bringe es sofort. *(Chwileczkę. Zaraz to przyniosę.)* | **Danke, ich warte gern.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to gern, stoi po czasowniku. |
-| 10 | Hier ist alles. Guten Appetit! *(Oto wszystko. Smacznego!)* | **Danke schön, gleichfalls!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to gleichfalls. |
-| 11 | Bitte schön! *(Proszę bardzo!)* | — |  |
+| 7 | Ist der Kuchen für Sie? *(Czy ciasto jest dla Pana?)* | **Nein, der Kuchen ist für meine Mutter.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „für” biernik, ale „meine Mutter” (żeńskie) wygląda tak samo w mianowniku i bierniku. |
+| 8 | Einen Moment, bitte. Ich bringe es sofort. *(Chwileczkę. Zaraz to przyniosę.)* | **Danke, ich warte gern.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to gern, stoi po czasowniku. |
+| 9 | Hier ist alles. Guten Appetit! *(Oto wszystko. Smacznego!)* | **Danke schön, gleichfalls!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to gleichfalls. |
+| 10 | Bitte schön! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

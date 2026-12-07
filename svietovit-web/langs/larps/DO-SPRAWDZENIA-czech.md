@@ -50,11 +50,10 @@ Nowe słowa: snídani = śniadanie (biernik od snídaně), máme = mamy, housky 
 | 4 | Chcete cukr? *(Czy chce pan cukier?)* | **Ano, prosím, jednu lžičku cukru.** *(Zgódź się na łyżeczkę cukru.)* | Lžička jest rodzaju żeńskiego, więc biernik: jednu lžičku; potem dopełniacz: cukru. |
 | 5 | Máme jablečný závin a čokoládový dort. *(Mamy strudel jabłkowy i tort czekoladowy.)* | **Dám si jablečný závin.** *(Wybierz szarlotkę (strudel jabłkowy).)* | Závin jest rodzaju męskiego nieżywotnego, więc biernik = mianownik: jablečný závin. |
 | 6 | Dáte si také sklenici šťávy? *(Czy poprosi pan też szklankę soku?)* | **Ano, sklenici pomerančové šťávy, prosím.** *(Zgódź się na sok pomarańczowy.)* | Po „sklenici” dopełniacz: šťáva → šťávy, pomerančová → pomerančové. |
-| 7 | Pomerančová šťáva je dnes výborná. *(Sok pomarańczowy jest dziś doskonały.)* | **Dobře, dám si šťávu.** *(Zdecyduj się na sok.)* | Po „dám si” biernik: šťáva → šťávu. |
-| 8 | Je ten dort pro vás? *(Czy to ciasto jest dla pana?)* | **Ne, ten dort je pro mou maminku.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „pro” biernik: maminka → maminku; „mou” to biernik od moje/má. |
-| 9 | Okamžik, prosím. *(Chwileczkę.)* | **Děkuji, rád počkám.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to rád (mężczyzna mówi o sobie: rád). |
-| 10 | Tady je všechno. Dobrou chuť! *(Oto wszystko. Smacznego!)* | **Děkuji, nápodobně!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to nápodobně. |
-| 11 | Prosím! *(Proszę bardzo!)* | — |  |
+| 7 | Je ten dort pro vás? *(Czy to ciasto jest dla pana?)* | **Ne, ten dort je pro mou maminku.** *(Odmów: ciasto jest dla twojej mamy.)* | Po „pro” biernik: maminka → maminku; „mou” to biernik od moje/má. |
+| 8 | Okamžik, prosím. *(Chwileczkę.)* | **Děkuji, rád počkám.** *(Podziękuj i powiedz, że chętnie poczekasz.)* | „Chętnie” to rád (mężczyzna mówi o sobie: rád). |
+| 9 | Tady je všechno. Dobrou chuť! *(Oto wszystko. Smacznego!)* | **Děkuji, nápodobně!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to nápodobně. |
+| 10 | Prosím! *(Proszę bardzo!)* | — |  |
 
 ### Poziom 3: Stolik, pytania i cena  (typed=0.5, hint=bank, cierpliwość 5)
 

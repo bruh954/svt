@@ -11,7 +11,7 @@ Sprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia s�
 
 ### Poziom 1: Kawa, bułka i ciasto  (typed=0, hint=none, cierpliwość 6)
 
-Nowe słowa: θέλετε = chcecie; chce pan(i) (forma grzecznościowa od θέλω), έναν = jednego (biernik, rodzaj męski), φίλο = przyjaciela (biernik od φίλος), ορίστε = proszę (gdy coś podajemy); oto, φαγητό = jedzenie, έχουμε = mamy (έχω), αβγά = jajka (liczba mnoga od αβγό), γλυκό = ciasto; deser; coś słodkiego, σας = pański, pani, państwa; panu, pani, państwu (grzecznie), καλή = dobra, dobry (rodzaj żeński), όρεξη = apetyt, άλλο = inny, inne (rodzaj nijaki), σημείωμα = karteczka, notatka, Περιμένετε = czekacie; czeka pan (περιμένω), κάποιον = kogoś (biernik od κάποιος), τον = (rodzajnik r. męskiego w bierniku), μου = mój (po rzeczowniku), Νίκο = Nikosa (biernik od Νίκος), Νίκος = Nikos (imię), Αυτό = to, ten, εσάς = pana, panią, was (forma grzecznościowa)
+Nowe słowa: θέλετε = chcecie; chce pan(i) (forma grzecznościowa od θέλω), έναν = jednego (biernik, rodzaj męski), φίλο = przyjaciela (biernik od φίλος), ορίστε = proszę (gdy coś podajemy); oto, φαγητό = jedzenie, έχουμε = mamy (έχω), αβγά = jajka (liczba mnoga od αβγό), γλυκό = ciasto; deser; coś słodkiego, σας = pański, pani, państwa; panu, pani, państwu (grzecznie), καλή = dobra, dobry (rodzaj żeński), όρεξη = apetyt, άλλο = inny, inne (rodzaj nijaki), σημείωμα = karteczka, notatka, Περιμένετε = czekacie; czeka pan (περιμένω), κάποιον = kogoś (biernik od κάποιος), τον = (rodzajnik r. męskiego w bierniku), μου = mój (po rzeczowniku), Νίκο = Nikosa (biernik od Νίκος), Νίκος = Nikos (imię), Αυτό = to, ten, εσάς = pana, panią, was (forma grzecznościowa), λέγεται = nazywa się (λέγομαι), λένε = mówią, nazywają (λέω; τον λένε = nazywa się)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Nowe słowa: θέλετε = chcecie; chce pan(i) (forma grzecznościowa od θέ�
 | 7 | Έχουμε τούρτα και παγωτό. Θέλετε και ένα γλυκό; *(Mamy ciasto i lody. Czy chce pan(i) też coś słodkiego?)* | **Ναι, ένα κομμάτι τούρτα, παρακαλώ.** *(Zgódź się na kawałek ciasta.)* | Po „κομμάτι” rzeczownik stoi bez rodzajnika: ένα κομμάτι τούρτα. |
 | 8 | Ορίστε ο καφές σας και το ψωμάκι σας. Καλή όρεξη! *(Oto pana kawa i bułka. Smacznego!)* | **Ευχαριστώ πολύ!** *(Podziękuj kelnerowi.)* | Dziękujesz: ευχαριστώ πολύ. |
 | 9 | Κάτι άλλο; *(Coś jeszcze?)* | **Όχι, ευχαριστώ, τίποτα άλλο.** *(Odmów: nic więcej nie trzeba.)* | „Nic więcej” to τίποτα άλλο. |
-| 10 | Περιμένετε κάποιον; *(Czy czeka pan na kogoś?)* | **Ναι, περιμένω τον φίλο μου τον Νίκο.** *(Powiedz, że czekasz na kolegę Nikosa.)* · warianty: Ναι, περιμένω τον Νίκο. | Po περιμένω stoi biernik: τον Νίκο. |
+| 10 | Ο φίλος σας πώς λέγεται; *(Jak się nazywa pana przyjaciel?)* | **Τον λένε Νίκο.** *(Powiedz, że twój przyjaciel ma na imię Nikos.)* · warianty: Λέγεται Νίκος. | „Nazywa się” to τον λένε (dosł. „nazywają go”). |
 | 11 | Ο Νίκος; Αυτό το γράμμα είναι για εσάς! *(Nikos? Ten list jest dla pana!)* | — |  |
 
 ### Poziom 2: Śniadanie  (typed=0.25, hint=bank, cierpliwość 6)
@@ -182,7 +182,7 @@ Nowe słowa: ελεγκτής = kontroler biletów, θέση = miejsce (siedząc
 
 ### Poziom 1: Na ławce  (typed=0, hint=none, cierpliwość 3)
 
-Nowe słowa: ωραίος = ładny, piękny (rodzaj męski), έτσι = tak; „έτσι δεν είναι;” = prawda?, λένε = nazywają; „με λένε” = nazywam się, Ελένη = Helena (imię), Πέτρο = Piotr (biernik od Πέτρος), Πέτρος = Piotr (imię), ωραίο = ładne (rodzaj nijaki), μένετε = mieszkacie; mieszka pan(i) (μένω), να = aby; (partykuła przed czasownikiem), καθίσετε = usiądźcie; usiąść (καθίζω; po „να”), υπάρχει = istnieje; jest (υπάρχω)
+Nowe słowa: ωραίος = ładny, piękny (rodzaj męski), έτσι = tak; „έτσι δεν είναι;” = prawda?, Ελένη = Helena (imię), Πέτρο = Piotr (biernik od Πέτρος), Πέτρος = Piotr (imię), ωραίο = ładne (rodzaj nijaki), μένετε = mieszkacie; mieszka pan(i) (μένω), να = aby; (partykuła przed czasownikiem), καθίσετε = usiądźcie; usiąść (καθίζω; po „να”), υπάρχει = istnieje; jest (υπάρχω)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
@@ -259,7 +259,7 @@ Nowe słowa: κρύο = zimno; „κάνει κρύο” = jest zimno, έρχε�
 
 ### Poziom 2: Przyjęcie w ambasadzie  (typed=0.2, hint=bank, cierpliwość 2)
 
-Nowe słowa: καλώς = dobrze; „καλώς ήρθατε” = witamy, ήρθατε = przyszliście (έρχομαι), ρωτήσω = zapytam; zapytać (ρωτάω), όπλο = broń, φάκελο = teczka; koperta (biernik od φάκελος), ποιον = kogo (biernik), εργάζεστε = pracujecie; pracuje pan(i) (εργάζομαι), εργάζομαι = pracuję, Μαυρίδης = Mavridis (nazwisko z przykrywki), αρχηγείο = centrala; kwatera główna, κυρία = pani, Βλάχου = Vlachou (nazwisko), πουλάει = sprzedaje (πουλάω), παιχνίδια = zabawki; gry, στη = w, do (rodzajnik „στη” + rzeczownik żeński), λέγεται = nazywa się, ενδιαφέρον = interesujące; ciekawe, φάτε = zjecie; zjeść (τρώω; po „να”), τουαλέτα = toaleta, ιδιωτικό = prywatne
+Nowe słowa: καλώς = dobrze; „καλώς ήρθατε” = witamy, ήρθατε = przyszliście (έρχομαι), ρωτήσω = zapytam; zapytać (ρωτάω), όπλο = broń, φάκελο = teczka; koperta (biernik od φάκελος), ποιον = kogo (biernik), εργάζεστε = pracujecie; pracuje pan(i) (εργάζομαι), εργάζομαι = pracuję, Μαυρίδης = Mavridis (nazwisko z przykrywki), αρχηγείο = centrala; kwatera główna, κυρία = pani, Βλάχου = Vlachou (nazwisko), πουλάει = sprzedaje (πουλάω), παιχνίδια = zabawki; gry, στη = w, do (rodzajnik „στη” + rzeczownik żeński), ενδιαφέρον = interesujące; ciekawe, φάτε = zjecie; zjeść (τρώω; po „να”), τουαλέτα = toaleta, ιδιωτικό = prywatne
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|
