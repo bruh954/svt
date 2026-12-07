@@ -425,8 +425,7 @@ Nowe słowa: Muhtar = sołtys, muhtar, Dürüst = uczciwy, müsünüz = czy jest
 | 4 | Bay Kuşçu size bir zarf verdi! Bunu birisi gördü! *(Pan Kuşçu dał Panu(i) kopertę! Ktoś to widział!)* | **Bu bir yalan! Bay Kuşçu'yu pek tanımıyorum.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Kuşçu.)* | „Ledwo” to pek (z przeczeniem: pek tanımıyorum). |
 | 5 | O çok önceydi. Biz unuttuk. *(No cóż… to było dawno. Zapomnieliśmy o tym.)* | **Teşekkürler, size minnettarım.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* | „Minnettar” to wdzięczny; „size” = Państwu. |
 | 6 | Köyün çok borcu var. Ne yapacaksınız? *(Wieś ma dużo długów. Co Pan(i) zrobi?)* | **Tasarruf edeceğim ve dürüst olacağım.** (dobra); złe: Daha çok para alacağım.; Bilmiyorum. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Bize karşı dürüst olacak mısınız? *(Czy będzie Pan(i) wobec nas uczciwy(a)?)* | **Evet, size karşı her zaman dürüst olacağım.** *(Obiecaj uczciwość wobec wyborców.)* | „Wobec” to karşı; „wobec Państwa” to size karşı. |
-| 8 | O zaman sizi seçiyoruz! Hoş geldiniz, muhtar bey! *(Wybieramy więc Pana(ią)! Witamy, panie sołtysie!)* | — |  |
+| 7 | O zaman sizi seçiyoruz! Hoş geldiniz, muhtar bey! *(Wybieramy więc Pana(ią)! Witamy, panie sołtysie!)* | — |  |
 
 ### Poziom 2: Meclis üyesi  (typed=0.2, hint=bank, cierpliwość 4)
 

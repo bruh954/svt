@@ -755,7 +755,6 @@ w Schulden | długi | die | –
 w Gemeinde | gmina | die | die Gemeinden
 w spare | oszczędzam (sparen)
 o Wir haben viele Schulden in der Gemeinde. Was machen Sie? | Mamy w gminie wiele długów. Co Pan zrobi? | Ich spare Geld und bin ehrlich. | Ich nehme mehr Geld.; Ich weiß es nicht. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. | gain=1
-t Werden Sie ehrlich zu uns sein? | Czy będzie Pan wobec nas uczciwy? | Ja, ich bin immer ehrlich zu Ihnen. | Obiecaj uczciwość wobec wyborców. | „Zu Ihnen” = do państwa, wobec państwa (celownik po „zu”). | | gain=1
 w Willkommen | witamy, witaj
 e Dann wählen wir Sie! Willkommen, Herr Ortsvorsteher! | Wybieramy więc Pana! Witamy, Panie sołtysie!
 

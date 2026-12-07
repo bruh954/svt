@@ -425,8 +425,7 @@ Nowe słowa: sołtysem = village head (instrumental of sołtys), chciałbym = I 
 | 4 | Pan Wróbel? Chwileczkę! Pan Wróbel dał panu kopertę! Ktoś to widział! *(Mr Wróbel? Just a moment! Mr Wróbel gave you an envelope! Somebody saw it!)* | **To kłamstwo! Prawie nie znam pana Wróbla.** *(Deny it: it is a lie, you hardly know Mr Wróbel.)* · warianty: To kłamstwo! Ledwo go znam. | „Prawie nie” means “hardly”; the accusative of a person: pana Wróbla. |
 | 5 | No cóż... to było dawno. Zapomnieliśmy o tym. *(Well... that was a long time ago. We have forgotten it.)* | **Dziękuję, jestem wam wdzięczny.** *(Thank the voters for their understanding (you are grateful to them).)* · warianty: Dziękuję, jestem bardzo wdzięczny. | „Wdzięczny” means grateful; „wam” means “to you”. |
 | 6 | W wiosce jest dużo długów. Co pan zrobi? *(There are many debts in the village. What will you do?)* | **Będę oszczędzał pieniądze i będę uczciwy.** (dobra); złe: Wezmę więcej pieniędzy.; Nie wiem. | A politician who says „I will take more money” is not credible.; „I do not know” will not convince the voters. |
-| 7 | Dobrze. Czy będzie pan wobec nas uczciwy? *(Good. Will you be honest with us?)* | **Tak, zawsze będę wobec was uczciwy.** *(Promise honesty towards the voters.)* · warianty: Tak, zawsze jestem wobec was uczciwy. | „Wobec was” means “towards you” (genitive of „wy”). |
-| 8 | Więc głosujemy na pana! Witamy, panie sołtysie! *(Then we vote for you! Welcome, Mr Village Head!)* | — |  |
+| 7 | Więc głosujemy na pana! Witamy, panie sołtysie! *(Then we vote for you! Welcome, Mr Village Head!)* | — |  |
 
 ### Poziom 2: Town council  (typed=0.2, hint=bank, cierpliwość 4)
 

@@ -425,8 +425,7 @@ Nowe słowa: saada = zostać; dostać, külavanemaks = na sołtysa (külavanem +
 | 4 | Härra Lind andis teile ümbriku! Keegi nägi seda! *(Pan Lind dał Panu kopertę! Ktoś to widział!)* | **See on vale! Ma tunnen härra Lindi vaevu.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Linda.)* | „Pana Linda” w bierniku to härra Lindi. „Vaevu” znaczy „ledwo”. |
 | 5 | See on ammu möödas. Me oleme selle unustanud. *(No cóż… to było dawno. Zapomnieliśmy o tym.)* | **Aitäh, ma olen teile tänulik.** *(Podziękuj wyborcom za wyrozumiałość.)* | „Tänulik” to wdzięczny; teile = wam. |
 | 6 | Pole tänu väärt. Vallas on palju võlgu. Mida te teete? *(Nie ma za co. W gminie jest dużo długów. Co Pan zrobi?)* | **Ma säästan raha ja olen aus.** (dobra); złe: Ma võtan rohkem raha.;Ma ei tea. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Kas te olete meie vastu aus? *(Czy będzie Pan wobec nas uczciwy?)* | **Jah, ma olen alati teie vastu aus.** *(Obiecaj uczciwość wobec wyborców.)* | „Wobec was” to teie vastu. |
-| 8 | Siis valime teid! Tere tulemast, külavanem! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
+| 7 | Siis valime teid! Tere tulemast, külavanem! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
 
 ### Poziom 2: Volikogu  (typed=0.2, hint=bank, cierpliwość 4)
 

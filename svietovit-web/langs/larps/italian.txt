@@ -650,7 +650,6 @@ w Risparmio | oszczędzam (risparmiare)
 o Prego. Ma abbiamo molti debiti in comune. Che cosa farà? | Nie ma za co. Ale mamy w gminie wiele długów. Co Pan zrobi? | Risparmio i soldi e sono onesto. | Prendo più soldi.; Non lo so. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. | gain=1
 w Sarà | będzie (essere, przyszły)
 w noi | my
-t Molto bene. Sarà onesto con noi? | Bardzo dobrze. Czy będzie Pan wobec nas uczciwy? | Sì, sono sempre onesto con voi. | Obiecaj uczciwość wobec wyborców. | „Con voi” to „z wami, wobec was”. | | gain=1
 w votiamo | głosujemy (votare)
 e Allora votiamo per Lei! Benvenuto, signor sindaco! | Głosujemy więc na Pana! Witamy, Panie wójcie!
 

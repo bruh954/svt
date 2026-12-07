@@ -425,8 +425,7 @@ Nowe słowa: Wähler = wyborca, Ortsvorsteher = sołtys, werden = zostać, stawa
 | 4 | Herr Vogel hat Ihnen einen Umschlag gegeben! Das hat jemand gesehen! *(Pan Vogel dał Panu kopertę! Ktoś to widział!)* | **Das ist eine Lüge! Ich kenne Herrn Vogel kaum.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Vogla.)* · warianty: Das ist eine Lüge! Ich kenne Herrn Vogel kaum. | Po „kennen” biernik: Herr → Herrn. „Kaum” znaczy „ledwo”. |
 | 5 | Das ist schon lange her. Wir haben das vergessen. *(No cóż… to było dawno. Zapomnieliśmy o tym.)* | **Danke, ich bin Ihnen dankbar.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* | „Dankbar” to wdzięczny; Ihnen = wam/państwu (celownik). |
 | 6 | Wir haben viele Schulden in der Gemeinde. Was machen Sie? *(Mamy w gminie wiele długów. Co Pan zrobi?)* | **Ich spare Geld und bin ehrlich.** (dobra); złe: Ich nehme mehr Geld.; Ich weiß es nicht. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Werden Sie ehrlich zu uns sein? *(Czy będzie Pan wobec nas uczciwy?)* | **Ja, ich bin immer ehrlich zu Ihnen.** *(Obiecaj uczciwość wobec wyborców.)* | „Zu Ihnen” = do państwa, wobec państwa (celownik po „zu”). |
-| 8 | Dann wählen wir Sie! Willkommen, Herr Ortsvorsteher! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
+| 7 | Dann wählen wir Sie! Willkommen, Herr Ortsvorsteher! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
 
 ### Poziom 2: Gemeinderat  (typed=0.2, hint=bank, cierpliwość 4)
 

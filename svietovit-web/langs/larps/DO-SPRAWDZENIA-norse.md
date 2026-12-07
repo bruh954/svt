@@ -435,8 +435,7 @@ Nowe słowa: verða = zostać, stać się, hreppstjóri = wójt, heiðarligr = u
 | 4 | Úlfr kaupmaðr gaf þér pung! Þat hefir einn sét! *(Kupiec Úlfr dał Panu mieszek! Ktoś to widział!)* | **Þat er lygi! Ek kenni Úlf varla.** *(Zaprzecz: to kłamstwo, ledwo znasz Úlfra.)* · warianty: Þat er lygi! Ek kenni Úlf varla. | „Znam” to ek kenni, a „ledwo” to varla. |
 | 5 | Þat er langt síðan. Vér hǫfum gleymt þessu. *(To było dawno. Zapomnieliśmy o tym.)* | **Þakka þér, ek em þér þakklátr.** *(Podziękuj wyborcom za wyrozumiałość.)* | „Wdzięczny” to þakklátr; þér to „wam”, celownik. |
 | 6 | Vér hǫfum margar skuldir í sveitinni. Hvat gerir þú? *(Mamy w gminie wiele długów. Co Pan zrobi?)* | **Ek spara silfr ok em heiðarligr.** (dobra); złe: Ek tek meira silfr.; Ek veit eigi. | Polityk, który mówi „zabiorę więcej srebra”, nie brzmi wiarygodnie.;„Nie wiem” nie przekona wyborców. |
-| 7 | Munt þú vera heiðarligr við oss? *(Czy będzie Pan wobec nas uczciwy?)* | **Já, ek em ávallt heiðarligr við yðr.** *(Obiecaj uczciwość wobec wyborców.)* | „Wobec was” to við yðr. |
-| 8 | Þá kjósum vér þik! Velkominn, hreppstjóri! *(Wybieramy więc Pana! Witamy, wójcie!)* | — |  |
+| 7 | Þá kjósum vér þik! Velkominn, hreppstjóri! *(Wybieramy więc Pana! Witamy, wójcie!)* | — |  |
 
 ### Poziom 2: Goði á þingi  (typed=0.2, hint=bank, cierpliwość 4)
 
@@ -512,8 +511,8 @@ Nowe słowa: kvǫld = wieczór, erum = jesteśmy (vera), Óvinir = wrogowie, ska
 
 | 1 | Gott kvǫld! Vér erum í hǫll konungs. Ert þú búinn, jarl? *(Dobry wieczór! Jesteśmy w hali króla. Jest Pan gotów, jarlu?)* | **Já, ek em búinn. Gjarna.** *(Potwierdź, że jesteś gotów.)* | „Gotów” to búinn. |
 | 2 | Óvinir segja, at skandall sé um Gauksmál. *(Wrogowie mówią: wokół Gauksmál jest skandal.)* | **Þat er engi skandall. Þat er áróðr.** *(Zbagatelizuj: to nie skandal, tylko propaganda.)* | „Propaganda” to áróðr; „żaden skandal” to engi skandall. |
-| 3 | Á rúnum stendr nafn þitt. Þat er innsigli þitt. *(Na runach jest Pańskie imię. To Pański pieczęć.)* | **Ek minnumk þess ekki.** *(Powiedz, że tego nie pamiętasz.)* | „Pamiętać” to minnask; „nie pamiętam tego” to ek minnumk þess ekki. |
-| 4 | Þetta er innsigli þitt. Hvé skýrir þú þat? *(To jest Pański pieczęć. Jak Pan to wyjaśni?)* | **Þat er fǫlsun.** *(Zaprzecz: to fałszerstwo.)* | „Fałszerstwo” to fǫlsun. |
+| 3 | Á rúnum stendr nafn þitt. Þat er innsigli þitt. *(Na runach jest Pańskie imię. To Pańska pieczęć.)* | **Ek minnumk þess ekki.** *(Powiedz, że tego nie pamiętasz.)* | „Pamiętać” to minnask; „nie pamiętam tego” to ek minnumk þess ekki. |
+| 4 | Þetta er innsigli þitt. Hvé skýrir þú þat? *(To jest Pańska pieczęć. Jak Pan to wyjaśni?)* | **Þat er fǫlsun.** *(Zaprzecz: to fałszerstwo.)* | „Fałszerstwo” to fǫlsun. |
 | 5 | Fylgi þitt vex. Kjósendr trúa þér. *(Poparcie rośnie. Wyborcy Panu wierzą.)* | **Ek þakka yðr traust yðart.** *(Podziękuj wyborcom za zaufanie.)* | „Zaufanie” to traust; „dziękuję wam” to ek þakka yðr. |
 | 6 | Úlfr segir, at hann var ráðgjafi þinn. Er þat satt? *(Úlfr mówi, że był Pańskim doradcą. Czy to prawda?)* | **Nei, ek hefi aldri unnit með honum.** (dobra); złe: Já, hann gaf mér oft silfr.; Ek vil eigi bera vitni. | Przyznajesz się do srebra: błąd.;Odmowa zeznań przy wszystkich wygląda na przyznanie się, a skald to wykorzysta. |
 | 7 | Vilt þú segja af þér? Þá er allt lokit. *(Czy chce Pan zrezygnować? Wtedy wszystko skończone.)* | **Nei, ek segi eigi af mér. Ek em saklauss.** *(Odmów rezygnacji i powiedz, że jesteś niewinny.)* | „Zrezygnować” to segja af sér; „nie zrezygnuję” to ek segi eigi af mér. |
@@ -600,7 +599,7 @@ Nowe słowa: Afsakaðu = przepraszam, farþegi = pasażer, fjórar = cztery (r. 
 *Zakończenia:* win: Biegniesz do nowej keji i wskakujesz na pokład jako jeden z ostatnich. Hafnarmaðr zwija trap: „Þat var naumt!” · partial: Znalazłeś w końcu właściwą keję, choć po drodze kilka razy musiałeś dopytywać. Wchodzisz na pokład mokry. · fail: Zrozumiałeś wezwanie na opak i czekasz przy złej keji. Kiedy się orientujesz, okręt już odbił od brzegu.
 
 | 1 | Afsakaðu! Ert þú farþegi á skipi til Niðaróss? *(Przepraszam! Czy jest Pan pasażerem okrętu do Niðaróss?)* | **Já, skip mitt er seint, eða hvat?** *(Potwierdź i zapytaj, czy twój okręt jest spóźniony.)* | „Spóźniony” to seinn; „eða hvat?” na końcu znaczy „prawda?”. |
-| 2 | Já, skipit er fjórar stundir seint. Ferðin hefst um nón. *(Tak, okręt jest spóźniony o cztery godziny. Rejs zacznie się o nón.)* | **Hvenær hefst ferðin? Ek skal til brúðlaups.** *(Zapytaj, kiedy rejs, i dodaj, że płyniesz na wesele.)* | Pytanie o czas zaczyna się od hvenær: hvenær hefst ferðin? |
+| 2 | Já, skipit er fjórar stundir seint. *(Tak, okręt jest spóźniony o cztery godziny.)* | **Hvenær hefst ferðin? Ek skal til brúðlaups.** *(Zapytaj, kiedy rejs, i dodaj, że płyniesz na wesele.)* | Pytanie o czas zaczyna się od hvenær: hvenær hefst ferðin? |
 | 3 | Brúðlaup, hvé gott! Ferðin hefst um nón. Þarf þú at skipta um skip í Niðarósi? *(Wesele, jak miło! Rejs zaczyna się o nón. Czy musi Pan zmienić okręt w Niðaróss?)* | **Nei, ek fer beint til Niðaróss.** *(Odpowiedz, że nie, płyniesz bezpośrednio.)* | „Bezpośrednio” to beint. |
 | 4 | Gott, beint. Gætið! Stormr kemr. Skipit fer nú frá bryggju fimm. Bryggja þrjú er lokuð. Hefir þú skilit þat? Hvert ferr þú? *(Dobrze, bezpośrednio. Uwaga! Nadciąga sztorm. Okręt odpływa teraz od keji piątej. Keja trzecia jest zamknięta. Czy Pan zrozumiał? Dokąd Pan idzie?)* | **Ek fer til bryggju fimm.** (dobra); złe: Ek verð við bryggju þrjú.; Ek fer heim. · ŚMIERTELNE | Keja trzecia jest zamknięta, więc czekanie tam kończy się spóźnieniem.; Dom to nie keja okrętu. |
 | 5 | Þá skjótt! Sýn mér merki þitt. Þú mátt nú ganga á skip. *(W takim razie szybko! Pokaż mi znak. Możesz już wejść na okręt.)* | **Hér er merki mitt. Ek geng nú á skip.** *(Podaj znak i powiedz, że wchodzisz na okręt.)* | „Wchodzę” to ek geng á skip. |

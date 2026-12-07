@@ -649,7 +649,6 @@ w J'économise | oszczędzam (économiser)
 w d'argent | pieniędzy (de + argent)
 o Pas de quoi. Mais nous avons beaucoup de dettes dans la commune. Que ferez-vous ? | Nie ma za co. Ale mamy w gminie wiele długów. Co Pan zrobi? | J'économise l'argent et je suis honnête. | Je prends plus d'argent.; Je ne sais pas. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. | gain=1
 w Serez-vous | czy będzie pan(i) (être, przyszły)
-t Très bien. Serez-vous honnête avec nous ? | Bardzo dobrze. Czy będzie Pan wobec nas uczciwy? | Oui, je suis toujours honnête avec vous. | Obiecaj uczciwość wobec wyborców. | „Avec vous” to „wobec państwa, z państwem”. | | gain=1
 w votons | głosujemy (voter)
 e Alors nous votons pour vous ! Bienvenue, monsieur le maire délégué ! | Wybieramy więc Pana! Witamy, Panie sołtysie!
 

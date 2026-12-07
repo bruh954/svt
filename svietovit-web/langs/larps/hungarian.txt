@@ -792,7 +792,6 @@ w veszek | biorę, kupuję (venni)
 o A faluban sok az adósság. Mit csinál? | W wiosce jest dużo długów. Co Pan(i) zrobi? | Spórolok és őszinte vagyok. | Több pénzt veszek el.; Nem tudom. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. | gain=1
 w hozzánk | do nas
 w Önökhöz | do Państwa (Önök + -höz)
-t Őszinte lesz hozzánk? | Czy będzie Pan(i) wobec nas uczciwy(a)? | Igen, mindig őszinte vagyok Önökhöz. | Obiecaj uczciwość wobec wyborców. | „Wobec Państwa” to Önökhöz (końcówka -hoz: „do, wobec”). | | gain=1
 w megválasztjuk | wybierzemy go/ją (megválasztani)
 w Önt | Pana(ią) (biernik od Ön)
 e Akkor megválasztjuk Önt! Üdvözöljük, polgármester úr! | Wybieramy więc Pana(ią)! Witamy, Panie wójcie!

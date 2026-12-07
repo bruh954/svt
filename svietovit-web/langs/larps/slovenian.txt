@@ -741,7 +741,6 @@ w več | więcej
 w denarja | pieniędzy (dopełniacz od denar)
 o Ni za kaj. V občini imamo velike dolgove. Kaj boste naredili? | Nie ma za co. W gminie mamy duże długi. Co Pan zrobi? | Varčeval bom in bil iskren. | Vzel bom več denarja.;Ne vem. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość. ; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie. ; „Nie wiem” nie przekona wyborców. | gain=1
 w nas | nas
-t To je dobro. Ali boste do nas iskreni? | To dobrze. Czy będzie Pan wobec nas uczciwy? | Da, do vas bom vedno iskren. | Obiecaj uczciwość wobec wyborców. |  | Da, vedno bom iskren do vas. | gain=1
 w izvolimo | wybierzemy (izvoliti)
 e Potem vas izvolimo! Dobrodošli, gospod predsednik! | Wybieramy więc Pana! Witamy, Panie przewodniczący!
 

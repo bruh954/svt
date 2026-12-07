@@ -425,8 +425,7 @@ Nowe słowa: Finch = Finch (nazwisko), repaired = naprawił (repair), envelope =
 | 4 | Mr Finch? Wait! Mr Finch gave you an envelope! Somebody saw it! *(Pan Finch? Chwileczkę! Pan Finch dał Panu kopertę! Ktoś to widział!)* | **That is a lie! I hardly know Mr Finch.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Fincha.)* · warianty: That is a lie! I hardly know him. | „Hardly” znaczy „ledwo”. |
 | 5 | Well... that was a long time ago. We have forgotten it. *(No cóż... to było dawno. Zapomnieliśmy o tym.)* | **Thank you, I am grateful to you.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* · warianty: Thank you, I am very grateful. | „Grateful” to wdzięczny; „you” to tu „państwu”. |
 | 6 | We have many debts in the village. What will you do? *(W wiosce mamy wiele długów. Co Pan zrobi?)* | **I will save money and be honest.** (dobra); złe: I will take more money.; I do not know. | Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Good. Will you be honest with us? *(Dobrze. Czy będzie Pan wobec nas uczciwy?)* | **Yes, I am always honest with you.** *(Obiecaj uczciwość wobec wyborców.)* · warianty: Yes, I will always be honest with you. | „With you” to „wobec państwa”. |
-| 8 | Then we vote for you! Welcome, Mr Village Head! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
+| 7 | Then we vote for you! Welcome, Mr Village Head! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
 
 ### Poziom 2: Town council  (typed=0.2, hint=bank, cierpliwość 4)
 

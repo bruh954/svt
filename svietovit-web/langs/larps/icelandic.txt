@@ -790,7 +790,6 @@ w meiri | więcej
 w peninga | pieniądze (biernik l. mn.)
 o Hreppurinn á miklar skuldir. Hvað gerir þú? | Gmina ma duże długi. Co zrobisz? | Ég spara og er heiðarlegur. | Ég tek meiri peninga.; Ég veit það ekki. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. | gain=1
 w Verður | będzie (verða)
-t Verður þú heiðarlegur við okkur? | Czy będziesz wobec nas uczciwy? | Já, ég verð alltaf heiðarlegur við ykkur. | Obiecaj uczciwość wobec wyborców. | „Wobec” to við (+ biernik); „wobec was” to við ykkur. | | gain=1
 w kjósum | wybieramy (kjósa)
 e Þá kjósum við þig! Velkominn, oddviti! | Wybieramy więc ciebie! Witaj, wójcie!
 

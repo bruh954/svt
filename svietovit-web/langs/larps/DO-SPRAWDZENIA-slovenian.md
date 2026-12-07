@@ -426,8 +426,7 @@ Nowe słowa: postati = zostać, predsednik = przewodniczący, prezes, vaškega =
 | 4 | Popravili boste cesto, to je dobro. Ampak gospod Vrabec vam je dal kuverto! Nekdo je to videl! *(Naprawi Pan drogę, to dobrze. Ale pan Vrabec dał Panu kopertę! Ktoś to widział!)* | **To je laž! Gospoda Vrabca komaj poznam.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Vrabca.)* · warianty: To je laž! Gospoda Vrabca skoraj ne poznam. |  |
 | 5 | No, to je že dolgo nazaj. Pozabili smo na to. *(No… to było dawno. Zapomnieliśmy o tym.)* | **Hvala, hvaležen sem vam.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* · warianty: Hvala vam, hvaležen sem. |  |
 | 6 | Ni za kaj. V občini imamo velike dolgove. Kaj boste naredili? *(Nie ma za co. W gminie mamy duże długi. Co Pan zrobi?)* | **Varčeval bom in bil iskren.** (dobra); złe: Vzel bom več denarja.;Ne vem. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość. ; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie. ; „Nie wiem” nie przekona wyborców. |
-| 7 | To je dobro. Ali boste do nas iskreni? *(To dobrze. Czy będzie Pan wobec nas uczciwy?)* | **Da, do vas bom vedno iskren.** *(Obiecaj uczciwość wobec wyborców.)* · warianty: Da, vedno bom iskren do vas. |  |
-| 8 | Potem vas izvolimo! Dobrodošli, gospod predsednik! *(Wybieramy więc Pana! Witamy, Panie przewodniczący!)* | — |  |
+| 7 | Potem vas izvolimo! Dobrodošli, gospod predsednik! *(Wybieramy więc Pana! Witamy, Panie przewodniczący!)* | — |  |
 
 ### Poziom 2: Občinski svetnik  (typed=0.2, hint=bank, cierpliwość 4)
 

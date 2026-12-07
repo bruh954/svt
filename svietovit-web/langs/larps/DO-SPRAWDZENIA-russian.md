@@ -634,8 +634,7 @@ Nowe słowa: ста́ростой = starostą (narzędnik od староста), 
 | 4 | Воробьёв? Посто́йте! Воробьёв дал вам конве́рт! Кто-то э́то ви́дел! *(Worobjow? Chwileczkę! Worobjow dał Panu kopertę! Ktoś to widział!)* | **Э́то ложь! Я почти́ не зна́ю Воробьёва.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Worobjowa.)* · warianty: Э́то ложь! Я его́ почти́ не зна́ю. | „Почти́ не” = ledwo nie; po „знать” biernik osoby żywotnej: Воробьёва. |
 | 5 | Ну... э́то бы́ло давно. Мы об э́том забы́ли. *(No cóż... to było dawno. Zapomnieliśmy o tym.)* | **Спаси́бо, я вам благодаре́н.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* · warianty: Спаси́бо, я о́чень благодаре́н. | „Благодаре́н” = wdzięczny; „вам” = wam/państwu. |
 | 6 | В селе́ мно́го долго́в. Что вы сде́лаете? *(We wsi jest wiele długów. Co Pan zrobi?)* | **Я бу́ду экономить де́ньги и быть че́стным.** (dobra); złe: Я возьму́ бо́льше де́нег.; Я не зна́ю. | Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Хорошо́. Вы бу́дете с на́ми честны́? *(Dobrze. Czy będzie Pan wobec nas uczciwy?)* | **Да, я всегда́ бу́ду че́стен с ва́ми.** *(Obiecaj uczciwość wobec wyborców.)* · warianty: Да, я всегда́ че́стен с ва́ми. | „С ва́ми” = z wami, wobec państwa. |
-| 8 | Тогда́ мы голосу́ем за вас! Добро пожаловать, господин ста́роста! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
+| 7 | Тогда́ мы голосу́ем за вас! Добро пожаловать, господин ста́роста! *(Wybieramy więc Pana! Witamy, Panie sołtysie!)* | — |  |
 
 ### Poziom 2: Городской совет  (typed=0.2, hint=bank, cierpliwość 4)
 

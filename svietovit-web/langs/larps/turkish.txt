@@ -847,7 +847,6 @@ o Köyün çok borcu var. Ne yapacaksınız? | Wieś ma dużo długów. Co Pan(i
 w Bize | nam (biz + -e)
 w olacak | będzie (olmak)
 w mısınız | czy Pan(i) (partykuła)
-t Bize karşı dürüst olacak mısınız? | Czy będzie Pan(i) wobec nas uczciwy(a)? | Evet, size karşı her zaman dürüst olacağım. | Obiecaj uczciwość wobec wyborców. | „Wobec” to karşı; „wobec Państwa” to size karşı. | | gain=1
 w seçiyoruz | wybieramy (seçmek)
 w bey | pan (po imieniu lub tytule)
 e O zaman sizi seçiyoruz! Hoş geldiniz, muhtar bey! | Wybieramy więc Pana(ią)! Witamy, panie sołtysie!

@@ -425,8 +425,7 @@ Nowe słowa: tönkrement = zepsuła się (tönkremenni), Megjavítom = naprawię
 | 4 | Madarász úr borítékot adott Önnek! Ezt valaki látta! *(Pan Madarász dał Panu(i) kopertę! Ktoś to widział!)* | **Ez hazugság! Alig ismerem Madarász urat.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Madarásza.)* | „Ledwo” to alig; po „ismerem” biernik: Madarász urat. |
 | 5 | Ez már régen volt. Elfelejtettük. *(No cóż… to było dawno. Zapomnieliśmy o tym.)* | **Köszönöm, hálás vagyok Önöknek.** *(Podziękuj wyborcom za wyrozumiałość (jesteś im wdzięczny).)* | „Hálás” to wdzięczny; Önöknek = Państwu (celownik). |
 | 6 | A faluban sok az adósság. Mit csinál? *(W wiosce jest dużo długów. Co Pan(i) zrobi?)* | **Spórolok és őszinte vagyok.** (dobra); złe: Több pénzt veszek el.; Nem tudom. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Őszinte lesz hozzánk? *(Czy będzie Pan(i) wobec nas uczciwy(a)?)* | **Igen, mindig őszinte vagyok Önökhöz.** *(Obiecaj uczciwość wobec wyborców.)* | „Wobec Państwa” to Önökhöz (końcówka -hoz: „do, wobec”). |
-| 8 | Akkor megválasztjuk Önt! Üdvözöljük, polgármester úr! *(Wybieramy więc Pana(ią)! Witamy, Panie wójcie!)* | — |  |
+| 7 | Akkor megválasztjuk Önt! Üdvözöljük, polgármester úr! *(Wybieramy więc Pana(ią)! Witamy, Panie wójcie!)* | — |  |
 
 ### Poziom 2: Képviselő  (typed=0.2, hint=bank, cierpliwość 4)
 

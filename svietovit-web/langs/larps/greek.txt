@@ -780,7 +780,6 @@ w χρήματα | pieniądze
 w κάνω
 o Έχουμε πολλά χρέη στην κοινότητα. Τι θα κάνετε; | Mamy w gminie wiele długów. Co Pan zrobi? | Θα κάνω οικονομία και θα είμαι τίμιος. | Θα πάρω περισσότερα χρήματα.; Δεν ξέρω. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie. | gain=1
 w μαζί
-t Θα είστε τίμιος μαζί μας; | Czy będzie Pan wobec nas uczciwy? | Ναι, θα είμαι πάντα τίμιος μαζί σας. | Obiecaj uczciwość wobec wyborców. | „Μαζί σας” = z państwem, wobec państwa. | | gain=1
 w ψηφίζουμε | głosujemy (ψηφίζω)
 w πρόεδρε | przewodniczący (wołacz)
 e Τότε σας ψηφίζουμε! Καλώς ήρθατε, κύριε πρόεδρε! | Wybieramy więc Pana! Witamy, Panie przewodniczący!

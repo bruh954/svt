@@ -425,8 +425,7 @@ Nowe słowa: kyläyhdistyksen = stowarzyszenia wsi (kyläyhdistys + -n), puheenj
 | 4 | Herra Lintunen on antanut sinulle kirjekuoren! Joku on nähnyt sen! *(Pan Lintunen dał ci kopertę! Ktoś to widział!)* | **Se on valhe! Tunnen herra Lintusen tuskin.** *(Zaprzecz: to kłamstwo, ledwo znasz pana Lintunena.)* | Dopełnienie „pana Lintunena” to herra Lintusen. „Tuskin” znaczy „ledwo”. |
 | 5 | Se oli kauan sitten. Olemme unohtaneet sen. *(No cóż… to było dawno. Zapomnieliśmy o tym.)* | **Kiitos, olen teille kiitollinen.** *(Podziękuj wyborcom za wyrozumiałość.)* | „Kiitollinen” to wdzięczny; teille = wam. |
 | 6 | Ei kestä. Kunnassa on paljon velkoja. Mitä teet? *(Nie ma za co. W gminie jest dużo długów. Co zrobisz?)* | **Säästän rahaa ja olen rehellinen.** (dobra); złe: Otan lisää rahaa.;En tiedä. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość.; Polityk, który mówi „wezmę więcej pieniędzy”, nie brzmi wiarygodnie.; „Nie wiem” nie przekona wyborców. |
-| 7 | Tuletko olemaan rehellinen meille? *(Czy będziesz wobec nas uczciwy?)* | **Kyllä, olen aina rehellinen teille.** *(Obiecaj uczciwość wobec wyborców.)* | „Wobec was” to teille (końcówka -lle). |
-| 8 | Sitten äänestämme sinua! Tervetuloa, puheenjohtaja! *(Wybieramy więc ciebie! Witamy, przewodniczący!)* | — |  |
+| 7 | Sitten äänestämme sinua! Tervetuloa, puheenjohtaja! *(Wybieramy więc ciebie! Witamy, przewodniczący!)* | — |  |
 
 ### Poziom 2: Kaupunginvaltuusto  (typed=0.2, hint=bank, cierpliwość 4)
 

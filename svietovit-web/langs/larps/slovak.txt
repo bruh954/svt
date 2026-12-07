@@ -754,7 +754,6 @@ w peňazí | pieniędzy (dopełniacz od peniaze)
 o Rado sa stalo. V obci máme veľké dlhy. Čo urobíte? | Nie ma za co. W gminie mamy duże długi. Co Pan zrobi? | Budem šetriť a byť úprimný. | Vezmem viac peňazí.;Neviem. | Dobra odpowiedź obiecuje oszczędzanie i uczciwość. ; Polityk, który mówi „zabiorę więcej pieniędzy”, nie brzmi wiarygodnie. ; „Nie wiem” nie przekona wyborców. | gain=1
 w Budete | będzie Pan (byť)
 w nám | nam
-t To je dobre. Budete k nám úprimný? | To dobrze. Czy będzie Pan wobec nas uczciwy? | Áno, k vám budem vždy úprimný. | Obiecaj uczciwość wobec wyborców. |  | Áno, budem k vám vždy úprimný. | gain=1
 w zvolíme | wybierzemy (zvoliť)
 w starosta | starosta
 e Tak vás zvolíme! Vitajte, pán starosta! | Wybieramy więc Pana! Witamy, Panie wójcie!
