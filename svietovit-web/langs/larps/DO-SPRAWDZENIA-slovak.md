@@ -619,6 +619,321 @@ Nowe słowa: palube = pokładzie (miejscownik od paluba), Vaše = Pana (vaše), 
 | 10 | Dobre. Máte niečo na preclenie? Na to sa pýta colník. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Nie, nemám nič na preclenie.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Nie, nič na preclenie nemám. |  |
 | 11 | Potom je všetko v poriadku. Vitajte v Poľsku a pekne sa zabávajte na svadbe! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Koszyce, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Lekárnička  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: urobiť = zrobić, Bolí = boli (bolieť), Odkedy = od kiedy, bolí = boli (bolieť), horúčku = gorączkę (biernik od horúčka), odporúčam = polecam (odporúčať), tabletky = tabletki (l.poj. tabletka), tie = te, Trikrát = trzy razy, denne = dziennie, jedle = jedzeniu (miejscownik od jedlo; po jedle – po jedzeniu), osem = osiem, Euro = euro, Skoré = szybkie (skoré uzdravenie – szybkiego powrotu do zdrowia), uzdravenie = wyzdrowienie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Dobrý deň! Čo pre vás môžem urobiť? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Dobrý deň! Bolí ma hlava.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Boli mnie” to bolí ma + mianownik: hlava. |
+| 2 | Odkedy vás bolí hlava? *(Od kiedy boli Pana głowa?)* | **Od včera.** *(Powiedz, że od wczoraj.)* | „Od wczoraj” to od včera. |
+| 3 | Máte aj horúčku? *(Czy ma Pan też gorączkę?)* | **Nie, horúčku nemám.** *(Zaprzecz, że masz gorączkę.)* | Przeczenie ne- dokleja się do czasownika: nemám. |
+| 4 | Tak vám odporúčam tieto tabletky. *(W takim razie polecam te tabletki.)* | **Ako často mám tie tabletky brať?** *(Zapytaj, jak często masz brać tabletki.)* | „Jak często” to ako často, a mám brať to „mam brać”. |
+| 5 | Trikrát denne, po jedle. *(Trzy razy dziennie, po jedzeniu.)* | **Ďakujem. Koľko to stojí?** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to koľko to stojí? |
+| 6 | Bude to osem eur päťdesiat. *(To będzie osiem euro pięćdziesiąt.)* | **Tu máte desať eur.** *(Podaj dziesięć euro.)* | Tu máte to grzeczne „proszę, oto”. |
+| 7 | Euro päťdesiat späť. Skoré uzdravenie! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Ďakujem pekne! Dovidenia!** *(Podziękuj i pożegnaj się.)* | Choremu życzy się skoré uzdravenie; odpowiada się po prostu ďakujem. |
+| 8 | Dovidenia! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Posaďte = usiądźcie (posadiť sa), trápi = dręczy (čo vás trápi? – co panu dolega?), hrdlo = gardło, nádchu = katar (biernik od nádcha), dni = dni, prechladnutie = przeziębienie, Fajčíte = palicie (fajčiť), nefajčím = nie palę, Pite = pijcie (piť), čaju = herbaty (dopełniacz od čaj), zostaňte = zostańcie (zostať), Potrebujem = potrzebuję (potrebovať), PN-ku = zwolnienie lekarskie (biernik od PN-ka), PN-ka = zwolnienie lekarskie (potocznie; PN = práceneschopnosť), doktorka = pani doktor, Vďaka = dzięki, Čau = cześć, pa, Konečne = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Dobrý deň. Posaďte sa, prosím. Čo vás trápi? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Bolí ma hrdlo.** *(Powiedz, że boli cię gardło.)* | Bolí ma + mianownik: hrdlo. |
+| 2 | Máte aj kašeľ? *(Czy ma Pan też kaszel?)* | **Áno, mám kašeľ a nádchu.** *(Potwierdź i dodaj, że masz katar.)* | „Katar” to nádcha; po mám biernik: nádchu. |
+| 3 | Odkedy ste chorý? *(Od kiedy jest Pan chory?)* | **Už tri dni.** *(Powiedz, że od trzech dni.)* | „Już trzy dni” to už tri dni. |
+| 4 | Máte prechladnutie. Fajčíte? *(Ma Pan przeziębienie. Czy Pan pali?)* | **Nie, nefajčím.** *(Zaprzecz, że palisz.)* | Przeczenie ne- dokleja się do czasownika: nefajčím. |
+| 5 | Dobre. Pite veľa čaju a zostaňte doma. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Potrebujem PN-ku?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to potocznie PN-ka (práceneschopnosť). |
+| 6 | Áno, tu je vaša PN-ka na tri dni. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Ďakujem pekne, pani doktorka!** (dobra); złe: Vďaka. Čau!; Konečne! | Čau mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Skoré uzdravenie! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Trenczynie. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Predavačka  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Čerstvé = świeże, čerstvé = świeże, paradajky = pomidory (l.poj. paradajka), stoja = kosztują (stáť), Kilo = kilogram, kilá = kilogramy (dve kilá), jabĺk = jabłek (dopełniacz l.mn. od jablko), kila = kilograma (pol kila – pół kilo), paradajok = pomidorów (dopełniacz l.mn.), Paradajky = pomidory (l.poj. paradajka), zemiaky = ziemniaki, žiaľ = niestety, hotovosti = gotówce (v hotovosti – gotówką), centov = centów, nabudúce = następnym razem
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Dobré ráno! Čerstvé jablká, čerstvé paradajky! Čo si dáte? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Dobré ráno! Koľko stoja jablká?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest stoja, nie stojí. |
+| 2 | Kilo stojí dve eurá. *(Kilogram kosztuje dwa euro.)* | **Dajte mi dve kilá jabĺk, prosím.** *(Weź dwa kilogramy jabłek.)* | Po ilości dopełniacz l.mn.: dve kilá jabĺk. |
+| 3 | Dobre. Ešte niečo? *(Chętnie. Coś jeszcze?)* | **Áno, pol kila paradajok, prosím.** *(Poproś jeszcze o pół kilo pomidorów.)* | Po pol kila dopełniacz l.mn.: paradajok. |
+| 4 | Paradajky sú dnes veľmi dobré. Chcete aj zemiaky? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Nie, ďakujem. To je všetko.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to to je všetko. |
+| 5 | Bude to päť eur päťdesiat. *(To będzie pięć euro pięćdziesiąt.)* | **Môžem platiť kartou?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to kartou. |
+| 6 | Nie, žiaľ, len v hotovosti. *(Niestety, tylko gotówką.)* | **Žiadny problém. Tu máte šesť eur.** *(Powiedz, że nie ma problemu, i podaj sześć euro.)* | „Nie ma problemu” to žiadny problém. |
+| 7 | Päťdesiat centov späť. Pekný deň! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **Ďakujem, aj vám!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” grzecznie to aj vám, na ty: aj tebe. |
+| 8 | Tak nabudúce! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Hľadáte = szukacie (hľadať), konkrétne = konkretne, príliš = zbyt, nezaplatím = nie zapłacę, posledná = ostatnia, Dvadsaťpäť = dwadzieścia pięć, dvadsaťpäť = dwadzieścia pięć, zjednávať = targować się, Funguje = działa (fungovať), funguje = działa (fungovať), Potrebuje = potrzebuje (potrebovať), žiarovku = żarówkę (biernik od žiarovka), lampu = lampę (biernik od lampa), robí = robi (robiť)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Dobrý deň! Hľadáte niečo konkrétne? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Áno, koľko stojí tá lampa?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to koľko stojí. |
+| 2 | Tá lampa? Štyridsať eur. Je veľmi stará. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **To je príliš drahé.** *(Powiedz, że to za drogo.)* | „Za drogo” to príliš drahé. |
+| 3 | No dobre. Koľko chcete zaplatiť? *(No dobrze. Ile chce Pan zapłacić?)* | **Dám vám dvadsať eur.** (dobra); złe: Dám vám dve eurá.; Nič nezaplatím. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Dvadsať? Nie. Tridsať eur, to je moja posledná ponuka. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **Dvadsaťpäť eur?** *(Zaproponuj dwadzieścia pięć euro.)* | Liczby od 21 do 99 pisze się jednym słowem: dvadsaťpäť. |
+| 5 | No dobre, dvadsaťpäť. Vy viete zjednávať! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Ďakujem! Funguje tá lampa?** *(Podziękuj i zapytaj, czy lampa działa.)* | „Działa” to funguje. |
+| 6 | Samozrejme, že funguje! Potrebuje len žiarovku. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Dobre, beriem tú lampu.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to beriem. |
+| 7 | Nech vám lampa robí radosť! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Bratysława, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Pani  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Bratysława już nie wydaje się taka wielka. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz nad Dunajem i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Vyzeráte = wyglądacie (vyzerať), stratene = na zagubionego, až = aż, semaforu = świateł (dopełniacz od semafor), zabočte = skręćcie (zabočiť), doľava = w lewo, druhou = drugą, ulicou = ulicą (narzędnik od ulica), doprava = w prawo, Druhou = drugą, vami = wami (pred vami – przed panem), pomoc = pomoc
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica nad Dunajem. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię nad rzekę.
+
+| 1 | Dobrý deň! Môžem vám pomôcť? Vyzeráte stratene. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Áno, prosím. Kde je stanica?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie” to kde, a dworzec kolejowy to (železničná) stanica. |
+| 2 | Stanica? Choďte rovno až k semaforu. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **A potom?** *(Zapytaj, co potem.)* | „A potem?” to a potom? |
+| 3 | Potom zabočte doľava a potom druhou ulicou doprava. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **Druhou ulicou doprava?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Presne. Potom je stanica priamo pred vami. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Je to ďaleko?** *(Zapytaj, czy to daleko.)* | „Daleko” to ďaleko. |
+| 5 | Nie, nie je to ďaleko. Pešo desať minút. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Ďakujem veľmi pekne za pomoc!** *(Podziękuj za pomoc.)* | „Za pomoc” to za pomoc, tak jak po polsku. |
+| 6 | Nie je za čo! Šťastnú cestu! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: prvej = pierwszej, ulice = ulicy (dopełniacz od ulica), banky = banku (dopełniacz od banka), Super = super, odtiaľto = stąd, toho = tego (do toho vám nič nie je – to nie pana sprawa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po słowacku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Prepáčte, hovoríte po slovensky? *(Przepraszam, mówi Pan po niemiecku?)* | **Áno, trochu.** *(Potwierdź: trochę.)* | „Trochę” to trochu. |
+| 2 | Kde je tu lekáreň? *(Gdzie tu jest apteka?)* | **Choďte rovno.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący od ísť to choďte. |
+| 3 | Rovno? A potom? *(Prosto? A potem?)* | **Potom zabočte do prvej ulice doľava.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Skręćcie” to zabočte. |
+| 4 | A kde presne je tá lekáreň? *(A gdzie dokładnie jest apteka?)* | **Vedľa banky.** *(Powiedz, że obok banku.)* | Po vedľa stoi dopełniacz: banky. |
+| 5 | Super, ďakujem! Ste odtiaľto? *(Super, dziękuję! Jest Pan stąd?)* | **Nie, som z Poľska.** (dobra); złe: Do toho vám nič nie je.; Nie. Čau. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Z Poľska? A poznáte cestu tak dobre! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Ďakujem! Bývam tu už rok.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to bývam tu už rok. |
+| 7 | Tak pekný deň! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad Szczyrbskim Jeziorem w Tatrach. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Recepčný  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: rezerváciu = rezerwację (biernik od rezervácia), voľnú = wolną, izbu = pokój (biernik od izba), Jednolôžkovú = jednoosobową, dvojlôžkovú = dwuosobową, nocí = nocy (dopełniacz l.mn. od noc), noci = noce (tri noci), piatka = piątku (dopełniacz od piatok), raňajkami = śniadaniem (narzędnik od raňajky), koľkej = której (o koľkej – o której), siedmej = siódmej, desiatej = dziesiątej, dvesto = dwieście, kľúči = kluczu (miejscownik od kľúč)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Žiaľ, máme plno”. Brak miejsc.
+
+| 1 | Dobrý večer! Máte rezerváciu? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Nie. Máte voľnú izbu?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Pokój” w hotelu to izba; w bierniku: voľnú izbu. |
+| 2 | Áno. Jednolôžkovú, alebo dvojlôžkovú? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Jednolôžkovú, prosím.** *(Poproś o pokój jednoosobowy.)* | Jednolôžková to „jednoosobowa” (dosł. „z jednym łóżkiem”). |
+| 3 | Na koľko nocí? *(Na ile nocy?)* | **Na tri noci, do piatka.** *(Powiedz: na trzy noce, do piątku.)* | Po do stoi dopełniacz: do piatka. |
+| 4 | Izba stojí osemdesiat eur za noc, s raňajkami. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **O koľkej sú raňajky?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to o koľkej; raňajky są w liczbie mnogiej: sú. |
+| 5 | Od siedmej do desiatej. Tu je váš kľúč, izba dvesto štyri. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Je tu wifi?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest tu” to je tu. |
+| 6 | Áno, heslo je na kľúči. *(Tak, hasło jest na kluczu.)* | **Super, ďakujem! Dobrú noc!** *(Podziękuj i życz dobrej nocy.)* | Dobrú noc mówi się na dobranoc. |
+| 7 | Dobrú noc! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Recepcia = recepcja, deje = dzieje (čo sa deje? – co się dzieje?), Kúrenie = ogrzewanie, nefunguje = nie działa, mrzí = martwi (to ma mrzí – przykro mi), pošlem = przyślę (poslať), technika = technika (biernik od technik), nedá = nie da (nedá sa – nie da się), zatvoriť = zamknąć, radšej = raczej, chętniej, inú = inną, bolo = było, milé = miłe, Dostanete = dostaniecie (dostať), tristo = trzysta, výhľadom = widokiem (narzędnik od výhľad)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Recepcia, dobrý večer. Ako vám môžem pomôcť? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Dobrý večer, tu izba dvesto štyri.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon tu… znaczy „tu…”, tak jak po polsku. |
+| 2 | Áno, čo sa deje? *(Tak, o co chodzi?)* | **Kúrenie nefunguje.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to nefunguje. |
+| 3 | Ach, to ma mrzí. Je veľká zima? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Áno, v izbe je veľká zima.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „Jest zimno” to je zima. |
+| 4 | Hneď tam pošlem technika. *(Natychmiast przyślę technika.)* | **A okno sa nedá zatvoriť.** *(Dodaj, że okno się nie zamyka.)* | „Nie da się zamknąć” to nedá sa zatvoriť. |
+| 5 | To nie je dobré. Chcete radšej inú izbu? *(To niedobrze. Woli Pan inny pokój?)* | **Áno, rád. To by bolo veľmi milé.** (dobra); złe: Áno. Rýchlo!; Nie, chcem späť peniaze! | Samo „Áno. Rýchlo!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Žiadny problém. Dostanete izbu tristo s výhľadom na jazero. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Ďakujem pekne! Hneď idem.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz idę” to hneď idem. |
+| 7 | Váš nový kľúč je už pripravený. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Bratysława, rano w tramwaju. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Policajtka  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Ukradli = ukradli (ukradnúť), električke = tramwaju (miejscownik od električka), zlodeja = złodzieja (biernik od zlodej), Nowak = Nowak (nazwisko), môžeme = możemy (môcť)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Dobrý deň. Čo sa stalo? *(Dzień dobry. Co się stało?)* | **Ukradli mi tašku!** *(Powiedz, że ukradziono ci torbę.)* | „Ukradli mi” to ukradli mi; taška w bierniku to tašku. |
+| 2 | Ach nie! Kde sa to stalo? *(O nie! Gdzie to się stało?)* | **V električke.** *(Powiedz, że w tramwaju.)* | „W tramwaju” to v električke. |
+| 3 | Kedy to bolo? *(Kiedy to było?)* | **Dnes ráno o ôsmej.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to dnes ráno, a „o ósmej” to o ôsmej. |
+| 4 | Čo bolo v taške? *(Co było w torbie?)* | **Môj mobil a moja peňaženka.** *(Wymień telefon i portfel.)* | „Portfel” to peňaženka. |
+| 5 | Videli ste zlodeja? *(Czy widział Pan złodzieja?)* | **Áno, videl som ho.** *(Potwierdź, że go widziałeś.)* | „Go” to ho; som stoi na drugim miejscu. |
+| 6 | Dobre. Ako sa voláte, prosím? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Volám sa Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to volám sa. |
+| 7 | Urobíme, čo môžeme. Zavolám vám. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: vyzeral = wyglądał (vyzerať), mal = miał (mať), Mal = miał (mať), krátke = krótkie, čierne = czarne, asi = około; chyba, Asi = około; chyba, sebe = sobie (mať na sebe – mieć na sobie), červenú = czerwoną, utiekol = uciekł (utiecť), Utiekol = uciekł (utiecť), Utečie = ucieknie (utiecť), Uteká = ucieka (utekať), pomôže = pomoże (pomôcť), Podpíšte = podpiszcie (podpísať sa), Potrebujete = potrzebujecie (potrebovať), Ozveme = odezwiemy (ozvať sa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Videli ste zlodeja. Ako vyzeral? *(Widział Pan złodzieja. Jak wyglądał?)* | **Bol vysoký a chudý.** *(Powiedz, że był wysoki i chudy.)* | „Był” to bol. |
+| 2 | Aké mal vlasy? *(Jakie miał włosy?)* | **Mal krátke čierne vlasy.** *(Powiedz, że miał krótkie, czarne włosy.)* | Vlasy to liczba mnoga, więc przymiotniki też: krátke čierne. |
+| 3 | Koľko mal asi rokov? *(Ile mniej więcej miał lat?)* | **Asi dvadsať rokov.** *(Powiedz, że około dwudziestu lat.)* | „Około” to asi. |
+| 4 | Čo mal na sebe? *(Co miał na sobie?)* | **Mal na sebe červenú bundu.** *(Powiedz, że miał czerwoną kurtkę.)* | „Mieć na sobie” to mať na sebe; bunda w bierniku to bundu. |
+| 5 | A kam utiekol? *(A dokąd pobiegł?)* | **Utiekol k východu.** (dobra); złe: Utečie k východu.; Uteká včera k východu. | Utečie to czas przyszły, a mówisz o przeszłości.; Mówisz o przeszłości, więc potrzebny jest czas przeszły: utiekol. |
+| 6 | Ďakujem, to nám veľmi pomôže. Podpíšte sa tu, prosím. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Samozrejme. Potrebujete ešte niečo?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to ešte niečo. |
+| 7 | Nie, to je všetko. Ozveme sa vám. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Ambulancia  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Zuzana w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Zubná = dentystyczna, ambulancia = gabinet lekarski, przychodnia, objednať = zamówić; objednať sa – umówić się na wizytę, stredu = środę (biernik od streda), druhej = drugiej, poobede = po południu, vyhovuje = odpowiada, pasuje (vyhovovať), Takže = więc
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Zubná ambulancia Horváthová, dobrý deň! *(Gabinet dentystyczny Horváthová, dzień dobry!)* | **Dobrý deň, chcel by som sa objednať.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić się na wizytę” to objednať sa. |
+| 2 | Áno, samozrejme. Bolí vás niečo? *(Tak, chętnie. Czy coś Pana boli?)* | **Áno, bolí ma zub.** *(Potwierdź, że boli cię ząb.)* | Bolí ma + mianownik: zub. |
+| 3 | Môžete prísť v utorok o desiatej? *(Może Pan przyjść we wtorek o dziesiątej?)* | **Nie, v utorok pracujem.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to v utorok. |
+| 4 | A v stredu o druhej poobede? *(A w środę o czternastej?)* | **Áno, streda mi vyhovuje.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to vyhovuje mi. |
+| 5 | Dobre. Ako sa voláte, prosím? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Volám sa Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po volám sa. |
+| 6 | Ďakujem, pán Nowak. Takže v stredu o druhej. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Ďakujem pekne! Dovidenia!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Dovidenia mówi się też przez telefon. |
+| 7 | Dovidenia! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Zuzaną  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Zuzana = Zuzana (imię), víkend = weekend, sobotu = sobotę (biernik od sobota), kina = kina (dopełniacz od kino), dávajú = dają, grają (dávať), krimi = kryminalny (krimi film – kryminał), Začína = zaczyna się (začínať), stretneme = spotkamy (stretnúť sa – spotkać się), kinom = kinem (narzędnik; pred kinom – przed kinem), trištvrte = trzy czwarte (o trištvrte na osem – za kwadrans ósma), lístky = bilety (l.poj. lístok), kúpim = kupię (kúpiť), online = przez internet, kúp = kup (kúpiť), ich = je, ich, Teším = cieszę się (na coś: tešiť sa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Zuzana. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Zuzaną do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Zuzana już kupiła popcorn. · partial: Spotkanie umówione, choć Zuzana dwa razy pytała: „Čo si hovoril?” · fail: Zuzana się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Ahoj, tu Zuzana! Máš cez víkend čas? *(Cześć, tu Zuzana! Masz czas w weekend?)* | **Ahoj Zuzana! V sobotu mám čas.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to v sobotu. |
+| 2 | Super! Pôjdeme do kina? *(Super! Pójdziemy do kina?)* | **Dobrý nápad! Aký film dávajú?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | O filmie w kinie mówi się dávajú (dosł. „dają”). |
+| 3 | Nový krimi film. Začína o ôsmej. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Kde sa stretneme?** *(Zapytaj, gdzie się spotkacie.)* | Stretnúť sa to „spotkać się”. |
+| 4 | Pred kinom, o trištvrte na osem? *(Przed kinem, za kwadrans ósma?)* | **Dobre, to mi vyhovuje.** *(Zgódź się, że to pasuje.)* | „Za kwadrans ósma” to trištvrte na osem. |
+| 5 | Môžeš kúpiť lístky? *(Możesz kupić bilety?)* | **Áno, kúpim lístky online.** (dobra); złe: Nie, kúp ich ty!; Áno, kúpil som lístky včera. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Super! Tak v sobotu! *(Świetnie! To do soboty!)* | **Tak v sobotu! Čau!** *(Pożegnaj się do soboty.)* | Čau mówi się do znajomych. |
+| 7 | Teším sa! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Tatry. Hotel „Panoráma” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Pani Kováčová  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Panoráma”. · partial: Pani Kováčová obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Kováčová dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: Slovensku = Słowacji (miejscownik; na Slovensku – na Słowacji), roky = lata (dva roky), doteraz = dotąd, pracovali = pracowaliście (pracovať), pracoval = pracował (pracovať), reštaurácii = restauracji (miejscownik od reštaurácia), nás = nas (u nás – u nas), víkendy = weekendy (cez víkendy – w weekendy), dostanem = dostanę (dostať)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Kováčová przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Kováčová coś notuje i kiwa głową z uznaniem. · partial: Pani Kováčová słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Kováčová odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Dobrý deň! Posaďte sa, prosím. Povedzte mi niečo o sebe. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Volám sa Nowak a som z Poľska.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to som z + dopełniacz: z Poľska. |
+| 2 | Ako dlho už bývate na Slovensku? *(Od jak dawna mieszka Pan w Niemczech?)* | **Bývam tu už dva roky.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to bývam tu už dva roky. |
+| 3 | A aké máte povolanie? *(A jaki ma Pan zawód?)* | **Som kuchár.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się w mianowniku: som kuchár. |
+| 4 | Kde ste doteraz pracovali? *(Gdzie Pan dotąd pracował?)* | **Päť rokov som pracoval v reštaurácii.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Czas przeszły: pracoval som; som stoi na drugim miejscu w zdaniu. |
+| 5 | Veľmi dobre. Prečo chcete pracovať u nás? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Rád varím a váš hotel je veľmi známy.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to rád varím. |
+| 6 | Môžete pracovať aj cez víkendy? *(Czy może Pan pracować także w weekendy?)* | **Áno, to nie je problém.** (dobra); złe: Nie, nikdy!; Možno. Koľko dostanem peňazí? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Výborne. Ozveme sa vám do piatka. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: nejaké = jakieś, pracovný = roboczy (pracovný čas – godziny pracy), šiestej = szóstej, dovolenky = urlopu (dopełniacz od dovolenka), ročne = rocznie, začať = zacząć, Prvého = pierwszego, marca = marca, Pracovali = pracowaliście (pracovať), tíme = zespole (miejscownik od tím), prvého = pierwszego, teším = cieszę się (na coś: tešiť sa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Kováčová odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Kováčová podaje ci rękę: „Vitajte v tíme!” · partial: Pani Kováčová mówi, że da znać. Chyba dobrze poszło. · fail: Pani Kováčová patrzy na zegarek: „Ozveme sa.” Raczej się nie odezwie.
+
+| 1 | Máte nejaké otázky? *(Czy ma Pan jeszcze pytania do nas?)* | **Áno. Aký je pracovný čas?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to pracovný čas. |
+| 2 | Od šiestej do druhej, alebo od druhej do desiatej. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Koľko je dní dovolenky?** *(Zapytaj, ile jest dni urlopu.)* | „Urlop” to dovolenka. |
+| 3 | Tridsať dní ročne. *(Trzydzieści dni w roku.)* | **To je dobré. Kedy môžem začať?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po môžem stoi bezokolicznik: začať. |
+| 4 | Prvého marca. Pracovali ste už v tíme? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Áno, vždy som pracoval v tíme.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | „W zespole” to v tíme. |
+| 5 | To ma teší. Tak sa uvidíme prvého marca! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Ďakujem pekne! Veľmi sa teším.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę (na to)” to veľmi sa teším. |
+| 6 | Vitajte v tíme! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
