@@ -619,6 +619,321 @@ Nowe słowa: krovu = pokładzie (miejscownik od krov), predal = schowek, szuflad
 | 10 | Dobro. Imate kaj za carinjenje? To vpraša carinik. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Ne, nimam nič za carinjenje.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Ne, nič za carinjenje nimam. |  |
 | 11 | Potem je vse v redu. Dobrodošli na Poljskem in lepo se zabavajte na poroki! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Maribor, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Farmacevtka  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: boli = boli (boleti), včeraj = wczoraj, vročino = gorączkę (biernik od vročina), vročine = gorączki (dopełniacz od vročina), priporočam = polecam (priporočati), tablete = tabletki (l.poj. tableta), Kolikokrat = ile razy, jih = je, ich, vzeti = wziąć, Trikrat = trzy razy, jedi = jedzeniu (po jedi – po jedzeniu), ozdravite = wyzdrowiejcie (ozdraveti), Najlepša = najpiękniejsza (najlepša hvala – serdecznie dziękuję)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Dober dan! Kako vam lahko pomagam? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Dober dan! Glava me boli.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Boli mnie” to … me boli: glava me boli. |
+| 2 | Od kdaj vas boli glava? *(Od kiedy boli Pana głowa?)* | **Od včeraj.** *(Powiedz, że od wczoraj.)* | „Od wczoraj” to od včeraj. |
+| 3 | Imate tudi vročino? *(Czy ma Pan też gorączkę?)* | **Ne, vročine nimam.** *(Zaprzecz, że masz gorączkę.)* | Po przeczeniu dopełniacz: vročine nimam. |
+| 4 | Potem vam priporočam te tablete. *(W takim razie polecam te tabletki.)* | **Kolikokrat na dan jih moram vzeti?** *(Zapytaj, jak często masz brać tabletki.)* | „Ile razy dziennie” to kolikokrat na dan; „je” to jih. |
+| 5 | Trikrat na dan, po jedi. *(Trzy razy dziennie, po jedzeniu.)* | **Hvala. Koliko stane?** *(Podziękuj i zapytaj o cenę.)* | „Ile kosztuje?” to koliko stane? |
+| 6 | To bo osem evrov petdeset. *(To będzie osiem euro pięćdziesiąt.)* | **Izvolite, deset evrov.** *(Podaj dziesięć euro.)* | Izvolite to grzeczne „proszę, oto”. |
+| 7 | En evro petdeset nazaj. Hitro ozdravite! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Najlepša hvala! Nasvidenje!** *(Podziękuj i pożegnaj się.)* | Choremu życzy się hitro ozdravite; odpowiada się po prostu hvala. |
+| 8 | Nasvidenje! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: sedite = usiądźcie (sesti), muči = dręczy (kaj vas muči? – co panu dolega?), Grlo = gardło, kašljate = kaszlecie (kašljati), kašljam = kaszlę, nahod = katar, bolni = chorzy; chory (forma grzecznościowa), Prehlajeni = przeziębieni; przeziębiony (forma grzecznościowa), kadite = palicie (kaditi), kadim = palę, Pijte = pijcie (piti), čaja = herbaty (dopełniacz od čaj), ostanite = zostańcie (ostati), potrebujem = potrzebuję (potrebovati), bolniško = zwolnienie lekarskie (biernik od bolniška), bolniška = zwolnienie lekarskie, doktorica = pani doktor, Končno = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Dober dan. Prosim, sedite. Kaj vas muči? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Grlo me boli.** *(Powiedz, że boli cię gardło.)* | … me boli + mianownik: grlo. |
+| 2 | Ali tudi kašljate? *(Czy ma Pan też kaszel?)* | **Da, kašljam in imam nahod.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszlę” to kašljam, „katar” to nahod. |
+| 3 | Od kdaj ste bolni? *(Od kiedy jest Pan chory?)* | **Že tri dni.** *(Powiedz, że od trzech dni.)* | „Już trzy dni” to že tri dni. |
+| 4 | Prehlajeni ste. Ali kadite? *(Ma Pan przeziębienie. Czy Pan pali?)* | **Ne, ne kadim.** *(Zaprzecz, że palisz.)* | Przeczenie ne stoi osobno przed czasownikiem: ne kadim. |
+| 5 | Dobro. Pijte veliko čaja in ostanite doma. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Ali potrebujem bolniško?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to bolniška (odsotnost). |
+| 6 | Da, tukaj je vaša bolniška za tri dni. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Najlepša hvala, gospa doktorica!** (dobra); złe: Hvala. Živjo!; Končno! | Živjo mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Hitro ozdravite! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Lublanie. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Prodajalka  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Sveža = świeże (rodzaj nijaki, l.mn.), sveži = świeże (rodzaj męski, l.mn.), paradižniki = pomidory (l.poj. paradižnik), stanejo = kosztują (stati), Kilogram = kilogram, kilograma = kilogramy (liczba podwójna: dva kilograma), kile = kilo (pol kile – pół kilo), paradižnika = pomidorów (dopełniacz), Paradižniki = pomidory (l.poj. paradižnik), dobri = dobre (rodzaj męski, l.mn.), plačam = zapłacę, płacę (plačati), žal = niestety, problema = problemu (ni problema – nie ma problemu), centov = centów, drugič = następnym razem
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Dobro jutro! Sveža jabolka, sveži paradižniki! Kaj boste? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Dobro jutro! Koliko stanejo jabolka?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest stanejo, nie stane. |
+| 2 | Kilogram stane dva evra. *(Kilogram kosztuje dwa euro.)* | **Dva kilograma jabolk, prosim.** *(Weź dwa kilogramy jabłek.)* | Liczba podwójna: dva kilograma; po ilości dopełniacz l.mn.: jabolk. |
+| 3 | V redu. Še kaj? *(Chętnie. Coś jeszcze?)* | **Da, pol kile paradižnika, prosim.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół kilo” to pol kile. |
+| 4 | Paradižniki so danes zelo dobri. Bi tudi krompir? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Ne, hvala. To je vse.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to to je vse. |
+| 5 | To bo pet evrov petdeset. *(To będzie pięć euro pięćdziesiąt.)* | **Lahko plačam s kartico?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to s kartico. |
+| 6 | Ne, žal samo gotovina. *(Niestety, tylko gotówką.)* | **Ni problema. Izvolite, šest evrov.** *(Powiedz, że nie ma problemu, i podaj sześć euro.)* | „Nie ma problemu” to ni problema. |
+| 7 | Petdeset centov nazaj. Lep dan! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **Hvala, enako!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to enako. |
+| 8 | Pa drugič spet! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Iščete = szukacie (iskati), posebnega = szczególnego, predrago = za drogo, plačali = zapłacili (koliko bi plačali? – ile by pan zapłacił?), zadnja = ostatnia, Petindvajset = dwadzieścia pięć, petindvajset = dwadzieścia pięć, Znate = umiecie (znati), barantati = targować się, deluje = działa (delovati), Potrebuje = potrzebuje (potrebovati), žarnico = żarówkę (biernik od žarnica), svetilko = lampę (biernik od svetilka), Uživajte = cieszcie się, korzystajcie (uživati)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Dober dan! Iščete kaj posebnega? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Da, koliko stane ta svetilka?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to koliko stane. |
+| 2 | Svetilka? Štirideset evrov. Zelo je stara. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **To je predrago.** *(Powiedz, że to za drogo.)* | „Za drogo” to predrago. |
+| 3 | No, dobro. Koliko bi plačali? *(No dobrze. Ile chce Pan zapłacić?)* | **Dam vam dvajset evrov.** (dobra); złe: Dam vam dva evra.; Nič ne plačam. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Dvajset? Ne. Trideset evrov, to je moja zadnja ponudba. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **Petindvajset evrov?** *(Zaproponuj dwadzieścia pięć euro.)* | Liczby od 21 do 99 mówi się od końca: pet-in-dvajset. |
+| 5 | No, dobro, petindvajset. Znate se barantati! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Hvala! Ali svetilka deluje?** *(Podziękuj i zapytaj, czy lampa działa.)* | „Działa” to deluje. |
+| 6 | Seveda deluje! Potrebuje samo žarnico. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Dobro, vzamem svetilko.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to vzamem. |
+| 7 | Uživajte s svetilko! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Koper, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Gospa  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Koper już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Zdi = wydaje (zdi se – wydaje się), izgubili = zgubiliście (izgubiti se – zgubić się), železniška = kolejowa (železniška postaja – dworzec kolejowy), semaforja = sygnalizacji (dopełniacz od semafor), zavijte = skręćcie (zaviti), drugo = drugą, ulico = ulicę (biernik od ulica), Drugo = drugą, vami = wami (pred vami – przed panem), pomoč = pomoc
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Dober dan! Vam lahko pomagam? Zdi se, da ste se izgubili. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Da, prosim. Kje je železniška postaja?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Dworzec kolejowy” to železniška postaja. |
+| 2 | Postaja? Pojdite naravnost do semaforja. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **In potem?** *(Zapytaj, co potem.)* | „A potem?” to in potem? |
+| 3 | Potem zavijte levo in vzemite drugo ulico desno. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **Drugo ulico desno?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Točno tako. Potem je postaja naravnost pred vami. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Je daleč?** *(Zapytaj, czy to daleko.)* | „Daleko” to daleč. |
+| 5 | Ne, ni daleč. Peš deset minut. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Najlepša hvala za pomoč!** *(Podziękuj za pomoc.)* | „Za pomoc” to za pomoč. |
+| 6 | Ni za kaj! Srečno pot! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: prvo = pierwszą, Zraven = obok, banke = banku (dopełniacz od banka), Super = super, briga = obchodzi (to vas nič ne briga – to nie pana sprawa), Adijo = pa, cześć
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po słoweńsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Oprostite, govorite slovensko? *(Przepraszam, mówi Pan po niemiecku?)* | **Da, malo.** *(Potwierdź: trochę.)* | „Trochę” to malo. |
+| 2 | Kje je lekarna? *(Gdzie tu jest apteka?)* | **Pojdite naravnost.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący od iti to pojdite. |
+| 3 | Naravnost? In potem? *(Prosto? A potem?)* | **Potem vzemite prvo ulico levo.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to prva, w bierniku prvo; vzemite to „proszę wziąć”. |
+| 4 | In kje točno je lekarna? *(A gdzie dokładnie jest apteka?)* | **Zraven banke.** *(Powiedz, że obok banku.)* | Po zraven stoi dopełniacz: banke. |
+| 5 | Super, hvala! Ste od tukaj? *(Super, dziękuję! Jest Pan stąd?)* | **Ne, sem iz Poljske.** (dobra); złe: To vas nič ne briga.; Ne. Adijo. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Iz Poljske? In tako dobro poznate pot! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Hvala! Tukaj živim že eno leto.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to tukaj živim že eno leto. |
+| 7 | Potem pa lep dan! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem Bled. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Receptor  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: rezervacijo = rezerwację (biernik od rezervacija), sobo = pokój (biernik od soba), Enoposteljno = jednoosobowy (biernik), dvoposteljno = dwuosobowy (biernik), noči = nocy, petka = piątku (dopełniacz od petek), zajtrkom = śniadaniem (narzędnik od zajtrk), uri = godzinie (ob kateri uri – o której godzinie), sedmih = siódmej (od sedmih), desetih = dziesiątej (do desetih), dvesto = dwieście, ključu = kluczu (miejscownik od ključ)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Žal smo polni”. Brak miejsc.
+
+| 1 | Dober večer! Imate rezervacijo? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Ne. Imate prosto sobo?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to prosta soba, w bierniku: prosto sobo. |
+| 2 | Da. Enoposteljno ali dvoposteljno? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Enoposteljno, prosim.** *(Poproś o pokój jednoosobowy.)* | Enoposteljna to „jednoosobowa” (dosł. „z jednym łóżkiem”). |
+| 3 | Za koliko noči? *(Na ile nocy?)* | **Za tri noči, do petka.** *(Powiedz: na trzy noce, do piątku.)* | Po do stoi dopełniacz: do petka. |
+| 4 | Soba stane osemdeset evrov na noč, z zajtrkom. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **Ob kateri uri je zajtrk?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to ob kateri uri. |
+| 5 | Od sedmih do desetih. Izvolite ključ, soba dvesto štiri. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Ali imate tukaj wifi?** *(Zapytaj, czy jest tu wi-fi.)* | Pytanie tak/nie często zaczyna się od ali. |
+| 6 | Da, geslo je na ključu. *(Tak, hasło jest na kluczu.)* | **Super, hvala! Lahko noč!** *(Podziękuj i życz dobrej nocy.)* | Lahko noč mówi się na dobranoc. |
+| 7 | Lahko noč! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Recepcija = recepcja, dogaja = dzieje się (dogajati se), Ogrevanje = ogrzewanie, Oh = och, mrzlo = zimno, pošljem = wyślę (poslati), tehnika = technika (biernik od tehnik), zapre = zamyka (zapreti se – zamknąć się), raje = raczej, chętniej, prijazno = uprzejmie, hočem = chcę (hoteti), Dobite = dostaniecie (dobiti), tristo = trzysta, pogledom = widokiem (narzędnik od pogled), novi = nowy
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Recepcija, dober večer. Kako vam lahko pomagam? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Dober večer, tukaj soba dvesto štiri.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon tukaj… znaczy „tu…”. |
+| 2 | Da, kaj se dogaja? *(Tak, o co chodzi?)* | **Ogrevanje ne deluje.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to ne deluje. |
+| 3 | Oh, žal mi je. Je zelo mrzlo? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Da, v sobi je zelo mrzlo.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „Jest zimno” to je mrzlo. |
+| 4 | Takoj pošljem tehnika. *(Natychmiast przyślę technika.)* | **In okno se ne zapre.** *(Dodaj, że okno się nie zamyka.)* | „Nie zamyka się” to se ne zapre. |
+| 5 | To ni dobro. Bi raje drugo sobo? *(To niedobrze. Woli Pan inny pokój?)* | **Da, z veseljem. To bi bilo zelo prijazno.** (dobra); złe: Da. Hitro!; Ne, hočem nazaj denar! | Samo „Da. Hitro!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Ni problema. Dobite sobo tristo, s pogledom na jezero. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Najlepša hvala! Takoj pridem.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz przyjdę” to takoj pridem. |
+| 7 | Vaš novi ključ je že pripravljen. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Lublana, rano w autobusie. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Policistka  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: zgodilo = stało się (zgoditi se), Ukradli = ukradli (ukrasti), avtobusu = autobusie (miejscownik od avtobus), tatu = złodzieja (biernik od tat), pišete = nazywacie się (kako se pišete? – jak brzmi pana nazwisko?), Pišem = piszę; pišem se – nazywam się (nazwiskiem), Nowak = Nowak (nazwisko), Poklicala = zadzwoniła (poklicati)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Dober dan. Kaj se je zgodilo? *(Dzień dobry. Co się stało?)* | **Ukradli so mi torbo!** *(Powiedz, że ukradziono ci torbę.)* | „Ukradli mi” to ukradli so mi; torba w bierniku to torbo. |
+| 2 | Oh, ne! Kje se je to zgodilo? *(O nie! Gdzie to się stało?)* | **Na avtobusu.** *(Powiedz, że w autobusie.)* | „W autobusie” to na avtobusu. |
+| 3 | Kdaj je bilo to? *(Kiedy to było?)* | **Danes zjutraj ob osmih.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to danes zjutraj, a „o ósmej” to ob osmih. |
+| 4 | Kaj je bilo v torbi? *(Co było w torbie?)* | **Moj telefon in moja denarnica.** *(Wymień telefon i portfel.)* | „Portfel” to denarnica. |
+| 5 | Ste videli tatu? *(Czy widział Pan złodzieja?)* | **Da, videl sem ga.** *(Potwierdź, że go widziałeś.)* | „Go” to ga; sem stoi na drugim miejscu. |
+| 6 | Dobro. Kako se pišete? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Pišem se Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się (nazwiskiem)” to pišem se. |
+| 7 | Naredili bomo vse, kar lahko. Poklicala vas bom. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: izgledal = wyglądał (izgledati), Kakšne = jakie, lase = włosy (biernik od lasje), imel = miał (imeti), Imel = miał (imeti), kratke = krótkie, črne = czarne, približno = mniej więcej, około, Približno = mniej więcej, około, oblečeno = założone (imeti oblečeno – mieć na sobie), rdečo = czerwoną, zbežal = uciekł (zbežati), Zbežal = uciekł (zbežati), Zbeži = ucieka, ucieknie (zbežati), Beži = biegnie, ucieka (bežati), nam = nam, pomagalo = pomogło (pomagati), Podpišite = podpiszcie (podpisati), Potrebujete = potrzebujecie (potrebovati), Oglasili = odezwali (oglasiti se – odezwać się)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Videli ste tatu. Kako je izgledal? *(Widział Pan złodzieja. Jak wyglądał?)* | **Bil je visok in suh.** *(Powiedz, że był wysoki i chudy.)* | „Był” to bil je. |
+| 2 | Kakšne lase je imel? *(Jakie miał włosy?)* | **Imel je kratke črne lase.** *(Powiedz, że miał krótkie, czarne włosy.)* | Lasje to liczba mnoga; w bierniku: kratke črne lase. |
+| 3 | Koliko je bil približno star? *(Ile mniej więcej miał lat?)* | **Približno dvajset let.** *(Powiedz, że około dwudziestu lat.)* | „Około” to približno. |
+| 4 | Kaj je imel oblečeno? *(Co miał na sobie?)* | **Imel je rdečo jakno.** *(Powiedz, że miał czerwoną kurtkę.)* | Jakna w bierniku to jakno. |
+| 5 | In kam je zbežal? *(A dokąd pobiegł?)* | **Zbežal je proti izhodu.** (dobra); złe: Zbeži proti izhodu.; Beži včeraj proti izhodu. | Zbeži to czas teraźniejszy lub przyszły, a mówisz o przeszłości.; Mówisz o przeszłości, więc potrzebny jest czas przeszły: zbežal je. |
+| 6 | Hvala, to nam bo zelo pomagalo. Podpišite tukaj, prosim. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Seveda. Potrebujete še kaj?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to še kaj. |
+| 7 | Ne, to je vse. Oglasili se bomo. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Ordinacija  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Maja w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Zobna = dentystyczna, ordinacija = gabinet lekarski, naročil = zamówił (naročiti se – umówić się na wizytę), pridete = przyjdziecie (priti), sredo = środę (biernik od sreda), dveh = drugiej (ob dveh – o drugiej), popoldne = po południu, ustreza = odpowiada, pasuje (ustrezati)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Zobna ordinacija Kovač, dober dan! *(Gabinet dentystyczny Kovač, dzień dobry!)* | **Dober dan, rad bi se naročil.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić się na wizytę” to naročiti se. |
+| 2 | Da, seveda. Vas kaj boli? *(Tak, chętnie. Czy coś Pana boli?)* | **Da, zob me boli.** *(Potwierdź, że boli cię ząb.)* | … me boli + mianownik: zob. |
+| 3 | Lahko pridete v torek ob desetih? *(Może Pan przyjść we wtorek o dziesiątej?)* | **Ne, v torek delam.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to v torek. |
+| 4 | Pa v sredo ob dveh popoldne? *(A w środę o czternastej?)* | **Da, sreda mi ustreza.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to ustreza mi. |
+| 5 | Dobro. Kako se pišete? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Pišem se Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po pišem se. |
+| 6 | Hvala, gospod Nowak. Torej v sredo ob dveh. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Najlepša hvala! Nasvidenje!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Nasvidenje mówi się też przez telefon. |
+| 7 | Nasvidenje! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Mają  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Maja = Maja (imię), vikend = weekend, soboto = sobotę (biernik od sobota), Greva = idziemy (my dwoje; iti), ideja = pomysł, vrtijo = kręcą, grają (vrteti), kriminalni = kryminalny, dobiva = spotykamy się (my dwoje; dobiti se), kinom = kinem (narzędnik; pred kinom – przed kinem), četrt = ćwierć (četrt do osmih – za kwadrans ósma), kupiš = kupisz (kupiti), vstopnice = bilety (l.poj. vstopnica), kupim = kupię (kupiti), spletu = sieci (na spletu – przez internet), kupi = kup (kupiti), vidiva = widzimy się (my dwoje; videti)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Maja. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Mają do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Maja już kupiła popcorn. · partial: Spotkanie umówione, choć Maja dwa razy pytała: „Kaj si rekel?” · fail: Maja się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Živjo, Maja tukaj! Imaš čas za vikend? *(Cześć, tu Maja! Masz czas w weekend?)* | **Živjo, Maja! V soboto imam čas.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to v soboto. |
+| 2 | Super! Greva v kino? *(Super! Pójdziemy do kina?)* | **Dobra ideja! Kateri film vrtijo?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | O filmie w kinie mówi się vrtijo (dosł. „kręcą”). |
+| 3 | Nov kriminalni film. Začne se ob osmih. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Kje se dobiva?** *(Zapytaj, gdzie się spotkacie.)* | Greva i dobiva to liczba podwójna („my dwoje”). |
+| 4 | Pred kinom, ob četrt do osmih? *(Przed kinem, za kwadrans ósma?)* | **V redu, mi ustreza.** *(Zgódź się, że to pasuje.)* | „Za kwadrans ósma” to četrt do osmih. |
+| 5 | Lahko kupiš vstopnice? *(Możesz kupić bilety?)* | **Da, kupim vstopnice na spletu.** (dobra); złe: Ne, ti jih kupi!; Da, včeraj sem kupil vstopnice. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Super! Potem pa se vidiva v soboto! *(Świetnie! To do soboty!)* | **Se vidiva v soboto! Adijo!** *(Pożegnaj się do soboty.)* | Adijo mówi się do znajomych. |
+| 7 | Komaj čakam! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Kranjska Gora. Hotel „Razgled” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Gospa Zupan  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Razgled”. · partial: Pani Zupan obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Zupan dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: Sloveniji = Słowenii (miejscownik), dve = dwie, leti = lata (liczba podwójna od leto), poklicu = zawodzie (po poklicu – z zawodu), delali = pracowali (delati), restavraciji = restauracji (miejscownik od restavracija), znan = znany, vikendih = weekendy (ob vikendih – w weekendy), Mogoče = może, dobim = dostanę (dobiti)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Zupan przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Zupan coś notuje i kiwa głową z uznaniem. · partial: Pani Zupan słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Zupan odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Dober dan! Prosim, sedite. Povejte mi kaj o sebi. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Pišem se Nowak in sem iz Poljske.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to sem iz + dopełniacz: iz Poljske. |
+| 2 | Koliko časa že živite v Sloveniji? *(Od jak dawna mieszka Pan w Niemczech?)* | **Tukaj živim že dve leti.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Liczba podwójna: dve leti. |
+| 3 | In kaj ste po poklicu? *(A jaki ma Pan zawód?)* | **Sem kuhar.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się w mianowniku: sem kuhar. |
+| 4 | Kje ste delali do zdaj? *(Gdzie Pan dotąd pracował?)* | **Pet let sem delal v restavraciji.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Czas przeszły: sem delal; sem stoi na drugim miejscu w zdaniu. |
+| 5 | Zelo dobro. Zakaj bi radi delali pri nas? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Rad kuham in vaš hotel je zelo znan.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to rad kuham. |
+| 6 | Lahko delate tudi ob vikendih? *(Czy może Pan pracować także w weekendy?)* | **Da, to ni problem.** (dobra); złe: Ne, nikoli!; Mogoče. Koliko denarja dobim? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Odlično. Oglasili se vam bomo do petka. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: delovni = roboczy (delovni čas – godziny pracy), šestih = szóstej (od šestih), dopusta = urlopu (dopełniacz od dopust), začnem = zacznę (začeti), Prvega = pierwszego, marca = marca, ekipi = zespole (miejscownik od ekipa), prvega = pierwszego
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Zupan odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Zupan podaje ci rękę: „Dobrodošli v ekipi!” · partial: Pani Zupan mówi, że da znać. Chyba dobrze poszło. · fail: Pani Zupan patrzy na zegarek: „Oglasili se bomo.” Raczej się nie odezwie.
+
+| 1 | Imate kakšno vprašanje? *(Czy ma Pan jeszcze pytania do nas?)* | **Da. Kakšen je delovni čas?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to delovni čas. |
+| 2 | Od šestih do dveh ali od dveh do desetih. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Koliko dni dopusta je?** *(Zapytaj, ile jest dni urlopu.)* | „Urlop” to dopust. |
+| 3 | Trideset dni na leto. *(Trzydzieści dni w roku.)* | **To je dobro. Kdaj lahko začnem?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | „Mogę” to lahko + czasownik: lahko začnem. |
+| 4 | Prvega marca. Ste že delali v ekipi? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Da, vedno sem delal v ekipi.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | „W zespole” to v ekipi. |
+| 5 | Veseli me. Potem se vidimo prvega marca! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Najlepša hvala! Zelo sem vesel.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę” to zelo sem vesel. |
+| 6 | Dobrodošli v ekipi! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
