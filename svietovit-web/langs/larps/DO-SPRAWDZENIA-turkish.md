@@ -618,6 +618,321 @@ Nowe słowa: uçağımıza = do naszego samolotu (uçak + -ımız + -a), Koltuğ
 | 10 | Beyan edecek bir şeyiniz var mı? Gümrük bunu soracak. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Hayır, beyan edecek bir şeyim yok.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic do oclenia” to beyan edecek bir şeyim yok. |
 | 11 | O zaman her şey tamam. Polonya'ya hoş geldiniz, düğünde iyi eğlenceler! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na weselu!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Ankara, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Eczacı  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: yardımcı = pomocny (yardımcı olmak – pomóc), olabilirim = mogę być (olmak), Başım = moja głowa (baş + -ım), ağrıyor = boli (ağrımak), zamandan = od czasu (ne zamandan beri – od kiedy), beri = od (-den beri), Dünden = od wczoraj (dün + -den), Ateşiniz = pana gorączka (ateş + -iniz), ateşim = moja gorączka, hapları = tabletki (biernik l.mn. od hap), öneririm = polecam (önermek), sıklıkla = często (ne sıklıkla – jak często), almalıyım = powinienem wziąć (almak), Günde = dziennie (gün + -de), yemekten = od jedzenia (yemekten sonra – po jedzeniu)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | İyi günler! Size nasıl yardımcı olabilirim? *(Dzień dobry! W czym mogę Panu pomóc?)* | **İyi günler! Başım ağrıyor.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Boli mnie głowa” to başım ağrıyor (dosł. „moja głowa boli”). |
+| 2 | Ne zamandan beri ağrıyor? *(Od kiedy boli Pana głowa?)* | **Dünden beri.** *(Powiedz, że od wczoraj.)* | „Od” w znaczeniu czasu to -den beri: dünden beri. |
+| 3 | Ateşiniz de var mı? *(Czy ma Pan też gorączkę?)* | **Hayır, ateşim yok.** *(Zaprzecz, że masz gorączkę.)* | „Nie mam” to … yok: ateşim yok. |
+| 4 | O zaman size bu hapları öneririm. *(W takim razie polecam te tabletki.)* | **Bu hapları ne sıklıkla almalıyım?** *(Zapytaj, jak często masz brać tabletki.)* | „Jak często” to ne sıklıkla; -malıyım to „powinienem”. |
+| 5 | Günde üç kez, yemekten sonra. *(Trzy razy dziennie, po jedzeniu.)* | **Teşekkürler. Ne kadar?** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to krótko ne kadar? |
+| 6 | Seksen beş lira. *(To będzie osiemdziesiąt pięć lir.)* | **Buyurun, yüz lira.** *(Podaj sto lir.)* | Buyurun to grzeczne „proszę, oto”. |
+| 7 | On beş lira para üstü. Geçmiş olsun! *(Piętnaście lir reszty. Szybkiego powrotu do zdrowia!)* | **Çok teşekkür ederim! Hoşça kalın!** *(Podziękuj i pożegnaj się.)* | Geçmiş olsun mówi się choremu; odpowiada się po prostu teşekkürler. |
+| 8 | Güle güle! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: oturun = usiądźcie (oturmak), Şikâyetiniz = pana dolegliwość (şikâyet – skarga), Boğazım = moje gardło (boğaz), Öksürüğünüz = pana kaszel (öksürük), öksürüğüm = mój kaszel, nezlem = mój katar (nezle), hastasınız = jesteście chorzy; jest pan chory (hasta), algınlığınız = pana przeziębienie (soğuk algınlığı – przeziębienie), Sigara = papieros (sigara içmek – palić), içiyor = pije; pali (içmek), sigara = papieros (sigara içmek – palić), içmiyorum = nie piję; nie palę, Bol = obfity (bol bol – dużo), bol = obfity (bol bol – dużo), Rapor = zwolnienie lekarskie; raport, günlük = dzienny (üç günlük – trzydniowy), raporunuz = pana zwolnienie, hanım = pani (doktor hanım – pani doktor), Sağ = zdrowy (sağ ol – dzięki), ol = bądź (olmak), Hadi = no to, dalej (hadi bay – no to pa), Nihayet = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Merhaba. Buyurun, oturun. Şikâyetiniz ne? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Boğazım ağrıyor.** *(Powiedz, że boli cię gardło.)* | „Boli mnie gardło” to boğazım ağrıyor. |
+| 2 | Öksürüğünüz de var mı? *(Czy ma Pan też kaszel?)* | **Evet, öksürüğüm ve nezlem var.** *(Potwierdź i dodaj, że masz katar.)* | „Mam kaszel i katar” to öksürüğüm ve nezlem var. |
+| 3 | Ne zamandan beri hastasınız? *(Od kiedy jest Pan chory?)* | **Üç gündür.** *(Powiedz, że od trzech dni.)* | Końcówka -dür znaczy „od” (o okresie czasu): üç gündür. |
+| 4 | Soğuk algınlığınız var. Sigara içiyor musunuz? *(Ma Pan przeziębienie. Czy Pan pali?)* | **Hayır, sigara içmiyorum.** *(Zaprzecz, że palisz.)* | Przeczenie to -mi- w czasowniku: içmiyorum. |
+| 5 | Peki. Bol bol çay için ve evde kalın. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Rapor gerekiyor mu?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to rapor. |
+| 6 | Evet, işte üç günlük raporunuz. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Çok teşekkür ederim, doktor hanım!** (dobra); złe: Sağ ol. Hadi bay!; Nihayet! | „Hadi bay” mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Geçmiş olsun! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Izmirze. Wszędzie pachnie świeżym chlebem i przyprawami, a ty masz w kieszeni kilkaset lir.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Satıcı  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Taze = świeży, elmalar = jabłka (l.poj. elma), taze = świeży, domatesler = pomidory (l.poj. domates), Elmalar = jabłka (l.poj. elma), Kilosu = jego kilogram (kilosu kırk lira – kilo kosztuje czterdzieści lir), Domatesler = pomidory (l.poj. domates), ödeyebilir = może zapłacić (ödemek), maalesef = niestety, bekleriz = czekamy (yine bekleriz – zapraszamy ponownie)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Günaydın! Taze elmalar, taze domatesler! Ne istersiniz? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Günaydın! Elmalar kaç lira?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Na targu o cenę pyta się … kaç lira? |
+| 2 | Kilosu kırk lira. *(Kilogram kosztuje czterdzieści lir.)* | **İki kilo elma lütfen.** *(Weź dwa kilogramy jabłek.)* | Po liczebniku rzeczownik stoi w liczbie pojedynczej: iki kilo elma. |
+| 3 | Tamam. Başka bir şey? *(Chętnie. Coś jeszcze?)* | **Evet, yarım kilo domates lütfen.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół” to yarım. |
+| 4 | Domatesler bugün çok güzel. Patates de ister misiniz? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Hayır, teşekkürler. Bu kadar.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to bu kadar. |
+| 5 | Yüz on lira. *(To będzie sto dziesięć lir.)* | **Kartla ödeyebilir miyim?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to kartla. |
+| 6 | Hayır, maalesef sadece nakit. *(Niestety, tylko gotówką.)* | **Sorun değil. Buyurun, yüz yirmi lira.** *(Powiedz, że nie ma problemu, i podaj sto dwadzieścia lir.)* | „Nie ma problemu” to sorun değil. |
+| 7 | On lira para üstü. İyi günler! *(Dziesięć lir reszty. Miłego dnia!)* | **Teşekkürler, size de!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to size de. |
+| 8 | Yine bekleriz! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: arıyorsunuz = szukacie (aramak), veririm = dam (vermek), ödemem = nie zapłacę (ödemek), fiyatım = moja cena (fiyat), Pazarlık = targowanie się, yapmayı = robić (pazarlık yapmak – targować się), biliyorsunuz = wiecie, umiecie (bilmek), çalışıyor = działa, pracuje (çalışmak), ampul = żarówka, lazım = potrzebny, lambayı = lampę (biernik od lamba), kullanın = używajcie (güle güle kullanın – niech dobrze służy)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwa i pół tysiąca lir. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Merhaba! Özel bir şey mi arıyorsunuz? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Evet, bu lamba ne kadar?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to ne kadar. |
+| 2 | Lamba mı? Dört bin lira. Çok eski. *(Lampa? Cztery tysiące lir. Jest bardzo stara.)* | **Çok pahalı.** *(Powiedz, że to za drogo.)* | „Za drogo” to çok pahalı (dosł. „bardzo drogo”). |
+| 3 | Peki. Ne kadar ödemek istersiniz? *(No dobrze. Ile chce Pan zapłacić?)* | **Size iki bin lira veririm.** (dobra); złe: Size kırk lira veririm.; Hiçbir şey ödemem. | Czterdzieści lir za lampę za cztery tysiące to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | İki bin mi? Hayır. Üç bin lira, son fiyatım. *(Dwa tysiące? Nie. Trzy tysiące, to moja ostatnia oferta.)* | **İki bin beş yüz lira?** *(Zaproponuj dwa i pół tysiąca lir.)* | Liczby łączy się po kolei: iki bin beş yüz. |
+| 5 | Peki, iki bin beş yüz. Pazarlık yapmayı biliyorsunuz! *(No dobrze, dwa i pół tysiąca. Umie Pan się targować!)* | **Teşekkürler! Lamba çalışıyor mu?** *(Podziękuj i zapytaj, czy lampa działa.)* | O urządzeniu „działa” to çalışıyor (dosł. „pracuje”). |
+| 6 | Tabii ki çalışıyor! Sadece bir ampul lazım. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Tamam, lambayı alıyorum.** *(Powiedz, że bierzesz lampę.)* | „Biorę lampę” to lambayı alıyorum (biernik: -ı). |
+| 7 | Güle güle kullanın! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Stambuł, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Teyze  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Stambuł już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Yardımcı = pomocny (yardımcı olmak – pomóc), olabilir = może być (yardımcı olabilir miyim – czy mogę pomóc), Kaybolmuş = zagubiony (kaybolmak), gibisiniz = wyglądacie jak (gibi – jak), ışıklara = do świateł (ışık – światło), dönün = skręćcie (dönmek), sokaktan = z ulicy (sokak; ikinci sokaktan – w drugą ulicę), girin = wejdźcie, skręćcie (girmek), tam = dokładnie, akurat, karşınızda = naprzeciw was (karşı), Yürüyerek = pieszo, Yardımınız = wasza pomoc (yardım)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Merhaba! Yardımcı olabilir miyim? Kaybolmuş gibisiniz. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Evet, lütfen. Gar nerede?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie jest” to … nerede; dworzec kolejowy to gar. |
+| 2 | Gar mı? Düz gidin, ışıklara kadar. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **Sonra?** *(Zapytaj, co potem.)* | „A potem?” to sonra? |
+| 3 | Sonra sola dönün ve ikinci sokaktan sağa girin. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **İkinci sokaktan sağa mı?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Partykuła mı robi z powtórzenia grzeczne pytanie. |
+| 4 | Evet, aynen. Sonra gar tam karşınızda. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Uzak mı?** *(Zapytaj, czy to daleko.)* | „Daleko” to uzak. |
+| 5 | Hayır, uzak değil. Yürüyerek on dakika. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Yardımınız için çok teşekkürler!** *(Podziękuj za pomoc.)* | „Za pomoc” to yardımınız için. |
+| 6 | Rica ederim! İyi yolculuklar! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Affedersiniz = przepraszam, ilk = pierwszy, Bankanın = banku (dopełniacz od banka), Süper = super, Buralı = stąd, tutejszy, ilgilendirmez = nie dotyczy (sizi ilgilendirmez – to nie pana sprawa), yıldır = od lat (bir yıldır – od roku), yaşıyorum = mieszkam, żyję (yaşamak)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po turecku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Affedersiniz, Türkçe biliyor musunuz? *(Przepraszam, mówi Pan po niemiecku?)* | **Evet, biraz.** *(Potwierdź: trochę.)* | „Trochę” to biraz. |
+| 2 | Eczane nerede? *(Gdzie tu jest apteka?)* | **Düz gidin.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący ma końcówkę -in: gidin. |
+| 3 | Düz mü? Sonra? *(Prosto? A potem?)* | **Sonra ilk sokaktan sola dönün.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to ilk. |
+| 4 | Eczane tam olarak nerede? *(A gdzie dokładnie jest apteka?)* | **Bankanın yanında.** *(Powiedz, że obok banku.)* | „Obok banku” to bankanın yanında. |
+| 5 | Süper, teşekkürler! Buralı mısınız? *(Super, dziękuję! Jest Pan stąd?)* | **Hayır, Polonyalıyım.** (dobra); złe: Sizi ilgilendirmez.; Hayır. Bay bay. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Polonyalı mı? Yolu ne kadar iyi biliyorsunuz! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Teşekkürler! Bir yıldır burada yaşıyorum.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Od roku” to bir yıldır. |
+| 7 | O zaman iyi günler! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem w Kapadocji. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Resepsiyonist  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Rezervasyonunuz = pana rezerwacja, odanız = wasz pokój (oda), cumaya = do piątku (cuma), gecelik = za noc, nocny, dahil = wliczony, Yediden = od siódmej (yedi), ona = do dziesiątej (on + -a), anahtarınız = pana klucz (anahtar), numara = numer, wifi = wi-fi, anahtarın = klucza (dopełniacz od anahtar), uykular = sny (iyi uykular – dobrej nocy)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Maalesef doluyuz”. Brak miejsc.
+
+| 1 | İyi akşamlar! Rezervasyonunuz var mı? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Hayır. Boş odanız var mı?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to boş oda. |
+| 2 | Var. Tek kişilik mi, çift kişilik mi? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Tek kişilik lütfen.** *(Poproś o pokój jednoosobowy.)* | Tek kişilik to „jednoosobowy”, çift kişilik to „dwuosobowy”. |
+| 3 | Kaç gece? *(Na ile nocy?)* | **Üç gece, cumaya kadar.** *(Powiedz: na trzy noce, do piątku.)* | „Do” to -e kadar: cumaya kadar. |
+| 4 | Oda gecelik iki bin beş yüz lira, kahvaltı dahil. *(Pokój kosztuje dwa i pół tysiąca lir za noc, ze śniadaniem.)* | **Kahvaltı saat kaçta?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to saat kaçta. |
+| 5 | Yediden ona kadar. Buyurun anahtarınız, iki yüz dört numara. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Burada wifi var mı?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest” to … var mı? |
+| 6 | Evet, şifre anahtarın üstünde. *(Tak, hasło jest na kluczu.)* | **Süper, teşekkürler! İyi geceler!** *(Podziękuj i życz dobrej nocy.)* | İyi geceler mówi się na dobranoc. |
+| 7 | İyi uykular! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Resepsiyon = recepcja, odadan = z pokoju (oda), oldu = stało się (olmak), Kalorifer = kaloryfer, ogrzewanie, çalışmıyor = nie działa, üzgünüm = przykro mi, teknisyen = technik, gönderiyorum = wysyłam (göndermek), kapanmıyor = nie zamyka się (kapanmak), naziksiniz = jesteście uprzejmi (nazik), paramı = moje pieniądze (biernik od param), manzaralı = z widokiem (göl manzaralı – z widokiem na jezioro), odayı = pokój (biernik od oda), veriyorum = daję (vermek)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Resepsiyon, iyi akşamlar. Nasıl yardımcı olabilirim? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **İyi akşamlar, iki yüz dört numaralı odadan arıyorum.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | „Dzwonię z pokoju” to odadan arıyorum. |
+| 2 | Evet, ne oldu? *(Tak, o co chodzi?)* | **Kalorifer çalışmıyor.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to çalışmıyor. |
+| 3 | Ah, çok üzgünüm. Çok mu soğuk? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Evet, oda çok soğuk.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „W pokoju jest zimno” to po prostu oda soğuk. |
+| 4 | Hemen bir teknisyen gönderiyorum. *(Natychmiast przyślę technika.)* | **Pencere de kapanmıyor.** *(Dodaj, że okno się nie zamyka.)* | „Nie zamyka się” to kapanmıyor. |
+| 5 | Bu hiç iyi değil. Başka bir oda ister misiniz? *(To niedobrze. Woli Pan inny pokój?)* | **Evet, memnuniyetle. Çok naziksiniz.** (dobra); złe: Evet. Çabuk!; Hayır, paramı geri istiyorum! | Samo „Evet. Çabuk!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Sorun değil. Size göl manzaralı üç yüz numaralı odayı veriyorum. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Çok teşekkürler! Hemen geliyorum.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to hemen. |
+| 7 | Yeni anahtarınız hazır. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Stambuł, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Polis  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Çantamı = moją torbę (biernik od çanta), çaldılar = ukradli (çalmak), Eyvah = o nie, Metroda = w metrze, Çantada = w torbie, cüzdanım = mój portfel (cüzdan), Hırsızı = złodzieja (biernik od hırsız), gördüm = widziałem (görmek), Nowak = Nowak (nazwisko), Elimizden = z naszych rąk (elimizden geleni yapmak – zrobić, co w naszej mocy), geleni = to, co przychodzi, yapacağız = zrobimy (yapmak), arayacağım = zadzwonię (aramak)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Günaydın. Ne oldu? *(Dzień dobry. Co się stało?)* | **Çantamı çaldılar!** *(Powiedz, że ukradziono ci torbę.)* | „Ukradli mi torbę” to çantamı çaldılar. |
+| 2 | Eyvah! Nerede oldu? *(O nie! Gdzie to się stało?)* | **Metroda.** *(Powiedz, że w metrze.)* | „W metrze” to metroda (końcówka -da = „w”). |
+| 3 | Ne zaman oldu? *(Kiedy to było?)* | **Bu sabah saat sekizde.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to bu sabah, a „o ósmej” to saat sekizde. |
+| 4 | Çantada ne vardı? *(Co było w torbie?)* | **Telefonum ve cüzdanım.** *(Wymień telefon i portfel.)* | „Mój portfel” to cüzdanım. |
+| 5 | Hırsızı gördünüz mü? *(Czy widział Pan złodzieja?)* | **Evet, gördüm.** *(Potwierdź, że go widziałeś.)* | Po turecku dopełnienie „go” zwykle się pomija: gördüm. |
+| 6 | Peki. Adınız ne? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Adım Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to adım… |
+| 7 | Elimizden geleni yapacağız. Sizi arayacağım. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: biriydi = był kimś (nasıl biriydi? – jak wyglądał?), boylu = wzrostu (uzun boylu – wysoki), zayıftı = był chudy (zayıf), Saçları = jego włosy (saç), nasıldı = jaki był, saçları = jego włosy (saç), yaşındaydı = miał lat (yaş – wiek), giyiyordu = miał na sobie (giymek), kaçtı = uciekł (kaçmak), kaçıyor = ucieka, kaçacak = ucieknie, oluyor = staje się (yardımcı oluyor – pomaga), burayı = to miejsce (biernik od bura), imzalayın = podpiszcie (imzalamak), haber = wiadomość (haber vermek – dać znać), veririz = damy (vermek)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Hırsızı gördünüz. Nasıl biriydi? *(Widział Pan złodzieja. Jak wyglądał?)* | **Uzun boylu ve zayıftı.** *(Powiedz, że był wysoki i chudy.)* | „Był chudy” to zayıftı (końcówka -tı = „był”). |
+| 2 | Saçları nasıldı? *(Jakie miał włosy?)* | **Kısa siyah saçları vardı.** *(Powiedz, że miał krótkie, czarne włosy.)* | „Miał” (posiadanie) to … vardı. |
+| 3 | Yaklaşık kaç yaşındaydı? *(Ile mniej więcej miał lat?)* | **Yaklaşık yirmi yaşındaydı.** *(Powiedz, że około dwudziestu lat.)* | „Około” to yaklaşık. |
+| 4 | Üstünde ne vardı? *(Co miał na sobie?)* | **Kırmızı bir ceket giyiyordu.** *(Powiedz, że miał czerwoną kurtkę.)* | Giyiyordu to „miał na sobie” (czas przeszły ciągły). |
+| 5 | Peki nereye kaçtı? *(A dokąd pobiegł?)* | **Çıkışa doğru kaçtı.** (dobra); złe: Çıkışa doğru kaçıyor dün.; Çıkışa doğru kaçacak. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: kaçtı.; Kaçacak to czas przyszły, a mówisz o przeszłości. |
+| 6 | Teşekkürler, bu çok yardımcı oluyor. Lütfen burayı imzalayın. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Tabii. Başka bir şey lazım mı?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to başka bir şey. |
+| 7 | Hayır, bu kadar. Size haber veririz. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Muayenehane  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Elif w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Diş = ząb, Kliniği = klinika (Diş Kliniği – gabinet dentystyczny), randevu = wizyta, spotkanie, Ağrınız = wasz ból (ağrı), dişim = mój ząb, onda = o dziesiątej (on + -da), gelebilir = może przyjść (gelmek), ikide = o drugiej (iki + -de), uyar = pasuje (uymak), Bey = pan (Nowak Bey – panie Nowak), Yani = czyli
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Yılmaz Diş Kliniği, iyi günler! *(Gabinet dentystyczny Yılmaz, dzień dobry!)* | **İyi günler, randevu almak istiyorum.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to randevu almak. |
+| 2 | Tabii. Ağrınız var mı? *(Tak, chętnie. Czy coś Pana boli?)* | **Evet, dişim ağrıyor.** *(Potwierdź, że boli cię ząb.)* | „Boli mnie ząb” to dişim ağrıyor. |
+| 3 | Salı günü saat onda gelebilir misiniz? *(Może Pan przyjść we wtorek o dziesiątej?)* | **Hayır, salı günü çalışıyorum.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to salı günü. |
+| 4 | Peki çarşamba saat ikide? *(A w środę o czternastej?)* | **Evet, çarşamba bana uyar.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to bana uyar. |
+| 5 | Tamam. Adınız ne? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Adım Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po adım. |
+| 6 | Teşekkürler, Nowak Bey. Yani çarşamba saat ikide. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Çok teşekkürler! İyi günler!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Na pożegnanie przez telefon mówi się iyi günler. |
+| 7 | İyi günler! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Elif  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Selam = cześć, Elif = Elif (imię), sonu = koniec (hafta sonu – weekend), musun = czy jesteś (partykuła pytająca), boşum = jestem wolny (boş), Sinemaya = do kina (sinema), oynuyor = gra (oynamak), polisiye = kryminał, buluşalım = spotkajmy się (buluşmak), Sinemanın = kina (dopełniacz od sinema), önünde = przed, sekize = do ósmej, çeyrek = kwadrans (sekize çeyrek kala – za kwadrans ósma), kala = zostając (… kala – za …), Biletleri = bilety (biernik l.mn. od bilet), biletleri = bilety (biernik l.mn. od bilet), internetten = przez internet, alırım = kupię, wezmę (almak), al = kup, weź (almak), Harika = wspaniale, Sabırsızlanıyorum = nie mogę się doczekać
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Elif. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Elif do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Elif już kupiła popcorn. · partial: Spotkanie umówione, choć Elif dwa razy pytała: „Ne dedin?” · fail: Elif się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Selam, ben Elif! Hafta sonu boş musun? *(Cześć, tu Elif! Masz czas w weekend?)* | **Selam Elif! Cumartesi boşum.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to po prostu cumartesi. |
+| 2 | Süper! Sinemaya gidelim mi? *(Super! Pójdziemy do kina?)* | **İyi fikir! Hangi film oynuyor?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | O filmie w kinie mówi się oynuyor (dosł. „gra”). |
+| 3 | Yeni bir polisiye. Saat sekizde başlıyor. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Nerede buluşalım?** *(Zapytaj, gdzie się spotkacie.)* | Buluşmak to „spotkać się”. |
+| 4 | Sinemanın önünde, sekize çeyrek kala? *(Przed kinem, za kwadrans ósma?)* | **Tamam, bana uyar.** *(Zgódź się, że to pasuje.)* | „Za kwadrans ósma” to sekize çeyrek kala. |
+| 5 | Biletleri alabilir misin? *(Możesz kupić bilety?)* | **Evet, biletleri internetten alırım.** (dobra); złe: Hayır, sen al!; Evet, biletleri dün aldım. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Harika! O zaman cumartesi görüşürüz! *(Świetnie! To do soboty!)* | **Cumartesi görüşürüz! Bay bay!** *(Pożegnaj się do soboty.)* | Bay bay mówi się do znajomych. |
+| 7 | Sabırsızlanıyorum! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Antalya. Hotel „Deniz” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Ayşe Demir  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Deniz”. · partial: Pani Demir obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Demir dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: kendinizden = o sobie (kendi), bahseder = opowie (bahsetmek), Türkiye'de = w Turcji, yaşıyorsunuz = mieszkacie (yaşamak), Mesleğiniz = wasz zawód (meslek), Aşçıyım = jestem kucharzem (aşçı), Şimdiye = do teraz (şimdiye kadar – dotąd), çalıştınız = pracowaliście (çalışmak), restoranda = w restauracji, çalıştım = pracowałem, bizimle = z nami, seviyorum = lubię, kocham (sevmek), oteliniz = wasz hotel, ünlü = sławny, sonları = końce (hafta sonları – weekendy), çalışabilir = może pracować, Cumaya = do piątku (cuma)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Demir przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Demir coś notuje i kiwa głową z uznaniem. · partial: Pani Demir słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Demir odkłada CV na bok. Rozmowa skończona.
+
+| 1 | İyi günler! Buyurun, oturun. Biraz kendinizden bahseder misiniz? *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Adım Nowak, Polonyalıyım.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem Polakiem” to Polonyalıyım. |
+| 2 | Ne zamandır Türkiye'de yaşıyorsunuz? *(Od jak dawna mieszka Pan w Niemczech?)* | **İki yıldır burada yaşıyorum.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to iki yıldır. |
+| 3 | Mesleğiniz ne? *(A jaki ma Pan zawód?)* | **Aşçıyım.** *(Powiedz, że z zawodu jesteś kucharzem.)* | „Jestem kucharzem” to aşçıyım (końcówka -yım = „jestem”). |
+| 4 | Şimdiye kadar nerede çalıştınız? *(Gdzie Pan dotąd pracował?)* | **Beş yıl bir restoranda çalıştım.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Czas przeszły: çalıştım; „w restauracji” to restoranda. |
+| 5 | Çok güzel. Neden bizimle çalışmak istiyorsunuz? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Yemek yapmayı seviyorum ve oteliniz çok ünlü.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to yemek yapmayı seviyorum. |
+| 6 | Hafta sonları da çalışabilir misiniz? *(Czy może Pan pracować także w weekendy?)* | **Evet, sorun değil.** (dobra); złe: Hayır, asla!; Belki. Ne kadar para alırım? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Harika. Cumaya kadar size haber veririz. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Çalışma = praca (çalışma saatleri – godziny pracy), saatleri = godziny (saat), Altıdan = od szóstej (altı), ikiye = do drugiej, ikiden = od drugiej, izin = urlop; pozwolenie, Yılda = w roku, başlayabilirim = mogę zacząć (başlamak), Mart'ın = marca (Mart'ın birinde – pierwszego marca), birinde = w pierwszym (dniu), ekip = zespół, hep = zawsze, mutluyum = jestem szczęśliwy (mutlu), Ekibe = do zespołu
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Demir odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Demir podaje ci rękę: „Ekibe hoş geldiniz!” · partial: Pani Demir mówi, że da znać. Chyba dobrze poszło. · fail: Pani Demir patrzy na zegarek: „Size haber veririz.” Raczej się nie odezwie.
+
+| 1 | Sorunuz var mı? *(Czy ma Pan jeszcze pytania do nas?)* | **Evet. Çalışma saatleri nasıl?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to çalışma saatleri. |
+| 2 | Altıdan ikiye ya da ikiden ona kadar. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Kaç gün izin var?** *(Zapytaj, ile jest dni urlopu.)* | „Urlop” to izin. |
+| 3 | Yılda otuz gün. *(Trzydzieści dni w roku.)* | **Güzel. Ne zaman başlayabilirim?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | „Mogę zacząć” to başlayabilirim (-abil- = „móc”). |
+| 4 | Mart'ın birinde. Daha önce ekip içinde çalıştınız mı? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Evet, hep ekip içinde çalıştım.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | „Zawsze” to hep. |
+| 5 | Sevindim. O zaman Mart'ın birinde görüşürüz! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Çok teşekkür ederim! Çok mutluyum.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę” to çok mutluyum. |
+| 6 | Ekibe hoş geldiniz! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
