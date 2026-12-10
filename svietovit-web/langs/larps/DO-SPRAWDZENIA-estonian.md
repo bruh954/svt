@@ -617,3 +617,25 @@ Nowe słowa: ääres = przy (akna ääres = przy oknie), pagasiriiulile = na pó
 | 9 | Täpselt nii! Ja pärast seda pagasiliinile. Teie kohver tuleb lindile number neli. *(Właśnie tak! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie numer cztery.)* | **Suur aitäh! Ma võtan kohvri lindilt.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to lindilt. |
 | 10 | Kas teil on midagi deklareerida? Seda küsib toll. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Ei, mul ei ole midagi deklareerida.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to midagi: mul ei ole midagi. |
 | 11 | Siis on kõik hästi. Tere tulemast Poola ja head pulmapidu! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Tere päevast |  |
+| Do widzenia | Head aega |  |
+| Dziękuję bardzo | Suur aitäh |  |
+| Proszę (prosząc o coś) | Palun |  |
+| Nie ma za co | Pole tänu väärt |  |
+| Przepraszam | Vabandust |  |
+| Nie rozumiem | Ma ei saa aru |  |
+| Proszę powtórzyć | Palun korrake |  |
+| Ile to kosztuje? | Kui palju see maksab? |  |
+| Smacznego | Head isu |  |
+| Na zdrowie! (toast) | Terviseks! |  |
+| Miłego dnia | Ilusat päeva |  |
+| Jak się masz? | Kuidas läheb? |  |
+| Wszystko w porządku | Kõik on korras |  |
+| Nie wiem | Ma ei tea |  |
+| Do zobaczenia | Näeme |  |
+| Dobranoc | Head ööd |  |

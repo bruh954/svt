@@ -267,21 +267,43 @@ def build(cid):
     return base, units, art, plu, prt, out, errors, review
 
 
+def phrases(cid):
+    """langs/phrases/<kurs>.txt: utarte zwroty do zakładki Powtórka (po polsku | w języku kursu | uwaga)."""
+    path = os.path.join(HERE, "phrases", "%s.txt" % cid)
+    out = []
+    if not os.path.exists(path):
+        return out
+    for n, line in enumerate(open(path, encoding="utf-8"), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        p = [x.strip() for x in line.split("|")]
+        if len(p) < 2 or not p[0] or not p[1]:
+            raise SystemExit("phrases/%s.txt linia %d: oczekiwano „po polsku | w języku kursu”" % (cid, n))
+        out.append((p[0], p[1], p[2] if len(p) > 2 else ""))
+    if len({x[1] for x in out}) != len(out) or len({x[0] for x in out}) != len(out):
+        raise SystemExit("phrases/%s.txt: powtórzony zwrot" % cid)
+    return out
+
+
 def write(cid):
     base, units, art, plu, prt, larps, errors, review = build(cid)
+    phr = phrases(cid)
     if errors:
         print("\n".join(errors[:60])); print("błędów: %d (nic nie zapisano)" % len(errors)); sys.exit(1)
     block = START % cid + "UNITS += %r\n" % (units,)
     if art: block += "ARTICLES.update(%r)\n" % (art,)
     if plu: block += "PLURALS.update(%r)\n" % (plu,)
     if prt: block += "PARTS.update(%r)\n" % (prt,)
-    block += "LARPS.extend(%r)\n" % (larps,) + END
+    block += "LARPS.extend(%r)\n" % (larps,)
+    block += "PHRASES = %r\n" % (phr,) + END
     i = base.find(bulk.GRAM)
     out = (base[:i].rstrip("\n") + "\n\n" + block + base[i:]) if i >= 0 else base.rstrip("\n") + "\n\n" + block
     open(os.path.join(HERE, "content_%s.py" % cid), "w", encoding="utf-8").write(out)
     rp = os.path.join(HERE, "larps", "DO-SPRAWDZENIA-%s.md" % cid)
     open(rp, "w", encoding="utf-8").write("# Larpy (%s): do sprawdzenia przez natywnego speakera\n\nSprawdź naturalność, formę grzecznościową, pisownię i czy wyjaśnienia są prawdziwe. "
-        "Wszystko napisane z głowy przez AI. Poprawki wpisz w tabelę albo komentarzem.\n" % cid + "".join(review))
+        "Wszystko napisane z głowy przez AI. Poprawki wpisz w tabelę albo komentarzem.\n" % cid + "".join(review)
+        + ("\n## Utarte zwroty (zakładka Powtórka)\n\n| po polsku | zwrot | uwaga |\n|---|---|---|\n" + "".join("| %s | %s | %s |\n" % x for x in phr) if phr else ""))
     print("%s: %d larpów, %d poziomów, %d słów; raport: %s" % (cid, len(larps), sum(len(l["levels"]) for l in larps), sum(len(u["words"]) for u in units), rp))
 
 

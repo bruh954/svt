@@ -618,3 +618,25 @@ Nowe słowa: palube = pokładzie (miejscownik od paluba), Vaše = Pana (vaše), 
 | 9 | Presne tak! A potom k pásu na batožinu. Váš kufor príde na páse štyri. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Ďakujem! Zoberiem kufor z pásu.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Ďakujem! Z pásu zoberiem kufor. |  |
 | 10 | Dobre. Máte niečo na preclenie? Na to sa pýta colník. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Nie, nemám nič na preclenie.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Nie, nič na preclenie nemám. |  |
 | 11 | Potom je všetko v poriadku. Vitajte v Poľsku a pekne sa zabávajte na svadbe! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Dobrý deň |  |
+| Do widzenia | Dovidenia |  |
+| Dziękuję bardzo | Ďakujem veľmi pekne |  |
+| Proszę (prosząc o coś) | Prosím |  |
+| Nie ma za co | Niet za čo |  |
+| Przepraszam | Prepáčte |  |
+| Nie rozumiem | Nerozumiem |  |
+| Proszę powtórzyć | Môžete to zopakovať? |  |
+| Ile to kosztuje? | Koľko to stojí? |  |
+| Smacznego | Dobrú chuť |  |
+| Na zdrowie! (toast) | Na zdravie! |  |
+| Miłego dnia | Pekný deň |  |
+| Jak się masz? | Ako sa máš? |  |
+| Wszystko w porządku | Všetko v poriadku |  |
+| Nie wiem | Neviem |  |
+| Do zobaczenia | Uvidíme sa |  |
+| Dobranoc | Dobrú noc |  |

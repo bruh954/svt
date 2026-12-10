@@ -617,3 +617,25 @@ Nowe słowa: pokładzie = board, deck (locative: na pokładzie = on board), pó�
 | 9 | Dokładnie! A potem po bagaż. Pana walizka przyjedzie na taśmie numer cztery. *(Exactly! And then for the luggage. Your suitcase will come on belt number four.)* | **Bardzo dziękuję! Zdejmę walizkę z taśmy.** *(Thank her and say that you will take the suitcase off the belt.)* · warianty: Dziękuję! Wezmę walizkę z taśmy. | „Z taśmy” means “from the belt” (z + genitive). |
 | 10 | Czy ma pan coś do oclenia? O to zapyta cło. *(Do you have anything to declare? Customs will ask that.)* | **Nie, nie mam nic do oclenia.** *(Say that you have nothing to declare.)* | „Nic” means “nothing”. |
 | 11 | Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na weselu! *(Then everything is fine. Welcome to Poland and enjoy the wedding!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Good morning / Hello | Dzień dobry |  |
+| Goodbye | Do widzenia |  |
+| Thank you very much | Dziękuję bardzo |  |
+| Please | Proszę |  |
+| You're welcome | Nie ma za co |  |
+| Sorry / Excuse me | Przepraszam |  |
+| I don't understand | Nie rozumiem |  |
+| Could you say that again? | Czy może Pan powtórzyć? | To a woman: Czy może Pani powtórzyć? |
+| How much is it? | Ile to kosztuje? |  |
+| Enjoy your meal | Smacznego |  |
+| Cheers! | Na zdrowie! |  |
+| Have a nice day | Miłego dnia |  |
+| How are you? | Jak się masz? |  |
+| Everything's fine | Wszystko w porządku |  |
+| I don't know | Nie wiem |  |
+| See you | Do zobaczenia |  |
+| Good night | Dobranoc |  |

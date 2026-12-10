@@ -617,3 +617,25 @@ Nowe słowa: fedélzeten = na pokładzie (fedélzet + -en), helye = Pana(i) miej
 | 9 | Pontosan! Utána a poggyászkiadóhoz. A bőröndje a négyes szalagon érkezik. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Köszönöm szépen! Leveszem a bőröndömet a szalagról.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Zdejmuję” to leveszem, a „z taśmy” to a szalagról (końcówka -ról: „z”). |
 | 10 | Van elvámolnivalója? Erről a vám kérdez. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Nem, nincs elvámolnivalóm.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic do oclenia” to nincs elvámolnivalóm. |
 | 11 | Akkor minden rendben. Üdvözöljük Lengyelországban, és jó mulatást az esküvőn! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Jó napot |  |
+| Do widzenia | Viszontlátásra |  |
+| Dziękuję bardzo | Köszönöm szépen |  |
+| Proszę (prosząc o coś) | Kérem |  |
+| Nie ma za co | Szívesen |  |
+| Przepraszam | Elnézést |  |
+| Nie rozumiem | Nem értem |  |
+| Proszę powtórzyć | Megismételné? |  |
+| Ile to kosztuje? | Mennyibe kerül? |  |
+| Smacznego | Jó étvágyat |  |
+| Na zdrowie! (toast) | Egészségedre! |  |
+| Miłego dnia | Szép napot |  |
+| Jak się masz? | Hogy vagy? |  |
+| Wszystko w porządku | Minden rendben |  |
+| Nie wiem | Nem tudom |  |
+| Do zobaczenia | Viszlát |  |
+| Dobranoc | Jó éjszakát |  |

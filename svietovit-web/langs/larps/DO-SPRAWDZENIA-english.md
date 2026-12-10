@@ -617,3 +617,25 @@ Nowe słowa: fasten = zapiąć, fastening = zapinający; I am fastening = zapina
 | 9 | Exactly! And after that to baggage reclaim. Your suitcase comes on belt four. *(Dokładnie! A potem do odbioru bagażu. Pana walizka przyjedzie na taśmie czwartej.)* | **Thank you very much! I will take the suitcase from the belt.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Thank you! I take my suitcase from the belt. | „Z taśmy” to from the belt. |
 | 10 | Do you have anything to declare? Customs will ask that. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, I have nothing to declare.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to nothing: nothing to declare. |
 | 11 | Then everything is fine. Welcome to Poland and enjoy the wedding! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Hello |  |
+| Do widzenia | Goodbye |  |
+| Dziękuję bardzo | Thank you very much |  |
+| Proszę (prosząc o coś) | Please |  |
+| Nie ma za co | You're welcome |  |
+| Przepraszam | Sorry |  |
+| Nie rozumiem | I don't understand |  |
+| Proszę powtórzyć | Could you say that again? |  |
+| Ile to kosztuje? | How much is it? |  |
+| Smacznego | Enjoy your meal |  |
+| Na zdrowie! (toast) | Cheers! |  |
+| Miłego dnia | Have a nice day |  |
+| Jak się masz? | How are you? |  |
+| Wszystko w porządku | Everything's fine |  |
+| Nie wiem | I don't know |  |
+| Do zobaczenia | See you |  |
+| Dobranoc | Good night |  |

@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Καλημέρα
+Do widzenia | Αντίο σας
+Dziękuję bardzo | Ευχαριστώ πολύ
+Proszę (prosząc o coś) | Παρακαλώ
+Nie ma za co | Τίποτα
+Przepraszam | Συγγνώμη
+Nie rozumiem | Δεν καταλαβαίνω
+Proszę powtórzyć | Μπορείτε να το επαναλάβετε;
+Ile to kosztuje? | Πόσο κάνει;
+Smacznego | Καλή όρεξη
+Na zdrowie! (toast) | Στην υγειά μας!
+Miłego dnia | Καλή σας μέρα
+Jak się masz? | Τι κάνεις;
+Wszystko w porządku | Όλα καλά
+Nie wiem | Δεν ξέρω
+Do zobaczenia | Τα λέμε
+Dobranoc | Καληνύχτα

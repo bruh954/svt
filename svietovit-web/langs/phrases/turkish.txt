@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Merhaba
+Do widzenia | Hoşça kalın
+Dziękuję bardzo | Çok teşekkür ederim
+Proszę (prosząc o coś) | Lütfen
+Nie ma za co | Rica ederim
+Przepraszam | Özür dilerim
+Nie rozumiem | Anlamıyorum
+Proszę powtórzyć | Tekrar eder misiniz?
+Ile to kosztuje? | Bu ne kadar?
+Smacznego | Afiyet olsun
+Na zdrowie! (toast) | Şerefe!
+Miłego dnia | İyi günler
+Jak się masz? | Nasılsın?
+Wszystko w porządku | Her şey yolunda
+Nie wiem | Bilmiyorum
+Do zobaczenia | Görüşürüz
+Dobranoc | İyi geceler

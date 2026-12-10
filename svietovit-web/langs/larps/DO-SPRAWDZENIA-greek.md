@@ -615,3 +615,25 @@ Nowe słowa: αεροσκάφος = samolot, ντουλάπι = schowek; szafka,
 | 9 | Ακριβώς! Και μετά στον ιμάντα αποσκευών. Η βαλίτσα σας θα έρθει στον ιμάντα τέσσερα. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Ευχαριστώ πολύ! Παίρνω τη βαλίτσα από τον ιμάντα.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to από τον ιμάντα. |
 | 10 | Έχετε κάτι να δηλώσετε; Αυτό ρωτάει το τελωνείο. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Όχι, δεν έχω τίποτα να δηλώσω.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to τίποτα: δεν έχω τίποτα. |
 | 11 | Τότε όλα είναι εντάξει. Καλώς ήρθατε στην Πολωνία και καλή διασκέδαση στον γάμο! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Καλημέρα |  |
+| Do widzenia | Αντίο σας |  |
+| Dziękuję bardzo | Ευχαριστώ πολύ |  |
+| Proszę (prosząc o coś) | Παρακαλώ |  |
+| Nie ma za co | Τίποτα |  |
+| Przepraszam | Συγγνώμη |  |
+| Nie rozumiem | Δεν καταλαβαίνω |  |
+| Proszę powtórzyć | Μπορείτε να το επαναλάβετε; |  |
+| Ile to kosztuje? | Πόσο κάνει; |  |
+| Smacznego | Καλή όρεξη |  |
+| Na zdrowie! (toast) | Στην υγειά μας! |  |
+| Miłego dnia | Καλή σας μέρα |  |
+| Jak się masz? | Τι κάνεις; |  |
+| Wszystko w porządku | Όλα καλά |  |
+| Nie wiem | Δεν ξέρω |  |
+| Do zobaczenia | Τα λέμε |  |
+| Dobranoc | Καληνύχτα |  |

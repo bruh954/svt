@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Hyvää päivää
+Do widzenia | Näkemiin
+Dziękuję bardzo | Kiitos paljon
+Proszę (podając coś) | Ole hyvä | Prosząc o coś, Fin mówi zwykle „kiitos” na końcu: Kahvi, kiitos.
+Nie ma za co | Ei kestä
+Przepraszam | Anteeksi
+Nie rozumiem | En ymmärrä
+Proszę powtórzyć | Voitko toistaa?
+Ile to kosztuje? | Paljonko tämä maksaa?
+Smacznego | Hyvää ruokahalua
+Na zdrowie! (toast) | Kippis!
+Miłego dnia | Hyvää päivänjatkoa
+Jak się masz? | Mitä kuuluu?
+Wszystko w porządku | Kaikki hyvin
+Nie wiem | En tiedä
+Do zobaczenia | Nähdään
+Dobranoc | Hyvää yötä

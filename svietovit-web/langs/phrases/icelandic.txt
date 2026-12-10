@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Góðan dag
+Do widzenia | Bless
+Dziękuję bardzo | Takk kærlega
+Proszę (podając coś) | Gjörðu svo vel
+Nie ma za co | Ekkert að þakka
+Przepraszam | Fyrirgefðu
+Nie rozumiem | Ég skil ekki
+Proszę powtórzyć | Geturðu endurtekið þetta?
+Ile to kosztuje? | Hvað kostar þetta?
+Smacznego | Verði þér að góðu
+Na zdrowie! (toast) | Skál!
+Miłego dnia | Eigðu góðan dag
+Jak się masz? | Hvað segirðu?
+Wszystko w porządku | Allt í lagi
+Nie wiem | Ég veit það ekki
+Do zobaczenia | Sjáumst
+Dobranoc | Góða nótt

@@ -617,3 +617,25 @@ Nowe słowa: accanto = obok (accanto al finestrino = przy oknie), cappelliera = 
 | 9 | Esatto! E poi al nastro dei bagagli. La sua valigia arriva sul nastro quattro. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Grazie mille! Prendo la valigia dal nastro.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Grazie! Prendo la mia valigia dal nastro. | „Zdejmuję” to w tym zdaniu prendo, a „z taśmy” to dal nastro. |
 | 10 | Ha qualcosa da dichiarare? Lo chiede la dogana. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, non ho niente da dichiarare.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: No, niente da dichiarare. | „Nic” to niente: niente da dichiarare. |
 | 11 | Allora va tutto bene. Benvenuto in Polonia e buon matrimonio! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Buongiorno |  |
+| Do widzenia | Arrivederci |  |
+| Dziękuję bardzo | Grazie mille |  |
+| Proszę (prosząc o coś) | Per favore |  |
+| Nie ma za co | Prego |  |
+| Przepraszam | Mi scusi |  |
+| Nie rozumiem | Non capisco |  |
+| Proszę powtórzyć | Può ripetere? |  |
+| Ile to kosztuje? | Quanto costa? |  |
+| Smacznego | Buon appetito |  |
+| Na zdrowie! (toast) | Salute! |  |
+| Miłego dnia | Buona giornata |  |
+| Jak się masz? | Come stai? |  |
+| Wszystko w porządku | Tutto bene |  |
+| Nie wiem | Non lo so |  |
+| Do zobaczenia | A presto |  |
+| Dobranoc | Buonanotte |  |

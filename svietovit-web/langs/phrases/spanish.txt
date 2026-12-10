@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Buenos días
+Do widzenia | Adiós
+Dziękuję bardzo | Muchas gracias
+Proszę (prosząc o coś) | Por favor
+Nie ma za co | De nada
+Przepraszam | Perdón
+Nie rozumiem | No entiendo
+Proszę powtórzyć | ¿Puede repetir?
+Ile to kosztuje? | ¿Cuánto cuesta?
+Smacznego | ¡Buen provecho!
+Na zdrowie! (toast) | ¡Salud!
+Miłego dnia | Que tenga un buen día
+Jak się masz? | ¿Qué tal?
+Wszystko w porządku | Todo bien
+Nie wiem | No sé
+Do zobaczenia | Hasta pronto
+Dobranoc | Buenas noches

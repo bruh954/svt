@@ -539,11 +539,21 @@ def start(kind, unit=None):
         sess = E.Session(exs, "practice", None, hearts=False)
         _cur["session"], _cur["kind"] = sess, kind
         return len(exs)
+    if kind == "review":
+        exs = _review_exs(rng)
+        if not exs:
+            return 0
+        sess = E.Session(exs, "practice", None, hearts=False)
+        _cur["session"], _cur["kind"] = sess, kind
+        return len(exs)
     if kind == "lesson":
         exs = E.make_lesson(st, int(unit), audio=True, rng=rng) if _is_hanzi() else E.make_lesson(st, int(unit), rng)
-        sess = E.Session(exs, "lesson", int(unit), hearts=True)
+        _add_judges(exs, rng, 1, upto=int(unit))
+        sess = E.Session(exs, "lesson", int(unit), hearts=False)
     elif kind == "practice":
         exs = E.make_practice(st, audio=True, rng=rng) if _is_hanzi() else E.make_practice(st, rng)
+        if exs:
+            _add_judges(exs, rng, 2)
         sess = E.Session(exs, "practice", None, hearts=False)
     else:
         if _is_hanzi():
@@ -581,10 +591,14 @@ def _render(ex):
         out["audio"] = ex.get("audio")
     elif t == "insight":
         out.update(text=ex["text"])
+    elif t == "phrase":
+        out.update(form=ex["form"], meaning=ex["meaning"], note=ex.get("note"))
     elif t == "choice":
         out.update(mode=ex["mode"], prompt=ex.get("prompt"), prompt_sub=ex.get("prompt_sub"),
                    options=ex["options"], option_subs=ex.get("option_subs"), audio=ex.get("audio"),
                    autoplay=bool(ex.get("autoplay")))
+        if ex["mode"] == "judge":
+            out["sentence_sub"] = ex.get("meaning")
         if ex["mode"] == "sentence":
             toks = ex.get("words") or []
             if toks and not _is_hanzi():
@@ -641,11 +655,13 @@ def _check_raw(payload_json):
     t = ex["type"]
     why, ok = None, None
     solution = ex.get("solution")
-    if t in ("intro", "insight"):
+    if t in ("intro", "insight", "phrase"):
         return json.dumps({"ok": None})
     if t == "choice":
         ok = p.get("value") == ex["answer"]
         why = None if ok else ex.get("why")
+        if ok and ex.get("mode") == "judge" and ex.get("why"):
+            note = ex["why"]
     elif t == "tone":
         ok = int(p.get("value")) == int(ex["answer"])
         return json.dumps({"ok": ok, "solution": solution, "answer_tone": int(ex["answer"])}, ensure_ascii=False)
@@ -715,7 +731,7 @@ def _note_errors(ok):
     try:
         s, st, E = _cur["session"], _cur["state"], _cur["E"]
         ex = s.current
-        if ex["type"] in ("intro", "insight"):
+        if ex["type"] in ("intro", "insight", "phrase") or ex.get("_rp") is not None:
             return
         rec = st.data.setdefault("unit_err", {})
         for u in _ex_units(ex, s):
@@ -788,7 +804,9 @@ def advance(ok):
     s, st = _cur["session"], _cur["state"]
     ex = s.current
     ok = None if ok in (None, "null") else (ok is True or ok == "1")
-    graded = ex["type"] not in ("intro", "insight")
+    graded = ex["type"] not in ("intro", "insight", "phrase")
+    if graded and _cur.get("kind") == "review" and not ex.get("_retry"):
+        _review_mark(ex, bool(ok))
     if graded and ok is False and s.use_hearts:
         st.lose_heart()
     milestone = s.answer(None if not graded else bool(ok))
@@ -828,6 +846,289 @@ def abandon():
     _cur["session"] = None
     return True
 
+
+
+# ---------------------------------------------------------------------------
+# Powtórka ze słówek (codzienna, z limitem) i ćwiczenie „Które brzmi dobrze?”
+# ---------------------------------------------------------------------------
+REVIEW_DAYS = [1, 2, 4, 8, 16, 32, 64, 128, 256]   # odstęp po kolejnych dobrych odpowiedziach (dni)
+REVIEW_LIMITS = [10, 20, 30, 50, 100]
+REVIEW_CHUNK = 15                                   # tyle powtórek w jednej serii
+NEW_PHRASES_PER_DAY = 2
+DAY = 86400.0
+
+
+def review_supported():
+    E = _cur["E"]
+    return (not _is_hanzi()) and hasattr(E, "Gen") and hasattr(E.Gen, "meaning") and hasattr(E.Gen, "form") \
+        and _cur.get("cid") in NEW
+
+
+def _phrases():
+    C = _cur["C"]
+    ph = getattr(C, "PHRASES", None)
+    if ph is None and _cur.get("cid") == "serbian":       # cyrylica: zwroty z wersji łacińskiej
+        try:
+            ph = [(a, _sr_cyr(b), c) for a, b, c in getattr(_load("serbian", _cur["lang"])[1], "PHRASES", [])]
+        except Exception:
+            ph = []
+    return list(ph or [])
+
+
+def _rv():
+    """Stan powtórek w zapisie kursu: słowa (w), zwroty (p), licznik dnia."""
+    st = _cur["state"]
+    rv = st.data.setdefault("review", {})
+    rv.setdefault("w", {}); rv.setdefault("p", {}); rv.setdefault("limit", 20); rv.setdefault("off", [])
+    day = st.today().isoformat()
+    if rv.get("day") != day:
+        rv.update(day=day, n=0, newp=0)
+    return rv
+
+
+def _review_sync():
+    """Słowa poznane w lekcjach i larpach trafiają do powtórek (pierwsza powtórka następnego dnia)."""
+    E, st = _cur["E"], _cur["state"]
+    rv = _rv()
+    off = set(rv["off"])
+    for h, w in st.data.get("words", {}).items():
+        if h in rv["w"] or h in off or h not in E.WORDS or E.WORDS[h].get("letter"):
+            continue
+        rv["w"][h] = {"b": 0, "due": _day_start(w.get("last", st.now())) + DAY}
+    return rv
+
+
+def _day_start(ts):
+    return ts - (ts % DAY)      # czas jest już przesunięty do strefy ucznia (_now)
+
+
+def _due_lists():
+    st = _cur["state"]
+    rv = _review_sync()
+    end = st.now() - (st.now() % DAY) + DAY            # do końca dzisiejszego dnia
+    off = set(rv["off"])
+    words = sorted([h for h, r in rv["w"].items() if r["due"] < end and h not in off], key=lambda h: (rv["w"][h]["due"], rv["w"][h]["b"]))
+    phr = sorted([k for k, r in rv["p"].items() if r["due"] < end], key=lambda k: rv["p"][k]["due"])
+    return rv, words, phr
+
+
+def review_info():
+    """Dane zakładki Powtórka."""
+    if not review_supported():
+        return json.dumps({"supported": False})
+    E, st = _cur["E"], _cur["state"]
+    rv, words, phr = _due_lists()
+    ph = _phrases()
+    new_left = 0 if not ph else min(NEW_PHRASES_PER_DAY - rv["newp"], len(ph) - len(rv["p"]))
+    now = st.now()
+    lst = []
+    for h, r in sorted(rv["w"].items(), key=lambda x: x[1]["due"]):
+        w = E.WORDS.get(h)
+        if not w:
+            continue
+        lst.append({"id": h, "form": _word_view(h).get("form", w["form"]), "meaning": w["pl"], "box": r["b"],
+                    "days": max(0, int((r["due"] - (now - now % DAY)) // DAY)), "off": h in rv["off"]})
+    for k, r in rv["p"].items():
+        i = int(k)
+        if i < len(ph):
+            lst.append({"id": "ph:" + k, "form": ph[i][1], "meaning": ph[i][0], "box": r["b"], "phrase": True,
+                        "days": max(0, int((r["due"] - (now - now % DAY)) // DAY)), "off": False})
+    lst.sort(key=lambda x: (x["off"], x["days"], x["box"]))
+    st.save()
+    return json.dumps({"supported": True, "due": len(words), "due_phrases": len(phr), "new_phrases": max(0, new_left),
+                       "done": rv["n"], "limit": rv["limit"], "limits": REVIEW_LIMITS,
+                       "left": max(0, rv["limit"] - rv["n"]), "items": lst[:600], "total": len(lst),
+                       "phrases_total": len(ph)}, ensure_ascii=False)
+
+
+def set_review_limit(n):
+    rv = _rv()
+    rv["limit"] = max(1, min(500, int(n)))
+    _cur["state"].save()
+    return True
+
+
+def review_exclude(h, on=True):
+    """Jak „nie chcę się tego uczyć”: słowo znika z powtórek (można przywrócić)."""
+    rv = _rv()
+    on = on is True or on in ("1", "true")
+    if on and h not in rv["off"]:
+        rv["off"].append(h)
+    if not on and h in rv["off"]:
+        rv["off"].remove(h)
+    _cur["state"].save()
+    return True
+
+
+def _review_exs(rng):
+    E, st = _cur["E"], _cur["state"]
+    rv, words, phr = _due_lists()
+    left = max(0, rv["limit"] - rv["n"])
+    ph = _phrases()
+    take = min(REVIEW_CHUNK, left)
+    items = [("p", k) for k in phr][:max(0, take // 3)]
+    items += [("w", h) for h in words][:take - len(items)]
+    if len(items) < take:
+        items += [("p", k) for k in phr if ("p", k) not in items][:take - len(items)]
+    newp = []
+    if ph and left > len(items):
+        for i in range(len(ph)):
+            if len(newp) >= NEW_PHRASES_PER_DAY - rv["newp"]:
+                break
+            if str(i) not in rv["p"]:
+                newp.append(i)
+    known = [h for h in st.learned_words() if not E.WORDS[h].get("letter")]
+    gen = E.Gen(known, rng)
+    notype = set(getattr(_cur["C"], "NOTYPE", ()) or ())
+    exs = []
+    for kind, key in items:
+        try:
+            if kind == "w":
+                b = rv["w"][key]["b"]
+                r = rng.random()
+                if b >= 4 and r < 0.35 and key not in notype and E.WORDS[key].get("form"):
+                    ex = gen.typing(key)
+                elif b >= 2 and r < 0.75:
+                    ex = gen.form(key, known)
+                else:
+                    ex = gen.meaning(key, known)
+                ex["_rv"] = key
+            else:
+                ex = _phrase_ex(int(key), rv["p"][key]["b"] >= 3, rng)
+                ex["_rp"] = key
+            exs.append(ex)
+        except Exception:
+            continue
+    rng.shuffle(exs)
+    intro = []
+    for i in newp:
+        p = ph[i]
+        intro.append({"type": "phrase", "title": "Nowy zwrot" if _cur["lang"] == "pl" else "New phrase", "form": p[1], "meaning": p[0], "note": p[2] or None})
+        ex = _phrase_ex(i, False, rng)
+        ex["_rp"] = str(i); ex["_newp"] = True
+        intro.append(ex)
+    if not exs and not intro:
+        return []
+    exs = intro + exs
+    _add_judges(exs, rng, 2)
+    return exs
+
+
+def _phrase_ex(i, reverse, rng):
+    ph = _phrases()
+    p = ph[i]
+    others = [x for j, x in enumerate(ph) if j != i]
+    rng.shuffle(others)
+    others = others[:3]
+    pl = _cur["lang"] == "pl"
+    if reverse:      # po polsku -> zwrot
+        opts = [p[1]] + [o[1] for o in others]; rng.shuffle(opts)
+        return {"type": "choice", "mode": "form", "title": "Jak to powiesz?" if pl else "How do you say it?",
+                "prompt": p[0], "options": opts, "answer": p[1], "solution": p[1], "why": p[2] or None}
+    opts = [p[0]] + [o[0] for o in others]; rng.shuffle(opts)
+    return {"type": "choice", "mode": "meaning", "title": "Co znaczy ten zwrot?" if pl else "What does it mean?",
+            "prompt": p[1], "options": opts, "answer": p[0], "solution": p[1] + ": " + p[0], "why": p[2] or None}
+
+
+def _review_mark(ex, ok):
+    """Pierwsza odpowiedź na pozycję z powtórki: przesuwa termin następnej powtórki (jak pudełka w fiszkach)."""
+    st = _cur["state"]
+    rv = _rv()
+    key, tab = (ex.get("_rv"), "w") if ex.get("_rv") else (ex.get("_rp"), "p")
+    if key is None:
+        return
+    r = rv[tab].setdefault(key, {"b": 0, "due": st.now()})
+    if ok:
+        r["b"] = min(len(REVIEW_DAYS), r["b"] + 1)
+        r["due"] = st.now() + REVIEW_DAYS[r["b"] - 1] * DAY
+    else:
+        r["b"] = max(0, r["b"] - 2)
+        r["due"] = st.now() + DAY
+    if ex.get("_newp"):
+        rv["newp"] += 1
+        r["due"] = st.now() + DAY
+    else:
+        rv["n"] += 1
+
+
+def _sim(a, b):
+    import difflib
+    a, b = a.lower(), b.lower()
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
+def _judge_pool(upto=None):
+    """Pary (zdanie dobre, zdanie z błędem, znaczenie, wyjaśnienie) z pułapek w zdaniach i z ćwiczeń końcówek."""
+    E, st = _cur["E"], _cur["state"]
+    key = (_cur.get("cid"), _cur.get("lang"), id(E))
+    cache = _cur.setdefault("_judge", {})
+    if key not in cache:
+        out = []
+        P = set(_punct())
+        for ui, u in enumerate(E.UNITS):
+            for sent in u.get("sentences", []):
+                if len(sent) < 3 or not sent[2]:
+                    continue
+                toks, pl, traps = list(sent[0]), sent[1], sent[2]
+                for trap, why in traps.items():
+                    if trap in toks:
+                        continue
+                    import re as _re
+                    named = {x.lower() for x in _re.findall(r"[^\W\d_]+", why or "")}
+                    cands = [i for i, t in enumerate(toks) if t not in P and t.lower() in named and t.lower() != trap.lower()]
+                    if not cands:      # wyjaśnienie nie nazywa poprawnego słowa: tylko bardzo podobna forma
+                        cands = [i for i, t in enumerate(toks) if t not in P and _sim(t, trap) >= 0.6 and t[:1].lower() == trap[:1].lower()]
+                    if not cands:
+                        continue
+                    bi = max(cands, key=lambda i: _sim(toks[i], trap))
+                    if any(len(t) >= 4 and t.lower() in trap.lower() for j, t in enumerate(toks) if j != bi):
+                        continue           # pułapka zastępuje kilka słów naraz (beautifuler = more beautiful): pomijamy
+                    bad = list(toks); bad[bi] = trap
+                    if bi == 0 and toks[0][:1].isupper():
+                        bad[0] = trap[:1].upper() + trap[1:]
+                    out.append((ui, _larp_disp(toks), _larp_disp(bad), pl, why))
+        uidx = {u["id"]: i for i, u in enumerate(E.UNITS)}
+        for e in getattr(E, "ENDINGS", []) or []:
+            try:
+                before, stem, end, after, opts, cue, why, uid = e
+            except ValueError:
+                continue
+            good = before + stem + end + after
+            for o in opts:
+                if o != end:
+                    out.append((uidx.get(uid, 0), _cap(good), _cap(before + stem + o + after), cue, why))
+        seen = set()
+        cache[key] = [x for x in out if x[1] != x[2] and not (x[1], x[2]) in seen and not seen.add((x[1], x[2]))]
+    pool = cache[key]
+    if upto is None:
+        learned = [E.WORDS[h]["unit"] for h in st.learned_words() if h in E.WORDS and isinstance(E.WORDS[h].get("unit"), int)]
+        upto = max(learned) if learned else -1
+    return [x for x in pool if x[0] <= upto]
+
+
+def _cap(s):
+    if getattr(_cur["E"], "CAP_FIRST", True) and s[:1].islower():
+        return s[:1].upper() + s[1:]
+    return s
+
+
+def _add_judges(exs, rng, n, upto=None):
+    """Dokłada n ćwiczeń „Które zdanie jest poprawne?” (wyczucie poprawności) w losowe miejsca serii."""
+    try:
+        pool = _judge_pool(upto)
+    except Exception:
+        return exs
+    if not pool:
+        return exs
+    pl = _cur["lang"] == "pl"
+    n = min(n, max(1, len(pool) // 6))           # mała pula: rzadziej, żeby te same zdania nie wracały co chwilę
+    for ui, good, bad, meaning, why in rng.sample(pool, min(n, len(pool))):
+        opts = [good, bad]; rng.shuffle(opts)
+        ex = {"type": "choice", "mode": "judge", "title": "Które zdanie jest poprawne?" if pl else "Which sentence is right?",
+              "prompt": None, "meaning": meaning, "options": opts, "answer": good, "solution": good, "why": why}
+        k = rng.randint(min(2, len(exs)), len(exs))
+        exs.insert(k, ex)
+    return exs
 
 # ---------------------------------------------------------------------------
 # Rozmowy
@@ -1001,11 +1302,21 @@ def _larp_plain(text):
     return "".join(c for c in unicodedata.normalize("NFD", text.lower()) if unicodedata.category(c) != "Mn")
 
 
+def _pl_alt(cfg, key):
+    """Dwa inne tłumaczenia kwestii z tej sceny: uczeń najpierw zgaduje znaczenie, potem widzi odpowiedź."""
+    mine = cfg["nodes"][key].get("pl")
+    if not mine:
+        return []
+    alts = list(dict.fromkeys(m.get("pl") for k, m in cfg["nodes"].items() if k != key and m.get("pl") and m.get("pl") != mine and not m.get("end")))
+    random.shuffle(alts)
+    return alts[:2]
+
+
 def _larp_node(lp, key):
     cfg = _larp["cfg"]
     n = cfg["nodes"][key]
     out = {"key": key, "bot_text": _larp_disp(n["bot"]), "bot_sub": _sent_sub(n["bot"]), "pl": n.get("pl"),
-           "deadly": bool(n.get("deadly")), "note": n.get("note"), "who": n.get("who")}
+           "deadly": bool(n.get("deadly")), "note": n.get("note"), "who": n.get("who"), "pl_alt": _pl_alt(cfg, key)}
     if n.get("unit") and key not in _larp["rounds"]:
         out["lesson"] = True            # najpierw seria ćwiczeń z tematu tej kwestii
     if n.get("end"):

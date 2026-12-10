@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Dobrý den
+Do widzenia | Na shledanou
+Dziękuję bardzo | Děkuju moc
+Proszę (prosząc o coś) | Prosím
+Nie ma za co | Není zač
+Przepraszam | Promiňte
+Nie rozumiem | Nerozumím
+Proszę powtórzyć | Můžete to zopakovat?
+Ile to kosztuje? | Kolik to stojí?
+Smacznego | Dobrou chuť
+Na zdrowie! (toast) | Na zdraví!
+Miłego dnia | Hezký den
+Jak się masz? | Jak se máš?
+Wszystko w porządku | Všechno v pořádku
+Nie wiem | Nevím
+Do zobaczenia | Uvidíme se
+Dobranoc | Dobrou noc

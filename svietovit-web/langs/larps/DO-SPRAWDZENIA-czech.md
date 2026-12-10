@@ -618,3 +618,25 @@ Nowe słowa: palubě = pokładzie (miejscownik od paluba), nahoru = do góry, p�
 | 9 | Přesně tak! A potom k pásu na zavazadla. Váš kufr přijede na pásu čtyři. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Děkuji! Vezmu kufr z pásu.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Děkuji! Z pásu vezmu kufr. |  |
 | 10 | Dobře. Máte něco k proclení? Na to se ptá celník. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Ne, nemám nic k proclení.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Ne, nic k proclení nemám. |  |
 | 11 | Pak je všechno v pořádku. Vítejte v Polsku a hezkou zábavu na svatbě! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Dobrý den |  |
+| Do widzenia | Na shledanou |  |
+| Dziękuję bardzo | Děkuju moc |  |
+| Proszę (prosząc o coś) | Prosím |  |
+| Nie ma za co | Není zač |  |
+| Przepraszam | Promiňte |  |
+| Nie rozumiem | Nerozumím |  |
+| Proszę powtórzyć | Můžete to zopakovat? |  |
+| Ile to kosztuje? | Kolik to stojí? |  |
+| Smacznego | Dobrou chuť |  |
+| Na zdrowie! (toast) | Na zdraví! |  |
+| Miłego dnia | Hezký den |  |
+| Jak się masz? | Jak se máš? |  |
+| Wszystko w porządku | Všechno v pořádku |  |
+| Nie wiem | Nevím |  |
+| Do zobaczenia | Uvidíme se |  |
+| Dobranoc | Dobrou noc |  |

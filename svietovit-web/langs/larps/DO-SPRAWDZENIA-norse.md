@@ -626,3 +626,14 @@ Nowe słowa: Haldit = trzymajcie (halda), reipit = lina (z rodzajnikiem), siglum
 | 8 | Rétt! Ok þá til kistunnar. Kista þín stendr við bryggju fjǫgur. *(Dokładnie! A potem do kufra. Pana kufer stoi przy keji czwartej.)* | **Þakka þér! Ek tek kistuna af bryggju.** *(Podziękuj i powiedz, że zabierasz kufer z keji.)* | „Zabieram” to ek tek, a „z keji” to af bryggju. |
 | 9 | Hefir þú nǫkkut at tolla? Þat spyrr tollr. *(Czy ma Pan coś do oclenia? O to zapyta poborca.)* | **Nei, ek hefi ekkert at tolla.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to ekkert: ekkert at tolla. |
 | 10 | Þá er allt gott. Velkominn til Nóregs ok mikil skemmtun í brúðlaupinu! *(Wtedy wszystko w porządku. Witamy w Norwegii i dobrej zabawy na weselu!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry (powitanie) | Heill ok sæll | Do kobiety: Heil ok sæl. |
+| Do widzenia | Far vel |  |
+| Dziękuję | Hafðu þǫkk |  |
+| Nie rozumiem | Ek skil eigi |  |
+| Nie wiem | Ek veit eigi |  |
+| Na zdrowie! (toast) | Ves heill! |  |

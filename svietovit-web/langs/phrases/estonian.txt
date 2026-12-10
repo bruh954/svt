@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Tere päevast
+Do widzenia | Head aega
+Dziękuję bardzo | Suur aitäh
+Proszę (prosząc o coś) | Palun
+Nie ma za co | Pole tänu väärt
+Przepraszam | Vabandust
+Nie rozumiem | Ma ei saa aru
+Proszę powtórzyć | Palun korrake
+Ile to kosztuje? | Kui palju see maksab?
+Smacznego | Head isu
+Na zdrowie! (toast) | Terviseks!
+Miłego dnia | Ilusat päeva
+Jak się masz? | Kuidas läheb?
+Wszystko w porządku | Kõik on korras
+Nie wiem | Ma ei tea
+Do zobaczenia | Näeme
+Dobranoc | Head ööd

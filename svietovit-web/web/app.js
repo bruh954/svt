@@ -40,7 +40,7 @@ const TX = {
     accuracy: "trafność", combo: "z rzędu", streak_days: "Seria: %d dni!", crown_up: "Nowa korona!", unlocked: "Odblokowano dział",
     chat_unlocked: "Odblokowano rozmowę", back_home: "Wróć", chat_done: "Rozmowa ukończona!", back_chats: "Wróć do rozmów", back_larps: "Wróć do larpów",
     again: "Jeszcze raz", tap_tr: "Dotknij wiadomości, żeby zobaczyć tłumaczenie.", pick_answer: "Wybierz odpowiedź", say: "Powiedz:",
-    send: "Wyślij", practice_t: "Powtórka", practice_d: "Mieszane ćwiczenia ze słów, które już znasz. Odzyskujesz serce.",
+    send: "Wyślij", practice_t: "Mieszane ćwiczenia", rv_t: "Codzienna powtórka", rv_d: "Słówka z lekcji i larpów wracają, zanim je zapomnisz: dobra odpowiedź odsuwa następną powtórkę (1, 2, 4, 8… dni), błąd ją przybliża.", rv_due: "Na dziś", rv_words: "słówek", rv_phr: "zwrotów", rv_newp: "nowe zwroty", rv_done: "Zrobione dziś", rv_go: "Powtarzaj", rv_more: "Powtarzaj dalej", rv_none: "Na dziś wszystko powtórzone. Wróć jutro.", rv_limit_reached: "Dzienny limit wyczerpany. Możesz go zwiększyć poniżej.", rv_empty: "Tu pojawią się słówka z ukończonych lekcji i larpów.", rv_limit: "Ile powtórek dziennie", rv_list: "Twoje słówka", rv_show: "Pokaż listę", rv_hide: "Schowaj listę", rv_today: "dziś", rv_in: "za %d dni", rv_in1: "jutro", rv_off: "Wyklucz", rv_on: "Przywróć", rv_off_t: "wykluczone", rv_phrase: "zwrot", practice_d: "Mieszane ćwiczenia ze słów, które już znasz, bez limitu.",
     parts: "Składa się z:", signs: "znaki", pin: "Przypnij na górze", unpin: "Odepnij", pinned: "Przypięte", all_courses: "Wszystkie kursy", weak_t: "Warto jeszcze poćwiczyć", weak_gram: "Pomyliły Ci się formy gramatyczne. W zakładce Gramatyka przećwiczysz całe odmiany.", weak_gram_btn: "Otwórz Gramatykę", weak_words: "Słówka do powtórki:", weak_sent: "Zdania z błędami wrócą w powtórce.", weak_words_btn: "Powtórka teraz", gr_peek: "Pokaż tabelę", gr_peek_hide: "Schowaj tabelę", larps_tab: "Larpy", larp_round_d: "Czas na twoją odpowiedź. Najpierw przećwicz, co powiesz (około 10 ćwiczeń).", larp_round_go: "Ćwicz",  larp_skip: "Odpowiadam od razu", larp_r_great: "Świetnie ci poszło.", larp_r_ok: "Rozmówca unosi brew, ale cię rozumie.", larp_r_bad: "Rozmówca marszczy brwi: prawie nic nie zrozumiał.", demon_warn: "Uwaga: to zdanie może wezwać demona.", demon_t: "Wezwałeś demona!", demon_d: "Zdanie okazało się zaklęciem. Demon pojawił się w środku lekcji i przerwał serię. Co zdążyłeś zrobić, zaliczone.", demon_ok: "Uciekam", larp_level: "Poziom", larp_chapter: "Rozdział", larp_next_chapter: "Rozdział", larp_reveal: "🗝 Pokaż ukryte poziomy", larp_reveal_off: "🗝 Schowaj ukryte poziomy", larp_delta_dn: "Napięcie rośnie: zaufanie spada", larp_delta_up: "Atmosfera się rozluźnia: zaufanie rośnie", larp_secret: "Odkryłeś sekret!", larp_secret_d: "Odblokował się ukryty poziom", larp_secret_lv: "Ukryty poziom", larp_brag: "Pochwal się", larp_copied: "Skopiowano. Możesz wkleić i się pochwalić.", larp_brag_t: "Odkryłem ukryty poziom «%s» w larpie «%s» (Śviętovit).", larp_perfect: "Bezbłędnie!", larp_warn: "Ostrzeżenie o treści", larp_warn_ok: "Rozumiem i chcę wejść", larp_warn_need: "Zaznacz, że rozumiesz ostrzeżenie.", larp_help: "Nie umiem odpowiedzieć: poćwiczę", larp_help_d: "Bez kary. Poćwiczysz potrzebne słowa i wrócisz do tego samego pytania.", larp_help_back: "Wracasz do pytania. Teraz powinno pójść łatwiej.", larp_help_none: "Do tej kwestii nie mam ćwiczeń. Dotknij dymka, żeby zobaczyć tłumaczenie.", larp_lv_1: "Układasz zdania z klocków", larp_lv_2: "Klocki, więcej pułapek", larp_lv_3: "Część odpowiedzi piszesz z klawiatury", larp_lv_4: "Prawie wszystko piszesz sam", larp_lv_5: "Wszystko z klawiatury, bez podpowiedzi", larp_lex_t: "Słowa na ten poziom", larp_lex_d: "Poznaj je przed wejściem do sceny. Dotknij 🔊, żeby usłyszeć.", larp_lex_go: "Wchodzę", larp_type_d: "Wpisz odpowiedź z klawiatury.", larp_next_level: "Poziom", sound_t: "Trening dźwięków", sound_t_h: "Trening tonów", sound_d: "Samo słuchanie i rozpoznawanie.",
     stats: "Statystyki", level: "Poziom", xp_total: "XP łącznie", best_streak: "Najdłuższa seria", words: "Poznane słowa", lessons: "Lekcje",
     week: "Ostatnie 7 dni", daily_goal: "Cel dzienny", settings: "Ustawienia", pron: "Pokazuj wymowę", sound: "Dźwięki", voice: "Czytaj na głos",
@@ -50,7 +50,7 @@ const TX = {
     placeholder_type: "wpisz odpowiedź…", clear_pad: "Wyczyść", show_guide: "Pokaż wzór", hide_guide: "Ukryj wzór",
     draw_hint: "Porównaj swoje pociągnięcia z czerwonym wzorem. Bądź uczciwy!", listen: "Posłuchaj", play_pitch: "Odtwórz wysokość",
     hum_hint: "Brzęczenie, które idzie za melodią tonu. Bez słowa, sama melodia.", loading: "Ładuję silnik kursów…",
-    insight: "Wgląd", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj",
+    insight: "Wgląd", new_phrase: "Nowy zwrot", judge_mean: "Znaczenie:", gl_q: "Jak myślisz, co to znaczy?", gl_skip: "Nie wiem, pokaż", new_word: "Nowe słowo", sound_tag: "Wymowa", read: "czytaj", know_pl: "Znasz z polskiego:", remember: "Zapamiętaj",
     insight_note: "Nie ucz się tego na pamięć. Zauważ to, a potem użyj w kolejnych krokach.", offline_ready: "Gotowe do pracy offline.",
     installed: "Dodaj do ekranu głównego, żeby uruchamiać jak aplikację.", err: "Coś poszło nie tak:", retry: "Spróbuj ponownie",
   },
@@ -70,7 +70,7 @@ const TX = {
     accuracy: "accuracy", combo: "in a row", streak_days: "Streak: %d days!", crown_up: "New crown!", unlocked: "Unlocked unit",
     chat_unlocked: "Unlocked conversation", back_home: "Back", chat_done: "Conversation complete!", back_chats: "Back to chats", back_larps: "Back to role-plays",
     again: "Again", tap_tr: "Tap a message to see its translation.", pick_answer: "Choose a reply", say: "Say:",
-    send: "Send", practice_t: "Practice", practice_d: "Mixed exercises from words you already know. Earns a heart back.",
+    send: "Send", practice_t: "Mixed practice", rv_t: "Daily review", rv_d: "Words from lessons and role-plays come back before you forget them: a right answer pushes the next review further (1, 2, 4, 8… days), a mistake brings it closer.", rv_due: "Today", rv_words: "words", rv_phr: "phrases", rv_newp: "new phrases", rv_done: "Done today", rv_go: "Review", rv_more: "Keep reviewing", rv_none: "All done for today. Come back tomorrow.", rv_limit_reached: "Daily limit reached. You can raise it below.", rv_empty: "Words from finished lessons and role-plays will appear here.", rv_limit: "Reviews per day", rv_list: "Your words", rv_show: "Show list", rv_hide: "Hide list", rv_today: "today", rv_in: "in %d days", rv_in1: "tomorrow", rv_off: "Exclude", rv_on: "Restore", rv_off_t: "excluded", rv_phrase: "phrase", practice_d: "Mixed exercises from words you already know, no limit.",
     parts: "Built from:", signs: "characters", pin: "Pin to top", unpin: "Unpin", pinned: "Pinned", all_courses: "All courses", weak_t: "Worth practising", weak_gram: "Some grammar forms slipped. The Grammar tab lets you drill the whole paradigm.", weak_gram_btn: "Open Grammar", weak_words: "Words to review:", weak_sent: "Sentences with mistakes will come back in practice.", weak_words_btn: "Practise now", gr_peek: "Show the table", gr_peek_hide: "Hide the table", larps_tab: "Role-plays", larp_round_d: "Time to answer. First practise what you will say (about 10 exercises).", larp_round_go: "Practise", larp_skip: "Answer right away", larp_r_great: "Well done.", larp_r_ok: "They raise an eyebrow but understand.", larp_r_bad: "They frown: they barely understood.", demon_warn: "Warning: this sentence may summon a demon.", demon_t: "You summoned a demon!", demon_d: "The sentence turned out to be a spell. A demon appeared mid-lesson and cut the series short. What you finished still counts.", demon_ok: "Run away", larp_level: "Level", larp_chapter: "Chapter", larp_next_chapter: "Chapter", larp_reveal: "🗝 Show hidden levels", larp_reveal_off: "🗝 Hide hidden levels", larp_delta_dn: "Tension rises: trust drops", larp_delta_up: "The mood eases: trust grows", larp_secret: "You found a secret!", larp_secret_d: "A hidden level unlocked", larp_secret_lv: "Hidden level", larp_brag: "Share", larp_copied: "Copied. Paste it to brag.", larp_brag_t: "I found the hidden level «%s» in the role-play «%s» (Śviętovit).", larp_perfect: "Flawless!", larp_warn: "Content warning", larp_warn_ok: "I understand and want to enter", larp_warn_need: "Tick the box to confirm you understand the warning.", larp_help: "I can't answer: let me practise", larp_help_d: "No penalty. After the exercises you go back to the same question.", larp_help_back: "Back to the question. It should be easier now.", larp_help_none: "I have no exercises for this line. Tap the bubble to see the translation.", larp_lv_1: "Build sentences from tiles", larp_lv_2: "Tiles, more traps", larp_lv_3: "Some answers typed on the keyboard", larp_lv_4: "You type almost everything", larp_lv_5: "All typed, no hints", larp_lex_t: "Words for this level", larp_lex_d: "Meet them before entering the scene. Tap 🔊 to listen.", larp_lex_go: "Enter", larp_type_d: "Type your answer on the keyboard.", larp_next_level: "Level", sound_t: "Sound training", sound_t_h: "Tone training", sound_d: "Just listening and recognising.",
     stats: "Stats", level: "Level", xp_total: "Total XP", best_streak: "Best streak", words: "Words learned", lessons: "Lessons",
     week: "Last 7 days", daily_goal: "Daily goal", settings: "Settings", pron: "Show pronunciation", sound: "Sounds", voice: "Read aloud",
@@ -80,7 +80,7 @@ const TX = {
     placeholder_type: "type your answer…", clear_pad: "Clear", show_guide: "Show guide", hide_guide: "Hide guide",
     draw_hint: "Compare your strokes with the red model. Be honest!", listen: "Listen", play_pitch: "Play pitch",
     hum_hint: "A hum that follows the tone's pitch. No word, just the melody.", loading: "Loading the course engine…",
-    insight: "Insight", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember",
+    insight: "Insight", new_phrase: "New phrase", judge_mean: "Meaning:", gl_q: "What do you think it means?", gl_skip: "No idea, show me", new_word: "New word", sound_tag: "Pronunciation", read: "read", know_pl: "You know this from English:", remember: "Remember",
     insight_note: "Don't memorise this. Notice it, then use it in the next steps.", offline_ready: "Ready to work offline.",
     installed: "Add it to your home screen to launch it like an app.", err: "Something went wrong:", retry: "Try again",
   },
@@ -327,7 +327,7 @@ function topbar() {
   return h("div", { class: "top" },
     h("button", { class: "back", onclick: showHub, "aria-label": "back" }, "‹"),
     h("div", { class: "ttl", dir: "auto" }, m.native),
-    h("span", { class: "stat s-streak" }, "☀ " + H.streak), h("span", { class: "stat s-gem" }, "◆ " + H.gems), h("span", { class: "stat s-heart" }, "♥ " + H.hearts));
+    h("span", { class: "stat s-streak" }, "☀ " + H.streak), h("span", { class: "stat s-gem" }, "◆ " + H.gems));
 }
 function navbar() {
   const items = [["path", "◉", t("path")], ["chats", "✉", t("chats")], ...((cur.home.larps || []).length ? [["larps", "🎭", t("larps_tab")]] : []), ...((cur.home.paradigms || []).length ? [["grammar", "Aa", t("grammar")]] : []), ["practice", "↻", t("practice")], ["profile", "☺", t("profile")]];
@@ -365,9 +365,32 @@ function unitSheet(u) {
     h("button", { class: "btn", onclick: () => { close(); startSession("lesson", u.i); } }, t("start_lesson")),
     h("button", { class: "btn ghost", onclick: () => close() }, t("close"))]);
 }
+let RV_LIST = false;
+function reviewCard() {
+  const R = J(B.review_info());
+  if (!R.supported) return [];
+  const due = R.due + R.due_phrases + R.new_phrases, can = due > 0 && R.left > 0;
+  const days = d => d <= 0 ? t("rv_today") : d === 1 ? t("rv_in1") : t("rv_in", d);
+  const out = [h("div", { class: "card" }, h("h4", {}, t("rv_t")), h("p", { class: "sub", style: "text-align:left" }, t("rv_d")),
+    h("div", { class: "kv" }, h("span", {}, t("rv_due")), h("b", {}, `${R.due} ${t("rv_words")}` + (R.due_phrases ? ` · ${R.due_phrases} ${t("rv_phr")}` : "") + (R.new_phrases ? ` · ${R.new_phrases} ${t("rv_newp")}` : ""))),
+    h("div", { class: "kv" }, h("span", {}, t("rv_done")), h("b", {}, `${R.done} / ${R.limit}`)),
+    !R.total ? h("p", { class: "sub" }, t("rv_empty")) : !due ? h("p", { class: "sub" }, t("rv_none")) : !R.left ? h("p", { class: "sub" }, t("rv_limit_reached")) : null,
+    h("button", { class: "btn green", disabled: !can, onclick: startReview }, R.done ? t("rv_more") : t("rv_go")),
+    h("div", { class: "sub", style: "margin-top:10px;text-align:left" }, t("rv_limit")),
+    h("div", { class: "size-row" }, ...R.limits.map(n => h("button", { class: "chip" + (n === R.limit ? " on" : ""), onclick: () => { B.set_review_limit(n); renderHome(); } }, String(n)))))];
+  if (R.total) out.push(h("div", { class: "card" }, h("h4", {}, `${t("rv_list")} (${R.total})`),
+    h("button", { class: "btn ghost", onclick: () => { RV_LIST = !RV_LIST; renderHome(); } }, RV_LIST ? t("rv_hide") : t("rv_show")),
+    RV_LIST ? h("div", { class: "rv-list" }, ...R.items.map(it => h("div", { class: "rv-row" + (it.off ? " off" : "") },
+      h("div", { class: "rv-w" }, h("b", { dir: "auto", onclick: () => speak(it.form, true) }, it.form), h("small", {}, (it.phrase ? t("rv_phrase") + " · " : "") + it.meaning)),
+      h("span", { class: "rv-box", title: "box " + it.box }, "▮".repeat(Math.min(9, it.box)) + "▯".repeat(Math.max(0, 9 - it.box))),
+      h("span", { class: "rv-d" }, it.off ? t("rv_off_t") : days(it.days)),
+      it.phrase ? null : h("button", { class: "chip", onclick: () => { B.review_exclude(it.id, !it.off); renderHome(); } }, it.off ? t("rv_on") : t("rv_off"))))) : null));
+  return out;
+}
+function startReview() { startSession("review"); }
 function practiceTab() {
   const H = cur.home;
-  const out = [h("div", { class: "card" }, h("h4", {}, t("practice_t")), h("p", {}, t("practice_d")), h("button", { class: "btn green", onclick: () => startSession("practice") }, t("practice_t")))];
+  const out = [...reviewCard(), h("div", { class: "card" }, h("h4", {}, t("practice_t")), h("p", {}, t("practice_d")), h("button", { class: "btn green", onclick: () => startSession("practice") }, t("practice_t")))];
   if (H.has_sounds) out.push(h("div", { class: "card" }, h("h4", {}, H.hanzi ? t("sound_t_h") : t("sound_t")), h("p", {}, t("sound_d")), h("button", { class: "btn blue", onclick: () => startSession("sound") }, H.hanzi ? t("sound_t_h") : t("sound_t"))));
   return out;
 }
@@ -391,8 +414,7 @@ function profileTab() {
       h("div", { class: "sw", onclick: () => { store.set("sv_voice", voiceOn() ? "0" : "1"); renderHome(); } }, t("voice"), h("div", { class: "tg" + (voiceOn() ? " on" : "") }))),
     h("div", { class: "card" }, h("h4", {}, t("shop")),
       h("button", { class: "btn blue", disabled: H.gems < H.freeze_cost || H.freezes >= H.max_freezes, onclick: () => { if (B.buy("freeze")) { toast("✓"); renderHome(); } } }, `${t("freeze")} (${H.freezes}/${H.max_freezes}) ◆ ${H.freeze_cost}`),
-      h("div", { style: "height:8px" }),
-      h("button", { class: "btn blue", disabled: H.gems < H.refill_cost || H.hearts >= H.heart_max, onclick: () => { if (B.buy("refill")) { toast("✓"); renderHome(); } } }, `${t("refill_hearts")} ◆ ${H.refill_cost}`)),
+      ),
     h("button", { class: "btn ghost", onclick: () => confirmBox(t("reset"), t("reset_q"), t("yes"), t("no"), () => { B.reset_progress(); enterCourse(cur.cid); }) }, t("reset")),
   ];
 }
@@ -518,11 +540,11 @@ function showCurrent() {
   if (c.finished) return finishSession();
   L.ex = c.ex; L.phase = "answer"; L.ready = false; L.getPayload = null; updateHeader(c);
   L.body.replaceChildren(); L.foot.className = "lfoot"; L.foot.replaceChildren(L.main);
-  const graded = !["intro", "insight"].includes(c.ex.type);
-  L.main.className = "btn"; L.main.textContent = graded ? t("check") : (c.ex.type === "insight" ? t("got_it") : t("skip"));
+  const graded = !["intro", "insight", "phrase"].includes(c.ex.type);
+  L.main.className = "btn"; L.main.textContent = graded ? t("check") : (c.ex.type === "insight" ? t("got_it") : (c.ex.type === "phrase" ? t("next") : t("skip")));
   setReady(!graded);
   if (c.ex.warn) put(L.body, h("div", { class: "note demon-warn", style: "color:#9E2B25;font-weight:700;text-align:center;margin:4px 0" }, "☠ " + t("demon_warn")));
-  if (c.ex.title && !["intro", "insight"].includes(c.ex.type)) put(L.body, h("div", { class: "ptitle" }, c.ex.title));
+  if (c.ex.title && !["intro", "insight", "phrase"].includes(c.ex.type)) put(L.body, h("div", { class: "ptitle" }, c.ex.title));
   const fn = RENDER[c.ex.type] || RENDER.unknown;
   fn(c.ex, L);
   L.body.scrollTop = 0;
@@ -531,7 +553,7 @@ function setReady(v) { cur.L.ready = v; cur.L.main.disabled = !v; }
 const hookEl = (txt) => txt ? h("div", { class: "hook", dir: "auto" }, h("b", {}, t("remember")), txt) : null;
 const speakBtn = (txt) => canSpeak() ? h("button", { class: "btn ghost", style: "width:auto;margin:0 auto;padding:8px 18px", onclick: () => speak(txt) }, "🔊 " + t("listen")) : null;
 
-const SPEAK_OPT = new Set(["form", "hanzi", "listen"]);
+const SPEAK_OPT = new Set(["form", "hanzi", "listen", "judge"]);
 const AUTO_PROMPT = new Set(["meaning", "reading", "sentence", "cognate"]);
 const RENDER = {
   intro(ex, L) {
@@ -546,6 +568,13 @@ const RENDER = {
       ex.parts ? h("div", { class: "cog" }, h("b", {}, t("parts") + " "), ex.parts) : null, hookEl(ex.hook));
     setTimeout(() => speak(ex.audio || ex.form, true), 200);
   },
+  phrase(ex, L) {
+    put(L.body, h("div", { class: "tag" }, t("new_phrase")),
+      h("div", { class: "card", style: "text-align:center" }, h("div", { class: "mid2", dir: "auto" }, ex.form),
+        h("div", { style: "font-size:calc(19px*var(--k));margin-top:6px" }, ex.meaning)),
+      speakBtn(ex.form), ex.note ? hookEl(ex.note) : null);
+    setTimeout(() => speak(ex.form, true), 200);
+  },
   insight(ex, L) {
     put(L.body, h("div", { class: "insight" }, h("div", { class: "tag" }, t("insight")), h("h2", {}, ex.title), ex.text), h("div", { class: "sub", style: "font-size:calc(13px*var(--k))" }, t("insight_note")));
   },
@@ -554,6 +583,7 @@ const RENDER = {
     if (m === "listen") put(L.body, h("div", { style: "text-align:center" }, h("button", { class: "btn blue", style: "width:auto;display:inline-block;padding:14px 28px", onclick: () => speak(ex.audio) }, "🔊 " + t("listen"))));
     else if (m === "sentence") put(L.body, h("div", { class: "sentence", dir: "auto", onclick: () => speak(ex.audio || ex.sentence) }, ex.sentence), h("div", { class: "sub", style: "text-align:left;font-style:italic" }, ex.sentence_sub));
     else if (m === "form" || m === "hanzi") put(L.body, h("div", { class: "bubble", style: "text-align:center" }, `„${ex.prompt}”`));
+    else if (m === "judge") put(L.body, ex.sentence_sub ? h("div", { class: "sub", style: "text-align:left" }, t("judge_mean") + " " + ex.sentence_sub) : null);
     else if (m === "cloze") put(L.body, h("div", { class: "mid2", style: "font-size:calc(36px*var(--k))", dir: "auto" }, ex.prompt), ex.prompt_sub ? h("div", { class: "sub g" }, ex.prompt_sub) : null);
     else {
       const big = ex.word_view && ex.word_view.letter;
@@ -681,7 +711,7 @@ function pressMain() {
   if (L.phase === "feedback") return advance(L.lastOk);
   if (L.phase !== "answer") return;
   const type = L.ex.type;
-  if (type === "intro" || type === "insight") return advance(null);
+  if (type === "intro" || type === "insight" || type === "phrase") return advance(null);
   const r = J(B.check(JSON.stringify(L.getPayload ? L.getPayload() : {})));
   if (L.afterCheck) { if (type === "tone") L.answerTone = r.answer_tone; L.afterCheck(r); }
   if (r.ok === "self") {
@@ -699,7 +729,6 @@ function advance(ok) {
   const a = J(B.advance(ok === null ? "null" : ok ? "1" : ""));
   const L = cur.L; updateHeader(a);
   if (a.milestone) { sfx.streak(); toast("☀ " + a.milestone + " " + t("combo") + "!"); }
-  if (a.out_of_hearts) return outOfHearts();
   if (a.demon) { sfx.wrong(); track("demon", { course: cur.cid }); const close = sheet([h("div", { style: "font-size:calc(54px*var(--k));text-align:center" }, "👹"), h("h3", { style: "text-align:center" }, t("demon_t")),
     h("p", { style: "text-align:center" }, t("demon_d")), h("button", { class: "btn", onclick: () => { close(); finishSession(); } }, t("demon_ok"))]); return; }
   if (a.finished) return finishSession();
@@ -726,14 +755,13 @@ function finishSession() {
     h("div", { class: "rg" }, h("div", {}, h("b", {}, "+" + ev.xp), h("span", {}, "XP")), h("div", {}, h("b", {}, Math.round(100 * ev.accuracy) + "%"), h("span", {}, t("accuracy"))), h("div", {}, h("b", {}, "◆ +" + ev.gems), h("span", {}, t("gems")))),
     ev.perfect ? h("div", {}, "★ perfect") : null, ev.max_combo >= 3 ? h("div", {}, "☀ " + ev.max_combo + " " + t("combo")) : null,
     ev.streak_extended ? h("div", { style: "color:#9E2B25;font-weight:700" }, "☀ " + t("streak_days", ev.streak)) : null,
-    ev.heart_back ? h("div", { style: "color:var(--red)" }, "♥ +1") : null,
     ...names.map(n => h("div", { class: "card" }, "🔓 " + t("unlocked") + ": ", h("b", {}, n))),
     ev.weak ? h("div", { class: "card", style: "text-align:left" }, h("b", {}, t("weak_t")),
       ev.weak.grammar && (H.paradigms || []).length ? h("div", { style: "margin:8px 0" }, h("div", { class: "sub" }, t("weak_gram")), h("button", { class: "btn ghost", onclick: () => { cur.tab = "grammar"; renderHome(); } }, t("weak_gram_btn"))) : null,
       ev.weak.words.length || ev.weak.sentences ? h("div", { style: "margin:8px 0" }, h("div", { class: "sub", dir: "auto" }, ev.weak.words.length ? t("weak_words") + " " + ev.weak.words.join(", ") : t("weak_sent")), h("button", { class: "btn ghost", onclick: () => startSession("practice") }, t("weak_words_btn"))) : null) : null,
     ...(ev.chats || []).map(n => h("div", { class: "card" }, "✉ " + t("chat_unlocked") + ": ", h("b", {}, n))),
     adSlot(CFG.ads && CFG.ads.slotResult),
-    h("button", { class: "btn", onclick: () => { cur.tab = "path"; renderHome(); } }, t("back_home"))), "course");
+    h("button", { class: "btn", onclick: () => { cur.tab = ev.kind === "review" ? "practice" : "path"; renderHome(); } }, t("back_home"))), "course");
   scr.style.cssText = themeStyle();
 }
 
@@ -930,13 +958,29 @@ function larpScene(S, lid, lvl, R) {
     const b = h("div", { class: "msg" + (mine ? " me" : "") + (wrong ? " wrong" : ""), dir: "auto", onclick: () => b.classList.toggle("open") }, who ? h("div", { class: "who" }, who) : null, text, sub ? h("small", {}, sub) : null, pl ? h("div", { class: "en" }, pl) : null);
     log.append(b); toBottom(); return b;
   };
+  const glossQuiz = (b, pl, alts) => {     // objaśnienie z wyborem: najpierw zgadnij znaczenie, potem zobacz tłumaczenie
+    if (!pl || !alts || !alts.length) return;
+    let asked = false;
+    b.addEventListener("click", () => {     // dymek ma już własny przełącznik "open" (działa przed tym): tu tylko pierwsze dotknięcie zamieniamy na pytanie
+      if (asked) return;
+      asked = true; b.classList.remove("open");
+      const box = h("div", { class: "gloss-q" }, h("div", { class: "sub", style: "text-align:left" }, t("gl_q")));
+      const reveal = () => { box.remove(); b.classList.add("open"); toBottom(); };
+      [pl, ...alts].sort(() => Math.random() - 0.5).forEach(o => box.append(h("button", { class: "opt", onclick: (e) => {
+        e.stopPropagation(); const ok = o === pl; (ok ? sfx.correct : sfx.wrong)();
+        box.querySelectorAll("button").forEach(x => { x.disabled = true; if (x.textContent === pl) x.classList.add("ok"); else if (x === e.currentTarget) x.classList.add("no"); });
+        setTimeout(reveal, ok ? 500 : 1300); } }, o)));
+      box.append(h("button", { class: "btn ghost", onclick: (e) => { e.stopPropagation(); reveal(); } }, t("gl_skip")));
+      b.after(box); toBottom();
+    });
+  };
   const note = (txt, cls) => { log.append(h("div", { class: "note" + (cls ? " " + cls : "") }, txt)); toBottom(); };
   const narr = (text, sub, pl) => { const b = h("div", { class: "narr", dir: "auto", onclick: () => b.classList.toggle("open") }, text, sub ? h("small", {}, sub) : null, pl ? h("div", { class: "en" }, pl) : null); log.append(b); toBottom(); return b; };   // zakończenie sceny: narracja, nie wiadomość rozmówcy
   if (!R) { if (S.disclaimer) note(S.disclaimer); note(S.scene); note(t("tap_tr")); }
   const botSay = () => {
     reply.replaceChildren(); excluded.clear();
     const typing = h("div", { class: "msg" }, "…"); log.append(typing); toBottom();
-    setTimeout(() => { typing.remove(); bubble(node.bot_text, node.bot_sub, node.pl, false, false, node.who && node.who !== S.partner ? node.who : null); speak(node.bot_text, true, true); if (node.note) note(node.note); if (node.deadly) note(t("larp_deadly"), "deadly"); showReply(); }, 600);
+    setTimeout(() => { typing.remove(); glossQuiz(bubble(node.bot_text, node.bot_sub, node.pl, false, false, node.who && node.who !== S.partner ? node.who : null), node.pl, node.pl_alt); speak(node.bot_text, true, true); if (node.note) note(node.note); if (node.deadly) note(t("larp_deadly"), "deadly"); showReply(); }, 600);
   };
   const finish = (ev) => {
     over = true; reply.replaceChildren(); (ev.outcome === "fail" ? sfx.wrong : sfx.done)(); track("larp_end", { course: cur.cid, larp: lid, outcome: ev.outcome });

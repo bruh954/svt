@@ -618,3 +618,25 @@ Nowe słowa: pregradu = schowek (biernik od pregrada), stavljam = kładę (stavl
 | 9 | Tačno! A posle toga do trake za prtljag. Vaš kofer stiže na traci broj četiri. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie numer cztery.)* | **Hvála lepo! Uzimam kofer sa trake.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to sa trake. |
 | 10 | Imate li nešto da prijavite? To pita carina. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Ne, nemam ništa da prijavim.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to ništa: nemam ništa. |
 | 11 | Onda je sve u redu. Dobro došli u Poljsku i lepo se provedite na venčanju! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Dobar dan |  |
+| Do widzenia | Doviđenja |  |
+| Dziękuję bardzo | Hvala puno |  |
+| Proszę (prosząc o coś) | Molim vas |  |
+| Nie ma za co | Nema na čemu |  |
+| Przepraszam | Izvinite |  |
+| Nie rozumiem | Ne razumem |  |
+| Proszę powtórzyć | Možete li da ponovite? |  |
+| Ile to kosztuje? | Koliko košta? |  |
+| Smacznego | Prijatno |  |
+| Na zdrowie! (toast) | Živeli! |  |
+| Miłego dnia | Prijatan dan |  |
+| Jak się masz? | Kako si? |  |
+| Wszystko w porządku | Sve je u redu |  |
+| Nie wiem | Ne znam |  |
+| Do zobaczenia | Vidimo se |  |
+| Dobranoc | Laku noć |  |

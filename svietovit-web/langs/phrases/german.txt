@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Guten Tag
+Do widzenia | Auf Wiedersehen
+Dziękuję bardzo | Vielen Dank
+Proszę (prosząc o coś) | Bitte
+Nie ma za co | Gern geschehen
+Przepraszam | Entschuldigung
+Nie rozumiem | Ich verstehe nicht
+Proszę powtórzyć | Noch einmal, bitte
+Ile to kosztuje? | Was kostet das?
+Smacznego | Guten Appetit
+Na zdrowie! (toast) | Prost!
+Miłego dnia | Schönen Tag noch
+Jak się masz? | Wie geht's?
+Wszystko w porządku | Alles in Ordnung
+Nie wiem | Ich weiß nicht
+Do zobaczenia | Bis bald
+Dobranoc | Gute Nacht

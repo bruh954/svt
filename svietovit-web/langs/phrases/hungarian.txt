@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Jó napot
+Do widzenia | Viszontlátásra
+Dziękuję bardzo | Köszönöm szépen
+Proszę (prosząc o coś) | Kérem
+Nie ma za co | Szívesen
+Przepraszam | Elnézést
+Nie rozumiem | Nem értem
+Proszę powtórzyć | Megismételné?
+Ile to kosztuje? | Mennyibe kerül?
+Smacznego | Jó étvágyat
+Na zdrowie! (toast) | Egészségedre!
+Miłego dnia | Szép napot
+Jak się masz? | Hogy vagy?
+Wszystko w porządku | Minden rendben
+Nie wiem | Nem tudom
+Do zobaczenia | Viszlát
+Dobranoc | Jó éjszakát

@@ -1,0 +1,16 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+# Formy męskie (ครับ); kobieta mówi ค่ะ.
+Dzień dobry | สวัสดีครับ | Kobieta mówi: สวัสดีค่ะ.
+Do widzenia | ไปก่อนนะครับ | Dosłownie „idę już”.
+Dziękuję bardzo | ขอบคุณมากครับ
+Nie ma za co | ไม่เป็นไรครับ
+Przepraszam | ขอโทษครับ
+Nie rozumiem | ไม่เข้าใจครับ
+Proszę powtórzyć | พูดอีกครั้งได้ไหมครับ
+Ile to kosztuje? | เท่าไหร่ครับ
+Na zdrowie! (toast) | ชนแก้ว
+Jak się masz? | สบายดีไหมครับ
+Wszystko w porządku | เรียบร้อยดีครับ
+Nie wiem | ไม่รู้ครับ
+Do zobaczenia | แล้วเจอกันครับ
+Dobranoc | ราตรีสวัสดิ์ครับ

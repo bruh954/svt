@@ -617,3 +617,25 @@ Nowe słowa: paikkasi = twoje miejsce (paikka + -si), ylös = do góry, lokeroon
 | 9 | Aivan oikein! Ja sen jälkeen matkatavarahihnalle. Matkalaukkusi tulee hihnalle neljä. *(Zgadza się! A potem do taśmy bagażowej. Twoja walizka przyjedzie na taśmie czwartej.)* | **Kiitos paljon! Otan matkalaukun hihnalta.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to hihnalta. |
 | 10 | Onko sinulla tullattavaa? Sitä tulli kysyy. *(Masz coś do oclenia? O to zapyta cło.)* | **Ei, minulla ei ole mitään tullattavaa.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” w przeczeniu to mitään. |
 | 11 | Silloin kaikki on hyvin. Tervetuloa Puolaan ja hauskoja häitä! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Hyvää päivää |  |
+| Do widzenia | Näkemiin |  |
+| Dziękuję bardzo | Kiitos paljon |  |
+| Proszę (podając coś) | Ole hyvä | Prosząc o coś, Fin mówi zwykle „kiitos” na końcu: Kahvi, kiitos. |
+| Nie ma za co | Ei kestä |  |
+| Przepraszam | Anteeksi |  |
+| Nie rozumiem | En ymmärrä |  |
+| Proszę powtórzyć | Voitko toistaa? |  |
+| Ile to kosztuje? | Paljonko tämä maksaa? |  |
+| Smacznego | Hyvää ruokahalua |  |
+| Na zdrowie! (toast) | Kippis! |  |
+| Miłego dnia | Hyvää päivänjatkoa |  |
+| Jak się masz? | Mitä kuuluu? |  |
+| Wszystko w porządku | Kaikki hyvin |  |
+| Nie wiem | En tiedä |  |
+| Do zobaczenia | Nähdään |  |
+| Dobranoc | Hyvää yötä |  |

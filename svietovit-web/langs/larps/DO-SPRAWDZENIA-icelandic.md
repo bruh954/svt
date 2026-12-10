@@ -617,3 +617,25 @@ Nowe słowa: Sætið = miejsce (sæti + -ð), númer = numer, hólfið = schowek
 | 9 | Einmitt! Svo að farangursbandinu. Ferðataskan þín kemur á bandi fjögur. *(Dokładnie! A potem do taśmy bagażowej. Twoja walizka przyjedzie na taśmie czwartej.)* | **Takk kærlega! Ég tek ferðatöskuna af bandinu.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Zdejmuję” to ég tek, a „z taśmy” to af bandinu (celownik po „af”). |
 | 10 | Ertu með eitthvað til að tollafgreiða? Tollurinn spyr um það. *(Masz coś do oclenia? Cło o to zapyta.)* | **Nei, ég er ekki með neitt til að tollafgreiða.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to neitt; „do oclenia” to til að tollafgreiða. |
 | 11 | Þá er allt í lagi. Velkominn til Póllands og góða skemmtun í brúðkaupinu! *(Wtedy wszystko w porządku. Witaj w Polsce i dobrej zabawy na weselu!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Góðan dag |  |
+| Do widzenia | Bless |  |
+| Dziękuję bardzo | Takk kærlega |  |
+| Proszę (podając coś) | Gjörðu svo vel |  |
+| Nie ma za co | Ekkert að þakka |  |
+| Przepraszam | Fyrirgefðu |  |
+| Nie rozumiem | Ég skil ekki |  |
+| Proszę powtórzyć | Geturðu endurtekið þetta? |  |
+| Ile to kosztuje? | Hvað kostar þetta? |  |
+| Smacznego | Verði þér að góðu |  |
+| Na zdrowie! (toast) | Skál! |  |
+| Miłego dnia | Eigðu góðan dag |  |
+| Jak się masz? | Hvað segirðu? |  |
+| Wszystko w porządku | Allt í lagi |  |
+| Nie wiem | Ég veit það ekki |  |
+| Do zobaczenia | Sjáumst |  |
+| Dobranoc | Góða nótt |  |

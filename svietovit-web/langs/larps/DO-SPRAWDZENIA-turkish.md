@@ -617,3 +617,25 @@ Nowe słowa: uçağımıza = do naszego samolotu (uçak + -ımız + -a), Koltuğ
 | 9 | Aynen! Sonra bagaj bandına. Bavulunuz dört numaralı bantta gelecek. *(Dokładnie! A potem do taśmy bagażowej. Pana(i) walizka przyjedzie na taśmie czwartej.)* | **Çok teşekkürler! Bavulumu banttan alıyorum.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* | „Z taśmy” to banttan (końcówka -tan: „z”); „moją walizkę” to bavulumu. |
 | 10 | Beyan edecek bir şeyiniz var mı? Gümrük bunu soracak. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Hayır, beyan edecek bir şeyim yok.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic do oclenia” to beyan edecek bir şeyim yok. |
 | 11 | O zaman her şey tamam. Polonya'ya hoş geldiniz, düğünde iyi eğlenceler! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na weselu!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Merhaba |  |
+| Do widzenia | Hoşça kalın |  |
+| Dziękuję bardzo | Çok teşekkür ederim |  |
+| Proszę (prosząc o coś) | Lütfen |  |
+| Nie ma za co | Rica ederim |  |
+| Przepraszam | Özür dilerim |  |
+| Nie rozumiem | Anlamıyorum |  |
+| Proszę powtórzyć | Tekrar eder misiniz? |  |
+| Ile to kosztuje? | Bu ne kadar? |  |
+| Smacznego | Afiyet olsun |  |
+| Na zdrowie! (toast) | Şerefe! |  |
+| Miłego dnia | İyi günler |  |
+| Jak się masz? | Nasılsın? |  |
+| Wszystko w porządku | Her şey yolunda |  |
+| Nie wiem | Bilmiyorum |  |
+| Do zobaczenia | Görüşürüz |  |
+| Dobranoc | İyi geceler |  |

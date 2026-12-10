@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Hello
+Do widzenia | Goodbye
+Dziękuję bardzo | Thank you very much
+Proszę (prosząc o coś) | Please
+Nie ma za co | You're welcome
+Przepraszam | Sorry
+Nie rozumiem | I don't understand
+Proszę powtórzyć | Could you say that again?
+Ile to kosztuje? | How much is it?
+Smacznego | Enjoy your meal
+Na zdrowie! (toast) | Cheers!
+Miłego dnia | Have a nice day
+Jak się masz? | How are you?
+Wszystko w porządku | Everything's fine
+Nie wiem | I don't know
+Do zobaczenia | See you
+Dobranoc | Good night

@@ -6,3 +6,7 @@
 - Do rozważenia: zmiana „Malbork” w opisach scen; kolorowanie liczby mnogiej rzeczowników.
 - Biznesplan (PUP Malbork, 50–100 testerów): wstrzymany do odwołania.
 - Łacina wymaga natywnego sprawdzenia.
+- Nowe sceny (apteka, targ, droga, hotel, kradzież, telefon, rozmowa o pracę): na razie tylko niemiecki (pilot); do pozostałych kursów po sprawdzeniu.
+- Zwroty w Powtórce (`langs/phrases/<kurs>.txt`) i dopełnienia 补语 w Hanzi Hero: do natywnej weryfikacji. 补语 siedzą tylko w `docs/py/hanzi_hero.zip` (źródła silnika nie ma w repo).
+- Chiński dalej: 了/过/着, 比, 被 jako osobne ćwiczenia.
+- Powtórka nie obejmuje kursów z silnikiem hanzi (mają własne powtórki).

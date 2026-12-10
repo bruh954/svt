@@ -618,3 +618,25 @@ Nowe słowa: krovu = pokładzie (miejscownik od krov), predal = schowek, szuflad
 | 9 | Točno tako! Nato k traku za prtljago. Vaš kovček pride na traku štiri. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Hvala! Vzel bom kovček s traku.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Hvala! S traku bom vzel kovček. |  |
 | 10 | Dobro. Imate kaj za carinjenje? To vpraša carinik. *(Dobrze. Czy ma Pan coś do oclenia? O to zapyta celnik.)* | **Ne, nimam nič za carinjenje.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Ne, nič za carinjenje nimam. |  |
 | 11 | Potem je vse v redu. Dobrodošli na Poljskem in lepo se zabavajte na poroki! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Dober dan |  |
+| Do widzenia | Nasvidenje |  |
+| Dziękuję bardzo | Najlepša hvala |  |
+| Proszę (prosząc o coś) | Prosim |  |
+| Nie ma za co | Ni za kaj |  |
+| Przepraszam | Oprostite |  |
+| Nie rozumiem | Ne razumem |  |
+| Proszę powtórzyć | Lahko ponovite? |  |
+| Ile to kosztuje? | Koliko stane? |  |
+| Smacznego | Dober tek |  |
+| Na zdrowie! (toast) | Na zdravje! |  |
+| Miłego dnia | Lep dan |  |
+| Jak się masz? | Kako si? |  |
+| Wszystko w porządku | Vse je v redu |  |
+| Nie wiem | Ne vem |  |
+| Do zobaczenia | Se vidimo |  |
+| Dobranoc | Lahko noč |  |

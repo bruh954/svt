@@ -1,0 +1,18 @@
+# Fixed phrases for the Review tab. Format: in English | in Polish | note (optional)
+Good morning / Hello | Dzień dobry
+Goodbye | Do widzenia
+Thank you very much | Dziękuję bardzo
+Please | Proszę
+You're welcome | Nie ma za co
+Sorry / Excuse me | Przepraszam
+I don't understand | Nie rozumiem
+Could you say that again? | Czy może Pan powtórzyć? | To a woman: Czy może Pani powtórzyć?
+How much is it? | Ile to kosztuje?
+Enjoy your meal | Smacznego
+Cheers! | Na zdrowie!
+Have a nice day | Miłego dnia
+How are you? | Jak się masz?
+Everything's fine | Wszystko w porządku
+I don't know | Nie wiem
+See you | Do zobaczenia
+Good night | Dobranoc

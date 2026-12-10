@@ -614,3 +614,22 @@ Nowe słowa: (brak)
 | 8 | ใช่ แล้ว สัมภาระ ของ คุณ ที่ ที่สาม *(Zgadza się. Pana bagaż jest na trzeciej taśmie.)* | **ขอบคุณ ครับ ผม เอา กระเป๋าเดินทาง** *(Podziękuj i powiedz, że bierzesz walizkę.)* | เอา znaczy „brać”. |
 | 9 | คุณ มี อะไร บางอย่าง ไหม *(Czy ma Pan coś do oclenia?)* | **ไม่ ครับ ผม ไม่ มี อะไร** *(Powiedz, że nie masz nic do oclenia.)* | ไม่ มี อะไร znaczy „nic nie mam”. |
 | 10 | สนุก กับ งานแต่งงาน ค่ะ *(Dobrej zabawy na weselu!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | สวัสดีครับ | Kobieta mówi: สวัสดีค่ะ. |
+| Do widzenia | ไปก่อนนะครับ | Dosłownie „idę już”. |
+| Dziękuję bardzo | ขอบคุณมากครับ |  |
+| Nie ma za co | ไม่เป็นไรครับ |  |
+| Przepraszam | ขอโทษครับ |  |
+| Nie rozumiem | ไม่เข้าใจครับ |  |
+| Proszę powtórzyć | พูดอีกครั้งได้ไหมครับ |  |
+| Ile to kosztuje? | เท่าไหร่ครับ |  |
+| Na zdrowie! (toast) | ชนแก้ว |  |
+| Jak się masz? | สบายดีไหมครับ |  |
+| Wszystko w porządku | เรียบร้อยดีครับ |  |
+| Nie wiem | ไม่รู้ครับ |  |
+| Do zobaczenia | แล้วเจอกันครับ |  |
+| Dobranoc | ราตรีสวัสดิ์ครับ |  |

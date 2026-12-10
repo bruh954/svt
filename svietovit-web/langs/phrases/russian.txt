@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Здра́вствуйте
+Do widzenia | До свида́ния
+Dziękuję bardzo | Большо́е спаси́бо
+Proszę (prosząc o coś) | Пожа́луйста
+Nie ma za co | Не́ за что
+Przepraszam | Извини́те
+Nie rozumiem | Я не понима́ю
+Proszę powtórzyć | Повтори́те, пожа́луйста
+Ile to kosztuje? | Ско́лько э́то сто́ит?
+Smacznego | Прия́тного аппети́та
+Na zdrowie! (toast) | За здоро́вье!
+Miłego dnia | Хоро́шего дня
+Jak się masz? | Как дела́?
+Wszystko w porządku | Всё в поря́дке
+Nie wiem | Я не зна́ю
+Do zobaczenia | До встре́чи
+Dobranoc | Споко́йной но́чи

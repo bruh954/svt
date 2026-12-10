@@ -74,3 +74,11 @@ Najwięcej daje „zgłoszenie kradzieży” (czas przeszły, którego w obecnyc
 4. Słuchanie bez tekstu na poziomach 4–5 + dyktando.
 5. Nowe sceny (każda wymaga natywnej weryfikacji, zgodnie z zasadami projektu).
 6. Rozpoznawanie mowy (największa praca).
+
+## D. Decyzje użytkownika (grudzień 2026) i co z nich wdrożono
+- **Bez serc.** Lekcje nie odbierają żyć; w larpach zostaje cierpliwość rozmówcy (to część fabuły, nie kara za naukę).
+- **Mało pisania na początku.** Na niskich poziomach przewaga wyboru z listy; pisanie dopiero, gdy słowo jest dobrze utrwalone (Powtórka: od 4. pudełka, ok. 1/3 ćwiczeń).
+- **Zakładka Powtórka** (logika jak w Profesorze Henrym): codzienna kolejka słówek z lekcji i larpów, dzienny limit do wyboru (10–100), odstępy 1, 2, 4… 256 dni, błąd cofa o dwa pudełka, lista słówek z datą następnej powtórki i opcją „Wyklucz”.
+- **Utarte zwroty** jako osobne karty (2 nowe dziennie), tylko bardzo częste formuły typu „Dziękuję bardzo”.
+- **Objaśnienia z wyborem** w larpach: pierwsze dotknięcie wypowiedzi to pytanie „co to znaczy?” (3 opcje albo „Nie wiem, pokaż”).
+- **Wyczucie zamiast mówienia:** ćwiczenie „Które zdanie jest poprawne?” (zdanie poprawne kontra typowy błąd z wyjaśnieniem) w lekcjach, ćwiczeniach i Powtórce. Rozpoznawanie mowy odłożone.

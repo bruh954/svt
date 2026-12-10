@@ -617,3 +617,25 @@ Nowe słowa: bordo = pokład (a bordo = na pokładzie), compartimento = schowek,
 | 9 | ¡Exacto! Y después a la cinta de equipaje. Su maleta llega por la cinta cuatro. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **¡Muchas gracias! Tomo la maleta de la cinta.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: ¡Gracias! Tomo mi maleta de la cinta. | „Zdejmuję, biorę” to tomo, a „z taśmy” to de la cinta. |
 | 10 | ¿Tiene algo que declarar? Eso lo pregunta la aduana. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, no tengo nada que declarar.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: No, nada que declarar. | „Nic” to nada: nada que declarar. |
 | 11 | Entonces todo está bien. ¡Bienvenido a Polonia y que disfrute de la boda! *(Wtedy wszystko w porządku. Witamy w Polsce i miłej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Buenos días |  |
+| Do widzenia | Adiós |  |
+| Dziękuję bardzo | Muchas gracias |  |
+| Proszę (prosząc o coś) | Por favor |  |
+| Nie ma za co | De nada |  |
+| Przepraszam | Perdón |  |
+| Nie rozumiem | No entiendo |  |
+| Proszę powtórzyć | ¿Puede repetir? |  |
+| Ile to kosztuje? | ¿Cuánto cuesta? |  |
+| Smacznego | ¡Buen provecho! |  |
+| Na zdrowie! (toast) | ¡Salud! |  |
+| Miłego dnia | Que tenga un buen día |  |
+| Jak się masz? | ¿Qué tal? |  |
+| Wszystko w porządku | Todo bien |  |
+| Nie wiem | No sé |  |
+| Do zobaczenia | Hasta pronto |  |
+| Dobranoc | Buenas noches |  |

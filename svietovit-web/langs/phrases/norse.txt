@@ -1,0 +1,8 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+# Staronordycki: tylko zwroty poświadczone w sagach lub bezpiecznie zrekonstruowane.
+Dzień dobry (powitanie) | Heill ok sæll | Do kobiety: Heil ok sæl.
+Do widzenia | Far vel
+Dziękuję | Hafðu þǫkk
+Nie rozumiem | Ek skil eigi
+Nie wiem | Ek veit eigi
+Na zdrowie! (toast) | Ves heill!

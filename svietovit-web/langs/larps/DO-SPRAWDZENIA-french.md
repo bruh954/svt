@@ -617,3 +617,25 @@ Nowe słowa: Mettez = proszę włożyć (mettre), compartiment = schowek, przedz
 | 9 | Exactement ! Et ensuite au tapis des bagages. Votre valise arrive sur le tapis quatre. *(Dokładnie! A potem do taśmy bagażowej. Pana walizka przyjedzie na taśmie czwartej.)* | **Merci beaucoup ! Je prends la valise sur le tapis.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Merci ! Je prends ma valise sur le tapis. | „Zdejmuję” to w tym zdaniu je prends, a „z taśmy” to sur le tapis. |
 | 10 | Avez-vous quelque chose à déclarer ? C'est ce que demande la douane. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Non, je n'ai rien à déclarer.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Non, rien à déclarer. | „Nic” to rien: rien à déclarer. |
 | 11 | Alors tout va bien. Bienvenue en Pologne et bon mariage ! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Bonjour |  |
+| Do widzenia | Au revoir |  |
+| Dziękuję bardzo | Merci beaucoup |  |
+| Proszę (prosząc o coś) | S'il vous plaît |  |
+| Nie ma za co | De rien |  |
+| Przepraszam | Excusez-moi |  |
+| Nie rozumiem | Je ne comprends pas |  |
+| Proszę powtórzyć | Vous pouvez répéter ? |  |
+| Ile to kosztuje? | Combien ça coûte ? |  |
+| Smacznego | Bon appétit |  |
+| Na zdrowie! (toast) | Santé ! |  |
+| Miłego dnia | Bonne journée |  |
+| Jak się masz? | Ça va ? |  |
+| Wszystko w porządku | Tout va bien |  |
+| Nie wiem | Je ne sais pas |  |
+| Do zobaczenia | À bientôt |  |
+| Dobranoc | Bonne nuit |  |

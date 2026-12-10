@@ -826,3 +826,25 @@ Nowe słowa: по́лку = półkę (biernik od полка), положу́ = p
 | 9 | Верно! А потом за багажо́м. Ваш чемодан прие́дет на ле́нте номер четы́ре. *(Dokładnie! A potem po bagaż. Pana walizka przyjedzie na taśmie numer cztery.)* | **Большо́е спаси́бо! Я возьму́ чемодан с ле́нты.** *(Podziękuj i powiedz, że zdejmiesz walizkę z taśmy.)* · warianty: Спаси́бо! Я возьму́ свой чемодан с ле́нты. | „С ле́нты” = z taśmy (с + dopełniacz). |
 | 10 | Вам есть что деклари́ровать? Об э́том спро́сит тамо́жня. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Нет, мне не́чего деклари́ровать.** *(Powiedz, że nie masz nic do oclenia.)* | „Мне не́чего” = nie mam nic. |
 | 11 | Тогда́ всё хорошо́. Добро пожаловать в По́льшу и хоро́шей сва́дьбы! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Здра́вствуйте |  |
+| Do widzenia | До свида́ния |  |
+| Dziękuję bardzo | Большо́е спаси́бо |  |
+| Proszę (prosząc o coś) | Пожа́луйста |  |
+| Nie ma za co | Не́ за что |  |
+| Przepraszam | Извини́те |  |
+| Nie rozumiem | Я не понима́ю |  |
+| Proszę powtórzyć | Повтори́те, пожа́луйста |  |
+| Ile to kosztuje? | Ско́лько э́то сто́ит? |  |
+| Smacznego | Прия́тного аппети́та |  |
+| Na zdrowie! (toast) | За здоро́вье! |  |
+| Miłego dnia | Хоро́шего дня |  |
+| Jak się masz? | Как дела́? |  |
+| Wszystko w porządku | Всё в поря́дке |  |
+| Nie wiem | Я не зна́ю |  |
+| Do zobaczenia | До встре́чи |  |
+| Dobranoc | Споко́йной но́чи |  |

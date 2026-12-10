@@ -2162,3 +2162,340 @@ Nowe słowa: gebetet = modliłeś się (od beten), geholfen = pomogłeś (od hel
 | 6 | Ein guter Plan, so soll es sein. Viele Jahre sind vergangen. Du bist sehr alt, Alihan. Wer wird nach dir Han? *(Dobry plan, niech tak będzie. Minęło wiele lat. Jesteś bardzo stary, Alihanie. Kto zostanie hanem po tobie?)* | **Zayir, der Sohn von Jamila. Ich habe keinen anderen Sohn.** *(Powiedz, że następcą będzie Zayir, syn Jamili, bo nie masz innego syna.)* | „Keinen anderen Sohn” to „żadnego innego syna”. |
 | 7 | Zayir wird ein guter Han sein. Dein Leben war lang und schwer. Hast du Frieden? *(Zayir będzie dobrym hanem. Twoje życie było długie i ciężkie. Masz pokój?)* | **Ja, Temmuz. Ich habe Frieden, und ich gehe ruhig zu Gott.** *(Powiedz, że masz pokój i spokojnie idziesz do Boga.)* | „Ruhig” to „spokojnie”. |
 | 8 | Alihan schließt die Augen. Er stirbt sehr alt. Die Leute nennen ihn den Helden der Legenden. *(Alihan zamyka oczy. Umiera bardzo stary. Ludzie nazywają go bohaterem legend.)* | — |  |
+
+## Apteka i lekarz (apotheke)
+
+**Scena:** Lipsk, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Apothekerin  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Kopfschmerzen = ból głowy, Tabletten = tabletki, empfehle = polecam (empfehlen), Essen = jedzenie, Besserung = poprawa (Gute Besserung – szybkiego powrotu do zdrowia)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Guten Tag! Was kann ich für Sie tun? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Guten Tag! Ich habe Kopfschmerzen.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Ból głowy” to Kopfschmerzen (liczba mnoga): ich habe Kopfschmerzen. |
+| 2 | Seit wann haben Sie Kopfschmerzen? *(Od kiedy boli Pana głowa?)* | **Seit gestern.** *(Powiedz, że od wczoraj.)* | „Od” w znaczeniu czasu to seit. |
+| 3 | Haben Sie auch Fieber? *(Czy ma Pan też gorączkę?)* | **Nein, ich habe kein Fieber.** *(Zaprzecz, że masz gorączkę.)* | Przed rzeczownikiem „nie” to kein: kein Fieber. |
+| 4 | Dann empfehle ich diese Tabletten. *(W takim razie polecam te tabletki.)* | **Wie oft soll ich die Tabletten nehmen?** *(Zapytaj, jak często masz brać tabletki.)* | „Jak często” to wie oft, a soll ich to „mam, powinienem”. |
+| 5 | Dreimal am Tag, nach dem Essen. *(Trzy razy dziennie, po jedzeniu.)* | **Danke. Was kostet das?** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to Was kostet das? |
+| 6 | Das macht acht Euro fünfzig. *(To będzie osiem euro pięćdziesiąt.)* | **Hier sind zehn Euro.** *(Podaj dziesięć euro.)* | „Oto” przy liczbie mnogiej to hier sind. |
+| 7 | Ein Euro fünfzig zurück. Gute Besserung! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Danke schön! Auf Wiedersehen!** *(Podziękuj i pożegnaj się.)* | Gute Besserung mówi się choremu; odpowiada się po prostu danke. |
+| 8 | Auf Wiedersehen! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: fehlt = brakuje (Was fehlt Ihnen? – Co Panu dolega?), Erkältung = przeziębienie, Rauchen = palą (rauchen; tu: Czy Pan pali?), rauche = palę (rauchen), Krankschreibung = zwolnienie lekarskie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Guten Tag! Bitte setzen Sie sich. Was fehlt Ihnen? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Mir tut der Hals weh.** *(Powiedz, że boli cię gardło.)* | „Boli mnie” to mir tut … weh; der Hals to gardło i szyja. |
+| 2 | Haben Sie auch Husten? *(Czy ma Pan też kaszel?)* | **Ja, ich habe Husten und Schnupfen.** *(Potwierdź i dodaj, że masz katar.)* | „Katar” to der Schnupfen, „kaszel” to der Husten. |
+| 3 | Seit wann sind Sie krank? *(Od kiedy jest Pan chory?)* | **Seit drei Tagen.** *(Powiedz, że od trzech dni.)* | Po „seit” jest celownik, więc Tag dostaje -en: seit drei Tagen. |
+| 4 | Sie haben eine Erkältung. Rauchen Sie? *(Ma Pan przeziębienie. Czy Pan pali?)* | **Nein, ich rauche nicht.** *(Zaprzecz, że palisz.)* | Przy czasowniku „nie” to nicht. |
+| 5 | Gut. Trinken Sie viel Tee und bleiben Sie zu Hause. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Brauche ich eine Krankschreibung?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to die Krankschreibung. |
+| 6 | Ja, hier ist Ihre Krankschreibung für drei Tage. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Vielen Dank, Frau Doktor!** (dobra); złe: Danke. Tschüss!; Endlich! | Tschüss mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Gute Besserung! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (markt)
+
+**Scena:** Sobota, targ w Dreźnie. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Marktfrau  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Frische = świeże (na początku zdania), Tomaten = pomidory, frische = świeże, kosten = kosztują (kosten), Pfund = funt, pół kilo, Kartoffeln = ziemniaki, bar = gotówką, leider = niestety, Cent = cent
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Guten Morgen! Frische Äpfel, frische Tomaten! Was darf es sein? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Guten Morgen! Was kosten die Äpfel?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest kosten, nie kostet. |
+| 2 | Ein Kilo kostet zwei Euro. *(Kilogram kosztuje dwa euro.)* | **Ich nehme zwei Kilo Äpfel, bitte.** *(Weź dwa kilogramy jabłek.)* | Po ilości rzeczownik stoi bez rodzajnika: zwei Kilo Äpfel. |
+| 3 | Gern. Noch etwas? *(Chętnie. Coś jeszcze?)* | **Ja, ein Pfund Tomaten, bitte.** *(Poproś jeszcze o pół kilo pomidorów.)* | Ein Pfund to w Niemczech pół kilograma. |
+| 4 | Die Tomaten sind heute sehr gut. Möchten Sie auch Kartoffeln? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Nein, danke. Das ist alles.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to das ist alles. |
+| 5 | Das macht fünf Euro fünfzig. *(To będzie pięć euro pięćdziesiąt.)* | **Kann ich mit Karte bezahlen?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to mit Karte. |
+| 6 | Nein, leider nur bar. *(Niestety, tylko gotówką.)* | **Kein Problem. Hier sind sechs Euro.** *(Powiedz, że nie ma problemu, i podaj sześć euro.)* | „Nie ma problemu” to kein Problem. |
+| 7 | Fünfzig Cent zurück. Schönen Tag noch! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **Danke, Ihnen auch!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” grzecznie to Ihnen auch, na ty: dir auch. |
+| 8 | Bis zum nächsten Mal! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Bestimmtes = coś konkretnego (etwas Bestimmtes), Fünfundzwanzig = dwadzieścia pięć (na początku zdania), letztes = ostatnie (mein letztes Angebot), Funktioniert = działa (funktionieren; na początku pytania), handeln = targować się, handlować, Glühbirne = żarówka
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Hallo! Suchen Sie etwas Bestimmtes? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Ja, wie viel kostet die Lampe?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile” to wie viel. |
+| 2 | Die Lampe? Vierzig Euro. Sie ist sehr alt. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **Das ist zu teuer.** *(Powiedz, że to za drogo.)* | „Za” przed przymiotnikiem to zu: zu teuer. |
+| 3 | Na gut. Was möchten Sie zahlen? *(No dobrze. Ile chce Pan zapłacić?)* | **Ich gebe Ihnen zwanzig Euro.** (dobra); złe: Ich gebe Ihnen zwei Euro.; Ich zahle nichts. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Zwanzig? Nein. Dreißig Euro, das ist mein letztes Angebot. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **Fünfundzwanzig Euro?** *(Zaproponuj dwadzieścia pięć euro.)* | Liczby od 21 do 99 mówi się od końca: fünf-und-zwanzig. |
+| 5 | Na gut, fünfundzwanzig. Sie können gut handeln! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Danke! Funktioniert die Lampe?** *(Podziękuj i zapytaj, czy lampa działa.)* | „Działa” to funktioniert. |
+| 6 | Natürlich funktioniert sie! Sie brauchen nur eine Glühbirne. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Gut, ich nehme die Lampe.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to ich nehme. |
+| 7 | Viel Spaß mit der Lampe! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (weg)
+
+**Scena:** Hamburg, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Passantin  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Hamburg już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: (brak)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Hallo! Kann ich Ihnen helfen? Sie sehen verloren aus. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Ja, bitte. Wo ist der Bahnhof?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie” to wo, a der Bahnhof to dworzec. |
+| 2 | Der Bahnhof? Gehen Sie hier geradeaus bis zur Ampel. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **Und dann?** *(Zapytaj, co potem.)* | „A potem?” to und dann? |
+| 3 | Dann gehen Sie nach links und nehmen Sie die zweite Straße rechts. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **Die zweite Straße rechts?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Genau. Dann ist der Bahnhof direkt vor Ihnen. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Ist das weit?** *(Zapytaj, czy to daleko.)* | „Daleko” to weit. |
+| 5 | Nein, nicht weit. Zu Fuß zehn Minuten. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Vielen Dank für Ihre Hilfe!** *(Podziękuj za pomoc.)* | „Za pomoc” to für Ihre Hilfe. |
+| 6 | Gern geschehen! Gute Reise! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Super = super
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po niemiecku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Entschuldigung, sprechen Sie Deutsch? *(Przepraszam, mówi Pan po niemiecku?)* | **Ja, ein bisschen.** *(Potwierdź: trochę.)* | „Trochę” to ein bisschen. |
+| 2 | Wo ist hier die Apotheke? *(Gdzie tu jest apteka?)* | **Gehen Sie geradeaus.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący: czasownik na początku i Sie: Gehen Sie. |
+| 3 | Geradeaus? Und dann? *(Prosto? A potem?)* | **Dann nehmen Sie die erste Straße links.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to erste, a nehmen Sie to „proszę wziąć”. |
+| 4 | Und wo genau ist die Apotheke? *(A gdzie dokładnie jest apteka?)* | **Neben der Bank.** *(Powiedz, że obok banku.)* | Po „neben” w pytaniu „gdzie?” jest celownik: neben der Bank. |
+| 5 | Super, danke! Sind Sie von hier? *(Super, dziękuję! Jest Pan stąd?)* | **Nein, ich bin aus Polen.** (dobra); złe: Das geht Sie nichts an.; Nein. Tschüss. | „To nie Pana sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Aus Polen? Und Sie kennen den Weg so gut! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Danke! Ich wohne seit einem Jahr hier.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | Po „seit” jest celownik (seit einem Jahr), a czasownik w czasie teraźniejszym: ich wohne. |
+| 7 | Dann schönen Tag noch! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem w Bawarii. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Rezeptionist  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Reservierung = rezerwacja, Doppelzimmer = pokój dwuosobowy, Einzelzimmer = pokój jednoosobowy, Nächte = noce, pro = za, na (pro Nacht – za noc), sieben = siedem, zweihundertvier = dwieście cztery
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Leider ausgebucht”. Brak miejsc.
+
+| 1 | Guten Abend! Haben Sie eine Reservierung? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Nein. Haben Sie ein Zimmer frei?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to ein Zimmer frei. |
+| 2 | Ja. Ein Einzelzimmer oder ein Doppelzimmer? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Ein Einzelzimmer, bitte.** *(Poproś o pokój jednoosobowy.)* | Einzel- to „pojedynczy”, Doppel- to „podwójny”. |
+| 3 | Für wie viele Nächte? *(Na ile nocy?)* | **Für drei Nächte, bis Freitag.** *(Powiedz: na trzy noce, do piątku.)* | „Do” przy dniu tygodnia to bis: bis Freitag. |
+| 4 | Das Zimmer kostet achtzig Euro pro Nacht, mit Frühstück. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **Wann gibt es Frühstück?** *(Zapytaj, kiedy jest śniadanie.)* | „Jest” w znaczeniu „podają, dostępne” to es gibt. |
+| 5 | Von sieben bis zehn Uhr. Hier ist Ihr Schlüssel, Zimmer zweihundertvier. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Gibt es hier WLAN?** *(Zapytaj, czy jest tu wi-fi.)* | Wi-fi to po niemiecku das WLAN. |
+| 6 | Ja, das Passwort steht auf dem Schlüssel. *(Tak, hasło jest na kluczu.)* | **Super, danke! Gute Nacht!** *(Podziękuj i życz dobrej nocy.)* | Gute Nacht mówi się na pożegnanie wieczorem. |
+| 7 | Schlafen Sie gut! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Rezeption = recepcja, Heizung = ogrzewanie, Techniker = technik, Blick = widok, spojrzenie, dreihundert = trzysta, neuer = nowy
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Rezeption, guten Abend. Wie kann ich helfen? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Guten Abend, hier ist Zimmer zweihundertvier.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon hier ist … znaczy „tu …”. |
+| 2 | Ja, was gibt es? *(Tak, o co chodzi?)* | **Die Heizung funktioniert nicht.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to funktioniert nicht. |
+| 3 | Oh, das tut mir leid. Ist es sehr kalt? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Ja, es ist sehr kalt im Zimmer.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „Jest zimno” to es ist kalt: po niemiecku potrzebny jest podmiot es. |
+| 4 | Ich schicke sofort einen Techniker. *(Natychmiast przyślę technika.)* | **Und das Fenster geht nicht zu.** *(Dodaj, że okno się nie zamyka.)* | Zugehen to „zamykać się”; zu idzie na koniec: geht nicht zu. |
+| 5 | Das ist nicht gut. Möchten Sie lieber ein anderes Zimmer? *(To niedobrze. Woli Pan inny pokój?)* | **Ja, gern. Das wäre sehr nett.** (dobra); złe: Ja. Schnell!; Nein, ich will mein Geld zurück! | Samo „Ja. Schnell!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Kein Problem. Sie bekommen Zimmer dreihundert, mit Blick auf den See. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Vielen Dank! Ich komme sofort.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to sofort. |
+| 7 | Ihr neuer Schlüssel liegt schon bereit. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (polizei)
+
+**Scena:** Kolonia, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Polizistin  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: gestohlen = ukradziony (stehlen – kraść), Portemonnaie = portfel, Dieb = złodziej, Nowak = Nowak (nazwisko), Bestes = najlepsze (wir tun unser Bestes – robimy, co w naszej mocy)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Guten Tag. Was ist passiert? *(Dzień dobry. Co się stało?)* | **Man hat meine Tasche gestohlen!** *(Powiedz, że ukradziono ci torbę.)* | Perfekt: hat … gestohlen; man to bezosobowe „ktoś”. |
+| 2 | Oh nein! Wo ist das passiert? *(O nie! Gdzie to się stało?)* | **In der U-Bahn.** *(Powiedz, że w metrze.)* | Po „in” w pytaniu „gdzie?” jest celownik: in der U-Bahn. |
+| 3 | Wann war das? *(Kiedy to było?)* | **Heute Morgen um acht Uhr.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to heute Morgen, a „o” przy godzinie to um. |
+| 4 | Was war in der Tasche? *(Co było w torbie?)* | **Mein Handy und mein Portemonnaie.** *(Wymień telefon i portfel.)* | „Portfel” to das Portemonnaie albo die Geldbörse. |
+| 5 | Haben Sie den Dieb gesehen? *(Czy widział Pan złodzieja?)* | **Ja, ich habe ihn gesehen.** *(Potwierdź, że go widziałeś.)* | Perfekt: habe … gesehen; „go” to ihn. |
+| 6 | Gut. Wie ist Ihr Name, bitte? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Mein Name ist Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” można powiedzieć mein Name ist albo ich heiße. |
+| 7 | Wir tun unser Bestes. Ich rufe Sie an. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: sah = wyglądał, widział (sehen; aussehen – wyglądać), Haare = włosy, kurze = krótkie, schwarze = czarne, getragen = noszony, miał na sobie (tragen), rote = czerwona, gelaufen = pobiegł (laufen), Unterschreiben = podpisać (unterschreiben), melden = zgłaszać (wir melden uns – odezwiemy się)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Sie haben den Dieb gesehen. Wie sah er aus? *(Widział Pan złodzieja. Jak wyglądał?)* | **Er war groß und dünn.** *(Powiedz, że był wysoki i chudy.)* | „Był” to er war (czas przeszły od sein). |
+| 2 | Welche Haare hatte er? *(Jakie miał włosy?)* | **Er hatte kurze, schwarze Haare.** *(Powiedz, że miał krótkie, czarne włosy.)* | Bez rodzajnika przymiotniki w liczbie mnogiej kończą się na -e: kurze, schwarze Haare. |
+| 3 | Wie alt war er ungefähr? *(Ile mniej więcej miał lat?)* | **Ungefähr zwanzig Jahre alt.** *(Powiedz, że około dwudziestu lat.)* | Wiek podaje się z alt: zwanzig Jahre alt. |
+| 4 | Was hat er getragen? *(Co miał na sobie?)* | **Er hat eine rote Jacke getragen.** *(Powiedz, że miał czerwoną kurtkę.)* | Perfekt od tragen (nosić): hat … getragen. |
+| 5 | Und wohin ist er gelaufen? *(A dokąd pobiegł?)* | **Er ist zum Ausgang gelaufen.** (dobra); złe: Er hat zum Ausgang gelaufen.; Er läuft gestern zum Ausgang. | Czasowniki ruchu tworzą Perfekt z sein: ist gelaufen.; Mówisz o przeszłości, więc potrzebny jest Perfekt: ist gelaufen. |
+| 6 | Danke, das hilft uns sehr. Unterschreiben Sie bitte hier. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Natürlich. Brauchen Sie noch etwas?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Czy potrzebuje Pani czegoś?” to brauchen Sie etwas? |
+| 7 | Nein, das ist alles. Wir melden uns bei Ihnen. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Praxis  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Lena w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Termin = termin, wizyta, Weber = Weber (nazwisko), Zahnarztpraxis = gabinet dentystyczny, Schmerzen = bóle, Wiederhören = do usłyszenia (Auf Wiederhören)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Zahnarztpraxis Weber, guten Tag! *(Gabinet dentystyczny Weber, dzień dobry!)* | **Guten Tag, ich möchte einen Termin machen.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to einen Termin machen. |
+| 2 | Ja, gern. Haben Sie Schmerzen? *(Tak, chętnie. Czy coś Pana boli?)* | **Ja, mir tut ein Zahn weh.** *(Potwierdź, że boli cię ząb.)* | „Boli mnie” to mir tut … weh. |
+| 3 | Können Sie am Dienstag um zehn Uhr kommen? *(Może Pan przyjść we wtorek o dziesiątej?)* | **Nein, am Dienstag arbeite ich.** *(Odmów, bo we wtorek pracujesz.)* | Gdy zdanie zaczyna się od am Dienstag, czasownik stoi na drugim miejscu: arbeite ich. |
+| 4 | Und am Mittwoch um vierzehn Uhr? *(A w środę o czternastej?)* | **Ja, Mittwoch passt gut.** *(Zgódź się: środa pasuje.)* | „Pasuje” to passt. |
+| 5 | Gut. Wie ist Ihr Name, bitte? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Mein Name ist Nowak.** *(Podaj nazwisko: Nowak.)* | Mein Name ist to grzeczny sposób na podanie nazwiska. |
+| 6 | Danke, Herr Nowak. Also Mittwoch, vierzehn Uhr. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Vielen Dank! Auf Wiederhören!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Przez telefon mówi się Auf Wiederhören (od hören, słyszeć). |
+| 7 | Auf Wiederhören! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Leną  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Lena = Lena (imię), Wochenende = weekend, Krimi = kryminał, Okay = okej, Viertel = ćwierć, kwadrans, Karten = bilety, karty, kaufe = kupuję (kaufen), kaufst = kupujesz (kaufen), online = przez internet, Perfekt = świetnie, idealnie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Lena. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Leną do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Lena już kupiła popcorn. · partial: Spotkanie umówione, choć Lena dwa razy pytała: „Was hast du gesagt?” · fail: Lena się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Hallo, hier ist Lena! Hast du am Wochenende Zeit? *(Cześć, tu Lena! Masz czas w weekend?)* | **Hallo Lena! Am Samstag habe ich Zeit.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | Gdy zdanie zaczyna się od am Samstag, czasownik stoi na drugim miejscu: habe ich. |
+| 2 | Super! Wollen wir ins Kino gehen? *(Super! Pójdziemy do kina?)* | **Gute Idee! Welcher Film läuft?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | Po niemiecku film „biegnie”: der Film läuft. |
+| 3 | Ein neuer Krimi. Er beginnt um acht. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Wo treffen wir uns?** *(Zapytaj, gdzie się spotkacie.)* | Czasownik zwrotny: sich treffen, więc wir treffen uns. |
+| 4 | Vor dem Kino, um Viertel vor acht? *(Przed kinem, za kwadrans ósma?)* | **Okay, das passt.** *(Zgódź się, że to pasuje.)* | „Pasuje” to das passt. |
+| 5 | Kannst du die Karten kaufen? *(Możesz kupić bilety?)* | **Ja, ich kaufe die Karten online.** (dobra); złe: Nein, du kaufst!; Ja, ich habe die Karten gestern gekauft. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Perfekt! Dann bis Samstag! *(Świetnie! To do soboty!)* | **Bis Samstag! Tschüss!** *(Pożegnaj się do soboty.)* | Tschüss mówi się do znajomych. |
+| 7 | Ich freue mich! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (bewerbung)
+
+**Scena:** Monachium. Hotel „Alpenblick” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Frau Becker  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Alpenblick”. · partial: Pani Becker obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Becker dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: bisher = dotąd, bekannt = znany, Wunderbar = wspaniale
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Becker przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Becker coś notuje i kiwa głową z uznaniem. · partial: Pani Becker słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Becker odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Guten Tag! Bitte nehmen Sie Platz. Erzählen Sie etwas über sich. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Ich heiße Nowak und komme aus Polen.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to ich komme aus. |
+| 2 | Wie lange wohnen Sie schon in Deutschland? *(Od jak dawna mieszka Pan w Niemczech?)* | **Ich wohne seit zwei Jahren hier.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Po „seit” jest celownik (seit zwei Jahren), a czasownik w czasie teraźniejszym. |
+| 3 | Und was sind Sie von Beruf? *(A jaki ma Pan zawód?)* | **Ich bin Koch von Beruf.** *(Powiedz, że z zawodu jesteś kucharzem.)* | „Z zawodu” to von Beruf; zawód podaje się bez rodzajnika: ich bin Koch. |
+| 4 | Wo haben Sie bisher gearbeitet? *(Gdzie Pan dotąd pracował?)* | **Ich habe fünf Jahre in einem Restaurant gearbeitet.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Perfekt: habe … gearbeitet; czas trwania bez przyimka: fünf Jahre. |
+| 5 | Sehr gut. Warum möchten Sie bei uns arbeiten? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Ich koche gern und Ihr Hotel ist sehr bekannt.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to ich koche gern. |
+| 6 | Können Sie auch am Wochenende arbeiten? *(Czy może Pan pracować także w weekendy?)* | **Ja, das ist kein Problem.** (dobra); złe: Nein, niemals!; Vielleicht. Wie viel Geld bekomme ich? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Wunderbar. Wir melden uns bis Freitag. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Arbeitszeiten = godziny pracy, Urlaubstage = dni urlopu, zweiundzwanzig = dwadzieścia dwa, Team = zespół
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Becker odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Becker podaje ci rękę: „Willkommen im Team!” · partial: Pani Becker mówi, że da znać. Chyba dobrze poszło. · fail: Pani Becker patrzy na zegarek: „Wir melden uns.” Raczej się nie odezwie.
+
+| 1 | Haben Sie noch Fragen an uns? *(Czy ma Pan jeszcze pytania do nas?)* | **Ja. Wie sind die Arbeitszeiten?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to die Arbeitszeiten. |
+| 2 | Von sechs bis vierzehn Uhr oder von vierzehn bis zweiundzwanzig Uhr. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Wie viele Urlaubstage gibt es?** *(Zapytaj, ile jest dni urlopu.)* | Przy rzeczownikach policzalnych „ile” to wie viele. |
+| 3 | Dreißig Tage im Jahr. *(Trzydzieści dni w roku.)* | **Das ist gut. Wann kann ich anfangen?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po „kann” czasownik anfangen stoi w całości na końcu. |
+| 4 | Am ersten März. Haben Sie schon in einem Team gearbeitet? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Ja, ich habe immer im Team gearbeitet.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | Perfekt: habe … gearbeitet; im to in dem. |
+| 5 | Das freut mich. Dann sehen wir uns am ersten März! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Vielen Dank! Ich freue mich sehr.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | Czasownik zwrotny: sich freuen, więc ich freue mich. |
+| 6 | Willkommen im Team! *(Witamy w zespole!)* | — |  |
+
+## Utarte zwroty (zakładka Powtórka)
+
+| po polsku | zwrot | uwaga |
+|---|---|---|
+| Dzień dobry | Guten Tag |  |
+| Do widzenia | Auf Wiedersehen |  |
+| Dziękuję bardzo | Vielen Dank |  |
+| Proszę (prosząc o coś) | Bitte |  |
+| Nie ma za co | Gern geschehen |  |
+| Przepraszam | Entschuldigung |  |
+| Nie rozumiem | Ich verstehe nicht |  |
+| Proszę powtórzyć | Noch einmal, bitte |  |
+| Ile to kosztuje? | Was kostet das? |  |
+| Smacznego | Guten Appetit |  |
+| Na zdrowie! (toast) | Prost! |  |
+| Miłego dnia | Schönen Tag noch |  |
+| Jak się masz? | Wie geht's? |  |
+| Wszystko w porządku | Alles in Ordnung |  |
+| Nie wiem | Ich weiß nicht |  |
+| Do zobaczenia | Bis bald |  |
+| Dobranoc | Gute Nacht |  |

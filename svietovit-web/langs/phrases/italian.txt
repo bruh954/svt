@@ -1,0 +1,18 @@
+# Utarte zwroty do zakładki Powtórka. Format: po polsku | w języku kursu | uwaga (opcjonalnie)
+Dzień dobry | Buongiorno
+Do widzenia | Arrivederci
+Dziękuję bardzo | Grazie mille
+Proszę (prosząc o coś) | Per favore
+Nie ma za co | Prego
+Przepraszam | Mi scusi
+Nie rozumiem | Non capisco
+Proszę powtórzyć | Può ripetere?
+Ile to kosztuje? | Quanto costa?
+Smacznego | Buon appetito
+Na zdrowie! (toast) | Salute!
+Miłego dnia | Buona giornata
+Jak się masz? | Come stai?
+Wszystko w porządku | Tutto bene
+Nie wiem | Non lo so
+Do zobaczenia | A presto
+Dobranoc | Buonanotte
