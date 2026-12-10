@@ -1219,3 +1219,488 @@ t Van elvámolnivalója? Erről a vám kérdez. | Czy ma Pan(i) coś do oclenia?
 w mulatást | zabawę (mulatás + -t)
 w esküvőn | na ślubie (esküvő + -n)
 e Akkor minden rendben. Üdvözöljük Lengyelországban, és jó mulatást az esküvőn! | Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!
+
+# === NOWE SCENY (port z niemieckiego) ===
+
+@larp apteka | Apteka i lekarz | Gyógyszerész | G | Debreczyn, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz. | Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.
+fee 0
+reward 15
+strict yes
+win Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem.
+partial Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli.
+fail Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.
+
+@level 1 | W aptece | patience=6 typed=0 extra=1 hint=none
+partner Gyógyszerész | G
+scene Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.
+goal Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.
+win Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać.
+partial Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi.
+fail Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+w Miben | w czym
+w Fáj | boli (fájni)
+w fejem | moja głowa (fej)
+t Jó napot kívánok! Miben segíthetek? | Dzień dobry! W czym mogę Panu pomóc? | Jó napot! Fáj a fejem. | Przywitaj się i powiedz, że boli cię głowa. | „Boli mnie głowa” to fáj a fejem (dosł. „boli moja głowa”).
+w fáj | boli (fájni)
+w feje | pana głowa (fej)
+w óta | od (o czasie)
+t Mióta fáj a feje? | Od kiedy boli Pana głowa? | Tegnap óta. | Powiedz, że od wczoraj. | „Od” w znaczeniu czasu to óta, po rzeczowniku: tegnap óta.
+w Láza | pana gorączka (láz)
+w lázam | moja gorączka
+t Láza is van? | Czy ma Pan też gorączkę? | Nem, nincs lázam. | Zaprzecz, że masz gorączkę. | „Nie mam” to nincs + forma z końcówką: nincs lázam.
+w tablettát | tabletkę (biernik od tabletta)
+w ajánlom | polecam (ajánlani)
+w bevennem | zażyć (kell bevennem – muszę zażyć)
+t Akkor ezt a tablettát ajánlom. | W takim razie polecam te tabletki. | Milyen gyakran kell bevennem? | Zapytaj, jak często masz brać tabletki. | „Jak często” to milyen gyakran; kell bevennem to „muszę zażyć”.
+w Naponta | dziennie
+w háromszor | trzy razy
+w evés | jedzenie (evés után – po jedzeniu)
+t Naponta háromszor, evés után. | Trzy razy dziennie, po jedzeniu. | Köszönöm. Mennyibe kerül? | Podziękuj i zapytaj o cenę. | „Ile kosztuje?” to mennyibe kerül?
+w Háromezer-ötszáz | trzy tysiące pięćset
+t Háromezer-ötszáz forint lesz. | To będzie trzy i pół tysiąca forintów. | Tessék, ötezer forint. | Podaj pięć tysięcy forintów. | Tessék to grzeczne „proszę, oto”.
+w Ezerötszáz | tysiąc pięćset
+w Jobbulást | szybkiego powrotu do zdrowia
+t Ezerötszáz forint a visszajáró. Jobbulást! | Półtora tysiąca forintów reszty. Szybkiego powrotu do zdrowia! | Köszönöm szépen! Viszontlátásra! | Podziękuj i pożegnaj się. | Jobbulást mówi się choremu; odpowiada się po prostu köszönöm.
+e Viszontlátásra! | Do widzenia!
+
+@level 2 | U lekarki | patience=5 typed=0.25 extra=3 hint=bank
+partner Orvosnő | O
+scene Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.
+goal Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.
+win Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować.
+partial Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli.
+fail Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+w Foglaljon | niech pan zajmie (foglaljon helyet – proszę usiąść)
+w helyet | miejsce (biernik od hely)
+w panasza | pana dolegliwość (panasz – skarga)
+w Fáj | boli (fájni)
+w torkom | moje gardło (torok)
+t Jó napot! Foglaljon helyet. Mi a panasza? | Dzień dobry! Proszę usiąść. Co Panu dolega? | Fáj a torkom. | Powiedz, że boli cię gardło. | Fáj + część ciała z końcówką „mój”: a torkom.
+w Köhög | kaszle (köhögni)
+w köhögök | kaszlę
+w náthás | zakatarzony (náthás vagyok – mam katar)
+t Köhög is? | Czy ma Pan też kaszel? | Igen, köhögök és náthás vagyok. | Potwierdź i dodaj, że masz katar. | „Kaszlę” to köhögök, „mam katar” to náthás vagyok.
+t Mióta beteg? | Od kiedy jest Pan chory? | Három napja. | Powiedz, że od trzech dni. | Końcówka -ja przy czasie znaczy „od”: három napja.
+w Megfázott | przeziębił się (megfázni)
+w Dohányzik | pali (dohányozni)
+w dohányzom | palę
+t Megfázott. Dohányzik? | Ma Pan przeziębienie. Czy Pan pali? | Nem, nem dohányzom. | Zaprzecz, że palisz. | Przeczenie nem stoi przed czasownikiem: nem dohányzom.
+w Igyon | niech pan pije (inni)
+w maradjon | niech pan zostanie (maradni)
+w táppénzes | chorobowy (táppénzes papír – zwolnienie lekarskie)
+t Jó. Igyon sok teát, és maradjon otthon. | Dobrze. Proszę pić dużo herbaty i zostać w domu. | Kell táppénzes papír? | Zapytaj, czy potrzebujesz zwolnienia lekarskiego. | „Zwolnienie lekarskie” to táppénzes papír.
+w papírja | pana papier, zaświadczenie
+w napra | na dni (három napra – na trzy dni)
+w doktornő | pani doktor
+w Kösz | dzięki
+w Végre | nareszcie
+o Igen, itt a papírja három napra. | Tak, oto Pana zwolnienie na trzy dni. | Köszönöm szépen, doktornő! | Kösz. Szia!; Végre! | Szia mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie.
+w Jobbulást | szybkiego powrotu do zdrowia
+e Jobbulást! | Szybkiego powrotu do zdrowia!
+
+@larp targ | Na targu | Árus | Á | Sobota, targ w Budapeszcie. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka tysięcy forintów. | Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.
+fee 0
+reward 15
+strict yes
+win Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie.
+partial Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz.
+fail Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.
+
+@level 1 | Owoce i warzywa | patience=6 typed=0 extra=1 hint=none
+partner Árus | Á
+scene Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.
+goal Zapytaj o ceny, kup jabłka i pomidory i zapłać.
+win Sprzedawczyni dorzuca ci gratis jabłko „na drogę”.
+partial Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz.
+fail Sprzedawczyni macha ręką i obsługuje następnego klienta.
+w Friss | świeży
+w friss | świeży
+w adhatok | mogę dać (mit adhatok? – co podać?)
+t Jó reggelt! Friss alma, friss paradicsom! Mit adhatok? | Dzień dobry! Świeże jabłka, świeże pomidory! Co podać? | Jó reggelt! Mennyibe kerül az alma? | Przywitaj się i zapytaj o cenę jabłek. | Po węgiersku owoce na targu podaje się w liczbie pojedynczej: az alma.
+w Hatszáz | sześćset
+w kilója | jego kilogram (hatszáz forint kilója – kilo za sześćset)
+t Hatszáz forint kilója. | Kilogram kosztuje sześćset forintów. | Két kiló almát kérek. | Weź dwa kilogramy jabłek. | Po liczebniku liczba pojedyncza; biernik: két kiló almát.
+w paradicsomot | pomidory (biernik od paradicsom)
+t Rendben. Még valamit? | Chętnie. Coś jeszcze? | Igen, fél kiló paradicsomot kérek. | Poproś jeszcze o pół kilo pomidorów. | „Pół kilo” to fél kiló.
+w Krumplit | ziemniaki (biernik od krumpli)
+t A paradicsom ma nagyon jó. Krumplit is kér? | Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki? | Nem, köszönöm. Ennyi. | Odmów i powiedz, że to wszystko. | „To wszystko” to ennyi.
+w Ezernyolcszáz | tysiąc osiemset
+w Fizethetek | mogę zapłacić (fizetni)
+t Ezernyolcszáz forint lesz. | To będzie tysiąc osiemset forintów. | Fizethetek kártyával? | Zapytaj, czy możesz zapłacić kartą. | „Kartą” to kártyával.
+w sajnos | niestety
+w kétezer | dwa tysiące
+t Nem, sajnos csak készpénz. | Niestety, tylko gotówką. | Nem probléma. Tessék, kétezer forint. | Powiedz, że nie ma problemu, i podaj dwa tysiące forintów. | „Nie ma problemu” to nem probléma.
+w Kétszáz | dwieście
+w vissza | z powrotem; reszty
+t Kétszáz forint vissza. Szép napot! | Dwieście forintów reszty. Miłego dnia! | Köszönöm, viszont! | Podziękuj i odwzajemnij życzenia. | „Nawzajem” to viszont.
+w Várjuk | czekamy (várjuk vissza – zapraszamy ponownie)
+e Várjuk vissza! | Do następnego razu!
+
+@level 2 | Pchli targ | patience=5 typed=0.25 extra=3 hint=bank
+partner Régiségkereskedő | R
+scene Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.
+goal Potargój się o lampę i kup ją taniej, niż chce handlarz.
+win Lampa jest twoja za dziesięć tysięcy forintów. Handlarz kręci głową z uznaniem.
+partial Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem.
+fail Handlarz obraża się i chowa lampę pod stół.
+w Keres | szuka (keresni)
+w különlegeset | coś szczególnego (biernik od különleges)
+t Jó napot! Keres valami különlegeset? | Dzień dobry! Szuka Pan czegoś konkretnego? | Igen, mennyibe kerül a lámpa? | Potwierdź i zapytaj, ile kosztuje lampa. | „Ile kosztuje” to mennyibe kerül.
+w Tizenhatezer | szesnaście tysięcy
+t A lámpa? Tizenhatezer forint. Nagyon régi. | Lampa? Szesnaście tysięcy forintów. Jest bardzo stara. | Ez túl drága. | Powiedz, że to za drogo. | „Za drogo” to túl drága.
+w Mennyit | ile (biernik od mennyi)
+w Nyolcezer | osiem tysięcy
+w forintot | forintów (biernik od forint)
+w adok | daję, dam (adni)
+w semmit | nic (biernik od semmi)
+o Jó. Mennyit akar fizetni? | No dobrze. Ile chce Pan zapłacić? | Nyolcezer forintot adok. | Ezer forintot adok.; Nem fizetek semmit. | Tysiąc forintów za lampę za szesnaście tysięcy to obraza.; „Nic nie zapłacę” kończy każde targowanie.
+w Tizenkétezer | dwanaście tysięcy
+w utolsó | ostatni
+w árom | moja cena (ár)
+t Nyolcezer? Nem. Tizenkétezer, ez az utolsó árom. | Osiem tysięcy? Nie. Dwanaście tysięcy, to moja ostatnia oferta. | Tízezer forint? | Zaproponuj dziesięć tysięcy forintów. | „Dziesięć tysięcy” to tízezer (jednym słowem).
+w legyen | niech będzie
+w tud | umie, może (tudni)
+w alkudni | targować się
+w Működik | działa (működni)
+t Jó, legyen tízezer. Ön tud alkudni! | No dobrze, dziesięć tysięcy. Umie Pan się targować! | Köszönöm! Működik a lámpa? | Podziękuj i zapytaj, czy lampa działa. | „Działa” to működik.
+w működik | działa (működni)
+w izzó | żarówka
+w bele | do środka
+w megveszem | kupię (to) (megvenni)
+w lámpát | lampę (biernik od lámpa)
+t Persze, hogy működik! Csak egy izzó kell bele. | Oczywiście, że działa! Potrzebuje Pan tylko żarówki. | Jó, megveszem a lámpát. | Powiedz, że bierzesz lampę. | „Kupuję (ją)” to megveszem; lámpa w bierniku to lámpát.
+w lámpához | do lampy (jó szórakozást a lámpához – miłej zabawy z lampą)
+e Jó szórakozást a lámpához! | Miłej zabawy z lampą!
+
+@larp droga | Pytanie o drogę | Hölgy | H | Budapeszt, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny. | Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.
+fee 0
+reward 15
+strict yes
+win Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Budapeszt już nie wydaje się taki wielki.
+partial Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko.
+fail Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz nad Dunajem i patrzysz na statki.
+
+@level 1 | Gdzie jest dworzec? | patience=6 typed=0 extra=1 hint=none
+partner Hölgy | H
+scene Ruchliwa ulica nad Dunajem. Starsza pani z psem widzi, że rozglądasz się bezradnie.
+goal Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.
+win Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę.
+partial Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy.
+fail Pani nie rozumie, czego szukasz, i odsyła cię nad rzekę.
+w látom | widzę (látni)
+w eltévedt | zgubił się (eltévedni)
+t Jó napot! Segíthetek? Úgy látom, eltévedt. | Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego. | Igen, kérem. Hol van a pályaudvar? | Zgódź się i zapytaj, gdzie jest dworzec. | „Gdzie jest” to hol van; dworzec kolejowy to pályaudvar.
+w lámpáig | do świateł (lámpa – lampa, światło)
+t A pályaudvar? Menjen egyenesen a lámpáig. | Dworzec? Proszę iść tutaj prosto aż do świateł. | És aztán? | Zapytaj, co potem. | „A potem?” to és aztán?
+w forduljon | niech pan skręci (fordulni)
+w utcán | ulicą, na ulicy (utca)
+t Aztán forduljon balra, és a második utcán jobbra. | Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo. | A második utcán jobbra? | Upewnij się, że chodzi o drugą ulicę w prawo. | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić.
+t Pontosan. Ott a pályaudvar, pont ön előtt. | Dokładnie. Wtedy dworzec będzie prosto przed Panem. | Messze van? | Zapytaj, czy to daleko. | „Daleko” to messze.
+w segítséget | pomoc (biernik od segítség)
+t Nem, nincs messze. Gyalog tíz perc. | Nie, niedaleko. Piechotą dziesięć minut. | Köszönöm szépen a segítséget! | Podziękuj za pomoc. | „Dziękuję za pomoc” to köszönöm a segítséget (biernik).
+e Szívesen! Jó utat! | Nie ma za co! Szczęśliwej podróży!
+
+@level 2 | Teraz ty pokazujesz drogę | patience=5 typed=0.25 extra=3 hint=bank
+partner Turista | T
+scene Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.
+goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
+win Turystka trafia do apteki i macha ci z daleka. Mówisz po węgiersku jak miejscowy!
+partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
+fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+t Elnézést, beszél magyarul? | Przepraszam, mówi Pan po niemiecku? | Igen, egy kicsit. | Potwierdź: trochę. | „Trochę” to egy kicsit.
+t Hol van a gyógyszertár? | Gdzie tu jest apteka? | Menjen egyenesen. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący (ön): menjen.
+w forduljon | niech pan skręci (fordulni)
+w utcán | ulicą, na ulicy (utca)
+t Egyenesen? És aztán? | Prosto? A potem? | Aztán forduljon be az első utcán balra. | Powiedz, żeby skręciła w pierwszą ulicę w lewo. | „Pierwsza” to első.
+t És pontosan hol van a gyógyszertár? | A gdzie dokładnie jest apteka? | A bank mellett. | Powiedz, że obok banku. | „Obok” to mellett i stoi po rzeczowniku: a bank mellett.
+w Szuper | super
+w idevalósi | tutejszy, stąd
+w Ehhez | do tego (ehhez semmi köze – to nie pana sprawa)
+w köze | związek, sprawa
+o Szuper, köszönöm! Ön idevalósi? | Super, dziękuję! Jest Pan stąd? | Nem, lengyel vagyok. | Ehhez semmi köze.; Nem. Szia. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro.
+w ilyen | taki, tak
+w éve | od lat (egy éve – od roku)
+t Lengyel? És ilyen jól ismeri az utat! | Z Polski? A tak dobrze zna Pan drogę! | Köszönöm! Egy éve lakom itt. | Podziękuj i powiedz, że mieszkasz tu od roku. | „Od roku” to egy éve.
+e Akkor szép napot! | To miłego dnia!
+
+@larp hotel | Pokój w hotelu | Recepciós | R | Wieczorem docierasz do małego hotelu nad Balatonem. Nie masz rezerwacji, a zaczyna padać. | Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.
+fee 0
+reward 15
+strict yes
+win Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”.
+partial Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi.
+fail Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.
+
+@level 1 | Rezerwacja | patience=6 typed=0 extra=1 hint=none
+partner Recepciós | R
+scene Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.
+goal Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.
+win Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać.
+partial Masz pokój, choć recepcjonista musiał kilka razy dopytywać.
+fail Recepcjonista rozkłada ręce: „Sajnos teltház van”. Brak miejsc.
+w foglalása | pana rezerwacja (foglalás)
+w szobájuk | wasz pokój (szoba)
+t Jó estét! Van foglalása? | Dobry wieczór! Czy ma Pan rezerwację? | Nem. Van szabad szobájuk? | Zaprzecz i zapytaj o wolny pokój. | „Wolny pokój” to szabad szoba; „macie” w hotelu: van … szobájuk.
+w Egyágyas | jednoosobowy (dosł. jednołóżkowy)
+w kétágyas | dwuosobowy
+w Egyágyast | jednoosobowy (biernik)
+t Igen. Egyágyas vagy kétágyas? | Tak. Pokój jednoosobowy czy dwuosobowy? | Egyágyast kérek. | Poproś o pokój jednoosobowy. | Egyágyas to „jednoosobowy” (dosł. „z jednym łóżkiem”).
+w éjszakára | na noc (éjszaka)
+w péntekig | do piątku (péntek)
+t Hány éjszakára? | Na ile nocy? | Három éjszakára, péntekig. | Powiedz: na trzy noce, do piątku. | „Do” to końcówka -ig: péntekig.
+w harmincezer | trzydzieści tysięcy
+w reggelivel | ze śniadaniem (reggeli)
+w Hánykor | o której
+t A szoba harmincezer forint egy éjszakára, reggelivel. | Pokój kosztuje trzydzieści tysięcy forintów za noc, ze śniadaniem. | Hánykor van a reggeli? | Zapytaj, kiedy jest śniadanie. | „O której” to hánykor.
+w Héttől | od siódmej (hét)
+w tízig | do dziesiątej
+w kulcsa | pana klucz (kulcs)
+w kétszáznégyes | numer dwieście cztery
+t Héttől tízig. Tessék a kulcsa, kétszáznégyes szoba. | Od siódmej do dziesiątej. Oto Pana klucz, pokój 204. | Van itt wifi? | Zapytaj, czy jest tu wi-fi. | „Czy jest tu” to van itt.
+w kulcson | na kluczu
+w Szuper | super
+t Igen, a jelszó a kulcson van. | Tak, hasło jest na kluczu. | Szuper, köszönöm! Jó éjszakát! | Podziękuj i życz dobrej nocy. | Jó éjszakát mówi się na dobranoc.
+e Jó éjszakát! | Dobrej nocy!
+
+@level 2 | Coś nie działa | patience=5 typed=0.25 extra=3 hint=bank
+partner Recepciós | R
+scene Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.
+goal Opisz, co nie działa, i grzecznie poproś o inny pokój.
+win Dostajesz najlepszy pokój w hotelu z widokiem na jezioro.
+partial Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi.
+fail Recepcjonista się rozłącza. Śpisz w kurtce.
+w Recepció | recepcja
+w Miben | w czym
+w kétszáznégyes | numer dwieście cztery
+w szobából | z pokoju
+w telefonálok | dzwonię (telefonálni)
+t Recepció, jó estét. Miben segíthetek? | Recepcja, dobry wieczór. W czym mogę pomóc? | Jó estét, a kétszáznégyes szobából telefonálok. | Przywitaj się i powiedz, z którego pokoju dzwonisz. | „Z pokoju” to szobából (końcówka -ból = „z”).
+w működik | działa (működni)
+w fűtés | ogrzewanie
+t Igen, mi a probléma? | Tak, o co chodzi? | Nem működik a fűtés. | Powiedz, że ogrzewanie nie działa. | „Nie działa” to nem működik.
+w sajnálom | przykro mi
+t Ó, sajnálom. Nagyon hideg van? | Och, przykro mi. Czy jest bardzo zimno? | Igen, nagyon hideg van a szobában. | Potwierdź, że w pokoju jest bardzo zimno. | „Jest zimno” to hideg van.
+w Azonnal | natychmiast
+w küldök | wysyłam (küldeni)
+w szerelőt | mechanika, technika (biernik od szerelő)
+w záródik | zamyka się (záródni)
+t Azonnal küldök egy szerelőt. | Natychmiast przyślę technika. | És az ablak nem záródik. | Dodaj, że okno się nie zamyka. | „Nie zamyka się” to nem záródik.
+w Inkább | raczej, chętniej
+w szobát | pokój (biernik od szoba)
+w lenne | byłoby (lenni)
+w vissza | z powrotem; reszty
+w akarom | chcę (to) (akarni)
+w pénzem | moje pieniądze (pénz)
+o Ez nem jó. Inkább másik szobát szeretne? | To niedobrze. Woli Pan inny pokój? | Igen, szívesen. Nagyon kedves lenne. | Igen. Gyorsan!; Nem, vissza akarom a pénzem! | Samo „Igen. Gyorsan!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy.
+w Megkapja | dostanie (megkapni)
+w háromszázas | numer trzysta
+w kilátással | z widokiem (kilátás)
+w tóra | na jezioro (tó)
+t Semmi probléma. Megkapja a háromszázas szobát, kilátással a tóra. | Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro. | Köszönöm szépen! Azonnal megyek. | Podziękuj i powiedz, że zaraz przyjdziesz. | „Zaraz, natychmiast” to azonnal.
+w kulcsa | pana klucz (kulcs)
+e Az új kulcsa már készen van. | Pana nowy klucz już czeka.
+
+@larp kradziez | Kradzież | Rendőrnő | R | Budapeszt, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji. | Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.
+fee 0
+reward 20
+strict yes
+win Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie.
+partial Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły.
+fail Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.
+
+@level 1 | Zgłoszenie | patience=6 typed=0 extra=1 hint=none
+partner Rendőrnő | R
+scene Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.
+goal Powiedz, co ci ukradziono, gdzie i kiedy to się stało.
+win Policjantka zapisuje wszystko i obiecuje się odezwać.
+partial Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie.
+fail Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+w történt | stało się (történni)
+w Ellopták | ukradli (ellopni)
+w táskámat | moją torbę (biernik od táska)
+t Jó napot! Mi történt? | Dzień dobry. Co się stało? | Ellopták a táskámat! | Powiedz, że ukradziono ci torbę. | „Ukradli moją torbę” to ellopták a táskámat.
+w Jaj | ojej
+w ne | nie (jaj, ne! – o nie!)
+w metrón | w metrze
+t Jaj, ne! Hol történt? | O nie! Gdzie to się stało? | A metrón. | Powiedz, że w metrze. | „W metrze” to a metrón.
+t Mikor volt ez? | Kiedy to było? | Ma reggel nyolckor. | Powiedz: dziś rano o ósmej. | „Dziś rano” to ma reggel, a „o ósmej” to nyolckor.
+w táskában | w torbie
+w pénztárcám | mój portfel (pénztárca)
+t Mi volt a táskában? | Co było w torbie? | A telefonom és a pénztárcám. | Wymień telefon i portfel. | „Mój portfel” to a pénztárcám.
+w tolvajt | złodzieja (biernik od tolvaj)
+t Látta a tolvajt? | Czy widział Pan złodzieja? | Igen, láttam. | Potwierdź, że go widziałeś. | Po węgiersku „go” zwykle się pomija: láttam.
+w Nowak | Nowak (nazwisko)
+t Jó. Mi a neve? | Dobrze. Jak brzmi Pana nazwisko? | A nevem Nowak. | Podaj nazwisko: Nowak. | „Nazywam się” to a nevem…
+w Mindent | wszystko (biernik od minden)
+w megteszünk | zrobimy (megtenni)
+w Majd | potem, później
+w telefonálok | dzwonię (telefonálni)
+e Mindent megteszünk. Majd telefonálok önnek. | Zrobimy, co w naszej mocy. Zadzwonię do Pana.
+
+@level 2 | Rysopis | patience=5 typed=0.25 extra=3 hint=bank
+partner Rendőrnő | R
+scene Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.
+goal Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.
+win Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji.
+partial Opis przydał się, choć część szczegółów była niejasna.
+fail Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+w tolvajt | złodzieja (biernik od tolvaj)
+w nézett | wyglądał (hogy nézett ki? – jak wyglądał?)
+t Ön látta a tolvajt. Hogy nézett ki? | Widział Pan złodzieja. Jak wyglądał? | Magas és sovány volt. | Powiedz, że był wysoki i chudy. | „Był” to volt i stoi na końcu: magas volt.
+w haja | jego włosy (haj)
+t Milyen haja volt? | Jakie miał włosy? | Rövid fekete haja volt. | Powiedz, że miał krótkie, czarne włosy. | Włosy to po węgiersku liczba pojedyncza: haj.
+w evés | jedzenie (evés után – po jedzeniu)
+w húszéves | dwudziestoletni
+t Körülbelül hány éves volt? | Ile mniej więcej miał lat? | Körülbelül húszéves. | Powiedz, że około dwudziestu lat. | „Około” to körülbelül.
+t Mi volt rajta? | Co miał na sobie? | Piros dzseki volt rajta. | Powiedz, że miał czerwoną kurtkę. | „Miał na sobie” to … volt rajta.
+w merre | w którą stronę
+w futott | biegł, pobiegł (futni)
+w él | żyje, mieszka (élni)
+w felé | w kierunku
+w fut | biegnie (futni)
+o És merre futott el? | A dokąd pobiegł? | A kijárat felé futott. | A kijárat felé fut tegnap.; A kijárat felé fog futni. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: futott.; Fog futni to czas przyszły, a mówisz o przeszłości.
+w sokat | dużo
+w írja | niech pan napisze (aláírni – podpisać)
+w alá | pod (írja alá – proszę podpisać)
+t Köszönöm, ez nagyon sokat segít. Kérem, írja alá itt. | Dziękuję, to nam bardzo pomoże. Proszę tu podpisać. | Persze. Kell még valami? | Zgódź się i zapytaj, czy potrzeba czegoś jeszcze. | „Coś jeszcze” to még valami.
+w Majd | potem, później
+w jelentkezünk | odezwiemy się (jelentkezni)
+e Nem, ennyi. Majd jelentkezünk. | Nie, to wszystko. Odezwiemy się do Pana.
+
+@larp telefon | Przez telefon | Rendelő | R | Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina. | Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.
+fee 0
+reward 15
+strict yes
+win Wizyta umówiona, bilety kupione, a ząb już prawie nie boli.
+partial Wszystko umówione, choć kilka razy prosiłeś o powtórzenie.
+fail Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Anna w kinie sama.
+
+@level 1 | U dentysty | patience=6 typed=0 extra=1 hint=none
+partner Rendelő | R
+scene Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.
+goal Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.
+win Masz wizytę w środę o czternastej. Ząb już się boi.
+partial Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi.
+fail Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+w Kovács | Kovács (nazwisko)
+w fogorvosi | dentystyczny
+w rendelő | gabinet lekarski
+w időpontot | termin (biernik od időpont)
+t Kovács fogorvosi rendelő, jó napot! | Gabinet dentystyczny Kovács, dzień dobry! | Jó napot, szeretnék időpontot kérni. | Przywitaj się i powiedz, że chcesz umówić wizytę. | „Umówić wizytę” to időpontot kérni.
+w Fáj | boli (fájni)
+w valamije | coś (fáj valamije? – czy coś pana boli?)
+w fáj | boli (fájni)
+w fogam | mój ząb (fog)
+t Persze. Fáj valamije? | Tak, chętnie. Czy coś Pana boli? | Igen, fáj a fogam. | Potwierdź, że boli cię ząb. | Fáj + „mój ząb”: a fogam.
+w Tud | umie, może (tudni)
+w kedden | we wtorek (kedd)
+w tízkor | o dziesiątej
+t Tud jönni kedden tízkor? | Może Pan przyjść we wtorek o dziesiątej? | Nem, kedden dolgozom. | Odmów, bo we wtorek pracujesz. | „We wtorek” to kedden.
+w szerdán | w środę (szerda)
+w kettőkor | o drugiej
+t És szerdán kettőkor? | A w środę o czternastej? | Igen, a szerda jó nekem. | Zgódź się: środa pasuje. | „Pasuje mi” to jó nekem.
+w Nowak | Nowak (nazwisko)
+t Rendben. Mi a neve? | Dobrze. Jak brzmi Pana nazwisko? | A nevem Nowak. | Podaj nazwisko: Nowak. | Przez telefon nazwisko podaje się po a nevem.
+w Viszonthallásra | do usłyszenia
+t Köszönöm, Nowak úr. Tehát szerdán kettőkor. | Dziękuję, panie Nowak. A więc środa, czternasta. | Köszönöm szépen! Viszonthallásra! | Podziękuj i pożegnaj się jak przez telefon. | Przez telefon mówi się viszonthallásra (od hallani – słyszeć).
+e Viszonthallásra! | Do usłyszenia!
+
+@level 2 | Kino z Annę | patience=5 typed=0.25 extra=3 hint=bank
+partner Anna | A
+scene Dzwoni twoja koleżanka Anna. W tle słychać muzykę i śmiech.
+goal Umów się z Annę do kina: dzień, film, godzina i miejsce spotkania.
+win Sobota, kwadrans przed ósmą, przed kinem. Anna już kupiła popcorn.
+partial Spotkanie umówione, choć Anna dwa razy pytała: „Mit mondtál?”
+fail Anna się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+w Anna | Anna (imię)
+w Ráérsz | masz czas (ráérni)
+w hétvégén | w weekend (hétvége)
+w Szombaton | w sobotę (szombat)
+w ráérek | mam czas
+t Szia, Anna vagyok! Ráérsz a hétvégén? | Cześć, tu Anna! Masz czas w weekend? | Szia, Anna! Szombaton ráérek. | Przywitaj się i powiedz, że w sobotę masz czas. | „W sobotę” to szombaton.
+w Szuper | super
+w moziba | do kina (mozi)
+t Szuper! Elmegyünk moziba? | Super! Pójdziemy do kina? | Jó ötlet! Milyen film megy? | Pochwal pomysł i zapytaj, jaki film grają. | Po węgiersku film w kinie „idzie”: megy.
+w krimi | kryminał
+t Egy új krimi. Nyolckor kezdődik. | Nowy kryminał. Zaczyna się o ósmej. | Hol találkozunk? | Zapytaj, gdzie się spotkacie. | Találkozni to „spotkać się”.
+w háromnegyed | trzy czwarte (háromnegyed nyolc – za kwadrans ósma)
+t A mozi előtt, háromnegyed nyolckor? | Przed kinem, za kwadrans ósma? | Rendben, jó nekem. | Zgódź się, że to pasuje. | „Za kwadrans ósma” to háromnegyed nyolc.
+w tudod | umiesz, możesz (meg tudod venni – możesz kupić)
+w jegyeket | bilety (biernik l.mn. od jegy)
+w megveszem | kupię (to) (megvenni)
+w online | przez internet
+w vedd | kup, weź (venni)
+w megvettem | kupiłem (megvenni)
+o Meg tudod venni a jegyeket? | Możesz kupić bilety? | Igen, megveszem a jegyeket online. | Nem, vedd meg te!; Igen, tegnap megvettem a jegyeket. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście.
+w szombaton | w sobotę (szombat)
+t Szuper! Akkor szombaton találkozunk! | Świetnie! To do soboty! | Szombaton találkozunk! Szia! | Pożegnaj się do soboty. | Szia mówi się do znajomych.
+e Már nagyon várom! | Cieszę się!
+
+@larp praca | Rozmowa o pracę | Szabó Éva | S | Eger. Hotel „Panoráma” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko. | Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.
+fee 0
+reward 20
+strict yes
+win Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Panoráma”.
+partial Pani Szabó obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie.
+fail Pani Szabó dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.
+
+@level 1 | O sobie | patience=5 typed=0 extra=1 hint=none
+partner Szabó Éva | S
+scene Jasny gabinet z widokiem na góry. Pani Szabó przegląda twoje CV i podnosi wzrok.
+goal Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.
+win Pani Szabó coś notuje i kiwa głową z uznaniem.
+partial Pani Szabó słucha uprzejmie, ale kilka razy dopytuje.
+fail Pani Szabó odkłada CV na bok. Rozmowa skończona.
+w Foglaljon | niech pan zajmie (foglaljon helyet – proszę usiąść)
+w helyet | miejsce (biernik od hely)
+w Meséljen | niech pan opowie (mesélni)
+w magáról | o sobie (forma grzecznościowa)
+w Nowak | Nowak (nazwisko)
+t Jó napot! Foglaljon helyet. Meséljen egy kicsit magáról. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | A nevem Nowak, és Lengyelországból jöttem. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Pochodzę z” to …ból jöttem (dosł. „przyszedłem z”).
+w él | żyje, mieszka (élni)
+w Magyarországon | na Węgrzech
+w éve | od lat (egy éve – od roku)
+t Mióta él Magyarországon? | Od jak dawna mieszka Pan w Niemczech? | Két éve lakom itt. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to két éve.
+w foglalkozása | pana zawód (foglalkozás)
+t És mi a foglalkozása? | A jaki ma Pan zawód? | Szakács vagyok. | Powiedz, że z zawodu jesteś kucharzem. | „Jestem kucharzem” to szakács vagyok.
+w eddig | dotąd
+w évig | przez lata (öt évig – przez pięć lat)
+w étteremben | w restauracji (étterem)
+t Hol dolgozott eddig? | Gdzie Pan dotąd pracował? | Öt évig dolgoztam egy étteremben. | Powiedz, że pięć lat pracowałeś w restauracji. | „Przez pięć lat” to öt évig; czas przeszły: dolgoztam.
+w nálunk | u nas
+w Szeretek | lubię (szeretni)
+w szállodájuk | wasz hotel (szálloda)
+w híres | sławny
+t Nagyon jó. Miért szeretne nálunk dolgozni? | Bardzo dobrze. Dlaczego chce Pan u nas pracować? | Szeretek főzni, és a szállodájuk nagyon híres. | Powiedz, że lubisz gotować, a ich hotel jest bardzo znany. | „Lubię gotować” to szeretek főzni.
+w Hétvégén | w weekend (hétvége)
+w tud | umie, może (tudni)
+w Mennyi | ile
+w kapok | dostaję, dostanę (kapni)
+o Hétvégén is tud dolgozni? | Czy może Pan pracować także w weekendy? | Igen, nem probléma. | Nem, soha!; Talán. Mennyi pénzt kapok? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie.
+w Remek | świetnie
+w Péntekig | do piątku (péntek)
+w jelentkezünk | odezwiemy się (jelentkezni)
+e Remek. Péntekig jelentkezünk. | Wspaniale. Odezwiemy się do piątku.
+
+@level 2 | Twoje pytania | patience=5 typed=0.25 extra=3 hint=bank
+partner Szabó Éva | S
+scene Pani Szabó odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.
+goal Zapytaj o godziny pracy, urlop i datę rozpoczęcia.
+win Pani Szabó podaje ci rękę: „Üdv a csapatban!”
+partial Pani Szabó mówi, że da znać. Chyba dobrze poszło.
+fail Pani Szabó patrzy na zegarek: „Majd jelentkezünk.” Raczej się nie odezwie.
+w munkaidő | godziny pracy
+t Van kérdése? | Czy ma Pan jeszcze pytania do nas? | Igen. Milyen a munkaidő? | Potwierdź i zapytaj o godziny pracy. | „Godziny pracy” to munkaidő.
+w Hattól | od szóstej (hat)
+w kettőig | do drugiej
+w kettőtől | od drugiej
+w tízig | do dziesiątej
+t Hattól kettőig vagy kettőtől tízig. | Od szóstej do czternastej albo od czternastej do dwudziestej drugiej. | Hány nap szabadság van? | Zapytaj, ile jest dni urlopu. | „Urlop” to szabadság.
+w Évente | rocznie
+w kezdhetek | mogę zacząć (kezdeni)
+t Évente harminc nap. | Trzydzieści dni w roku. | Ez jó. Mikor kezdhetek? | Pochwal i zapytaj, kiedy możesz zacząć. | Końcówka -het znaczy „móc”: kezdhetek („mogę zacząć”).
+w elsején | pierwszego (dnia)
+w csapatban | w zespole (csapat)
+t Március elsején. Dolgozott már csapatban? | Pierwszego marca. Czy pracował Pan już w zespole? | Igen, mindig csapatban dolgoztam. | Potwierdź, że zawsze pracowałeś w zespole. | „W zespole” to csapatban.
+t Örülök. Akkor március elsején találkozunk! | Cieszę się. W takim razie widzimy się pierwszego marca! | Köszönöm szépen! Nagyon örülök. | Podziękuj i powiedz, że bardzo się cieszysz. | „Bardzo się cieszę” to nagyon örülök.
+e Üdv a csapatban! | Witamy w zespole!
