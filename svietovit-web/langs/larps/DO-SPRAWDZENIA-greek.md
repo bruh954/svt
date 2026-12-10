@@ -616,6 +616,321 @@ Nowe słowa: αεροσκάφος = samolot, ντουλάπι = schowek; szafka,
 | 10 | Έχετε κάτι να δηλώσετε; Αυτό ρωτάει το τελωνείο. *(Czy ma Pan(i) coś do oclenia? O to zapyta cło.)* | **Όχι, δεν έχω τίποτα να δηλώσω.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to τίποτα: δεν έχω τίποτα. |
 | 11 | Τότε όλα είναι εντάξει. Καλώς ήρθατε στην Πολωνία και καλή διασκέδαση στον γάμο! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Saloniki, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Φαρμακοποιός  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: βοηθήσω = pomogę (βοηθάω; να σας βοηθήσω – żeby panu pomóc), πονοκέφαλο = ból głowy (biernik od ο πονοκέφαλος), πυρετό = gorączkę (biernik od ο πυρετός), προτείνω = proponuję, polecam, χάπια = tabletki (l.poj. το χάπι), Πόσες = ile (rodzaj żeński, l.mn.), φορές = razy (l.poj. η φορά), Περαστικά = szybkiego powrotu do zdrowia, προσέχετε = uważajcie (να προσέχετε – proszę na siebie uważać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Καλημέρα! Πώς μπορώ να σας βοηθήσω; *(Dzień dobry! W czym mogę Panu pomóc?)* | **Καλημέρα! Έχω πονοκέφαλο.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Ból głowy” to ο πονοκέφαλος; po έχω biernik: πονοκέφαλο. |
+| 2 | Από πότε έχετε πονοκέφαλο; *(Od kiedy boli Pana głowa?)* | **Από χθες.** *(Powiedz, że od wczoraj.)* | „Od” w znaczeniu czasu to από. |
+| 3 | Έχετε και πυρετό; *(Czy ma Pan też gorączkę?)* | **Όχι, δεν έχω πυρετό.** *(Zaprzecz, że masz gorączkę.)* | Przeczenie δεν stoi przed czasownikiem: δεν έχω. |
+| 4 | Τότε σας προτείνω αυτά τα χάπια. *(W takim razie polecam te tabletki.)* | **Πόσες φορές την ημέρα να τα παίρνω;** *(Zapytaj, jak często masz brać tabletki.)* | „Ile razy dziennie” to πόσες φορές την ημέρα; „je” to τα. |
+| 5 | Τρεις φορές την ημέρα, μετά το φαγητό. *(Trzy razy dziennie, po jedzeniu.)* | **Ευχαριστώ. Πόσο κάνει;** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to πόσο κάνει; |
+| 6 | Κάνει οκτώ ευρώ και πενήντα. *(To będzie osiem euro pięćdziesiąt.)* | **Ορίστε δέκα ευρώ.** *(Podaj dziesięć euro.)* | Ορίστε to grzeczne „proszę, oto”. |
+| 7 | Ένα ευρώ και πενήντα ρέστα. Περαστικά! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Ευχαριστώ πολύ! Γεια σας!** *(Podziękuj i pożegnaj się.)* | Περαστικά mówi się choremu; odpowiada się po prostu ευχαριστώ. |
+| 8 | Γεια σας! Να προσέχετε! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Καθίστε = usiądźcie (κάθομαι), συμβαίνει = dzieje się (τι σας συμβαίνει; – co panu dolega?), Πονάει = boli (πονάω), βήχα = kaszel (biernik od ο βήχας), κρυολόγημα = przeziębienie (το κρυολόγημα), Καπνίζετε = palicie (καπνίζω), καπνίζω = palę, Πίνετε = pijcie, pijecie (πίνω), μείνετε = zostańcie (μένω), βεβαίωση = zaświadczenie (η βεβαίωση), ασθενείας = choroby (βεβαίωση ασθενείας – zwolnienie lekarskie), βεβαίωσή = zaświadczenie (η βεβαίωσή σας – pana zaświadczenie), γιατρέ = doktorze (wołacz od ο γιατρός), Επιτέλους = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Καλημέρα. Καθίστε, παρακαλώ. Τι σας συμβαίνει; *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Πονάει ο λαιμός μου.** *(Powiedz, że boli cię gardło.)* | „Boli mnie gardło” to πονάει ο λαιμός μου (dosł. „boli moje gardło”). |
+| 2 | Έχετε και βήχα; *(Czy ma Pan też kaszel?)* | **Ναι, έχω βήχα και συνάχι.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszel” to ο βήχας, „katar” to το συνάχι. |
+| 3 | Από πότε είστε άρρωστος; *(Od kiedy jest Pan chory?)* | **Εδώ και τρεις μέρες.** *(Powiedz, że od trzech dni.)* | „Od trzech dni” to εδώ και τρεις μέρες. |
+| 4 | Έχετε κρυολόγημα. Καπνίζετε; *(Ma Pan przeziębienie. Czy Pan pali?)* | **Όχι, δεν καπνίζω.** *(Zaprzecz, że palisz.)* | Przeczenie δεν stoi przed czasownikiem: δεν καπνίζω. |
+| 5 | Ωραία. Πίνετε πολύ τσάι και μείνετε σπίτι. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Χρειάζομαι βεβαίωση ασθενείας;** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to βεβαίωση ασθενείας. |
+| 6 | Ναι, ορίστε η βεβαίωσή σας για τρεις μέρες. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Ευχαριστώ πολύ, γιατρέ!** (dobra); złe: Ευχαριστώ. Γεια!; Επιτέλους! | Samo „γεια” mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Περαστικά! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Atenach. Wszędzie pachnie świeżym chlebem i oregano, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Πωλήτρια  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Φρέσκα = świeże (rodzaj nijaki, l.mn.), φρέσκες = świeże (rodzaj żeński, l.mn.), ντομάτες = pomidory (l.poj. η ντομάτα), πάρετε = weźmiecie (παίρνω; τι θα πάρετε; – co podać?), κιλό = kilogram (το κιλό), Τίποτε = nic; coś (τίποτε άλλο; – coś jeszcze?), καλές = dobre (rodzaj żeński, l.mn.), πατάτες = ziemniaki (l.poj. η πατάτα), πληρώσω = zapłacę (πληρώνω), λυπάμαι = przykro mi, επανιδείν = do zobaczenia (στο επανιδείν)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Καλημέρα! Φρέσκα μήλα, φρέσκες ντομάτες! Τι θα πάρετε; *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Καλημέρα! Πόσο κάνουν τα μήλα;** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest κάνουν, nie κάνει. |
+| 2 | Δύο ευρώ το κιλό. *(Kilogram kosztuje dwa euro.)* | **Δύο κιλά μήλα, παρακαλώ.** *(Weź dwa kilogramy jabłek.)* | Po ilości rzeczownik stoi w mianowniku, bez rodzajnika: δύο κιλά μήλα. |
+| 3 | Ωραία. Τίποτε άλλο; *(Chętnie. Coś jeszcze?)* | **Ναι, μισό κιλό ντομάτες, παρακαλώ.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół kilo” to μισό κιλό. |
+| 4 | Οι ντομάτες είναι πολύ καλές σήμερα. Θέλετε και πατάτες; *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Όχι, ευχαριστώ. Αυτά.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” w sklepie to krótko αυτά. |
+| 5 | Πέντε ευρώ και πενήντα. *(To będzie pięć euro pięćdziesiąt.)* | **Μπορώ να πληρώσω με κάρτα;** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to με κάρτα. |
+| 6 | Όχι, λυπάμαι, μόνο μετρητά. *(Niestety, tylko gotówką.)* | **Κανένα πρόβλημα. Ορίστε έξι ευρώ.** *(Powiedz, że nie ma problemu, i podaj sześć euro.)* | „Nie ma problemu” to κανένα πρόβλημα. |
+| 7 | Πενήντα λεπτά ρέστα. Καλή σας μέρα! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **Ευχαριστώ, επίσης!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to επίσης. |
+| 8 | Στο επανιδείν! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Ψάχνετε = szukacie (ψάχνω), συγκεκριμένο = konkretne, Πόσα = ile (rodzaj nijaki, l.mn.; πόσα λεφτά – ile pieniędzy), πληρώσετε = zapłacicie (πληρώνω), τελευταία = ostatnia, παζαρεύετε = targujecie się (παζαρεύω), δουλεύει = działa, pracuje (δουλεύω), Χρειάζεται = potrzebuje (χρειάζομαι), λαμπτήρα = żarówkę (biernik od ο λαμπτήρας), χαίρεστε = cieszcie się (να τη χαίρεστε – niech panu służy)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Γεια σας! Ψάχνετε κάτι συγκεκριμένο; *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Ναι, πόσο κάνει η λάμπα;** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to πόσο κάνει. |
+| 2 | Η λάμπα; Σαράντα ευρώ. Είναι πολύ παλιά. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **Είναι πολύ ακριβή.** *(Powiedz, że to za drogo.)* | „Za drogo” to πολύ ακριβή (lampa jest rodzaju żeńskiego). |
+| 3 | Καλά. Πόσα θέλετε να πληρώσετε; *(No dobrze. Ile chce Pan zapłacić?)* | **Σας δίνω είκοσι ευρώ.** (dobra); złe: Σας δίνω δύο ευρώ.; Δεν πληρώνω τίποτα. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Είκοσι; Όχι. Τριάντα ευρώ, είναι η τελευταία μου τιμή. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **Είκοσι πέντε ευρώ;** *(Zaproponuj dwadzieścia pięć euro.)* | „Dwadzieścia pięć” to είκοσι πέντε. |
+| 5 | Εντάξει, είκοσι πέντε. Ξέρετε να παζαρεύετε! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Ευχαριστώ! Η λάμπα δουλεύει;** *(Podziękuj i zapytaj, czy lampa działa.)* | O urządzeniu „działa” to δουλεύει (dosł. „pracuje”). |
+| 6 | Βέβαια δουλεύει! Χρειάζεται μόνο έναν λαμπτήρα. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Ωραία, παίρνω τη λάμπα.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to παίρνω. |
+| 7 | Να τη χαίρεστε! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Pireus, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Κυρία  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Pireus już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Φαίνεστε = wyglądacie (φαίνομαι), χαμένος = zagubiony, μέχρι = aż do, στρίψτε = skręćcie (στρίβω), δεύτερο = drugi
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Γεια σας! Μπορώ να σας βοηθήσω; Φαίνεστε χαμένος. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Ναι, παρακαλώ. Πού είναι ο σταθμός;** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie jest” to πού είναι; dworzec to ο σταθμός. |
+| 2 | Ο σταθμός; Πηγαίνετε ευθεία μέχρι το φανάρι. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **Και μετά;** *(Zapytaj, co potem.)* | „A potem?” to και μετά; |
+| 3 | Μετά στρίψτε αριστερά και πάρτε τον δεύτερο δρόμο δεξιά. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **Τον δεύτερο δρόμο δεξιά;** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Ακριβώς. Μετά ο σταθμός είναι ακριβώς μπροστά σας. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Είναι μακριά;** *(Zapytaj, czy to daleko.)* | „Daleko” to μακριά. |
+| 5 | Όχι, δεν είναι μακριά. Με τα πόδια δέκα λεπτά. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Ευχαριστώ πολύ για τη βοήθεια!** *(Podziękuj za pomoc.)* | „Za pomoc” to για τη βοήθεια. |
+| 6 | Τίποτα! Καλό ταξίδι! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: πρώτο = pierwszy, αφορά = dotyczy (δεν σας αφορά – to nie pana sprawa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po grecku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Συγγνώμη, μιλάτε ελληνικά; *(Przepraszam, mówi Pan po niemiecku?)* | **Ναι, λίγο.** *(Potwierdź: trochę.)* | „Trochę” to λίγο. |
+| 2 | Πού είναι το φαρμακείο; *(Gdzie tu jest apteka?)* | **Πηγαίνετε ευθεία.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący ma końcówkę -ετε: πηγαίνετε. |
+| 3 | Ευθεία; Και μετά; *(Prosto? A potem?)* | **Μετά πάρτε τον πρώτο δρόμο αριστερά.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to πρώτος; πάρτε to „proszę wziąć”. |
+| 4 | Και πού ακριβώς είναι το φαρμακείο; *(A gdzie dokładnie jest apteka?)* | **Δίπλα στην τράπεζα.** *(Powiedz, że obok banku.)* | „Obok” to δίπλα σε; σε + την daje στην. |
+| 5 | Τέλεια, ευχαριστώ! Είστε από εδώ; *(Super, dziękuję! Jest Pan stąd?)* | **Όχι, είμαι από την Πολωνία.** (dobra); złe: Δεν σας αφορά.; Όχι. Γεια. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Από την Πολωνία; Και ξέρετε τόσο καλά τον δρόμο! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Ευχαριστώ! Μένω εδώ έναν χρόνο.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to μένω εδώ έναν χρόνο (czas teraźniejszy). |
+| 7 | Καλή σας μέρα, λοιπόν! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem w Joaninie. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Ρεσεψιονίστ  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: κράτηση = rezerwacja (η κράτηση), ελεύθερο = wolny, Μονόκλινο = pokój jednoosobowy (το μονόκλινο), δίκλινο = pokój dwuosobowy (το δίκλινο), μονόκλινο = pokój jednoosobowy (το μονόκλινο), πόσες = ile (rodzaj żeński, l.mn.), νύχτες = noce (l.poj. η νύχτα), κοστίζει = kosztuje (κοστίζω), βραδιά = wieczór, noc (τη βραδιά – za noc), επτά = siedem, διακόσια = dwieście, wifi = wi-fi
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Λυπάμαι, είμαστε γεμάτοι”. Brak miejsc.
+
+| 1 | Καλησπέρα! Έχετε κράτηση; *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Όχι. Έχετε ένα ελεύθερο δωμάτιο;** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to ελεύθερο δωμάτιο. |
+| 2 | Ναι. Μονόκλινο ή δίκλινο; *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Ένα μονόκλινο, παρακαλώ.** *(Poproś o pokój jednoosobowy.)* | Μονόκλινο to „jednoosobowy” (dosł. „z jednym łóżkiem”). |
+| 3 | Για πόσες νύχτες; *(Na ile nocy?)* | **Για τρεις νύχτες, μέχρι την Παρασκευή.** *(Powiedz: na trzy noce, do piątku.)* | „Do” to μέχρι; przed dniem tygodnia stoi rodzajnik: την Παρασκευή. |
+| 4 | Το δωμάτιο κοστίζει ογδόντα ευρώ τη βραδιά, με πρωινό. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **Τι ώρα είναι το πρωινό;** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to τι ώρα. |
+| 5 | Από τις επτά μέχρι τις δέκα. Ορίστε το κλειδί σας, δωμάτιο διακόσια τέσσερα. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Υπάρχει wifi εδώ;** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest” (istnieje) to υπάρχει. |
+| 6 | Ναι, ο κωδικός είναι πάνω στο κλειδί. *(Tak, hasło jest na kluczu.)* | **Τέλεια, ευχαριστώ! Καληνύχτα!** *(Podziękuj i życz dobrej nocy.)* | Καληνύχτα mówi się na dobranoc. |
+| 7 | Καληνύχτα! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Ρεσεψιόν = recepcja, θέρμανση = ogrzewanie (η θέρμανση), τεχνικό = technika (biernik od ο τεχνικός), κλείνει = zamyka się (κλείνω), Προτιμάτε = wolicie (προτιμώ), ευγενικό = uprzejme, τριακόσια = trzysta, θέα = widok (η θέα), έτοιμο = gotowe
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Ρεσεψιόν, καλησπέρα. Πώς μπορώ να βοηθήσω; *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Καλησπέρα, είμαι από το δωμάτιο διακόσια τέσσερα.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon „dzwonię z pokoju” to είμαι από το δωμάτιο. |
+| 2 | Ναι, τι συμβαίνει; *(Tak, o co chodzi?)* | **Η θέρμανση δεν δουλεύει.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to δεν δουλεύει. |
+| 3 | Α, λυπάμαι. Κάνει πολύ κρύο; *(Och, przykro mi. Czy jest bardzo zimno?)* | **Ναι, κάνει πολύ κρύο στο δωμάτιο.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | O temperaturze mówi się z κάνει: κάνει κρύο. |
+| 4 | Στέλνω αμέσως έναν τεχνικό. *(Natychmiast przyślę technika.)* | **Και το παράθυρο δεν κλείνει.** *(Dodaj, że okno się nie zamyka.)* | „Nie zamyka się” to δεν κλείνει. |
+| 5 | Αυτό δεν είναι καλό. Προτιμάτε άλλο δωμάτιο; *(To niedobrze. Woli Pan inny pokój?)* | **Ναι, ευχαρίστως. Θα ήταν πολύ ευγενικό.** (dobra); złe: Ναι. Γρήγορα!; Όχι, θέλω τα λεφτά μου πίσω! | Samo „Ναι. Γρήγορα!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Κανένα πρόβλημα. Σας δίνω το δωμάτιο τριακόσια, με θέα στη λίμνη. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Ευχαριστώ πολύ! Έρχομαι αμέσως.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to αμέσως. |
+| 7 | Το καινούργιο σας κλειδί είναι έτοιμο. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Ateny, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Αστυνομικός  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: έκλεψαν = ukradli (κλέβω), κλέφτη = złodzieja (biernik od ο κλέφτης), Λέγομαι = nazywam się, Νόβακ = Nowak (nazwisko), παν = wszystko (κάνω το παν – robię wszystko, co możliwe), τηλεφωνήσω = zadzwonię (τηλεφωνώ)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Καλημέρα. Τι έγινε; *(Dzień dobry. Co się stało?)* | **Μου έκλεψαν την τσάντα!** *(Powiedz, że ukradziono ci torbę.)* | „Ukradli mi” to μου έκλεψαν. |
+| 2 | Α, όχι! Πού έγινε αυτό; *(O nie! Gdzie to się stało?)* | **Στο μετρό.** *(Powiedz, że w metrze.)* | „W metrze” to στο μετρό. |
+| 3 | Πότε έγινε; *(Kiedy to było?)* | **Σήμερα το πρωί στις οκτώ.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to σήμερα το πρωί, a „o ósmej” to στις οκτώ. |
+| 4 | Τι είχε μέσα η τσάντα; *(Co było w torbie?)* | **Το κινητό μου και το πορτοφόλι μου.** *(Wymień telefon i portfel.)* | Zaimek dzierżawczy stoi po rzeczowniku: το κινητό μου. |
+| 5 | Είδατε τον κλέφτη; *(Czy widział Pan złodzieja?)* | **Ναι, τον είδα.** *(Potwierdź, że go widziałeś.)* | „Go” to τον i stoi przed czasownikiem: τον είδα. |
+| 6 | Ωραία. Το όνομά σας, παρακαλώ; *(Dobrze. Jak brzmi Pana nazwisko?)* | **Λέγομαι Νόβακ.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to λέγομαι. |
+| 7 | Θα κάνουμε το παν. Θα σας τηλεφωνήσω. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: μαύρα = czarne (rodzaj nijaki, l.mn.), Πόσων = ilu (πόσων χρονών – w jakim wieku), φορούσε = miał na sobie (φοράω), Φορούσε = miał na sobie (φοράω), κόκκινο = czerwony, έτρεξε = pobiegł (τρέχω), Έτρεξε = pobiegł (τρέχω), Τρέχει = biegnie (τρέχω), τρέξει = pobiegnie (θα τρέξει), βοηθάει = pomaga (βοηθάω), Υπογράψτε = podpiszcie (υπογράφω), Χρειάζεστε = potrzebujecie (χρειάζομαι), ενημερώσουμε = poinformujemy (ενημερώνω)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Είδατε τον κλέφτη. Πώς ήταν; *(Widział Pan złodzieja. Jak wyglądał?)* | **Ήταν ψηλός και αδύνατος.** *(Powiedz, że był wysoki i chudy.)* | „Był” to ήταν. |
+| 2 | Τι μαλλιά είχε; *(Jakie miał włosy?)* | **Είχε κοντά μαύρα μαλλιά.** *(Powiedz, że miał krótkie, czarne włosy.)* | Τα μαλλιά to liczba mnoga, więc przymiotniki też: κοντά μαύρα. |
+| 3 | Πόσων χρονών ήταν περίπου; *(Ile mniej więcej miał lat?)* | **Περίπου είκοσι χρονών.** *(Powiedz, że około dwudziestu lat.)* | Wiek: είκοσι χρονών („dwudziestu lat”). |
+| 4 | Τι φορούσε; *(Co miał na sobie?)* | **Φορούσε ένα κόκκινο μπουφάν.** *(Powiedz, że miał czerwoną kurtkę.)* | Φορούσε to „miał na sobie” (czas przeszły ciągły od φοράω). |
+| 5 | Και πού έτρεξε; *(A dokąd pobiegł?)* | **Έτρεξε προς την έξοδο.** (dobra); złe: Τρέχει χθες προς την έξοδο.; Θα τρέξει προς την έξοδο. | Mówisz o przeszłości, więc potrzebny jest aoryst: έτρεξε.; Θα τρέξει to czas przyszły, a mówisz o przeszłości. |
+| 6 | Ευχαριστώ, αυτό μας βοηθάει πολύ. Υπογράψτε εδώ, παρακαλώ. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Βέβαια. Χρειάζεστε κάτι άλλο;** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to κάτι άλλο. |
+| 7 | Όχι, αυτά. Θα σας ενημερώσουμε. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Ιατρείο  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Eleni w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Οδοντιατρείο = gabinet dentystyczny (το οδοντιατρείο), Παπαδόπουλος = Papadopulos (nazwisko), ήθελα = chciałem (θα ήθελα – chciałbym), κλείσω = zamknę; umówię (κλείνω ραντεβού – umawiam wizytę), ραντεβού = wizyta, spotkanie (το ραντεβού), Πονάτε = boli was (πονάω), πονάει = boli (πονάω), ταιριάζει = pasuje (ταιριάζω), Άρα = więc
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Οδοντιατρείο Παπαδόπουλος, καλημέρα! *(Gabinet dentystyczny Papadopulos, dzień dobry!)* | **Καλημέρα, θα ήθελα να κλείσω ένα ραντεβού.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to κλείνω ραντεβού. |
+| 2 | Ναι, βέβαια. Πονάτε; *(Tak, chętnie. Czy coś Pana boli?)* | **Ναι, με πονάει ένα δόντι.** *(Potwierdź, że boli cię ząb.)* | „Boli mnie ząb” to με πονάει ένα δόντι. |
+| 3 | Μπορείτε να έρθετε την Τρίτη στις δέκα; *(Może Pan przyjść we wtorek o dziesiątej?)* | **Όχι, την Τρίτη δουλεύω.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to την Τρίτη. |
+| 4 | Και την Τετάρτη στις δύο το μεσημέρι; *(A w środę o czternastej?)* | **Ναι, η Τετάρτη μου ταιριάζει.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to μου ταιριάζει. |
+| 5 | Ωραία. Το όνομά σας, παρακαλώ; *(Dobrze. Jak brzmi Pana nazwisko?)* | **Λέγομαι Νόβακ.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po λέγομαι. |
+| 6 | Ευχαριστώ, κύριε Νόβακ. Άρα, Τετάρτη στις δύο. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Ευχαριστώ πολύ! Γεια σας!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Γεια σας to grzeczne pożegnanie, także przez telefon. |
+| 7 | Γεια σας! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Eleni  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Σαββατοκύριακο = weekend (το Σαββατοκύριακο), σινεμά = kino (το σινεμά), παίζει = gra (παίζω), καινούργια = nowa, αστυνομική = kryminalna (αστυνομική ταινία – kryminał), συναντηθούμε = spotkamy się (συναντιέμαι), παρά = za, bez (οκτώ παρά τέταρτο – za kwadrans ósma), τέταρτο = kwadrans (το τέταρτο), εισιτήρια = bilety (l.poj. το εισιτήριο), αγοράσω = kupię (αγοράζω), online = przez internet, αγόρασέ = kup (αγόρασέ τα – kup je), Ανυπομονώ = nie mogę się doczekać
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Eleni. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Eleni do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Eleni już kupiła popcorn. · partial: Spotkanie umówione, choć Eleni dwa razy pytała: „Τι είπες;” · fail: Eleni się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Γεια, η Ελένη είμαι! Έχεις χρόνο το Σαββατοκύριακο; *(Cześć, tu Eleni! Masz czas w weekend?)* | **Γεια σου, Ελένη! Το Σάββατο έχω χρόνο.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to το Σάββατο. |
+| 2 | Τέλεια! Πάμε σινεμά; *(Super! Pójdziemy do kina?)* | **Καλή ιδέα! Ποια ταινία παίζει;** *(Pochwal pomysł i zapytaj, jaki film grają.)* | O filmie w kinie mówi się παίζει (dosł. „gra”). |
+| 3 | Μια καινούργια αστυνομική ταινία. Αρχίζει στις οκτώ. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Πού θα συναντηθούμε;** *(Zapytaj, gdzie się spotkacie.)* | Συναντιέμαι to „spotykam się”. |
+| 4 | Έξω από το σινεμά, στις οκτώ παρά τέταρτο; *(Przed kinem, za kwadrans ósma?)* | **Εντάξει, μου ταιριάζει.** *(Zgódź się, że to pasuje.)* | „Za kwadrans ósma” to οκτώ παρά τέταρτο. |
+| 5 | Μπορείς να αγοράσεις τα εισιτήρια; *(Możesz kupić bilety?)* | **Ναι, θα αγοράσω τα εισιτήρια online.** (dobra); złe: Όχι, αγόρασέ τα εσύ!; Ναι, αγόρασα τα εισιτήρια χθες. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Τέλεια! Τα λέμε το Σάββατο! *(Świetnie! To do soboty!)* | **Τα λέμε το Σάββατο! Γεια!** *(Pożegnaj się do soboty.)* | Γεια mówi się do znajomych. |
+| 7 | Ανυπομονώ! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Kreta. Hotel „Galini” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Κυρία Νικολάου  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Galini”. · partial: Pani Nikolau obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Nikolau dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: λίγα = kilka, trochę, λόγια = słowa (λίγα λόγια – kilka słów), χρόνια = lata (l.poj. ο χρόνος), Δούλεψα = pracowałem (δουλεύω), δουλέψετε = pracować (να δουλέψετε), εμάς = nas (σε εμάς – u nas), γνωστό = znane, δουλεύετε = pracujecie (δουλεύω), Σαββατοκύριακα = weekendy (l.poj. το Σαββατοκύριακο), Υπέροχα = wspaniale
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Nikolau przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Nikolau coś notuje i kiwa głową z uznaniem. · partial: Pani Nikolau słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Nikolau odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Καλημέρα! Καθίστε, παρακαλώ. Πείτε μου λίγα λόγια για εσάς. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Λέγομαι Νόβακ και είμαι από την Πολωνία.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to είμαι από. |
+| 2 | Πόσο καιρό μένετε στην Ελλάδα; *(Od jak dawna mieszka Pan w Niemczech?)* | **Μένω εδώ δύο χρόνια.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to μένω εδώ δύο χρόνια. |
+| 3 | Και τι δουλειά κάνετε; *(A jaki ma Pan zawód?)* | **Είμαι μάγειρας.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: είμαι μάγειρας. |
+| 4 | Πού έχετε δουλέψει μέχρι τώρα; *(Gdzie Pan dotąd pracował?)* | **Δούλεψα πέντε χρόνια σε ένα εστιατόριο.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Zamknięty okres w przeszłości to aoryst: δούλεψα. |
+| 5 | Πολύ ωραία. Γιατί θέλετε να δουλέψετε σε εμάς; *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Μου αρέσει να μαγειρεύω και το ξενοδοχείο σας είναι πολύ γνωστό.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to μου αρέσει να μαγειρεύω. |
+| 6 | Μπορείτε να δουλεύετε και τα Σαββατοκύριακα; *(Czy może Pan pracować także w weekendy?)* | **Ναι, κανένα πρόβλημα.** (dobra); złe: Όχι, ποτέ!; Ίσως. Πόσα λεφτά παίρνω; | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Υπέροχα. Θα σας ενημερώσουμε μέχρι την Παρασκευή. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: κάποια = jakaś, ωράριο = godziny, rozkład (το ωράριο), άδεια = urlop (η άδεια), αρχίσω = zacznę (αρχίζω), πρώτη = pierwsza, Μαρτίου = marca (dopełniacz od ο Μάρτιος), δούλευα = pracowałem (czas przeszły ciągły od δουλεύω)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Nikolau odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Nikolau podaje ci rękę: „Καλώς ήρθατε στην ομάδα!” · partial: Pani Nikolau mówi, że da znać. Chyba dobrze poszło. · fail: Pani Nikolau patrzy na zegarek: „Θα σας ενημερώσουμε.” Raczej się nie odezwie.
+
+| 1 | Έχετε κάποια ερώτηση; *(Czy ma Pan jeszcze pytania do nas?)* | **Ναι. Ποιο είναι το ωράριο εργασίας;** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to το ωράριο εργασίας. |
+| 2 | Από τις έξι μέχρι τις δύο ή από τις δύο μέχρι τις δέκα. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Πόσες μέρες άδεια έχει;** *(Zapytaj, ile jest dni urlopu.)* | „Urlop” to η άδεια. |
+| 3 | Τριάντα μέρες τον χρόνο. *(Trzydzieści dni w roku.)* | **Καλό αυτό. Πότε μπορώ να αρχίσω;** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po μπορώ stoi να + czasownik: να αρχίσω. |
+| 4 | Την πρώτη Μαρτίου. Έχετε δουλέψει σε ομάδα; *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Ναι, πάντα δούλευα σε ομάδα.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | „Zawsze pracowałem” (czynność powtarzana) to πάντα δούλευα. |
+| 5 | Χαίρομαι. Τότε τα λέμε την πρώτη Μαρτίου! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Ευχαριστώ πολύ! Χαίρομαι πολύ.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę” to χαίρομαι πολύ. |
+| 6 | Καλώς ήρθατε στην ομάδα! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
