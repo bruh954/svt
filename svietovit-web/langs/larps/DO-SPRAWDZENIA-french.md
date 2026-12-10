@@ -618,6 +618,321 @@ Nowe słowa: Mettez = proszę włożyć (mettre), compartiment = schowek, przedz
 | 10 | Avez-vous quelque chose à déclarer ? C'est ce que demande la douane. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Non, je n'ai rien à déclarer.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: Non, rien à déclarer. | „Nic” to rien: rien à déclarer. |
 | 11 | Alors tout va bien. Bienvenue en Pologne et bon mariage ! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Lyon, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Pharmacienne  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: conseille = radzę, polecam (conseiller), comprimés = tabletki (l.poj. le comprimé), fois = raz, razy (une fois), repas = posiłek (le repas), euro = euro, rétablissement = powrót do zdrowia (bon rétablissement – szybkiego powrotu do zdrowia), Prenez = proszę wziąć (prendre; prenez soin de vous – proszę na siebie uważać), soin = troska, opieka (le soin)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Bonjour ! Qu'est-ce que je peux faire pour vous ? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Bonjour ! J'ai mal à la tête.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Boli mnie” to j'ai mal à + część ciała: à la tête. |
+| 2 | Depuis quand avez-vous mal à la tête ? *(Od kiedy boli Pana głowa?)* | **Depuis hier.** *(Powiedz, że od wczoraj.)* | „Od” w znaczeniu czasu to depuis. |
+| 3 | Vous avez aussi de la fièvre ? *(Czy ma Pan też gorączkę?)* | **Non, je n'ai pas de fièvre.** *(Zaprzecz, że masz gorączkę.)* | Po przeczeniu du / de la zmienia się w de: pas de fièvre. |
+| 4 | Alors je vous conseille ces comprimés. *(W takim razie polecam te tabletki.)* | **Je dois les prendre combien de fois ?** *(Zapytaj, jak często masz brać tabletki.)* | „Ile razy” to combien de fois, a je dois to „muszę”; „je” (tabletki) to les. |
+| 5 | Trois fois par jour, après le repas. *(Trzy razy dziennie, po jedzeniu.)* | **Merci. C'est combien ?** *(Podziękuj i zapytaj o cenę.)* | C'est combien ? to najprostsze „ile to kosztuje?”. |
+| 6 | Ça fait huit euros cinquante. *(To będzie osiem euro pięćdziesiąt.)* | **Voilà dix euros.** *(Podaj dziesięć euro.)* | Voilà to „proszę, oto”. |
+| 7 | Un euro cinquante de monnaie. Bon rétablissement ! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Merci beaucoup ! Au revoir !** *(Podziękuj i pożegnaj się.)* | Bon rétablissement mówi się choremu; odpowiada się po prostu merci. |
+| 8 | Au revoir ! Prenez soin de vous ! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Asseyez-vous = proszę usiąść (s'asseoir), gorge = gardło (la gorge), toussez = kaszle pan (tousser), tousse = kaszlę (tousser), coule = cieknie (couler), fumez = pali pan (fumer), fume = palę (fumer), Buvez = proszę pić (boire), restez = proszę zostać (rester), besoin = potrzeba (j'ai besoin de – potrzebuję), d'un = (de + un) jednego, czegoś, docteur = doktor (le docteur), Enfin = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Bonjour. Asseyez-vous, s'il vous plaît. Qu'est-ce qui ne va pas ? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **J'ai mal à la gorge.** *(Powiedz, że boli cię gardło.)* | J'ai mal à + część ciała z rodzajnikiem: à la gorge. |
+| 2 | Vous toussez aussi ? *(Czy ma Pan też kaszel?)* | **Oui, je tousse et j'ai le nez qui coule.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszlę” to je tousse; „cieknie mi z nosa” to j'ai le nez qui coule. |
+| 3 | Depuis quand êtes-vous malade ? *(Od kiedy jest Pan chory?)* | **Depuis trois jours.** *(Powiedz, że od trzech dni.)* | Depuis + okres czasu, czasownik w teraźniejszym: je suis malade depuis trois jours. |
+| 4 | Vous avez un rhume. Vous fumez ? *(Ma Pan przeziębienie. Czy Pan pali?)* | **Non, je ne fume pas.** *(Zaprzecz, że palisz.)* | Przeczenie ma dwie części wokół czasownika: ne fume pas. |
+| 5 | Bien. Buvez beaucoup de thé et restez à la maison. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **J'ai besoin d'un arrêt de travail ?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to un arrêt de travail, a „potrzebuję” to j'ai besoin de. |
+| 6 | Oui, voici votre arrêt de travail pour trois jours. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Merci beaucoup, docteur !** (dobra); złe: Merci. Salut !; Enfin ! | Salut mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Bon rétablissement ! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Aix-en-Provence. Wszędzie pachnie świeżym chlebem i lawendą, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Marchande  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: fraîches = świeże (rodzaj żeński, l.mn.), tomates = pomidory (l.poj. la tomate), faut = trzeba (il faut; qu'est-ce qu'il vous faut ? – czego pan potrzebuje?), coûtent = kosztują (coûter), kilo = kilogram (le kilo), bonnes = dobre (rodzaj żeński, l.mn.), désolée = przykro mi (mówi kobieta), centimes = centy (l.poj. le centime), prochaine = następna (à la prochaine – do następnego razu)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Bonjour ! Pommes fraîches, tomates fraîches ! Qu'est-ce qu'il vous faut ? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Bonjour ! Combien coûtent les pommes ?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest coûtent, nie coûte. |
+| 2 | Deux euros le kilo. *(Kilogram kosztuje dwa euro.)* | **Je prends deux kilos de pommes, s'il vous plaît.** *(Weź dwa kilogramy jabłek.)* | Po ilości stoi samo de: deux kilos de pommes. |
+| 3 | Très bien. Et avec ceci ? *(Chętnie. Coś jeszcze?)* | **Une livre de tomates, s'il vous plaît.** *(Poproś jeszcze o pół kilo pomidorów.)* | Une livre to na targu pół kilograma. |
+| 4 | Les tomates sont très bonnes aujourd'hui. Vous voulez aussi des pommes de terre ? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Non, merci. C'est tout.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to c'est tout. |
+| 5 | Ça fait cinq euros cinquante. *(To będzie pięć euro pięćdziesiąt.)* | **Je peux payer par carte ?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to par carte. |
+| 6 | Non, désolée, seulement en espèces. *(Niestety, tylko gotówką.)* | **Pas de problème. Voilà six euros.** *(Powiedz, że nie ma problemu, i podaj sześć euro.)* | „Nie ma problemu” to pas de problème. |
+| 7 | Cinquante centimes. Bonne journée ! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **Merci, vous aussi !** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” grzecznie to vous aussi, na ty: toi aussi. |
+| 8 | À la prochaine ! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: cherchez = szuka pan (chercher), dernier = ostatni, Vingt-cinq = dwadzieścia pięć, marchander = targować się, qu'elle = że ona (que + elle), juste = tylko; dokładnie, ampoule = żarówka (l'ampoule), Profitez = proszę się cieszyć (profiter de)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Bonjour ! Vous cherchez quelque chose ? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Oui, combien coûte la lampe ?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | Przy jednej rzeczy jest coûte. |
+| 2 | La lampe ? Quarante euros. Elle est très ancienne. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **C'est trop cher.** *(Powiedz, że to za drogo.)* | „Za” przed przymiotnikiem to trop: trop cher. |
+| 3 | Bon. Vous voulez payer combien ? *(No dobrze. Ile chce Pan zapłacić?)* | **Je vous donne vingt euros.** (dobra); złe: Je vous donne deux euros.; Je ne paie rien. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Vingt ? Non. Trente euros, c'est mon dernier prix. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **Vingt-cinq euros ?** *(Zaproponuj dwadzieścia pięć euro.)* | Liczby złożone do stu pisze się z łącznikiem: vingt-cinq. |
+| 5 | Bon, d'accord, vingt-cinq. Vous savez marchander ! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Merci ! La lampe marche ?** *(Podziękuj i zapytaj, czy lampa działa.)* | O urządzeniu „działa” mówi się marche. |
+| 6 | Bien sûr qu'elle marche ! Il faut juste une ampoule. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Bon, je prends la lampe.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to je prends. |
+| 7 | Profitez bien de la lampe ! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Marsylia, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Passante  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Marsylia już nie wydaje się taka wielka. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: l'air = wygląd, mina (avoir l'air – wyglądać), perdu = zagubiony, jusqu'au = aż do (jusqu'à + le), tournez = proszę skręcić (tourner), aide = pomoc (l'aide)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Bonjour ! Je peux vous aider ? Vous avez l'air perdu. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Oui, s'il vous plaît. Où est la gare ?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie” to où, a dworzec kolejowy to la gare. |
+| 2 | La gare ? Allez tout droit jusqu'au feu. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **Et après ?** *(Zapytaj, co potem.)* | „A potem?” to et après ? |
+| 3 | Après, tournez à gauche et prenez la deuxième rue à droite. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **La deuxième rue à droite ?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | C'est ça. Et la gare est juste devant vous. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **C'est loin ?** *(Zapytaj, czy to daleko.)* | „Daleko” to loin. |
+| 5 | Non, ce n'est pas loin. À pied, dix minutes. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Merci beaucoup pour votre aide !** *(Podziękuj za pomoc.)* | „Za” przy podziękowaniu to pour. |
+| 6 | De rien ! Bon voyage ! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: première = pierwsza, Super = super, chemin = droga (le chemin)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po francusku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Pardon, vous parlez français ? *(Przepraszam, mówi Pan po niemiecku?)* | **Oui, un peu.** *(Potwierdź: trochę.)* | „Trochę” to un peu. |
+| 2 | Où est la pharmacie, s'il vous plaît ? *(Gdzie tu jest apteka?)* | **Allez tout droit.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący: forma vous bez zaimka: allez. |
+| 3 | Tout droit ? Et après ? *(Prosto? A potem?)* | **Après, prenez la première rue à gauche.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to première, a prenez to „proszę wziąć”. |
+| 4 | Et où est la pharmacie exactement ? *(A gdzie dokładnie jest apteka?)* | **À côté de la banque.** *(Powiedz, że obok banku.)* | „Obok” to à côté de. |
+| 5 | Super, merci ! Vous êtes d'ici ? *(Super, dziękuję! Jest Pan stąd?)* | **Non, je suis polonais.** (dobra); złe: Ça ne vous regarde pas.; Non. Salut. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Polonais ? Et vous connaissez si bien le chemin ! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Merci ! J'habite ici depuis un an.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | Depuis + czas teraźniejszy: j'habite ici depuis un an. |
+| 7 | Alors bonne journée ! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem w Alpach. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Réceptionniste  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: réservation = rezerwacja (la réservation), double = podwójny, dwuosobowy, nuits = noce (l.poj. la nuit), jusqu'à = aż do, sept = siedem, Dormez = proszę spać (dormir)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Désolé, c'est complet”. Brak miejsc.
+
+| 1 | Bonsoir ! Vous avez une réservation ? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Non. Vous avez une chambre libre ?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Pokój” w hotelu to une chambre. |
+| 2 | Oui. Une chambre simple ou une chambre double ? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Une chambre simple, s'il vous plaît.** *(Poproś o pokój jednoosobowy.)* | Simple to „jednoosobowy”, double to „dwuosobowy”. |
+| 3 | Pour combien de nuits ? *(Na ile nocy?)* | **Pour trois nuits, jusqu'à vendredi.** *(Powiedz: na trzy noce, do piątku.)* | „Do” to jusqu'à; przed dniem tygodnia bez rodzajnika. |
+| 4 | La chambre coûte quatre-vingts euros par nuit, petit déjeuner compris. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **Le petit déjeuner est à quelle heure ?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to à quelle heure. |
+| 5 | De sept heures à dix heures. Voici votre clé, chambre deux cent quatre. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Il y a le wifi ici ?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest” (istnieje) to il y a. |
+| 6 | Oui, le mot de passe est sur la clé. *(Tak, hasło jest na kluczu.)* | **Super, merci ! Bonne nuit !** *(Podziękuj i życz dobrej nocy.)* | Bonne nuit mówi się na dobranoc. |
+| 7 | Dormez bien ! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Réception = recepcja (la réception), se = się, chauffage = ogrzewanie (le chauffage), Oh = och, désolé = przykro mi (mówi mężczyzna), J'envoie = wysyłam (envoyer), technicien = technik (le technicien), ferme = zamyka się (fermer), préférez = woli pan (préférer), serait = byłoby (être), cents = sto, setki (trois cents – trzysta), vue = widok (la vue), J'arrive = już idę (arriver), attend = czeka (attendre)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Réception, bonsoir. Je peux vous aider ? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Bonsoir, c'est la chambre deux cent quatre.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon „tu …” to c'est… |
+| 2 | Oui, qu'est-ce qui se passe ? *(Tak, o co chodzi?)* | **Le chauffage ne marche pas.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to ne marche pas. |
+| 3 | Oh, je suis désolé. Il fait très froid ? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Oui, il fait très froid dans la chambre.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | O temperaturze mówi się z faire: il fait froid. |
+| 4 | J'envoie un technicien tout de suite. *(Natychmiast przyślę technika.)* | **Et la fenêtre ne ferme pas.** *(Dodaj, że okno się nie zamyka.)* | Fermer to „zamykać (się)”: la fenêtre ne ferme pas. |
+| 5 | Ce n'est pas bien. Vous préférez une autre chambre ? *(To niedobrze. Woli Pan inny pokój?)* | **Oui, volontiers. Ce serait très gentil.** (dobra); złe: Oui. Vite !; Non, je veux mon argent ! | Samo „Oui. Vite !” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Pas de problème. Vous avez la chambre trois cents, avec vue sur le lac. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Merci beaucoup ! J'arrive tout de suite.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Już idę” to j'arrive; „natychmiast” to tout de suite. |
+| 7 | Votre nouvelle clé vous attend. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Paryż, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy komisariat.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Policière  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: s'est = się (stało się: s'est passé), volé = ukradziony (voler – kraść), voleur = złodziej (le voleur), Nowak = Nowak (nazwisko), notre = nasz, nasza, appellerai = zadzwonię (appeler)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Bonjour. Qu'est-ce qui s'est passé ? *(Dzień dobry. Co się stało?)* | **On m'a volé mon sac !** *(Powiedz, że ukradziono ci torbę.)* | Passé composé: on m'a volé; on to bezosobowe „ktoś”. |
+| 2 | Oh non ! Où est-ce que ça s'est passé ? *(O nie! Gdzie to się stało?)* | **Dans le métro.** *(Powiedz, że w metrze.)* | „W metrze” to dans le métro. |
+| 3 | C'était quand ? *(Kiedy to było?)* | **Ce matin à huit heures.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to ce matin, a „o” przy godzinie to à. |
+| 4 | Qu'est-ce qu'il y avait dans le sac ? *(Co było w torbie?)* | **Mon portable et mon portefeuille.** *(Wymień telefon i portfel.)* | Telefon komórkowy to le portable, a portfel to le portefeuille. |
+| 5 | Vous avez vu le voleur ? *(Czy widział Pan złodzieja?)* | **Oui, je l'ai vu.** *(Potwierdź, że go widziałeś.)* | „Go” to le, przed samogłoską l': je l'ai vu. |
+| 6 | Bien. Votre nom, s'il vous plaît ? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Je m'appelle Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to je m'appelle. |
+| 7 | Nous allons faire notre possible. Je vous appellerai. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: mince = szczupły, chudy, quels = jakie (rodzaj męski, l.mn.), courts = krótkie (rodzaj męski, l.mn.), noirs = czarne (rodzaj męski, l.mn.), portait = miał na sobie (porter, imparfait), couru = pobiegł (courir: il a couru), Signez = proszę podpisać (signer), d'autre = innego (autre chose – coś innego), appellerons = zadzwonimy (appeler)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Vous avez vu le voleur. Il était comment ? *(Widział Pan złodzieja. Jak wyglądał?)* | **Il était grand et mince.** *(Powiedz, że był wysoki i chudy.)* | Opis w przeszłości to imparfait: il était. |
+| 2 | Il avait quels cheveux ? *(Jakie miał włosy?)* | **Il avait les cheveux courts et noirs.** *(Powiedz, że miał krótkie, czarne włosy.)* | Les cheveux to liczba mnoga, więc przymiotniki też: courts, noirs. |
+| 3 | Il avait quel âge, à peu près ? *(Ile mniej więcej miał lat?)* | **Il avait environ vingt ans.** *(Powiedz, że około dwudziestu lat.)* | Wiek podaje się z avoir: il avait vingt ans. |
+| 4 | Qu'est-ce qu'il portait ? *(Co miał na sobie?)* | **Il portait une veste rouge.** *(Powiedz, że miał czerwoną kurtkę.)* | Porter to „mieć na sobie”; opis w przeszłości to imparfait: portait. |
+| 5 | Et il est parti où ? *(A dokąd pobiegł?)* | **Il a couru vers la sortie.** (dobra); złe: Il est couru vers la sortie.; Il court vers la sortie hier. | Courir tworzy passé composé z avoir: il a couru.; Mówisz o przeszłości, więc potrzebny jest passé composé: il a couru. |
+| 6 | Merci, ça nous aide beaucoup. Signez ici, s'il vous plaît. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Bien sûr. Vous avez besoin d'autre chose ?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Czegoś jeszcze” to autre chose. |
+| 7 | Non, c'est tout. Nous vous appellerons. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Cabinet  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Julie w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Cabinet = gabinet (le cabinet), dentaire = dentystyczny, Martin = Martin (nazwisko), rendez-vous = wizyta, spotkanie (le rendez-vous)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Cabinet dentaire Martin, bonjour ! *(Gabinet dentystyczny Martin, dzień dobry!)* | **Bonjour, je voudrais prendre rendez-vous.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to prendre rendez-vous. |
+| 2 | Oui, bien sûr. Vous avez mal ? *(Tak, chętnie. Czy coś Pana boli?)* | **Oui, j'ai mal à une dent.** *(Potwierdź, że boli cię ząb.)* | J'ai mal à + część ciała: à une dent. |
+| 3 | Vous pouvez venir mardi à dix heures ? *(Może Pan przyjść we wtorek o dziesiątej?)* | **Non, mardi je travaille.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to po prostu mardi. |
+| 4 | Et mercredi à quatorze heures ? *(A w środę o czternastej?)* | **Oui, mercredi, ça me va.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to ça me va. |
+| 5 | Bien. Votre nom, s'il vous plaît ? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Je m'appelle Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po je m'appelle. |
+| 6 | Merci, monsieur Nowak. Donc mercredi, quatorze heures. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Merci beaucoup ! Au revoir !** *(Podziękuj i pożegnaj się jak przez telefon.)* | Au revoir mówi się też przez telefon. |
+| 7 | Au revoir, monsieur ! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Julie  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Julie = Julie (imię), week-end = weekend (le week-end), polar = kryminał (le polar), commence = zaczyna się (commencer), retrouve = spotyka (se retrouver – spotkać się), moins = mniej (moins le quart – za kwadrans), quart = ćwierć, kwadrans (le quart), billets = bilety (l.poj. le billet), j'achète = kupuję (acheter), achètes = kupujesz (acheter), hâte = pośpiech (j'ai hâte – nie mogę się doczekać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Julie. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Julie do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Julie już kupiła popcorn. · partial: Spotkanie umówione, choć Julie dwa razy pytała: „Tu as dit quoi ?” · fail: Julie się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Salut, c'est Julie ! Tu as le temps ce week-end ? *(Cześć, tu Julie! Masz czas w weekend?)* | **Salut Julie ! Samedi, j'ai le temps.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to po prostu samedi. |
+| 2 | Super ! On va au cinéma ? *(Super! Pójdziemy do kina?)* | **Bonne idée ! Qu'est-ce qu'il y a comme film ?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | „Co grają?” to qu'est-ce qu'il y a comme film ? |
+| 3 | Un nouveau polar. Il commence à vingt heures. *(Nowy kryminał. Zaczyna się o ósmej.)* | **On se retrouve où ?** *(Zapytaj, gdzie się spotkacie.)* | Se retrouver to „spotkać się”; on to potoczne „my”. |
+| 4 | Devant le cinéma, à vingt heures moins le quart ? *(Przed kinem, za kwadrans ósma?)* | **D'accord, ça me va.** *(Zgódź się, że to pasuje.)* | „Pasuje mi” to ça me va. |
+| 5 | Tu peux acheter les billets ? *(Możesz kupić bilety?)* | **Oui, j'achète les billets en ligne.** (dobra); złe: Non, c'est toi qui achètes !; Oui, j'ai acheté les billets hier. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Parfait ! Alors à samedi ! *(Świetnie! To do soboty!)* | **À samedi ! Salut !** *(Pożegnaj się do soboty.)* | Salut mówi się do znajomych. |
+| 7 | J'ai hâte ! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Nicea. Hotel „Belle Vue” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Madame Dubois  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Belle Vue”. · partial: Pani Dubois obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Dubois dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: Parlez-moi = proszę mi opowiedzieć (parler), présent = teraźniejszość (jusqu'à présent – dotąd), J'aime = lubię, kocham (aimer), hôtel = hotel (l'hôtel), connu = znany, gagne = zarabiam (gagner)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Dubois przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Dubois coś notuje i kiwa głową z uznaniem. · partial: Pani Dubois słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Dubois odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Bonjour ! Asseyez-vous, je vous en prie. Parlez-moi un peu de vous. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Je m'appelle Nowak et je viens de Pologne.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to je viens de. |
+| 2 | Vous habitez en France depuis combien de temps ? *(Od jak dawna mieszka Pan w Niemczech?)* | **J'habite ici depuis deux ans.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Depuis + czas teraźniejszy: j'habite ici depuis deux ans. |
+| 3 | Et quelle est votre profession ? *(A jaki ma Pan zawód?)* | **Je suis cuisinier.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: je suis cuisinier. |
+| 4 | Où avez-vous travaillé jusqu'à présent ? *(Gdzie Pan dotąd pracował?)* | **J'ai travaillé cinq ans dans un restaurant.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Passé composé: j'ai travaillé; czas trwania bez przyimka: cinq ans. |
+| 5 | Très bien. Pourquoi voulez-vous travailler chez nous ? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **J'aime cuisiner et votre hôtel est très connu.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to j'aime cuisiner. |
+| 6 | Vous pouvez aussi travailler le week-end ? *(Czy może Pan pracować także w weekendy?)* | **Oui, ce n'est pas un problème.** (dobra); złe: Non, jamais !; Peut-être. Je gagne combien ? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Parfait. Nous vous appellerons avant vendredi. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: horaires = godziny, rozkład (les horaires), vingt-deux = dwadzieścia dwa, congé = urlop (le congé), content = zadowolony, l'équipe = zespół (l'équipe)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Dubois odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Dubois podaje ci rękę: „Bienvenue dans l'équipe !” · partial: Pani Dubois mówi, że da znać. Chyba dobrze poszło. · fail: Pani Dubois patrzy na zegarek: „On vous rappellera.” Raczej się nie odezwie.
+
+| 1 | Vous avez des questions ? *(Czy ma Pan jeszcze pytania do nas?)* | **Oui. Quels sont les horaires de travail ?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to les horaires de travail. |
+| 2 | De six heures à quatorze heures ou de quatorze heures à vingt-deux heures. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Il y a combien de jours de congé ?** *(Zapytaj, ile jest dni urlopu.)* | Urlop to le congé; „ile” to combien de. |
+| 3 | Trente jours par an. *(Trzydzieści dni w roku.)* | **C'est bien. Je peux commencer quand ?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po je peux stoi bezokolicznik: commencer. |
+| 4 | Le premier mars. Vous avez déjà travaillé en équipe ? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Oui, j'ai toujours travaillé en équipe.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | Toujours stoi między avoir a imiesłowem: j'ai toujours travaillé. |
+| 5 | Ça me fait plaisir. Alors à bientôt, le premier mars ! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Merci beaucoup ! Je suis très content.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Cieszę się” to je suis content. |
+| 6 | Bienvenue dans l'équipe ! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |

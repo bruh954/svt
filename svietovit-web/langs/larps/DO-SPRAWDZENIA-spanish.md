@@ -618,6 +618,321 @@ Nowe słowa: bordo = pokład (a bordo = na pokładzie), compartimento = schowek,
 | 10 | ¿Tiene algo que declarar? Eso lo pregunta la aduana. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, no tengo nada que declarar.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: No, nada que declarar. | „Nic” to nada: nada que declarar. |
 | 11 | Entonces todo está bien. ¡Bienvenido a Polonia y que disfrute de la boda! *(Wtedy wszystko w porządku. Witamy w Polsce i miłej zabawy na ślubie!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Sewilla, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Farmacéutica  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: duele = boli (doler; me duele – boli mnie), recomiendo = polecam (recomendar), estas = te (rodzaj żeński, l.mn.), pastillas = tabletki (l.poj. la pastilla), Cuántas = ile (rodzaj żeński, l.mn.), veces = razy (l.poj. la vez), tomarlas = brać je (tomar + las), euro = euro, mejore = wyzdrowiał (que se mejore – szybkiego powrotu do zdrowia)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka z zielonym krzyżem nad wejściem. Farmaceutka uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | ¡Buenos días! ¿En qué puedo ayudarle? *(Dzień dobry! W czym mogę panu pomóc?)* | **¡Buenos días! Me duele la cabeza.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Boli mnie” to me duele, a części ciała mają rodzajnik: la cabeza. |
+| 2 | ¿Desde cuándo le duele? *(Od kiedy pana boli?)* | **Desde ayer.** *(Powiedz, że od wczoraj.)* | „Od” w znaczeniu czasu to desde. |
+| 3 | ¿Tiene también fiebre? *(Czy ma pan też gorączkę?)* | **No, no tengo fiebre.** *(Zaprzecz, że masz gorączkę.)* | Pierwsze no to odpowiedź, drugie przecina czasownik: no tengo. |
+| 4 | Entonces le recomiendo estas pastillas. *(W takim razie polecam te tabletki.)* | **¿Cuántas veces al día tengo que tomarlas?** *(Zapytaj, ile razy dziennie masz je brać.)* | Tener que to „musieć”; „je” (tabletki) to las, doklejone do bezokolicznika: tomarlas. |
+| 5 | Tres veces al día, después de comer. *(Trzy razy dziennie, po jedzeniu.)* | **Gracias. ¿Cuánto cuesta?** *(Podziękuj i zapytaj o cenę.)* | „Ile kosztuje?” to ¿Cuánto cuesta? |
+| 6 | Son ocho euros con cincuenta. *(To będzie osiem euro pięćdziesiąt.)* | **Aquí tiene diez euros.** *(Podaj dziesięć euro.)* | Aquí tiene to grzeczne „proszę, oto”. |
+| 7 | Un euro con cincuenta de cambio. ¡Que se mejore! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **¡Muchas gracias! ¡Adiós!** *(Podziękuj i pożegnaj się.)* | ¡Que se mejore! mówi się choremu; odpowiada się po prostu gracias. |
+| 8 | ¡Adiós! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Siéntese = proszę usiąść (sentarse, forma grzecznościowa), garganta = gardło (la garganta), mocos = katar, wydzielina z nosa (tener mocos), Fuma = pali (fumar; ¿fuma usted? – czy pan pali?), fumo = palę (fumar), Beba = proszę pić (beber, forma grzecznościowa), Necesito = potrzebuję (necesitar), baja = zwolnienie lekarskie (la baja), doctora = pani doktor, Chao = cześć, pa (do znajomych)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Buenos días. Siéntese, por favor. ¿Qué le pasa? *(Dzień dobry. Proszę usiąść. Co panu dolega?)* | **Me duele la garganta.** *(Powiedz, że boli cię gardło.)* | Me duele + część ciała z rodzajnikiem: la garganta. |
+| 2 | ¿Tiene también tos? *(Czy ma pan też kaszel?)* | **Sí, tengo tos y mocos.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszel” to la tos; „mam katar” potocznie to tengo mocos. |
+| 3 | ¿Desde cuándo está enfermo? *(Od kiedy jest pan chory?)* | **Desde hace tres días.** *(Powiedz, że od trzech dni.)* | Przy okresie czasu „od” to desde hace: desde hace tres días. |
+| 4 | Tiene un resfriado. ¿Fuma usted? *(Ma pan przeziębienie. Czy pan pali?)* | **No, no fumo.** *(Zaprzecz, że palisz.)* | Fumo to „palę” (fumar). |
+| 5 | Bien. Beba mucho té y quédese en casa. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **¿Necesito una baja?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to la baja (médica). |
+| 6 | Sí, aquí tiene su baja para tres días. *(Tak, oto pana zwolnienie na trzy dni.)* | **¡Muchas gracias, doctora!** (dobra); złe: Gracias. ¡Chao!; ¡Por fin! | Chao mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | ¡Que se mejore! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Walencji. Wszędzie pachnie pomarańczami i świeżym chlebem, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Vendedora  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: frescas = świeże (rodzaj żeński, l.mn.), tomates = pomidory (l.poj. el tomate), frescos = świeże (rodzaj męski, l.mn.), kilo = kilogram (el kilo), Póngame = proszę mi podać (poner, forma grzecznościowa), patatas = ziemniaki (l.poj. la patata), siento = czuję; lo siento – przykro mi, céntimos = centy (l.poj. el céntimo), próxima = następna (hasta la próxima – do następnego razu)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis pomarańczę „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | ¡Buenos días! ¡Manzanas frescas, tomates frescos! ¿Qué le pongo? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **¡Buenos días! ¿A cuánto están las manzanas?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Na targu o cenę pyta się ¿a cuánto están…? |
+| 2 | A dos euros el kilo. *(Po dwa euro za kilo.)* | **Póngame dos kilos de manzanas, por favor.** *(Weź dwa kilogramy jabłek.)* | Póngame to „proszę mi podać” (dosł. „połóż mi”); po ilości stoi de: dos kilos de manzanas. |
+| 3 | Muy bien. ¿Algo más? *(Bardzo dobrze. Coś jeszcze?)* | **Sí, medio kilo de tomates, por favor.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół” to medio, bez rodzajnika: medio kilo. |
+| 4 | Los tomates están muy buenos hoy. ¿Quiere también patatas? *(Pomidory są dziś bardzo dobre. Chce pan też ziemniaki?)* | **No, gracias. Eso es todo.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to eso es todo. |
+| 5 | Son cinco euros con cincuenta. *(To będzie pięć euro pięćdziesiąt.)* | **¿Puedo pagar con tarjeta?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to con tarjeta. |
+| 6 | No, lo siento, solo en efectivo. *(Nie, przykro mi, tylko gotówką.)* | **No pasa nada. Aquí tiene seis euros.** *(Powiedz, że nic nie szkodzi, i podaj sześć euro.)* | „Nic nie szkodzi” to no pasa nada. |
+| 7 | Cincuenta céntimos de cambio. ¡Que tenga un buen día! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **¡Gracias, igualmente!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to igualmente. |
+| 8 | ¡Hasta la próxima! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Busca = szuka (buscar), especial = szczególny (en especial – konkretnego), demasiado = za, zbyt, última = ostatnia, Veinticinco = dwadzieścia pięć, Vale = dobra, okej, regatear = targować się, funciona = działa (funcionar), necesita = potrzebuje (necesitar), bombilla = żarówka (la bombilla)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ w niedzielę rano. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | ¡Hola! ¿Busca algo en especial? *(Dzień dobry! Szuka pan czegoś konkretnego?)* | **Sí, ¿cuánto cuesta la lámpara?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to cuánto cuesta. |
+| 2 | ¿La lámpara? Cuarenta euros. Es muy antigua. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **Es demasiado cara.** *(Powiedz, że to za drogo.)* | „Za” przed przymiotnikiem to demasiado; lámpara jest żeńska, więc cara. |
+| 3 | Bueno. ¿Cuánto quiere pagar? *(No dobrze. Ile chce pan zapłacić?)* | **Le doy veinte euros.** (dobra); złe: Le doy dos euros.; No pago nada. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | ¿Veinte? No. Treinta euros, es mi última oferta. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **¿Veinticinco euros?** *(Zaproponuj dwadzieścia pięć euro.)* | Liczby 21–29 pisze się jednym słowem: veinticinco. |
+| 5 | Vale, veinticinco. ¡Usted sabe regatear! *(Dobra, dwadzieścia pięć. Umie pan się targować!)* | **¡Gracias! ¿La lámpara funciona?** *(Podziękuj i zapytaj, czy lampa działa.)* | „Działa” to funciona. |
+| 6 | ¡Claro que funciona! Solo necesita una bombilla. *(Oczywiście, że działa! Potrzebuje pan tylko żarówki.)* | **Bien, me llevo la lámpara.** *(Powiedz, że bierzesz lampę.)* | Przy zakupach „biorę” to me llevo. |
+| 7 | ¡Que disfrute de la lámpara! *(Miłego korzystania z lampy!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Barcelona, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Señora  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Barcelona już nie wydaje się taka wielka. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz na plaży i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: perdido = zagubiony, Siga = proszę iść dalej (seguir, forma grzecznościowa), gire = proszę skręcić (girar, forma grzecznościowa), tome = proszę wziąć (tomar, forma grzecznościowa), segunda = druga, justo = dokładnie, akurat, ayuda = pomoc (la ayuda)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | ¡Hola! ¿Puedo ayudarle? Parece perdido. *(Dzień dobry! Mogę panu pomóc? Wygląda pan na zagubionego.)* | **Sí, por favor. ¿Dónde está la estación?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie jest” to dónde está; dworzec kolejowy to la estación. |
+| 2 | ¿La estación? Siga todo recto hasta el semáforo. *(Dworzec? Proszę iść prosto aż do świateł.)* | **¿Y después?** *(Zapytaj, co potem.)* | „A potem?” to ¿y después? |
+| 3 | Después gire a la izquierda y tome la segunda calle a la derecha. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **¿La segunda calle a la derecha?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Exacto. Allí está la estación, justo delante de usted. *(Dokładnie. Tam jest dworzec, prosto przed panem.)* | **¿Está lejos?** *(Zapytaj, czy to daleko.)* | „Daleko” to lejos; położenie wyraża estar: está lejos. |
+| 5 | No, no está lejos. A pie, diez minutos. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **¡Muchas gracias por su ayuda!** *(Podziękuj za pomoc.)* | „Za” przy podziękowaniu to por: gracias por su ayuda. |
+| 6 | ¡De nada! ¡Buen viaje! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Perdone = przepraszam (perdonar, forma grzecznościowa), primera = pierwsza, exactamente = dokładnie, Genial = świetnie, suyo = pana, pani (eso no es asunto suyo – to nie pana sprawa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po hiszpańsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Perdone, ¿habla usted español? *(Przepraszam, mówi pan po hiszpańsku?)* | **Sí, un poco.** *(Potwierdź: trochę.)* | „Trochę” to un poco. |
+| 2 | ¿Dónde está la farmacia? *(Gdzie jest apteka?)* | **Siga todo recto.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący (usted) od seguir: siga. |
+| 3 | ¿Todo recto? ¿Y después? *(Prosto? A potem?)* | **Después tome la primera calle a la izquierda.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | Tome to grzeczne „proszę wziąć” (tomar). |
+| 4 | ¿Y dónde está exactamente la farmacia? *(A gdzie dokładnie jest apteka?)* | **Al lado del banco.** *(Powiedz, że obok banku.)* | „Obok” to al lado de; de + el daje del. |
+| 5 | ¡Genial, gracias! ¿Es usted de aquí? *(Świetnie, dziękuję! Jest pan stąd?)* | **No, soy de Polonia.** (dobra); złe: Eso no es asunto suyo.; No. Adiós. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | ¿De Polonia? ¡Y conoce tan bien el camino! *(Z Polski? A tak dobrze zna pan drogę!)* | **¡Gracias! Vivo aquí desde hace un año.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | Desde hace + czas teraźniejszy: vivo aquí desde hace un año. |
+| 7 | ¡Pues que tenga un buen día! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu w górach Asturii. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Recepcionista  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na góry, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: reserva = rezerwacja (la reserva), Individual = pojedynczy, jednoosobowy, doble = podwójny, dwuosobowy, siete = siedem, doscientos = dwieście, descanse = odpocznij (descansar; que descanse – dobrego wypoczynku)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Está completo”. Brak miejsc.
+
+| 1 | ¡Buenas noches! ¿Tiene una reserva? *(Dobry wieczór! Ma pan rezerwację?)* | **No. ¿Tiene una habitación libre?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Pokój” w hotelu to la habitación. |
+| 2 | Sí. ¿Individual o doble? *(Tak. Jednoosobowy czy dwuosobowy?)* | **Una habitación individual, por favor.** *(Poproś o pokój jednoosobowy.)* | Individual to „jednoosobowy”, doble to „dwuosobowy”. |
+| 3 | ¿Para cuántas noches? *(Na ile nocy?)* | **Para tres noches, hasta el viernes.** *(Powiedz: na trzy noce, do piątku.)* | „Do” to hasta; przed dniem tygodnia stoi el: hasta el viernes. |
+| 4 | La habitación cuesta ochenta euros por noche, con desayuno. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **¿A qué hora es el desayuno?** *(Zapytaj, o której jest śniadanie.)* | „O której” to a qué hora. |
+| 5 | De siete a diez. Aquí tiene su llave, habitación doscientos cuatro. *(Od siódmej do dziesiątej. Oto pana klucz, pokój 204.)* | **¿Hay wifi aquí?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest” (istnieje) to hay. |
+| 6 | Sí, la contraseña está en la llave. *(Tak, hasło jest na kluczu.)* | **¡Genial, gracias! ¡Buenas noches!** *(Podziękuj i życz dobrej nocy.)* | Buenas noches znaczy i „dobry wieczór”, i „dobranoc”. |
+| 7 | ¡Que descanse! *(Dobrego wypoczynku!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Recepción = recepcja (la recepción), calefacción = ogrzewanie (la calefacción), Oh = och, Mando = wysyłam (mandar), técnico = technik (el técnico), mismo = sam, ten sam (ahora mismo – natychmiast), cierra = zamyka (cerrar; se cierra – zamyka się), Sería = byłoby (ser), trescientos = trzysta, vistas = widok (con vistas a – z widokiem na), lista = gotowa
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na góry. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Recepción, buenas noches. ¿En qué puedo ayudarle? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Buenas noches, llamo de la habitación doscientos cuatro.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | „Dzwonię z” to llamo de. |
+| 2 | Sí, ¿qué pasa? *(Tak, co się dzieje?)* | **La calefacción no funciona.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to no funciona. |
+| 3 | Oh, lo siento. ¿Hace mucho frío? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Sí, hace mucho frío en la habitación.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | O pogodzie i temperaturze mówi się z hacer: hace frío. |
+| 4 | Mando a un técnico ahora mismo. *(Natychmiast przyślę technika.)* | **Y la ventana no se cierra.** *(Dodaj, że okno się nie zamyka.)* | Cerrarse to „zamykać się”: no se cierra. |
+| 5 | Eso no está bien. ¿Prefiere otra habitación? *(To niedobrze. Woli pan inny pokój?)* | **Sí, por favor. Sería muy amable.** (dobra); złe: Sí. ¡Rápido!; ¡No, quiero mi dinero! | Samo „Sí. ¡Rápido!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | No hay problema. Le doy la habitación trescientos, con vistas a la montaña. *(Nie ma problemu. Dam panu pokój 300 z widokiem na góry.)* | **¡Muchas gracias! Voy ahora mismo.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to ahora mismo. |
+| 7 | Su nueva llave ya está lista. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Madryt, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy komisariat.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Policía  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: han = (oni) mają, pomocniczy w czasie przeszłym (haber), robado = ukradziony (robar – kraść), sido = był, było (ser; ha sido – było), había = było, znajdowało się (haber), ladrón = złodziej (el ladrón), Nowak = Nowak (nazwisko), Haremos = zrobimy (hacer), llamaremos = zadzwonimy (llamar)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Komisariat. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Buenos días. ¿Qué ha pasado? *(Dzień dobry. Co się stało?)* | **¡Me han robado el bolso!** *(Powiedz, że ukradziono ci torbę.)* | Me han robado to „ukradli mi” (pretérito perfecto od robar). |
+| 2 | ¡Oh, no! ¿Dónde ha pasado? *(O nie! Gdzie to się stało?)* | **En el metro.** *(Powiedz, że w metrze.)* | „W metrze” to en el metro. |
+| 3 | ¿Cuándo ha sido? *(Kiedy to było?)* | **Esta mañana a las ocho.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to esta mañana, a „o ósmej” to a las ocho. |
+| 4 | ¿Qué había en el bolso? *(Co było w torbie?)* | **Mi móvil y mi cartera.** *(Wymień telefon i portfel.)* | W Hiszpanii telefon komórkowy to el móvil, a portfel to la cartera. |
+| 5 | ¿Ha visto usted al ladrón? *(Czy widział pan złodzieja?)* | **Sí, lo he visto.** *(Potwierdź, że go widziałeś.)* | „Go” to lo i stoi przed czasownikiem: lo he visto. |
+| 6 | Bien. ¿Cómo se llama, por favor? *(Dobrze. Jak się pan nazywa?)* | **Me llamo Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to me llamo. |
+| 7 | Haremos todo lo posible. Le llamaremos. *(Zrobimy, co w naszej mocy. Zadzwonimy do pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: menos = mniej (más o menos – mniej więcej), Unos = około (przed liczbą); jacyś, llevaba = miał na sobie (llevar), puesto = założony (llevar puesto – mieć na sobie), roja = czerwona, corrió = pobiegł (correr), Corre = biegnie (correr), Corría = biegł (correr, imperfecto), Firme = proszę podpisać (firmar, forma grzecznościowa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Usted ha visto al ladrón. ¿Cómo era? *(Widział pan złodzieja. Jak wyglądał?)* | **Era alto y delgado.** *(Powiedz, że był wysoki i chudy.)* | Opisując wygląd w przeszłości, używa się imperfecto: era. |
+| 2 | ¿Cómo tenía el pelo? *(Jakie miał włosy?)* | **Tenía el pelo corto y negro.** *(Powiedz, że miał krótkie, czarne włosy.)* | Po hiszpańsku „włosy” to el pelo w liczbie pojedynczej: el pelo corto. |
+| 3 | ¿Cuántos años tenía más o menos? *(Ile mniej więcej miał lat?)* | **Unos veinte años.** *(Powiedz, że około dwudziestu lat.)* | „Około” przed liczbą to unos: unos veinte años. |
+| 4 | ¿Qué llevaba puesto? *(Co miał na sobie?)* | **Llevaba una chaqueta roja.** *(Powiedz, że miał czerwoną kurtkę.)* | Llevar to „mieć na sobie”; przymiotnik stoi po rzeczowniku: chaqueta roja. |
+| 5 | ¿Y hacia dónde corrió? *(A dokąd pobiegł?)* | **Corrió hacia la salida.** (dobra); złe: Corre hacia la salida ayer.; Corría hacia la salida ayer. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: corrió.; Jednorazowa, zakończona czynność to pretérito indefinido: corrió. |
+| 6 | Gracias, eso nos ayuda mucho. Firme aquí, por favor. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Claro. ¿Necesita algo más?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to algo más. |
+| 7 | No, eso es todo. Le llamaremos. *(Nie, to wszystko. Zadzwonimy do pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Consulta  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Lucía w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Clínica = klinika, gabinet (la clínica), dental = dentystyczny, García = García (nazwisko), dígame = słucham (przez telefon; dosł. proszę mi powiedzieć), cita = wizyta, spotkanie (la cita), muela = ząb trzonowy (la muela)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Clínica dental García, ¿dígame? *(Gabinet dentystyczny García, słucham?)* | **Buenos días, quisiera pedir una cita.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to pedir una cita. |
+| 2 | Sí, claro. ¿Tiene dolor? *(Tak, oczywiście. Czy coś pana boli?)* | **Sí, me duele una muela.** *(Potwierdź, że boli cię ząb.)* | Ząb trzonowy to la muela; me duele una muela. |
+| 3 | ¿Puede venir el martes a las diez? *(Może pan przyjść we wtorek o dziesiątej?)* | **No, el martes trabajo.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to el martes, bez przyimka. |
+| 4 | ¿Y el miércoles a las dos de la tarde? *(A w środę o czternastej?)* | **Sí, el miércoles me va bien.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to me va bien. |
+| 5 | Bien. ¿Cómo se llama, por favor? *(Dobrze. Jak się pan nazywa?)* | **Me llamo Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po me llamo. |
+| 6 | Gracias, señor Nowak. Entonces, el miércoles a las dos. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **¡Muchas gracias! ¡Hasta luego!** *(Podziękuj i pożegnaj się.)* | Hasta luego to codzienne „do zobaczenia”. |
+| 7 | ¡Hasta luego! *(Do zobaczenia!)* | — |  |
+
+### Poziom 2: Kino z Lucíą  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Lucía = Lucía (imię), ponen = grają, wystawiają (poner), policíaca = kryminalna (película policíaca – kryminał), Empieza = zaczyna się (empezar), cuarto = ćwierć, kwadrans, entradas = bilety (l.poj. la entrada), compro = kupuję (comprar), compras = kupujesz (comprar), ganas = ochota (¡qué ganas! – nie mogę się doczekać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Lucía. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Lucíą do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Lucía już kupiła popcorn. · partial: Spotkanie umówione, choć Lucía dwa razy pytała: „¿Qué has dicho?” · fail: Lucía się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | ¡Hola, soy Lucía! ¿Tienes tiempo el fin de semana? *(Cześć, tu Lucía! Masz czas w weekend?)* | **¡Hola, Lucía! El sábado tengo tiempo.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to el sábado. |
+| 2 | ¡Genial! ¿Vamos al cine? *(Super! Pójdziemy do kina?)* | **¡Buena idea! ¿Qué película ponen?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | O filmie w kinie mówi się ponen (dosł. „wystawiają”). |
+| 3 | Una nueva película policíaca. Empieza a las ocho. *(Nowy kryminał. Zaczyna się o ósmej.)* | **¿Dónde quedamos?** *(Zapytaj, gdzie się spotkacie.)* | Quedar to „umówić się, spotkać”: ¿dónde quedamos? |
+| 4 | ¿Delante del cine, a las ocho menos cuarto? *(Przed kinem, za kwadrans ósma?)* | **Vale, me va bien.** *(Zgódź się, że to pasuje.)* | Vale to hiszpańskie „okej”. |
+| 5 | ¿Puedes comprar las entradas? *(Możesz kupić bilety?)* | **Sí, compro las entradas por internet.** (dobra); złe: ¡No, compras tú!; Sí, compré las entradas ayer. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | ¡Perfecto! ¡Entonces hasta el sábado! *(Świetnie! To do soboty!)* | **¡Hasta el sábado! ¡Chao!** *(Pożegnaj się do soboty.)* | Chao mówi się do znajomych. |
+| 7 | ¡Qué ganas! *(Nie mogę się doczekać!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Málaga. Hotel „Costa Azul” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Koszula wyprasowana, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Señora Ruiz  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Costa Azul”. · partial: Pani Ruiz obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Ruiz dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: Hábleme = proszę mi opowiedzieć (hablar, forma grzecznościowa), fines = końce (fines de semana – weekendy), gano = zarabiam (ganar), Estupendo = wspaniale, antes = przed
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na morze. Pani Ruiz przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Ruiz coś notuje i kiwa głową z uznaniem. · partial: Pani Ruiz słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Ruiz odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Buenos días. Siéntese, por favor. Hábleme un poco de usted. *(Dzień dobry. Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Me llamo Nowak y soy de Polonia.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to soy de. |
+| 2 | ¿Cuánto tiempo lleva en España? *(Od jak dawna jest pan w Hiszpanii?)* | **Vivo aquí desde hace dos años.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Desde hace + czas teraźniejszy: vivo aquí desde hace dos años. |
+| 3 | ¿Y cuál es su profesión? *(A jaki ma pan zawód?)* | **Soy cocinero.** *(Powiedz, że jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: soy cocinero. |
+| 4 | ¿Dónde ha trabajado hasta ahora? *(Gdzie pan dotąd pracował?)* | **He trabajado cinco años en un restaurante.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Pretérito perfecto: he trabajado; czas trwania bez przyimka: cinco años. |
+| 5 | Muy bien. ¿Por qué quiere trabajar con nosotros? *(Bardzo dobrze. Dlaczego chce pan u nas pracować?)* | **Me gusta cocinar y su hotel es muy conocido.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to me gusta cocinar. |
+| 6 | ¿Puede trabajar también los fines de semana? *(Czy może pan pracować także w weekendy?)* | **Sí, no hay problema.** (dobra); złe: ¡No, nunca!; Quizás. ¿Cuánto dinero gano? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Estupendo. Le llamaremos antes del viernes. *(Wspaniale. Zadzwonimy do pana przed piątkiem.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: alguna = jakaś, horario = godziny, rozkład (el horario), uno = jeden (el uno de marzo – pierwszego marca), alegro = cieszę się (alegrarse; me alegro), vemos = widzimy (ver; nos vemos – do zobaczenia), contento = zadowolony
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Ruiz odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Ruiz podaje ci rękę: „¡Bienvenido al equipo!” · partial: Pani Ruiz mówi, że da znać. Chyba dobrze poszło. · fail: Pani Ruiz patrzy na zegarek: „Le llamaremos.” Raczej nie zadzwoni.
+
+| 1 | ¿Tiene alguna pregunta? *(Czy ma pan jakieś pytania?)* | **Sí. ¿Cuál es el horario de trabajo?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to el horario de trabajo. |
+| 2 | De seis a dos o de dos a diez. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **¿Cuántos días de vacaciones hay?** *(Zapytaj, ile jest dni urlopu.)* | „Urlop” to las vacaciones (zawsze w liczbie mnogiej). |
+| 3 | Treinta días al año. *(Trzydzieści dni w roku.)* | **Está bien. ¿Cuándo puedo empezar?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po puedo stoi bezokolicznik: puedo empezar. |
+| 4 | El uno de marzo. ¿Ha trabajado ya en equipo? *(Pierwszego marca. Czy pracował pan już w zespole?)* | **Sí, siempre he trabajado en equipo.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | Siempre stoi przed he trabajado. |
+| 5 | Me alegro. ¡Entonces nos vemos el uno de marzo! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **¡Muchas gracias! Estoy muy contento.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Cieszę się” (jestem zadowolony) to estoy contento. |
+| 6 | ¡Bienvenido al equipo! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |

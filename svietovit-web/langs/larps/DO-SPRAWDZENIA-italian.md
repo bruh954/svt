@@ -618,6 +618,321 @@ Nowe słowa: accanto = obok (accanto al finestrino = przy oknie), cappelliera = 
 | 10 | Ha qualcosa da dichiarare? Lo chiede la dogana. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, non ho niente da dichiarare.** *(Powiedz, że nie masz nic do oclenia.)* · warianty: No, niente da dichiarare. | „Nic” to niente: niente da dichiarare. |
 | 11 | Allora va tutto bene. Benvenuto in Polonia e buon matrimonio! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Bolonia, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Farmacista  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: mal = ból (mal di testa – ból głowy), compresse = tabletki (l.poj. la compressa), Quante = ile (rodzaj żeński, l.mn.), volte = razy (l.poj. la volta), prenderle = brać je (prendere + le), pasti = posiłki (l.poj. il pasto), Auguri = życzenia, pronta = szybka (pronta guarigione – szybki powrót do zdrowia), guarigione = wyzdrowienie (la guarigione)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Buongiorno! Come posso aiutarla? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Buongiorno! Ho mal di testa.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Boli mnie głowa” to ho mal di testa (dosł. „mam ból głowy”). |
+| 2 | Da quando ha mal di testa? *(Od kiedy boli Pana głowa?)* | **Da ieri.** *(Powiedz, że od wczoraj.)* | „Od” w znaczeniu czasu to da. |
+| 3 | Ha anche la febbre? *(Czy ma Pan też gorączkę?)* | **No, non ho la febbre.** *(Zaprzecz, że masz gorączkę.)* | Pierwsze no to odpowiedź, a non stoi przed czasownikiem: non ho. |
+| 4 | Allora le consiglio queste compresse. *(W takim razie polecam te tabletki.)* | **Quante volte al giorno devo prenderle?** *(Zapytaj, jak często masz brać tabletki.)* | „Ile razy dziennie” to quante volte al giorno; „je” (tabletki) to le, doklejone: prenderle. |
+| 5 | Tre volte al giorno, dopo i pasti. *(Trzy razy dziennie, po jedzeniu.)* | **Grazie. Quanto costa?** *(Podziękuj i zapytaj o cenę.)* | „Ile kosztuje?” to quanto costa? |
+| 6 | Sono otto euro e cinquanta. *(To będzie osiem euro pięćdziesiąt.)* | **Ecco dieci euro.** *(Podaj dziesięć euro.)* | Ecco to „proszę, oto”. |
+| 7 | Un euro e cinquanta di resto. Auguri di pronta guarigione! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Grazie mille! Arrivederci!** *(Podziękuj i pożegnaj się.)* | Choremu życzy się pronta guarigione; odpowiada się po prostu grazie. |
+| 8 | Arrivederci! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: accomodi = proszę usiąść, rozgościć się (si accomodi), sente = czuje (sentirsi; che cosa si sente? – co panu dolega?), gola = gardło (la gola), fuma = pali (fumare), Beva = proszę pić (bere, forma grzecznościowa), stia = proszę zostać (stare, forma grzecznościowa), bisogno = potrzeba (ho bisogno di – potrzebuję), certificato = zaświadczenie (certificato di malattia – zwolnienie lekarskie), dottoressa = pani doktor, Finalmente = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Buongiorno. Si accomodi, prego. Che cosa si sente? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Mi fa male la gola.** *(Powiedz, że boli cię gardło.)* | „Boli mnie” to mi fa male + część ciała z rodzajnikiem: la gola. |
+| 2 | Ha anche la tosse? *(Czy ma Pan też kaszel?)* | **Sì, ho la tosse e il raffreddore.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszel” to la tosse, „katar, przeziębienie” to il raffreddore. |
+| 3 | Da quando è malato? *(Od kiedy jest Pan chory?)* | **Da tre giorni.** *(Powiedz, że od trzech dni.)* | Da + okres czasu, czasownik w teraźniejszym: sono malato da tre giorni. |
+| 4 | È un raffreddore. Lei fuma? *(Ma Pan przeziębienie. Czy Pan pali?)* | **No, non fumo.** *(Zaprzecz, że palisz.)* | Fumo to „palę” (fumare). |
+| 5 | Bene. Beva molto tè e stia a casa. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Ho bisogno di un certificato di malattia?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to il certificato di malattia, a „potrzebuję” to ho bisogno di. |
+| 6 | Sì, ecco il suo certificato per tre giorni. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Grazie mille, dottoressa!** (dobra); złe: Grazie. Ciao!; Finalmente! | Ciao mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Buona guarigione! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ we Florencji. Wszędzie pachnie świeżym chlebem i bazylią, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Fruttivendola  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: fresche = świeże (rodzaj żeński, l.mn.), pomodori = pomidory (l.poj. il pomodoro), freschi = świeże (rodzaj męski, l.mn.), costano = kosztują (costare), chilo = kilogram (il chilo), buoni = dobre (rodzaj męski, l.mn.), patate = ziemniaki (l.poj. la patata), dispiace = przykro (mi dispiace – przykro mi), centesimi = centy (l.poj. il centesimo), prossima = następna (alla prossima – do następnego razu)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Buongiorno! Mele fresche, pomodori freschi! Cosa le do? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Buongiorno! Quanto costano le mele?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest costano, nie costa. |
+| 2 | Due euro al chilo. *(Kilogram kosztuje dwa euro.)* | **Prendo due chili di mele, per favore.** *(Weź dwa kilogramy jabłek.)* | Po ilości stoi di: due chili di mele. |
+| 3 | Benissimo. Altro? *(Chętnie. Coś jeszcze?)* | **Sì, mezzo chilo di pomodori, per favore.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół” to mezzo, bez rodzajnika: mezzo chilo. |
+| 4 | I pomodori sono molto buoni oggi. Vuole anche delle patate? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **No, grazie. Basta così.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to basta così. |
+| 5 | Sono cinque euro e cinquanta. *(To będzie pięć euro pięćdziesiąt.)* | **Posso pagare con la carta?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to con la carta. |
+| 6 | No, mi dispiace, solo contanti. *(Niestety, tylko gotówką.)* | **Non c'è problema. Ecco sei euro.** *(Powiedz, że nie ma problemu, i podaj sześć euro.)* | „Nie ma problemu” to non c'è problema. |
+| 7 | Cinquanta centesimi di resto. Buona giornata! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **Grazie, altrettanto!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to altrettanto. |
+| 8 | Alla prossima! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Cerca = szuka (cercare), particolare = szczególny (in particolare – konkretnego), antica = stara, zabytkowa, ultima = ostatnia, offerta = oferta (l'offerta), Venticinque = dwadzieścia pięć, trattare = targować się; traktować, funziona = działa (funzionare), Serve = potrzeba (servire), lampadina = żarówka (la lampadina), goda = niech się cieszy (godersi; si goda – proszę się cieszyć)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Buongiorno! Cerca qualcosa in particolare? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Sì, quanto costa la lampada?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to quanto costa. |
+| 2 | La lampada? Quaranta euro. È molto antica. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **È troppo cara.** *(Powiedz, że to za drogo.)* | „Za” przed przymiotnikiem to troppo; lampada jest żeńska, więc cara. |
+| 3 | Va bene. Quanto vuole pagare? *(No dobrze. Ile chce Pan zapłacić?)* | **Le do venti euro.** (dobra); złe: Le do due euro.; Non pago niente. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Venti? No. Trenta euro, è la mia ultima offerta. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **Venticinque euro?** *(Zaproponuj dwadzieścia pięć euro.)* | Liczby od 21 pisze się jednym słowem: venticinque. |
+| 5 | Va bene, venticinque. Lei sa trattare! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Grazie! La lampada funziona?** *(Podziękuj i zapytaj, czy lampa działa.)* | „Działa” to funziona. |
+| 6 | Certo che funziona! Serve solo una lampadina. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Bene, prendo la lampada.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to prendo. |
+| 7 | Si goda la lampada! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Neapol, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Signora  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Neapol już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Sembra = wygląda (sembrare), perso = zagubiony, fino = aż (fino a – aż do), giri = proszę skręcić (girare, forma grzecznościowa), seconda = druga, l'aiuto = pomoc (l'aiuto)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Buongiorno! Posso aiutarla? Sembra perso. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Sì, grazie. Dov'è la stazione?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie jest” to dov'è; dworzec kolejowy to la stazione. |
+| 2 | La stazione? Vada sempre dritto fino al semaforo. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **E poi?** *(Zapytaj, co potem.)* | „A potem?” to e poi? |
+| 3 | Poi giri a sinistra e prenda la seconda strada a destra. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **La seconda strada a destra?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Esatto. Poi la stazione è proprio davanti a lei. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **È lontano?** *(Zapytaj, czy to daleko.)* | „Daleko” to lontano. |
+| 5 | No, non è lontano. A piedi, dieci minuti. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Grazie mille per l'aiuto!** *(Podziękuj za pomoc.)* | „Za” przy podziękowaniu to per. |
+| 6 | Prego! Buon viaggio! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: italiano = po włosku; Włoch, esattamente = dokładnie, affari = sprawy (l.poj. l'affare), suoi = pana, pani (non sono affari suoi – to nie pana sprawa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po włosku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Scusi, parla italiano? *(Przepraszam, mówi Pan po niemiecku?)* | **Sì, un po'.** *(Potwierdź: trochę.)* | „Trochę” to un po'. |
+| 2 | Dov'è la farmacia? *(Gdzie tu jest apteka?)* | **Vada sempre dritto.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący (Lei) od andare: vada. |
+| 3 | Sempre dritto? E poi? *(Prosto? A potem?)* | **Poi prenda la prima strada a sinistra.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to prima, a prenda to „proszę wziąć”. |
+| 4 | E dov'è esattamente la farmacia? *(A gdzie dokładnie jest apteka?)* | **Accanto alla banca.** *(Powiedz, że obok banku.)* | „Obok” to accanto a; a + la daje alla. |
+| 5 | Perfetto, grazie! Lei è di qui? *(Super, dziękuję! Jest Pan stąd?)* | **No, sono polacco.** (dobra); złe: Non sono affari suoi.; No. Ciao. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Polacco? E conosce così bene la strada! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Grazie! Abito qui da un anno.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | Da + czas teraźniejszy: abito qui da un anno. |
+| 7 | Allora buona giornata! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem Garda. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Receptionist  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: prenotazione = rezerwacja (la prenotazione), libera = wolna, Singola = pojedyncza, jednoosobowa, doppia = podwójna, dwuosobowa, notti = noce (l.poj. la notte), Dalle = od (da + le; dalle sette – od siódmej), sette = siedem, duecentoquattro = dwieście cztery, Dorma = proszę spać (dormire)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Mi dispiace, è tutto pieno”. Brak miejsc.
+
+| 1 | Buonasera! Ha una prenotazione? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **No. Avete una camera libera?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Pokój” w hotelu to la camera; o hotel pyta się w liczbie mnogiej: avete. |
+| 2 | Sì. Singola o doppia? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Una camera singola, per favore.** *(Poproś o pokój jednoosobowy.)* | Singola to „jednoosobowa”, doppia to „dwuosobowa”. |
+| 3 | Per quante notti? *(Na ile nocy?)* | **Per tre notti, fino a venerdì.** *(Powiedz: na trzy noce, do piątku.)* | „Do” to fino a; przed dniem tygodnia bez rodzajnika. |
+| 4 | La camera costa ottanta euro a notte, con la colazione. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **A che ora è la colazione?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to a che ora. |
+| 5 | Dalle sette alle dieci. Ecco la sua chiave, camera duecentoquattro. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **C'è il wifi qui?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest” to c'è. |
+| 6 | Sì, la password è sulla chiave. *(Tak, hasło jest na kluczu.)* | **Perfetto, grazie! Buonanotte!** *(Podziękuj i życz dobrej nocy.)* | Buonanotte mówi się na dobranoc. |
+| 7 | Dorma bene! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Reception = recepcja, succede = dzieje się (succedere), riscaldamento = ogrzewanie (il riscaldamento), Oh = och, Mando = wysyłam (mandare), tecnico = technik (il tecnico), chiude = zamyka (chiudere; si chiude – zamyka się), Sarebbe = byłoby (essere), miei = moje (l.mn.; i miei soldi – moje pieniądze), trecento = trzysta, vista = widok (la vista)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Reception, buonasera. Come posso aiutarla? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Buonasera, sono la camera duecentoquattro.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon mówi się sono + numer pokoju. |
+| 2 | Sì, che cosa succede? *(Tak, o co chodzi?)* | **Il riscaldamento non funziona.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to non funziona. |
+| 3 | Oh, mi dispiace. Fa molto freddo? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Sì, fa molto freddo in camera.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | O temperaturze mówi się z fare: fa freddo. |
+| 4 | Mando subito un tecnico. *(Natychmiast przyślę technika.)* | **E la finestra non si chiude.** *(Dodaj, że okno się nie zamyka.)* | Chiudersi to „zamykać się”: non si chiude. |
+| 5 | Non va bene. Preferisce un'altra camera? *(To niedobrze. Woli Pan inny pokój?)* | **Sì, volentieri. Sarebbe molto gentile.** (dobra); złe: Sì. Veloce!; No, voglio i miei soldi! | Samo „Sì. Veloce!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Nessun problema. Le do la camera trecento, con vista sul lago. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Grazie mille! Vengo subito.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to subito. |
+| 7 | La sua nuova chiave è già pronta. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Mediolan, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy komisariat.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Poliziotta  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: successo = stało się (succedere; è successo), rubato = ukradziony (rubare – kraść), Stamattina = dziś rano, c'era = był, było (esserci), cellulare = telefon komórkowy (il cellulare), ladro = złodziej (il ladro), Nowak = Nowak (nazwisko), Faremo = zrobimy (fare), chiameremo = zadzwonimy (chiamare)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Buongiorno. Che cosa è successo? *(Dzień dobry. Co się stało?)* | **Mi hanno rubato la borsa!** *(Powiedz, że ukradziono ci torbę.)* | Passato prossimo: mi hanno rubato („ukradli mi”). |
+| 2 | Oh no! Dove è successo? *(O nie! Gdzie to się stało?)* | **In metropolitana.** *(Powiedz, że w metrze.)* | „W metrze” to in metropolitana (albo potocznie in metro). |
+| 3 | Quando è successo? *(Kiedy to było?)* | **Stamattina alle otto.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to stamattina, a „o ósmej” to alle otto. |
+| 4 | Che cosa c'era nella borsa? *(Co było w torbie?)* | **Il mio cellulare e il mio portafoglio.** *(Wymień telefon i portfel.)* | Po włosku przed zaimkiem dzierżawczym stoi rodzajnik: il mio cellulare. |
+| 5 | Ha visto il ladro? *(Czy widział Pan złodzieja?)* | **Sì, l'ho visto.** *(Potwierdź, że go widziałeś.)* | „Go” to lo, przed samogłoską l': l'ho visto. |
+| 6 | Bene. Come si chiama, per favore? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Mi chiamo Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to mi chiamo. |
+| 7 | Faremo il possibile. La chiameremo. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Com'era = jaki był (come + era), corti = krótkie (rodzaj męski, l.mn.), neri = czarne (rodzaj męski, l.mn.), meno = mniej (più o meno – mniej więcej), vent'anni = dwadzieścia lat, indossava = miał na sobie (indossare), rossa = czerwona, scappato = uciekł (scappare: è scappato), Scappa = ucieka (scappare), aiuta = pomaga (aiutare), Firmi = proszę podpisać (firmare, forma grzecznościowa)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Lei ha visto il ladro. Com'era? *(Widział Pan złodzieja. Jak wyglądał?)* | **Era alto e magro.** *(Powiedz, że był wysoki i chudy.)* | Opis w przeszłości to imperfetto: era. |
+| 2 | Che capelli aveva? *(Jakie miał włosy?)* | **Aveva i capelli corti e neri.** *(Powiedz, że miał krótkie, czarne włosy.)* | Capelli to liczba mnoga, więc przymiotniki też: corti e neri. |
+| 3 | Quanti anni aveva più o meno? *(Ile mniej więcej miał lat?)* | **Aveva circa vent'anni.** *(Powiedz, że około dwudziestu lat.)* | Wiek podaje się z avere: aveva vent'anni. |
+| 4 | Che cosa indossava? *(Co miał na sobie?)* | **Indossava una giacca rossa.** *(Powiedz, że miał czerwoną kurtkę.)* | Indossare to „mieć na sobie”; opis w przeszłości to imperfetto. |
+| 5 | E dove è scappato? *(A dokąd pobiegł?)* | **È scappato verso l'uscita.** (dobra); złe: Ha scappato verso l'uscita.; Scappa verso l'uscita ieri. | Scappare tworzy passato prossimo z essere: è scappato.; Mówisz o przeszłości, więc potrzebny jest passato prossimo: è scappato. |
+| 6 | Grazie, questo ci aiuta molto. Firmi qui, per favore. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Certo. Ha bisogno di altro?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Czegoś jeszcze” to altro. |
+| 7 | No, è tutto. La chiameremo. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Studio  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Giulia w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: dentistico = dentystyczny, Rossi = Rossi (nazwisko), appuntamento = wizyta, spotkanie (l'appuntamento)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Studio dentistico Rossi, buongiorno! *(Gabinet dentystyczny Rossi, dzień dobry!)* | **Buongiorno, vorrei prendere un appuntamento.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to prendere un appuntamento. |
+| 2 | Sì, certo. Ha dolore? *(Tak, chętnie. Czy coś Pana boli?)* | **Sì, mi fa male un dente.** *(Potwierdź, że boli cię ząb.)* | „Boli mnie ząb” to mi fa male un dente. |
+| 3 | Può venire martedì alle dieci? *(Może Pan przyjść we wtorek o dziesiątej?)* | **No, martedì lavoro.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to po prostu martedì. |
+| 4 | E mercoledì alle quattordici? *(A w środę o czternastej?)* | **Sì, mercoledì va bene.** *(Zgódź się: środa pasuje.)* | „Pasuje” to va bene. |
+| 5 | Bene. Come si chiama, per favore? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Mi chiamo Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po mi chiamo. |
+| 6 | Grazie, signor Nowak. Allora mercoledì alle quattordici. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Grazie mille! Arrivederci!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Arrivederci mówi się też przez telefon (bardziej oficjalnie: ArrivederLa). |
+| 7 | Arrivederci! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Giulią  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Giulia = Giulia (imię), nel = w (in + il), danno = dają, grają (dare), Comincia = zaczyna się (cominciare), vediamo = widzimy (vedere; ci vediamo – spotykamy się), quarto = ćwierć, kwadrans (il quarto), biglietti = bilety (l.poj. il biglietto), compro = kupuję (comprare), online = przez internet, compri = kupujesz (comprare), l'ora = godzina (non vedo l'ora – nie mogę się doczekać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Giulia. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Giulią do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Giulia już kupiła popcorn. · partial: Spotkanie umówione, choć Giulia dwa razy pytała: „Cosa hai detto?” · fail: Giulia się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Ciao, sono Giulia! Hai tempo nel fine settimana? *(Cześć, tu Giulia! Masz czas w weekend?)* | **Ciao Giulia! Sabato ho tempo.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to po prostu sabato. |
+| 2 | Perfetto! Andiamo al cinema? *(Super! Pójdziemy do kina?)* | **Buona idea! Che film danno?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | O filmie w kinie mówi się danno (dosł. „dają”). |
+| 3 | Un nuovo giallo. Comincia alle otto. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Dove ci vediamo?** *(Zapytaj, gdzie się spotkacie.)* | Vedersi to „spotkać się”: ci vediamo. |
+| 4 | Davanti al cinema, alle otto meno un quarto? *(Przed kinem, za kwadrans ósma?)* | **Va bene, perfetto.** *(Zgódź się, że to pasuje.)* | „W porządku” to va bene. |
+| 5 | Puoi comprare i biglietti? *(Możesz kupić bilety?)* | **Sì, compro i biglietti online.** (dobra); złe: No, li compri tu!; Sì, ho comprato i biglietti ieri. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Perfetto! Allora a sabato! *(Świetnie! To do soboty!)* | **A sabato! Ciao!** *(Pożegnaj się do soboty.)* | Ciao mówi się do znajomych. |
+| 7 | Non vedo l'ora! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Rzym. Hotel „Bellavista” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Signora Bianchi  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Bellavista”. · partial: Pani Bianchi obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Bianchi dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: parli = proszę mówić (parlare, forma grzecznościowa), vive = mieszka (vivere), Vivo = mieszkam, żyję (vivere), finora = dotąd, vostro = wasz, famoso = słynny, guadagno = zarabiam (guadagnare), entro = do, w ciągu (entro venerdì – do piątku)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Bianchi przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Bianchi coś notuje i kiwa głową z uznaniem. · partial: Pani Bianchi słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Bianchi odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Buongiorno! Si accomodi, prego. Mi parli un po' di lei. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Mi chiamo Nowak e vengo dalla Polonia.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to vengo da; przed nazwą kraju stoi rodzajnik: dalla Polonia. |
+| 2 | Da quanto tempo vive in Italia? *(Od jak dawna mieszka Pan w Niemczech?)* | **Vivo qui da due anni.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Da + czas teraźniejszy: vivo qui da due anni. |
+| 3 | E qual è la sua professione? *(A jaki ma Pan zawód?)* | **Sono cuoco.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: sono cuoco. |
+| 4 | Dove ha lavorato finora? *(Gdzie Pan dotąd pracował?)* | **Ho lavorato cinque anni in un ristorante.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Passato prossimo: ho lavorato; czas trwania bez przyimka: cinque anni. |
+| 5 | Molto bene. Perché vuole lavorare da noi? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Mi piace cucinare e il vostro albergo è molto famoso.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to mi piace cucinare. |
+| 6 | Può lavorare anche nel fine settimana? *(Czy może Pan pracować także w weekendy?)* | **Sì, non c'è problema.** (dobra); złe: No, mai!; Forse. Quanto guadagno? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Benissimo. Le faremo sapere entro venerdì. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: qualche = jakiś, kilka, l'orario = godziny, rozkład (l'orario), ventidue = dwadzieścia dwa, ferie = urlop (le ferie), all'anno = w roku, rocznie, contento = zadowolony
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Bianchi odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Bianchi podaje ci rękę: „Benvenuto nella squadra!” · partial: Pani Bianchi mówi, że da znać. Chyba dobrze poszło. · fail: Pani Bianchi patrzy na zegarek: „Le faremo sapere.” Raczej się nie odezwie.
+
+| 1 | Ha qualche domanda? *(Czy ma Pan jeszcze pytania do nas?)* | **Sì. Qual è l'orario di lavoro?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to l'orario di lavoro. |
+| 2 | Dalle sei alle quattordici o dalle quattordici alle ventidue. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Quanti giorni di ferie ci sono?** *(Zapytaj, ile jest dni urlopu.)* | Urlop to le ferie (zawsze w liczbie mnogiej). |
+| 3 | Trenta giorni all'anno. *(Trzydzieści dni w roku.)* | **Va bene. Quando posso cominciare?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po posso stoi bezokolicznik: cominciare. |
+| 4 | Il primo marzo. Ha già lavorato in squadra? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Sì, ho sempre lavorato in squadra.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | Sempre stoi między ho a imiesłowem: ho sempre lavorato. |
+| 5 | Mi fa piacere. Allora ci vediamo il primo marzo! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Grazie mille! Sono molto contento.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Cieszę się” to sono contento. |
+| 6 | Benvenuto nella squadra! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
