@@ -827,7 +827,7 @@ Nowe słowa: han = (oni) mają, pomocniczy w czasie przeszłym (haber), robado =
 
 ### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
 
-Nowe słowa: menos = mniej (más o menos – mniej więcej), Unos = około (przed liczbą); jacyś, llevaba = miał na sobie (llevar), puesto = założony (llevar puesto – mieć na sobie), roja = czerwona, corrió = pobiegł (correr), Corre = biegnie (correr), Corría = biegł (correr, imperfecto), Firme = proszę podpisać (firmar, forma grzecznościowa)
+Nowe słowa: menos = mniej (más o menos – mniej więcej), Unos = około (przed liczbą); jacyś, llevaba = miał na sobie (llevar), puesto = założony (llevar puesto – mieć na sobie), Llevaba = miał na sobie (llevar), roja = czerwona, corrió = pobiegł (correr), Corrió = pobiegł (correr), Corre = biegnie (correr), Corría = biegł (correr, imperfecto), Firme = proszę podpisać (firmar, forma grzecznościowa), Necesita = potrzebuje (necesitar)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|

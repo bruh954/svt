@@ -1402,7 +1402,7 @@ goal Zapytaj o godziny pracy, urlop i datę rozpoczęcia.
 win Pani Dubois podaje ci rękę: „Bienvenue dans l'équipe !”
 partial Pani Dubois mówi, że da znać. Chyba dobrze poszło.
 fail Pani Dubois patrzy na zegarek: „On vous rappellera.” Raczej się nie odezwie.
-w quels | jakie (rodzaj męski, l.mn.)
+w Quels | jakie (rodzaj męski, l.mn.)
 w horaires | godziny, rozkład (les horaires)
 t Vous avez des questions ? | Czy ma Pan jeszcze pytania do nas? | Oui. Quels sont les horaires de travail ? | Potwierdź i zapytaj o godziny pracy. | „Godziny pracy” to les horaires de travail.
 w vingt-deux | dwadzieścia dwa

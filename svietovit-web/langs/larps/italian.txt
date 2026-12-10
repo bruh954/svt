@@ -1301,6 +1301,7 @@ w meno | mniej (più o meno – mniej więcej)
 w vent'anni | dwadzieścia lat
 t Quanti anni aveva più o meno? | Ile mniej więcej miał lat? | Aveva circa vent'anni. | Powiedz, że około dwudziestu lat. | Wiek podaje się z avere: aveva vent'anni.
 w indossava | miał na sobie (indossare)
+w Indossava | miał na sobie (indossare)
 w rossa | czerwona
 t Che cosa indossava? | Co miał na sobie? | Indossava una giacca rossa. | Powiedz, że miał czerwoną kurtkę. | Indossare to „mieć na sobie”; opis w przeszłości to imperfetto.
 w scappato | uciekł (scappare: è scappato)

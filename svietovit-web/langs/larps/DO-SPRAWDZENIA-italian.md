@@ -827,7 +827,7 @@ Nowe słowa: successo = stało się (succedere; è successo), rubato = ukradzion
 
 ### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
 
-Nowe słowa: Com'era = jaki był (come + era), corti = krótkie (rodzaj męski, l.mn.), neri = czarne (rodzaj męski, l.mn.), meno = mniej (più o meno – mniej więcej), vent'anni = dwadzieścia lat, indossava = miał na sobie (indossare), rossa = czerwona, scappato = uciekł (scappare: è scappato), Scappa = ucieka (scappare), aiuta = pomaga (aiutare), Firmi = proszę podpisać (firmare, forma grzecznościowa)
+Nowe słowa: Com'era = jaki był (come + era), corti = krótkie (rodzaj męski, l.mn.), neri = czarne (rodzaj męski, l.mn.), meno = mniej (più o meno – mniej więcej), vent'anni = dwadzieścia lat, indossava = miał na sobie (indossare), Indossava = miał na sobie (indossare), rossa = czerwona, scappato = uciekł (scappare: è scappato), Scappa = ucieka (scappare), aiuta = pomaga (aiutare), Firmi = proszę podpisać (firmare, forma grzecznościowa)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|

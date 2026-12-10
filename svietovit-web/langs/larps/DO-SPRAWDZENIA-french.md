@@ -917,7 +917,7 @@ Nowe słowa: Parlez-moi = proszę mi opowiedzieć (parler), présent = teraźnie
 
 ### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
 
-Nowe słowa: horaires = godziny, rozkład (les horaires), vingt-deux = dwadzieścia dwa, congé = urlop (le congé), content = zadowolony, l'équipe = zespół (l'équipe)
+Nowe słowa: Quels = jakie (rodzaj męski, l.mn.), horaires = godziny, rozkład (les horaires), vingt-deux = dwadzieścia dwa, congé = urlop (le congé), content = zadowolony, l'équipe = zespół (l'équipe)
 
 | # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
 |---|---|---|---|

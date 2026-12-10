@@ -827,6 +827,321 @@ Nowe słowa: по́лку = półkę (biernik od полка), положу́ = p
 | 10 | Вам есть что деклари́ровать? Об э́том спро́сит тамо́жня. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Нет, мне не́чего деклари́ровать.** *(Powiedz, że nie masz nic do oclenia.)* | „Мне не́чего” = nie mam nic. |
 | 11 | Тогда́ всё хорошо́. Добро пожаловать в По́льшу и хоро́шей сва́дьбы! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Kazań, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Фармацевт  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Чем = czym (что; чем могу помочь? – w czym mogę pomóc?), боли́т = boli (боле́ть), како́го = jakiego (с какого времени – od kiedy), вчера́шнего = wczorajszego (со вчерашнего дня – od wczoraj), температу́ры = gorączki (температу́ра – temperatura, gorączka), сове́тую = radzę, polecam (сове́товать), э́ти = te, табле́тки = tabletki (l.poj. табле́тка), ра́за = razy (три раза – trzy razy), еды́ = jedzenia (еда́), Восемьсо́т = osiemset, Выздора́вливайте = wracajcie do zdrowia (выздора́вливать)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Здра́вствуйте! Чем могу́ помо́чь? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Здра́вствуйте! У меня́ боли́т голова́.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Boli mnie” to у меня болит + mianownik: голова. |
+| 2 | С како́го вре́мени у вас боли́т голова́? *(Od kiedy boli Pana głowa?)* | **Со вчера́шнего дня.** *(Powiedz, że od wczoraj.)* | „Od wczoraj” to со вчерашнего дня (albo potocznie с вчерашнего дня). |
+| 3 | У вас есть температу́ра? *(Czy ma Pan też gorączkę?)* | **Нет, температу́ры нет.** *(Zaprzecz, że masz gorączkę.)* | Po нет brak wyraża dopełniacz: температуры нет. |
+| 4 | Тогда́ я сове́тую вам э́ти табле́тки. *(W takim razie polecam te tabletki.)* | **Как ча́сто их принима́ть?** *(Zapytaj, jak często masz brać tabletki.)* | „Jak często” to как часто; „je” to их. |
+| 5 | Три ра́за в день, по́сле еды́. *(Trzy razy dziennie, po jedzeniu.)* | **Спаси́бо. Ско́лько э́то сто́ит?** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to сколько это стоит? |
+| 6 | Восемьсо́т пятьдеся́т рубле́й. *(To będzie osiemset pięćdziesiąt rubli.)* | **Вот ты́сяча рубле́й.** *(Podaj tysiąc rubli.)* | Вот to „proszę, oto”; po тысяча dopełniacz l.mn.: рублей. |
+| 7 | Сто пятьдеся́т рубле́й сда́чи. Выздора́вливайте! *(Sto pięćdziesiąt rubli reszty. Szybkiego powrotu do zdrowia!)* | **Большо́е спаси́бо! До свида́ния!** *(Podziękuj i pożegnaj się.)* | Выздоравливайте mówi się choremu; odpowiada się po prostu спасибо. |
+| 8 | До свида́ния! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Сади́тесь = proszę usiąść (сади́ться), жа́луетесь = skarżycie się (жа́ловаться; на что жалуетесь? – co panu dolega?), боле́ете = chorujecie (боле́ть), просту́да = przeziębienie, ку́рите = palicie (кури́ть), курю́ = palę (кури́ть), Пе́йте = pijcie (пить), ча́я = herbaty (чай), остава́йтесь = zostańcie (остава́ться), ну́жен = potrzebny, больни́чный = zwolnienie lekarskie, Наконе́ц-то = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Здра́вствуйте. Сади́тесь, пожа́луйста. На что жа́луетесь? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **У меня́ боли́т го́рло.** *(Powiedz, że boli cię gardło.)* | У меня болит + mianownik: горло. |
+| 2 | У вас есть ка́шель? *(Czy ma Pan też kaszel?)* | **Да, у меня́ ка́шель и на́сморк.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszel” to кашель, „katar” to насморк. |
+| 3 | Как давно́ вы боле́ете? *(Od kiedy jest Pan chory?)* | **Уже́ три дня.** *(Powiedz, że od trzech dni.)* | „Już trzy dni” to уже три дня; po три dopełniacz l.poj.: дня. |
+| 4 | У вас просту́да. Вы ку́рите? *(Ma Pan przeziębienie. Czy Pan pali?)* | **Нет, я не курю́.** *(Zaprzecz, że palisz.)* | Przeczenie не stoi przed czasownikiem: не курю. |
+| 5 | Хорошо́. Пе́йте мно́го ча́я и остава́йтесь до́ма. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Мне ну́жен больни́чный?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to больничный; „potrzebuję” to мне нужен. |
+| 6 | Да, вот ваш больни́чный на три дня. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Большо́е спаси́бо, до́ктор!** (dobra); złe: Спаси́бо. Пока́!; Наконе́ц-то! | Пока mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Выздора́вливайте! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Petersburgu. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka tysięcy rubli.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Продавщица  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Све́жие = świeże, све́жие = świeże, помидо́ры = pomidory (l.poj. помидо́р), сто́ят = kosztują (сто́ить), Две́сти = dwieście, килогра́мм = kilogram, Да́йте = dajcie, proszę dać (дать), килогра́мма = kilogramy (dopełniacz od килогра́мм), я́блок = jabłek (dopełniacz l.mn. od я́блоко), полкило́ = pół kilo, помидо́ров = pomidorów (dopełniacz l.mn.), Помидо́ры = pomidory (l.poj. помидо́р), хоро́шие = dobre, Карто́шку = ziemniaki (biernik od карто́шка), Пятьсо́т = pięćset, Мо́жно = można, нали́чными = gotówką (нали́чные – gotówka), стра́шного = strasznego (ничего страшного – nic nie szkodzi), шестьсо́т = sześćset, Приходи́те = przychodźcie (приходи́ть)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | До́брое у́тро! Све́жие я́блоки, све́жие помидо́ры! Что вам? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **До́брое у́тро! Ско́лько сто́ят я́блоки?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest стоят, nie стоит. |
+| 2 | Две́сти рубле́й за килогра́мм. *(Kilogram kosztuje dwieście rubli.)* | **Да́йте, пожа́луйста, два килогра́мма я́блок.** *(Weź dwa kilogramy jabłek.)* | Po ilości stoi dopełniacz l.mn.: два килограмма яблок. |
+| 3 | Хорошо́. Что ещё? *(Chętnie. Coś jeszcze?)* | **Ещё полкило́ помидо́ров, пожа́луйста.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół kilo” to полкило, a po nim dopełniacz: помидоров. |
+| 4 | Помидо́ры сего́дня о́чень хоро́шие. Карто́шку не хоти́те? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Нет, спаси́бо. Э́то всё.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to это всё. |
+| 5 | Пятьсо́т пятьдеся́т рубле́й. *(To będzie pięćset pięćdziesiąt rubli.)* | **Мо́жно заплати́ть ка́ртой?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to картой (narzędnik). |
+| 6 | Нет, извини́те, то́лько нали́чными. *(Niestety, tylko gotówką.)* | **Ничего́ стра́шного. Вот шестьсо́т рубле́й.** *(Powiedz, że nie ma problemu, i podaj sześćset rubli.)* | „Nic nie szkodzi” to ничего страшного. |
+| 7 | Пятьдеся́т рубле́й сда́чи. Хоро́шего дня! *(Pięćdziesiąt rubli reszty. Miłego dnia!)* | **Спаси́бо, и вам!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” grzecznie to и вам. |
+| 8 | Приходи́те ещё! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: И́щете = szukacie (иска́ть), конкре́тное = konkretne, после́дняя = ostatnia, полови́ной = połową (две с половиной – dwa i pół), Ла́дно = dobra, niech będzie, уме́ете = umiecie (уме́ть), торгова́ться = targować się, рабо́тает = działa, pracuje (рабо́тать), Коне́чно = oczywiście, ла́мпочка = żarówka, ла́мпу = lampę (biernik od ла́мпа), ра́дует = cieszy (ра́довать)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwa i pół tysiąca rubli. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Здра́вствуйте! И́щете что́-то конкре́тное? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Да, ско́лько сто́ит ла́мпа?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to сколько стоит. |
+| 2 | Ла́мпа? Четы́ре ты́сячи. Она́ о́чень ста́рая. *(Lampa? Cztery tysiące rubli. Jest bardzo stara.)* | **Э́то сли́шком до́рого.** *(Powiedz, że to za drogo.)* | „Za drogo” to слишком дорого. |
+| 3 | Ну ла́дно. Ско́лько вы хоти́те заплати́ть? *(No dobrze. Ile chce Pan zapłacić?)* | **Я дам вам две ты́сячи.** (dobra); złe: Я дам вам две́сти рубле́й.; Я ничего́ не заплачу́. | Dwieście rubli za lampę za cztery tysiące to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Две ты́сячи? Нет. Три ты́сячи, э́то моя́ после́дняя цена́. *(Dwa tysiące? Nie. Trzy tysiące, to moja ostatnia oferta.)* | **Две с полови́ной ты́сячи?** *(Zaproponuj dwa i pół tysiąca rubli.)* | „Dwa i pół tysiąca” to две с половиной тысячи. |
+| 5 | Ла́дно, две с полови́ной. Вы уме́ете торгова́ться! *(No dobrze, dwa i pół tysiąca. Umie Pan się targować!)* | **Спаси́бо! Ла́мпа рабо́тает?** *(Podziękuj i zapytaj, czy lampa działa.)* | O urządzeniu „działa” to работает. |
+| 6 | Коне́чно, рабо́тает! Нужна́ то́лько ла́мпочка. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Хорошо́, я беру́ ла́мпу.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to беру; лампа w bierniku to лампу. |
+| 7 | Пусть ла́мпа вас ра́дует! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Moskwa, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Прохожая  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Moskwa już nie wydaje się taka wielka. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz nad rzeką i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: ка́жется = wydaje się, заблуди́лись = zgubiliście się (заблуди́ться), светофо́ра = świateł (dopełniacz od светофо́р), Пото́м = potem, поверни́те = skręćcie (поверну́ть), у́лицы = ulicy (dopełniacz od у́лица), Втора́я = druga, недалеко́ = niedaleko, Пешко́м = pieszo, Счастли́вого = szczęśliwej (счастливого пути – szczęśliwej podróży)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy bulwarze. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię nad rzekę.
+
+| 1 | Здра́вствуйте! Вам помо́чь? Вы, ка́жется, заблуди́лись. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Да, пожа́луйста. Где вокза́л?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie” to где, a dworzec kolejowy to вокзал. |
+| 2 | Вокза́л? Иди́те пря́мо до светофо́ра. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **А пото́м?** *(Zapytaj, co potem.)* | „A potem?” to а потом? |
+| 3 | Пото́м поверни́те нале́во и иди́те до второ́й у́лицы напра́во. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **Втора́я у́лица напра́во?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Да, и́менно. Там вокза́л бу́дет пря́мо пе́ред ва́ми. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Э́то далеко́?** *(Zapytaj, czy to daleko.)* | „Daleko” to далеко. |
+| 5 | Нет, недалеко́. Пешко́м де́сять мину́т. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Большо́е спаси́бо за по́мощь!** *(Podziękuj za pomoc.)* | „Za” przy podziękowaniu to за + biernik: за помощь. |
+| 6 | Не за что! Счастли́вого пути́! *()* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Пря́мо = prosto, пе́рвую = pierwszą, Ря́дом = obok (рядом с – obok), ба́нком = bankiem (narzędnik od банк)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po rosyjsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Извини́те, вы говори́те по-ру́сски? *(Przepraszam, mówi Pan po niemiecku?)* | **Да, немно́го.** *(Potwierdź: trochę.)* | „Trochę” to немного. |
+| 2 | Где здесь апте́ка? *(Gdzie tu jest apteka?)* | **Иди́те пря́мо.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący ma końcówkę -те: идите. |
+| 3 | Пря́мо? А пото́м? *(Prosto? A potem?)* | **Пото́м поверни́те нале́во на пе́рвую у́лицу.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to первая; на + biernik: на первую улицу. |
+| 4 | А где и́менно апте́ка? *(A gdzie dokładnie jest apteka?)* | **Ря́дом с ба́нком.** *(Powiedz, że obok banku.)* | „Obok” to рядом с + narzędnik: с банком. |
+| 5 | Отли́чно, спаси́бо! Вы отсю́да? *(Super, dziękuję! Jest Pan stąd?)* | **Нет, я из По́льши.** (dobra); złe: Э́то не ва́ше де́ло.; Нет. Пока́. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Из По́льши? И так хорошо́ зна́ете доро́гу! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Спаси́бо! Я живу́ здесь уже́ год.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to я живу здесь уже год (czas teraźniejszy). |
+| 7 | Тогда́ хоро́шего дня! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad Bajkałem. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Администратор  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: бронь = rezerwacja, Одноме́стный = jednoosobowy, двухме́стный = dwuosobowy, ноче́й = nocy (dopełniacz l.mn. od ночь), пя́тницы = piątku (dopełniacz od пя́тница), Но́мер = pokój hotelowy; numer, за́втраком = śniadaniem (narzędnik od за́втрак), семи́ = siedmiu (с семи – od siódmej), десяти́ = dziesięciu (до десяти – do dziesiątej), вай-фа́й = wi-fi, ключе́ = kluczu (miejscownik od ключ)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Мест нет”. Brak miejsc.
+
+| 1 | До́брый ве́чер! У вас есть бронь? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Нет. У вас есть свобо́дный но́мер?** *(Zaprzecz i zapytaj o wolny pokój.)* | Pokój w hotelu to номер. |
+| 2 | Да. Одноме́стный и́ли двухме́стный? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Одноме́стный, пожа́луйста.** *(Poproś o pokój jednoosobowy.)* | Одноместный to „jednoosobowy”, двухместный to „dwuosobowy”. |
+| 3 | На ско́лько ноче́й? *(Na ile nocy?)* | **На три но́чи, до пя́тницы.** *(Powiedz: na trzy noce, do piątku.)* | Po три dopełniacz l.poj.: ночи; „do” to до + dopełniacz: до пятницы. |
+| 4 | Но́мер сто́ит четы́ре ты́сячи за ночь, с за́втраком. *(Pokój kosztuje cztery tysiące rubli za noc, ze śniadaniem.)* | **Во ско́лько за́втрак?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to во сколько. |
+| 5 | С семи́ до десяти́. Вот ваш ключ, но́мер две́сти четы́ре. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Здесь есть вай-фа́й?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest” to есть. |
+| 6 | Да, паро́ль на ключе́. *(Tak, hasło jest na kluczu.)* | **Отли́чно, спаси́бо! Споко́йной но́чи!** *(Podziękuj i życz dobrej nocy.)* | Спокойной ночи mówi się na dobranoc. |
+| 7 | Споко́йной но́чи! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Ресе́пшен = recepcja, случи́лось = stało się (случи́ться), Отопле́ние = ogrzewanie, но́мере = pokoju (miejscownik od но́мер), пришлю́ = przyślę (присла́ть), закрыва́ется = zamyka się (закрыва́ться), нехорошо́ = niedobrze, любе́зно = uprzejmie, верни́те = oddajcie (верну́ть), пробле́м = problemów (без проблем – bez problemu), ви́дом = widokiem (narzędnik od вид)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Ресе́пшен, до́брый ве́чер. Чем могу́ помо́чь? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **До́брый ве́чер, э́то но́мер две́сти четы́ре.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon „tu…” to это… |
+| 2 | Да, что случи́лось? *(Tak, o co chodzi?)* | **Отопле́ние не рабо́тает.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to не работает. |
+| 3 | Ой, извини́те. О́чень хо́лодно? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Да, в но́мере о́чень хо́лодно.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „Jest zimno” to po prostu холодно, bez podmiotu. |
+| 4 | Я сейча́с же пришлю́ те́хника. *(Natychmiast przyślę technika.)* | **И окно́ не закрыва́ется.** *(Dodaj, że okno się nie zamyka.)* | Закрываться to „zamykać się”. |
+| 5 | Э́то нехорошо́. Хоти́те друго́й но́мер? *(To niedobrze. Woli Pan inny pokój?)* | **Да, е́сли мо́жно. Бы́ло бы о́чень любе́зно.** (dobra); złe: Да. Бы́стро!; Нет, верни́те мне де́ньги! | Samo „Да. Быстро!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Без пробле́м. Вот но́мер три́ста, с ви́дом на о́зеро. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Большо́е спаси́бо! Иду́ сейча́с.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to сейчас. |
+| 7 | Ваш но́вый ключ уже́ гото́в. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Moskwa, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy komisariat.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Полицейская  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: укра́ли = ukradli (укра́сть), во́ра = złodzieja (biernik od вор), Нова́к = Nowak (nazwisko), сде́лаем = zrobimy (сде́лать), возмо́жное = możliwe (всё возможное – wszystko, co możliwe), позвоню́ = zadzwonię (позвони́ть)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Komisariat. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Здра́вствуйте. Что случи́лось? *(Dzień dobry. Co się stało?)* | **У меня́ укра́ли су́мку!** *(Powiedz, że ukradziono ci torbę.)* | „Ukradli mi” to у меня украли; сумка w bierniku to сумку. |
+| 2 | Ой! Где э́то случи́лось? *(O nie! Gdzie to się stało?)* | **В метро́.** *(Powiedz, że w metrze.)* | Метро się nie odmienia: в метро. |
+| 3 | Когда́ э́то бы́ло? *(Kiedy to było?)* | **Сего́дня у́тром в во́семь часо́в.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to сегодня утром, a „o ósmej” to в восемь часов. |
+| 4 | Что бы́ло в су́мке? *(Co było w torbie?)* | **Мой телефо́н и мой кошелёк.** *(Wymień telefon i portfel.)* | „Portfel” to кошелёк. |
+| 5 | Вы ви́дели во́ра? *(Czy widział Pan złodzieja?)* | **Да, я его́ ви́дел.** *(Potwierdź, że go widziałeś.)* | „Go” to его, a „widziałem” to видел. |
+| 6 | Хорошо́. Как ва́ша фами́лия? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Моя́ фами́лия Нова́к.** *(Podaj nazwisko: Nowak.)* | „Nazwisko” to фамилия. |
+| 7 | Мы сде́лаем всё возмо́жное. Я вам позвоню́. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: вы́глядел = wyglądał (вы́глядеть), Каки́е = jakie, коро́ткие = krótkie, чёрные = czarne, Приме́рно = mniej więcej, około, оде́т = ubrany, кра́сной = czerwonej, ку́ртке = kurtce (miejscownik od ку́ртка), побежа́л = pobiegł (побежа́ть), бежи́т = biegnie (бежа́ть), побежи́т = pobiegnie (побежа́ть), помо́жет = pomoże (помо́чь), Распиши́тесь = podpiszcie się (расписа́ться), позвони́м = zadzwonimy (позвони́ть)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Вы ви́дели во́ра. Как он вы́глядел? *(Widział Pan złodzieja. Jak wyglądał?)* | **Он был высо́кий и худо́й.** *(Powiedz, że był wysoki i chudy.)* | „Był” to был. |
+| 2 | Каки́е у него́ бы́ли во́лосы? *(Jakie miał włosy?)* | **У него́ бы́ли коро́ткие чёрные во́лосы.** *(Powiedz, że miał krótkie, czarne włosy.)* | Волосы to liczba mnoga, więc были i przymiotniki w l.mn. |
+| 3 | Ско́лько ему́ бы́ло лет приме́рно? *(Ile mniej więcej miał lat?)* | **Приме́рно два́дцать лет.** *(Powiedz, że około dwudziestu lat.)* | „Około” to примерно. |
+| 4 | Во что он был оде́т? *(Co miał na sobie?)* | **Он был в кра́сной ку́ртке.** *(Powiedz, że miał czerwoną kurtkę.)* | „Miał na sobie” to был в + miejscownik: в красной куртке. |
+| 5 | А куда́ он побежа́л? *(A dokąd pobiegł?)* | **Он побежа́л к вы́ходу.** (dobra); złe: Он бежи́т к вы́ходу вчера́.; Он побежи́т к вы́ходу. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: побежал.; Побежит to czas przyszły, a mówisz o przeszłości. |
+| 6 | Спаси́бо, э́то нам о́чень помо́жет. Распиши́тесь здесь, пожа́луйста. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Коне́чно. Что́-нибудь ещё ну́жно?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to что-нибудь ещё. |
+| 7 | Нет, э́то всё. Мы вам позвони́м. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Клиника  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Ola w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Стоматологи́ческая = stomatologiczna, записа́ться = zapisać się (записаться на приём – umówić się na wizytę), сре́ду = środę (biernik od среда́), подхо́дит = pasuje (подходи́ть), Зна́чит = znaczy, czyli, Всего́ = wszystkiego, до́брого = dobrego (всего доброго – wszystkiego dobrego)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Стоматологи́ческая кли́ника, до́брый день! *(Gabinet dentystyczny Iwanowa, dzień dobry!)* | **До́брый день, я хочу́ записа́ться на приём.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić się na wizytę” to записаться на приём. |
+| 2 | Да, коне́чно. У вас что́-то боли́т? *(Tak, chętnie. Czy coś Pana boli?)* | **Да, у меня́ боли́т зуб.** *(Potwierdź, że boli cię ząb.)* | У меня болит + mianownik: зуб. |
+| 3 | Мо́жете прийти́ во вто́рник в де́сять? *(Może Pan przyjść we wtorek o dziesiątej?)* | **Нет, во вто́рник я рабо́таю.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to во вторник. |
+| 4 | А в сре́ду в два часа́? *(A w środę o czternastej?)* | **Да, среда́ мне подхо́дит.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to мне подходит. |
+| 5 | Хорошо́. Как ва́ша фами́лия? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Моя́ фами́лия Нова́к.** *(Podaj nazwisko: Nowak.)* | Przez telefon podaje się nazwisko: моя фамилия… |
+| 6 | Спаси́бо. Зна́чит, в сре́ду в два часа́. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Большо́е спаси́бо! До свида́ния!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Do widzenia przez telefon to też до свидания. |
+| 7 | Всего́ до́брого! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Olą  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: О́ля = Ola (imię), свобо́ден = wolny, выходны́е = weekend, dni wolne, суббо́ту = sobotę (biernik od суббо́та), Здо́рово = świetnie, Начина́ется = zaczyna się (начина́ться), встре́тимся = spotkamy się (встре́титься), кинотеа́тра = kina (dopełniacz od кинотеа́тр), че́тверти = ćwierci (без четверти восемь – za kwadrans ósma), биле́ты = bilety (l.poj. биле́т), куплю́ = kupię (купи́ть), покупа́й = kupuj (покупа́ть), суббо́ты = soboty (dopełniacz), дожду́сь = doczekam się (жду не дождусь – nie mogę się doczekać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Ola. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Olą do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Ola już kupiła popcorn. · partial: Spotkanie umówione, choć Ola dwa razy pytała: „Что ты сказал?” · fail: Ola się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Приве́т, э́то О́ля! Ты свобо́ден в выходны́е? *(Cześć, tu Ola! Masz czas w weekend?)* | **Приве́т, О́ля! В суббо́ту я свобо́ден.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to в субботу (biernik). |
+| 2 | Здо́рово! Пойдём в кино́? *(Super! Pójdziemy do kina?)* | **Хоро́шая иде́я! Како́й фильм идёт?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | Po rosyjsku film w kinie „idzie”: фильм идёт. |
+| 3 | Но́вый детекти́в. Начина́ется в во́семь. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Где встре́тимся?** *(Zapytaj, gdzie się spotkacie.)* | Встретиться to „spotkać się”. |
+| 4 | У кинотеа́тра, без че́тверти во́семь? *(Przed kinem, za kwadrans ósma?)* | **Хорошо́, мне подхо́дит.** *(Zgódź się, że to pasuje.)* | „Pasuje mi” to мне подходит. |
+| 5 | Ты мо́жешь купи́ть биле́ты? *(Możesz kupić bilety?)* | **Да, я куплю́ биле́ты онла́йн.** (dobra); złe: Нет, ты покупа́й!; Да, я купи́л биле́ты вчера́. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Отли́чно! Тогда́ до суббо́ты! *(Świetnie! To do soboty!)* | **До суббо́ты! Пока́!** *(Pożegnaj się do soboty.)* | Пока mówi się do znajomych. |
+| 7 | Жду не дожду́сь! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Soczi. Hotel „Morskoj” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Петрова  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Morskoj”. · partial: Pani Pietrowa obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Pietrowa dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: Расскажи́те = opowiedzcie (рассказа́ть), го́да = lata (dopełniacz od год), профе́ссии = zawodu (по профессии – z zawodu), рабо́тали = pracowaliście (рабо́тать), ра́ньше = wcześniej, рестора́не = restauracji (miejscownik od рестора́н), получу́ = dostanę (получи́ть)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Pietrowa przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Pietrowa coś notuje i kiwa głową z uznaniem. · partial: Pani Pietrowa słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Pietrowa odkłada CV na bok. Rozmowa skończona.
+
+| 1 | До́брый день! Сади́тесь, пожа́луйста. Расскажи́те немно́го о себе́. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Меня́ зову́т Нова́к, я из По́льши.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to я из + dopełniacz: из Польши. |
+| 2 | Как давно́ вы живёте в Росси́и? *(Od jak dawna mieszka Pan w Niemczech?)* | **Я живу́ здесь уже́ два го́да.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Po два dopełniacz l.poj.: года. |
+| 3 | А кто вы по профе́ссии? *(A jaki ma Pan zawód?)* | **Я по́вар.** *(Powiedz, że z zawodu jesteś kucharzem.)* | W czasie teraźniejszym nie ma „jestem”: я повар. |
+| 4 | Где вы рабо́тали ра́ньше? *(Gdzie Pan dotąd pracował?)* | **Я пять лет рабо́тал в рестора́не.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Po пять dopełniacz l.mn.: пять лет. |
+| 5 | Хорошо́. Почему́ вы хоти́те рабо́тать у нас? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Я люблю́ гото́вить, и ваш оте́ль о́чень изве́стный.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to я люблю готовить. |
+| 6 | Вы мо́жете рабо́тать и в выходны́е? *(Czy może Pan pracować także w weekendy?)* | **Да, без пробле́м.** (dobra); złe: Нет, никогда́!; Мо́жет быть. Ско́лько я получу́? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Прекра́сно. Мы вам позвони́м до пя́тницы. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: рабо́ты = pracy (dopełniacz od рабо́та), шести́ = sześciu (с шести – od szóstej), двух = dwóch (до двух – do drugiej), о́тпуска = urlopu (dopełniacz od о́тпуск), Пе́рвого = pierwszego, ма́рта = marca (dopełniacz od март), кома́нде = zespole (miejscownik od кома́нда), пе́рвого = pierwszego, Добро́ = dobro (добро пожаловать – witamy), кома́нду = zespół (biernik od кома́нда)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Pietrowa odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Pietrowa podaje ci rękę: „Добро пожаловать в команду!” · partial: Pani Pietrowa mówi, że da znać. Chyba dobrze poszło. · fail: Pani Pietrowa patrzy na zegarek: „Мы вам позвоним.” Raczej się nie odezwie.
+
+| 1 | У вас есть вопро́сы? *(Czy ma Pan jeszcze pytania do nas?)* | **Да. Како́й гра́фик рабо́ты?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to график работы. |
+| 2 | С шести́ до двух и́ли с двух до десяти́ ве́чера. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Ско́лько дней о́тпуска?** *(Zapytaj, ile jest dni urlopu.)* | Urlop to отпуск; po сколько dopełniacz: дней отпуска. |
+| 3 | Три́дцать дней в год. *(Trzydzieści dni w roku.)* | **Хорошо́. Когда́ я могу́ нача́ть?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po могу stoi bezokolicznik: начать. |
+| 4 | Пе́рвого ма́рта. Вы уже́ рабо́тали в кома́нде? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Да, я всегда́ рабо́тал в кома́нде.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | „W zespole” to в команде. |
+| 5 | Я ра́да. Зна́чит, до пе́рвого ма́рта! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Большо́е спаси́бо! Я о́чень рад.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Cieszę się” to я рад (kobieta: я рада). |
+| 6 | Добро́ пожа́ловать в кома́нду! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |

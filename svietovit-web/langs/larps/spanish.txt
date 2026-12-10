@@ -1261,15 +1261,17 @@ w Unos | około (przed liczbą); jacyś
 t ¿Cuántos años tenía más o menos? | Ile mniej więcej miał lat? | Unos veinte años. | Powiedz, że około dwudziestu lat. | „Około” przed liczbą to unos: unos veinte años.
 w llevaba | miał na sobie (llevar)
 w puesto | założony (llevar puesto – mieć na sobie)
+w Llevaba | miał na sobie (llevar)
 w roja | czerwona
 t ¿Qué llevaba puesto? | Co miał na sobie? | Llevaba una chaqueta roja. | Powiedz, że miał czerwoną kurtkę. | Llevar to „mieć na sobie”; przymiotnik stoi po rzeczowniku: chaqueta roja.
 w corrió | pobiegł (correr)
+w Corrió | pobiegł (correr)
 w Corre | biegnie (correr)
 w Corría | biegł (correr, imperfecto)
 o ¿Y hacia dónde corrió? | A dokąd pobiegł? | Corrió hacia la salida. | Corre hacia la salida ayer.; Corría hacia la salida ayer. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: corrió.; Jednorazowa, zakończona czynność to pretérito indefinido: corrió.
 w ayuda | pomoc (la ayuda)
 w Firme | proszę podpisać (firmar, forma grzecznościowa)
-w necesita | potrzebuje (necesitar)
+w Necesita | potrzebuje (necesitar)
 t Gracias, eso nos ayuda mucho. Firme aquí, por favor. | Dziękuję, to nam bardzo pomoże. Proszę tu podpisać. | Claro. ¿Necesita algo más? | Zgódź się i zapytaj, czy potrzeba czegoś jeszcze. | „Coś jeszcze” to algo más.
 w llamaremos | zadzwonimy (llamar)
 e No, eso es todo. Le llamaremos. | Nie, to wszystko. Zadzwonimy do pana.

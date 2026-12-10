@@ -618,6 +618,321 @@ Nowe słowa: fasten = zapiąć, fastening = zapinający; I am fastening = zapina
 | 10 | Do you have anything to declare? Customs will ask that. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **No, I have nothing to declare.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to nothing: nothing to declare. |
 | 11 | Then everything is fine. Welcome to Poland and enjoy the wedding! *(Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na ślubie!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Manchester, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Pharmacist  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: tablets = tabletki (l.poj. tablet), should = powinienem, powinno się, them = je, ich, times = razy (three times – trzy razy), meals = posiłki (l.poj. meal), That's = to jest (that is), Here's = oto (here is)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Good morning! How can I help you? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Good morning! I have a headache.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Ból głowy” to a headache, z rodzajnikiem a: I have a headache. |
+| 2 | How long have you had it? *(Od kiedy boli Pana głowa?)* | **Since yesterday.** *(Powiedz, że od wczoraj.)* | „Od” z punktem w czasie to since. |
+| 3 | Do you have a temperature too? *(Czy ma Pan też gorączkę?)* | **No, I don't have a temperature.** *(Zaprzecz, że masz gorączkę.)* | O gorączce Brytyjczycy mówią zwykle a temperature; przeczenie z do: I don't have. |
+| 4 | Then I recommend these tablets. *(W takim razie polecam te tabletki.)* | **How often should I take them?** *(Zapytaj, jak często masz brać tabletki.)* | „Jak często” to how often, a should to „powinienem”. |
+| 5 | Three times a day, after meals. *(Trzy razy dziennie, po jedzeniu.)* | **Thank you. How much is it?** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to how much is it? |
+| 6 | That's eight pounds fifty. *(To będzie osiem funtów pięćdziesiąt.)* | **Here's ten pounds.** *(Podaj dziesięć funtów.)* | Here's to „proszę, oto”. |
+| 7 | One pound fifty change. Get well soon! *(Funt pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Thank you very much! Goodbye!** *(Podziękuj i pożegnaj się.)* | Get well soon mówi się choremu; odpowiada się po prostu thank you. |
+| 8 | Goodbye! Take care! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: seems = wydaje się (seem), runny = cieknący (a runny nose – katar), lots = dużo (lots of – mnóstwo)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Hello. Please sit down. What seems to be the problem? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **I have a sore throat.** *(Powiedz, że boli cię gardło.)* | „Boli mnie gardło” to I have a sore throat. |
+| 2 | Do you have a cough too? *(Czy ma Pan też kaszel?)* | **Yes, I have a cough and a runny nose.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszel” to a cough, „katar” to a runny nose. |
+| 3 | How long have you been ill? *(Od kiedy jest Pan chory?)* | **For three days.** *(Powiedz, że od trzech dni.)* | Przy okresie czasu „od” to for: for three days. |
+| 4 | You have a cold. Do you smoke? *(Ma Pan przeziębienie. Czy Pan pali?)* | **No, I don't smoke.** *(Zaprzecz, że palisz.)* | Przeczenie w czasie teraźniejszym: I don't smoke. |
+| 5 | Good. Drink lots of tea and stay at home. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Do I need a sick note?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to a sick note. |
+| 6 | Yes, here's your sick note for three days. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Thank you very much, doctor!** (dobra); złe: Thanks. Bye!; Finally! | Samo „Thanks. Bye!” brzmi zbyt luźno wobec lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Get well soon! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Oksfordzie. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka funtów.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Stallholder  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: tomatoes = pomidory (l.poj. tomato), kilo = kilogram, potatoes = ziemniaki (l.poj. potato)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Morning! Fresh apples, fresh tomatoes! What can I get you? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Good morning! How much are the apples?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest are, nie is. |
+| 2 | Two pounds a kilo. *(Kilogram kosztuje dwa funty.)* | **Two kilos of apples, please.** *(Weź dwa kilogramy jabłek.)* | Po ilości stoi of: two kilos of apples. |
+| 3 | Lovely. Anything else? *(Chętnie. Coś jeszcze?)* | **Yes, half a kilo of tomatoes, please.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół kilo” to half a kilo. |
+| 4 | The tomatoes are very good today. Would you like some potatoes too? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **No, thanks. That's all.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to that's all. |
+| 5 | That's five pounds fifty. *(To będzie pięć funtów pięćdziesiąt.)* | **Can I pay by card?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to by card. |
+| 6 | No, sorry, cash only. *(Niestety, tylko gotówką.)* | **No problem. Here's six pounds.** *(Powiedz, że nie ma problemu, i podaj sześć funtów.)* | „Nie ma problemu” to no problem. |
+| 7 | Fifty pence change. Have a nice day! *(Pięćdziesiąt pensów reszty. Miłego dnia!)* | **Thanks, you too!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to you too. |
+| 8 | See you next time! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: It's = to jest (it is), I'll = ja + will (I'll give – dam), Twenty-five = dwadzieścia pięć, needs = potrzebuje (need), bulb = żarówka
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć funtów. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Hello! Are you looking for anything in particular? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Yes, how much is the lamp?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | Przy jednej rzeczy: how much is. |
+| 2 | The lamp? Forty pounds. It's very old. *(Lampa? Czterdzieści funtów. Jest bardzo stara.)* | **That's too expensive.** *(Powiedz, że to za drogo.)* | „Za” przed przymiotnikiem to too: too expensive. |
+| 3 | All right. How much do you want to pay? *(No dobrze. Ile chce Pan zapłacić?)* | **I'll give you twenty pounds.** (dobra); złe: I'll give you two pounds.; I pay nothing. | Dwa funty za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Twenty? No. Thirty pounds, that's my final offer. *(Dwadzieścia? Nie. Trzydzieści funtów, to moja ostatnia oferta.)* | **Twenty-five pounds?** *(Zaproponuj dwadzieścia pięć funtów.)* | Liczby od 21 do 99 pisze się z łącznikiem: twenty-five. |
+| 5 | Fine, twenty-five. You drive a hard bargain! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Thank you! Does the lamp work?** *(Podziękuj i zapytaj, czy lampa działa.)* | Pytanie w czasie teraźniejszym z does: does the lamp work? |
+| 6 | Of course it works! It just needs a bulb. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Good, I'll take the lamp.** *(Powiedz, że bierzesz lampę.)* | Przy zakupach „biorę” to I'll take. |
+| 7 | Enjoy the lamp! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Liverpool, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Passer-by  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Liverpool już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: lights = światła (traffic lights – sygnalizacja świetlna), You're = jesteś, jest pan (you are)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Hello! Can I help you? You look lost. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Yes, please. Where is the station?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie” to where, a dworzec to the station. |
+| 2 | The station? Go straight on to the traffic lights. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **And then?** *(Zapytaj, co potem.)* | „A potem?” to and then? |
+| 3 | Then turn left and take the second street on the right. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **The second street on the right?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Exactly. Then the station is right in front of you. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Is it far?** *(Zapytaj, czy to daleko.)* | „Daleko” to far. |
+| 5 | No, not far. Ten minutes on foot. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Thank you very much for your help!** *(Podziękuj za pomoc.)* | „Za” przy podziękowaniu to for. |
+| 6 | You're welcome! Have a good trip! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: chemist's = apteka (brytyjskie), I'm = jestem (I am), I've = mam, (czas present perfect: I have)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po angielsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Excuse me, do you speak English? *(Przepraszam, mówi Pan po niemiecku?)* | **Yes, a little.** *(Potwierdź: trochę.)* | „Trochę” to a little. |
+| 2 | Where is the chemist's? *(Gdzie tu jest apteka?)* | **Go straight on.** *(Powiedz jej, żeby szła prosto.)* | Tryb rozkazujący to sam czasownik: go. |
+| 3 | Straight on? And then? *(Prosto? A potem?)* | **Then take the first street on the left.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to first. |
+| 4 | And where exactly is the chemist's? *(A gdzie dokładnie jest apteka?)* | **Next to the bank.** *(Powiedz, że obok banku.)* | „Obok” to next to. |
+| 5 | Great, thanks! Are you from here? *(Super, dziękuję! Jest Pan stąd?)* | **No, I'm from Poland.** (dobra); złe: That's none of your business.; No. Bye. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | From Poland? And you know the way so well! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Thanks! I've lived here for a year.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to present perfect: I've lived here for a year. |
+| 7 | Well, have a nice day! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem w Szkocji. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Receptionist  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: nights = noce (l.poj. night), wifi = wi-fi
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Sorry, we're fully booked”. Brak miejsc.
+
+| 1 | Good evening! Do you have a reservation? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **No. Do you have a room available?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to a room available. |
+| 2 | Yes. A single room or a double room? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **A single room, please.** *(Poproś o pokój jednoosobowy.)* | Single to „jednoosobowy”, double to „dwuosobowy”. |
+| 3 | For how many nights? *(Na ile nocy?)* | **For three nights, until Friday.** *(Powiedz: na trzy noce, do piątku.)* | „Do” przy czasie to until. |
+| 4 | The room is eighty pounds a night, with breakfast. *(Pokój kosztuje osiemdziesiąt funtów za noc, ze śniadaniem.)* | **What time is breakfast?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to what time. |
+| 5 | From seven to ten. Here's your key, room two hundred and four. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Is there wifi here?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest” to is there. |
+| 6 | Yes, the password is on the key. *(Tak, hasło jest na kluczu.)* | **Great, thanks! Good night!** *(Podziękuj i życz dobrej nocy.)* | Good night mówi się na pożegnanie wieczorem. |
+| 7 | Sleep well! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: what's = co jest (what is), working = działający (work – działać), technician = technik
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Reception, good evening. How can I help? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Good evening, this is room two hundred and four.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon „tu …” to this is… |
+| 2 | Yes, what's the matter? *(Tak, o co chodzi?)* | **The heating isn't working.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to isn't working. |
+| 3 | Oh, I'm sorry. Is it very cold? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Yes, it's very cold in the room.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „Jest zimno” to it's cold: po angielsku potrzebny jest podmiot it. |
+| 4 | I'll send a technician right away. *(Natychmiast przyślę technika.)* | **And the window doesn't close.** *(Dodaj, że okno się nie zamyka.)* | O oknie, które się nie zamyka: doesn't close. |
+| 5 | That's not good. Would you prefer another room? *(To niedobrze. Woli Pan inny pokój?)* | **Yes, please. That would be very kind.** (dobra); złe: Yes. Quickly!; No, I want my money back! | Samo „Yes. Quickly!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | No problem. You can have room three hundred, with a view of the lake. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Thank you very much! I'm coming right now.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to right now. |
+| 7 | Your new key is ready. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Londyn, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Police officer  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: happened = stało się (happen), stole = ukradł (steal – kraść), thief = złodziej, What's = co jest (what is), Nowak = Nowak (nazwisko), We'll = zrobimy, będziemy (we will), our = nasz, nasza
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Good morning. What happened? *(Dzień dobry. Co się stało?)* | **Someone stole my bag!** *(Powiedz, że ukradziono ci torbę.)* | Czas przeszły od steal to stole. |
+| 2 | Oh no! Where did it happen? *(O nie! Gdzie to się stało?)* | **On the underground.** *(Powiedz, że w metrze.)* | W Londynie metro to the underground, a „w metrze” to on the underground. |
+| 3 | When was that? *(Kiedy to było?)* | **This morning at eight o'clock.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to this morning, a „o” przy godzinie to at. |
+| 4 | What was in the bag? *(Co było w torbie?)* | **My phone and my wallet.** *(Wymień telefon i portfel.)* | „Portfel” to a wallet. |
+| 5 | Did you see the thief? *(Czy widział Pan złodzieja?)* | **Yes, I saw him.** *(Potwierdź, że go widziałeś.)* | Czas przeszły od see to saw; „go” to him. |
+| 6 | Good. What's your name, please? *(Dobrze. Jak brzmi Pana nazwisko?)* | **My name is Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to my name is. |
+| 7 | We'll do our best. I'll call you. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: wearing = mający na sobie (wear – nosić), runned = (błędna forma; poprawnie: ran), runs = biegnie (run), helps = pomaga (help)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | You saw the thief. What did he look like? *(Widział Pan złodzieja. Jak wyglądał?)* | **He was tall and thin.** *(Powiedz, że był wysoki i chudy.)* | „Był” to he was. |
+| 2 | What was his hair like? *(Jakie miał włosy?)* | **He had short black hair.** *(Powiedz, że miał krótkie, czarne włosy.)* | Hair jest niepoliczalne: short black hair, bez -s. |
+| 3 | How old was he, roughly? *(Ile mniej więcej miał lat?)* | **About twenty.** *(Powiedz, że około dwudziestu lat.)* | „Około” to about. |
+| 4 | What was he wearing? *(Co miał na sobie?)* | **He was wearing a red jacket.** *(Powiedz, że miał czerwoną kurtkę.)* | Opis tego, co ktoś miał na sobie, to czas past continuous: he was wearing. |
+| 5 | And where did he run? *(A dokąd pobiegł?)* | **He ran towards the exit.** (dobra); złe: He runned towards the exit.; He runs towards the exit yesterday. | Run jest nieregularny: ran.; Mówisz o przeszłości, więc potrzebny jest czas przeszły: ran. |
+| 6 | Thanks, that helps us a lot. Please sign here. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Of course. Do you need anything else?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” w pytaniu to anything else. |
+| 7 | No, that's all. We'll be in touch. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Surgery  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Emma w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Smith = Smith (nazwisko), Dental = dentystyczny, Surgery = gabinet lekarski, przychodnia, I'd = chciałbym (I would), toothache = ból zęba, Tuesdays = wtorki (on Tuesdays – we wtorki)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Smith Dental Surgery, good morning! *(Gabinet dentystyczny Smith, dzień dobry!)* | **Good morning, I'd like to make an appointment.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to make an appointment. |
+| 2 | Yes, of course. Are you in pain? *(Tak, chętnie. Czy coś Pana boli?)* | **Yes, I have toothache.** *(Potwierdź, że boli cię ząb.)* | „Ból zęba” to toothache. |
+| 3 | Can you come on Tuesday at ten? *(Może Pan przyjść we wtorek o dziesiątej?)* | **No, I work on Tuesdays.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorki” to on Tuesdays. |
+| 4 | And Wednesday at two? *(A w środę o czternastej?)* | **Yes, Wednesday is fine.** *(Zgódź się: środa pasuje.)* | „Pasuje” to is fine. |
+| 5 | Good. What's your name, please? *(Dobrze. Jak brzmi Pana nazwisko?)* | **My name is Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po my name is. |
+| 6 | Thank you, Mr Nowak. So Wednesday at two. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Thank you very much! Goodbye!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Goodbye mówi się też przez telefon. |
+| 7 | Goodbye! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Emmą  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Emma = Emma (imię), OK = dobrze, okej, tickets = bilety (l.poj. ticket), Can't = nie mogę (cannot; can't wait – nie mogę się doczekać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Emma. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Emmą do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Emma już kupiła popcorn. · partial: Spotkanie umówione, choć Emma dwa razy pytała: „Sorry, what?” · fail: Emma się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Hi, it's Emma! Are you free this weekend? *(Cześć, tu Emma! Masz czas w weekend?)* | **Hi Emma! I'm free on Saturday.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to on Saturday. |
+| 2 | Great! Shall we go to the cinema? *(Super! Pójdziemy do kina?)* | **Good idea! What's on?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | „Co grają?” to what's on? |
+| 3 | A new crime film. It starts at eight. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Where shall we meet?** *(Zapytaj, gdzie się spotkacie.)* | Shall we to propozycja: „gdzie się spotkamy?”. |
+| 4 | Outside the cinema, at quarter to eight? *(Przed kinem, za kwadrans ósma?)* | **OK, that's fine.** *(Zgódź się, że to pasuje.)* | „Pasuje” to that's fine. |
+| 5 | Can you buy the tickets? *(Możesz kupić bilety?)* | **Yes, I'll buy the tickets online.** (dobra); złe: No, you buy them!; Yes, I bought the tickets yesterday. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Perfect! See you on Saturday then! *(Świetnie! To do soboty!)* | **See you on Saturday! Bye!** *(Pożegnaj się do soboty.)* | Bye mówi się do znajomych. |
+| 7 | Can't wait! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Edynburg. Hotel „Lakeview” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Mrs Brown  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Lakeview”. · partial: Pani Brown obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Brown dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: Britain = Wielka Brytania, cooking = gotowanie (cook – gotować), weekends = weekendy (at weekends – w weekendy)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Brown przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Brown coś notuje i kiwa głową z uznaniem. · partial: Pani Brown słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Brown odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Good morning! Please take a seat. Tell me a little about yourself. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **My name is Nowak and I'm from Poland.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to I'm from. |
+| 2 | How long have you lived in Britain? *(Od jak dawna mieszka Pan w Niemczech?)* | **I've lived here for two years.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Present perfect z for: I've lived here for two years. |
+| 3 | And what do you do? *(A jaki ma Pan zawód?)* | **I'm a cook.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się z rodzajnikiem a: I'm a cook. |
+| 4 | Where have you worked so far? *(Gdzie Pan dotąd pracował?)* | **I worked in a restaurant for five years.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Zamknięty okres w przeszłości to czas past simple: I worked. |
+| 5 | Very good. Why do you want to work for us? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **I like cooking and your hotel is very famous.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to I like cooking. |
+| 6 | Can you also work at weekends? *(Czy może Pan pracować także w weekendy?)* | **Yes, that's no problem.** (dobra); złe: No, never!; Maybe. How much money do I get? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Wonderful. We'll be in touch by Friday. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: hours = godziny (l.poj. hour)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Brown odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Brown podaje ci rękę: „Welcome to the team!” · partial: Pani Brown mówi, że da znać. Chyba dobrze poszło. · fail: Pani Brown patrzy na zegarek: „We'll be in touch.” Raczej się nie odezwie.
+
+| 1 | Do you have any questions for us? *(Czy ma Pan jeszcze pytania do nas?)* | **Yes. What are the working hours?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to the working hours. |
+| 2 | From six to two or from two to ten. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **How many days of holiday are there?** *(Zapytaj, ile jest dni urlopu.)* | Przy rzeczownikach policzalnych „ile” to how many. |
+| 3 | Thirty days a year. *(Trzydzieści dni w roku.)* | **That's good. When can I start?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po can stoi czasownik bez to: can I start? |
+| 4 | On the first of March. Have you worked in a team before? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Yes, I've always worked in a team.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | Always stoi między have a imiesłowem: I've always worked. |
+| 5 | I'm glad. Then see you on the first of March! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Thank you very much! I'm very happy.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę” to I'm very happy. |
+| 6 | Welcome to the team! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
