@@ -618,6 +618,321 @@ Nowe słowa: pokładzie = board, deck (locative: na pokładzie = on board), pó�
 | 10 | Czy ma pan coś do oclenia? O to zapyta cło. *(Do you have anything to declare? Customs will ask that.)* | **Nie, nie mam nic do oclenia.** *(Say that you have nothing to declare.)* | „Nic” means “nothing”. |
 | 11 | Wtedy wszystko w porządku. Witamy w Polsce i dobrej zabawy na weselu! *(Then everything is fine. Welcome to Poland and enjoy the wedding!)* | — |  |
 
+## Pharmacy and doctor (apteka)
+
+**Scena:** Poznań, Monday morning. You have been feeling ill since yesterday, and on Monday you have to act: first the pharmacy, then the doctor.  
+**Cel:** Say what is wrong with you, buy medicine and get a sick note.  
+**Rozmówca:** Farmaceutka  
+**Zakończenia:** win: You have tablets, a prescription and a sick note. You go to bed with a cup of tea and a clear conscience. · partial: Everything is sorted, although the pharmacist and the doctor had to guess several times what hurts. · fail: Nobody understood what is wrong with you. You go home with a box of vitamin C, and it still hurts.  
+
+### Poziom 1: At the pharmacy  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: czym = what (locative/instrumental: w czym = in what), Boli = hurts (boleć), boli = hurts (boleć), gorączkę = fever (accusative of gorączka), gorączki = fever (genitive of gorączka), polecam = I recommend (polecać), te = these, tabletki = tablets (plural of tabletka), razy = times (trzy razy = three times), dziennie = a day, daily, jedzeniu = food, eating (locative: po jedzeniu = after meals), Szybkiego = quick (genitive: szybkiego powrotu do zdrowia = get well soon), powrotu = return (genitive of powrót), zdrowia = health (genitive of zdrowie)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A small pharmacy by the market square. A pharmacist in a white coat smiles at you from behind the counter.  
+*Cel:* Say what is wrong, find out how to take the tablets, and pay.  
+*Zakończenia:* win: The pharmacist hands you the tablets and wishes you good health. You know exactly how to take them. · partial: You bought the tablets, but the pharmacist had to ask twice what you meant. · fail: The pharmacist does not understand what you need and gives you a leaflet about vitamins.
+
+| 1 | Dzień dobry! W czym mogę panu pomóc? *(Hello! How can I help you?)* | **Dzień dobry! Boli mnie głowa.** *(Greet her and say that you have a headache.)* | „Boli mnie głowa” is literally “the head hurts me”: the body part is the subject. |
+| 2 | Od kiedy boli pana głowa? *(Since when have you had the headache?)* | **Od wczoraj.** *(Say: since yesterday.)* | „Od” (since) is followed by the genitive: wczoraj stays wczoraj, but od rana, od poniedziałku. |
+| 3 | Czy ma pan też gorączkę? *(Do you also have a fever?)* | **Nie, nie mam gorączki.** *(Say that you have no fever.)* | After a negated verb the object goes into the genitive: mam gorączkę → nie mam gorączki. |
+| 4 | W takim razie polecam te tabletki. *(In that case I recommend these tablets.)* | **Jak często mam je brać?** *(Ask how often you should take them.)* | „Mam brać” means “I am supposed to take”; je is “them” (tabletki). |
+| 5 | Trzy razy dziennie, po jedzeniu. *(Three times a day, after meals.)* | **Dziękuję. Ile to kosztuje?** *(Thank her and ask about the price.)* | „Ile to kosztuje?” means “How much is it?”. |
+| 6 | To będzie dwadzieścia osiem złotych. *(That will be twenty-eight złoty.)* | **Proszę, pięćdziesiąt złotych.** *(Hand over fifty złoty.)* | From five upwards, złoty takes the genitive plural: pięćdziesiąt złotych. |
+| 7 | Dwadzieścia dwa złote reszty. Szybkiego powrotu do zdrowia! *(Twenty-two złoty change. Get well soon!)* | **Dziękuję bardzo! Do widzenia!** *(Thank her and say goodbye.)* | „Do widzenia” is the polite goodbye; „cześć” is only for friends. |
+| 8 | Do widzenia! *(Goodbye!)* | — |  |
+
+### Poziom 2: At the doctor's  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: dolega = co panu dolega? = what is wrong with you?, trzech = three (genitive), przeziębiony = having a cold, pali = smokes (palić), palę = I smoke (palić), herbaty = tea (genitive of herbata), potrzebuję = I need (potrzebować), zwolnienia = (sick) note (genitive of zwolnienie), lekarskiego = medical (genitive: zwolnienia lekarskiego), zwolnienie = sick note, doktor = doctor (pani doktor = doctor, to a woman), Nareszcie = finally, at last
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A waiting room full of coughing people. At last the doctor calls you into her office.  
+*Cel:* Describe your symptoms, answer the questions and ask for a sick note for work.  
+*Zakończenia:* win: The doctor writes a prescription and a sick note for three days. You can be ill in peace. · partial: You got a prescription, but the doctor asked several times what exactly hurts. · fail: The doctor does not understand your symptoms and sends you for tests. The next appointment is in three weeks.
+
+| 1 | Dzień dobry! Proszę usiąść. Co panu dolega? *(Hello! Please sit down. What seems to be the problem?)* | **Boli mnie gardło.** *(Say that you have a sore throat.)* | „Co panu dolega?” is the doctor's question “what is wrong with you?”. |
+| 2 | Czy ma pan też kaszel? *(Do you also have a cough?)* | **Tak, mam kaszel i katar.** *(Say yes, and add that you have a runny nose.)* | „Katar” is a runny nose, „kaszel” is a cough. |
+| 3 | Od kiedy jest pan chory? *(How long have you been ill?)* | **Od trzech dni.** *(Say: for three days.)* | After „od” the number goes into the genitive too: trzy dni → od trzech dni. |
+| 4 | Jest pan przeziębiony. Czy pan pali? *(You have a cold. Do you smoke?)* | **Nie, nie palę.** *(Say that you do not smoke.)* | „Nie” goes straight before the verb: nie palę. |
+| 5 | Dobrze. Proszę pić dużo herbaty i zostać w domu. *(Good. Drink plenty of tea and stay at home.)* | **Czy potrzebuję zwolnienia lekarskiego?** *(Ask if you need a sick note.)* | „Potrzebować” takes the genitive: zwolnienie → zwolnienia. |
+| 6 | Tak, oto pana zwolnienie na trzy dni. *(Yes, here is your sick note for three days.)* | **Dziękuję bardzo, pani doktor!** (dobra); złe: Dzięki. Cześć!; Nareszcie! | „Cześć” is for friends, not for a doctor.; “Finally!” sounds as if you only came for the sick note. |
+| 7 | Szybkiego powrotu do zdrowia! *(Get well soon!)* | — |  |
+
+## At the market (targ)
+
+**Scena:** Saturday, the market in Kraków. Everything smells of fresh bread and strawberries, and you have a few złoty in your pocket.  
+**Cel:** Buy fruit and vegetables, and haggle over an old lamp at the flea market.  
+**Rozmówca:** Sprzedawczyni  
+**Zakończenia:** win: You come back with a full bag and an old lamp bought at a fair price. The sellers wave goodbye. · partial: The shopping is done, although the sellers had to guess several times how much of what you wanted. · fail: The sellers do not understand you. You go home with a single cucumber.  
+
+### Poziom 1: Fruit and vegetables  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Świeże = fresh (plural), świeże = fresh (plural), pomidory = tomatoes (plural of pomidor), kosztują = they cost (kosztować), Kilogram = kilogram, kilo = kilo, jabłek = apples (genitive plural of jabłko), pół = half, pomidorów = tomatoes (genitive plural), Pomidory = tomatoes (plural of pomidor), ziemniaki = potatoes, problemu = problem (genitive of problem), Zapraszam = come again, I invite you (zapraszać), ponownie = again
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A fruit stall. The seller is calling out loudly and waving at passers-by.  
+*Cel:* Ask about prices, buy apples and tomatoes, and pay.  
+*Zakończenia:* win: The seller throws in a free apple “for the road”. · partial: You bought what you needed, but the seller asked twice how much you wanted. · fail: The seller waves her hand and serves the next customer.
+
+| 1 | Dzień dobry! Świeże jabłka, świeże pomidory! Co podać? *(Hello! Fresh apples, fresh tomatoes! What can I get you?)* | **Dzień dobry! Ile kosztują jabłka?** *(Greet her and ask the price of the apples.)* | With a plural noun the verb is plural too: jabłka kosztują. |
+| 2 | Kilogram kosztuje sześć złotych. *(A kilo costs six złoty.)* | **Poproszę dwa kilo jabłek.** *(Take two kilos of apples.)* | After a quantity the noun goes into the genitive: jabłka → dwa kilo jabłek. |
+| 3 | Proszę bardzo. Coś jeszcze? *(Here you are. Anything else?)* | **Tak, pół kilo pomidorów, poproszę.** *(Ask for half a kilo of tomatoes too.)* | „Pół kilo” also takes the genitive plural: pomidorów. |
+| 4 | Pomidory są dziś bardzo dobre. Chce pan też ziemniaki? *(The tomatoes are very good today. Would you like potatoes too?)* | **Nie, dziękuję. To wszystko.** *(Decline and say that is all.)* | „To wszystko” means “that is all”. |
+| 5 | To będzie siedemnaście złotych. *(That will be seventeen złoty.)* | **Czy mogę zapłacić kartą?** *(Ask if you can pay by card.)* | „Kartą” is the instrumental of karta: you pay „with” a card. |
+| 6 | Niestety, tylko gotówką. *(Unfortunately, cash only.)* | **Nie ma problemu. Proszę, dwadzieścia złotych.** *(Say it is no problem and hand over twenty złoty.)* | „Nie ma problemu” means “no problem”. |
+| 7 | Trzy złote reszty. Miłego dnia! *(Three złoty change. Have a nice day!)* | **Dziękuję, nawzajem!** *(Thank her and wish her the same.)* | „Nawzajem” means “the same to you”. |
+| 8 | Zapraszam ponownie! *(Come again!)* | — |  |
+
+### Poziom 2: Flea market  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Szuka = is looking for (szukać), konkretnego = specific, in particular (genitive), ta = this (feminine), stara = old (feminine), Dam = I will give (dać), dwieście = two hundred, Dwieście = two hundred, Trzysta = three hundred, ostatnia = last, final (feminine), Umie = can, knows how to (umieć), targować = to haggle (targować się), działa = works (działać), Potrzebuje = needs (potrzebować), żarówki = bulb (genitive of żarówka), tę = this (accusative feminine), lampę = lamp (accusative of lampa), Miłej = nice (genitive feminine: miłej zabawy = have fun)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A flea market by the river. Among old records stands a beautiful brass lamp. A trader with a moustache sees that you like it.  
+*Cel:* Haggle over the lamp and buy it for less than the trader wants.  
+*Zakończenia:* win: The lamp is yours for two hundred and fifty złoty. The trader shakes his head in admiration. · partial: You bought the lamp, but the trader looked at you with pity several times. · fail: The trader takes offence and hides the lamp under the table.
+
+| 1 | Dzień dobry! Szuka pan czegoś konkretnego? *(Hello! Are you looking for anything in particular?)* | **Tak, ile kosztuje ta lampa?** *(Say yes and ask how much the lamp costs.)* | „Ta lampa” means “this lamp”: ta is the feminine form of „this”. |
+| 2 | Lampa? Czterysta złotych. Jest bardzo stara. *(The lamp? Four hundred złoty. It is very old.)* | **To za drogo.** *(Say that it is too expensive.)* | „Za drogo” means “too expensive”; za before an adverb means “too”. |
+| 3 | No dobrze. Ile chce pan zapłacić? *(All right. How much do you want to pay?)* | **Dam panu dwieście złotych.** (dobra); złe: Dam panu dwadzieścia złotych.; Nic nie zapłacę. | Twenty złoty for a four-hundred-złoty lamp is an insult.; “I will not pay anything” ends any haggling. |
+| 4 | Dwieście? Nie. Trzysta złotych, to moja ostatnia oferta. *(Two hundred? No. Three hundred złoty, that is my final offer.)* | **Dwieście pięćdziesiąt złotych?** *(Offer two hundred and fifty złoty.)* | The last part of the number decides the form: pięćdziesiąt → złotych. |
+| 5 | No dobrze, dwieście pięćdziesiąt. Umie pan się targować! *(All right, two hundred and fifty. You know how to haggle!)* | **Dziękuję! Czy ta lampa działa?** *(Thank him and ask if the lamp works.)* | „Działa” means “it works”. |
+| 6 | Oczywiście, że działa! Potrzebuje pan tylko żarówki. *(Of course it works! You only need a bulb.)* | **Dobrze, biorę tę lampę.** *(Say that you will take the lamp.)* | After „biorę” (I take) comes the accusative: ta lampa → tę lampę. |
+| 7 | Miłej zabawy z lampą! *(Enjoy the lamp!)* | — |  |
+
+## Asking the way (droga)
+
+**Scena:** Gdańsk, the first day of the holidays. Your phone is dead, there is no map, and the train leaves in half an hour.  
+**Cel:** Find out how to get to the station, and then help someone who is lost yourself.  
+**Rozmówca:** Pani z psem  
+**Zakończenia:** win: You caught the train, and on top of that you helped a tourist find the pharmacy. Gdańsk no longer seems so big. · partial: You got where you needed to go, but you walked in circles a few times. · fail: You are well and truly lost. The train has left, and you are standing in the port looking at the ships.  
+
+### Poziom 1: Where is the station?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Wygląda = looks (wyglądać), zagubionego = lost (accusative masculine of zagubiony), świateł = traffic lights (genitive plural of światła), drugą = second (accusative feminine), ulicę = street (accusative of ulica), Drugą = second (accusative feminine), panem = you (formal, instrumental: przed panem), niedaleko = not far
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A busy street by the port. An elderly lady with a dog sees you looking around helplessly.  
+*Cel:* Ask the way to the station, make sure you understood, and say thank you.  
+*Zakończenia:* win: The lady with the dog smiles: you know the way and still have time for a coffee. · partial: You know where to go, although the lady had to repeat everything twice. · fail: The lady does not understand what you are looking for and sends you to the port.
+
+| 1 | Dzień dobry! Mogę panu pomóc? Wygląda pan na zagubionego. *(Hello! Can I help you? You look lost.)* | **Tak, proszę. Gdzie jest dworzec?** *(Say yes and ask where the station is.)* | „Gdzie jest…?” means “where is…?”. |
+| 2 | Dworzec? Proszę iść prosto aż do świateł. *(The station? Go straight on as far as the traffic lights.)* | **A potem?** *(Ask what comes next.)* | „A potem?” means “and then?”. |
+| 3 | Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo. *(Then turn left and take the second street on the right.)* | **Drugą ulicę w prawo?** *(Check that it is the second street on the right.)* | Repeating with a questioning tone is a polite way to make sure. |
+| 4 | Dokładnie. Wtedy dworzec będzie prosto przed panem. *(Exactly. Then the station will be straight ahead of you.)* | **Czy to daleko?** *(Ask if it is far.)* | „Daleko” means “far”. |
+| 5 | Nie, niedaleko. Piechotą dziesięć minut. *(No, not far. Ten minutes on foot.)* | **Dziękuję bardzo za pomoc!** *(Thank her for her help.)* | „Za pomoc” means “for the help”; za takes the accusative here. |
+| 6 | Nie ma za co! Szczęśliwej podróży! *(You are welcome! Have a good trip!)* | — |  |
+
+### Poziom 2: Now you show the way  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: pierwszą = first (accusative feminine), banku = bank (genitive of bank), Super = great
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A few days later you know the area. A tourist with a map stops you on the pavement.  
+*Cel:* Explain to the tourist how to get to the pharmacy: straight on, left, next to the bank.  
+*Zakończenia:* win: The tourist finds the pharmacy and waves to you from afar. You speak Polish like a local! · partial: The tourist gets there in the end, although she asked you to repeat twice. · fail: The tourist goes in completely the wrong direction. It would have been better to point.
+
+| 1 | Przepraszam, mówi pan po polsku? *(Excuse me, do you speak Polish?)* | **Tak, trochę.** *(Say: a little.)* | „Trochę” means “a little”. |
+| 2 | Gdzie tu jest apteka? *(Where is the pharmacy around here?)* | **Proszę iść prosto.** *(Tell her to go straight on.)* | „Proszę iść” is the polite way to give directions: “please go”. |
+| 3 | Prosto? A potem? *(Straight on? And then?)* | **Potem proszę skręcić w pierwszą ulicę w lewo.** *(Tell her to turn into the first street on the left.)* | „Skręcić w” takes the accusative: pierwsza ulica → w pierwszą ulicę. |
+| 4 | A gdzie dokładnie jest apteka? *(And where exactly is the pharmacy?)* | **Obok banku.** *(Say: next to the bank.)* | „Obok” (next to) takes the genitive: bank → obok banku. |
+| 5 | Super, dziękuję! Jest pan stąd? *(Great, thank you! Are you from here?)* | **Nie, jestem z Anglii.** (dobra); złe: To nie pani sprawa.; Nie. Cześć. | “That is none of your business” sounds very rude.; Too curt: the tourist feels hurt. |
+| 6 | Z Anglii? A tak dobrze zna pan drogę! *(From England? And you know the way so well!)* | **Dziękuję! Mieszkam tu od roku.** *(Thank her and say you have lived here for a year.)* | Polish uses the present tense with „od”: mieszkam tu od roku = I have lived here for a year. |
+| 7 | To miłego dnia! *(Have a nice day, then!)* | — |  |
+
+## A hotel room (hotel)
+
+**Scena:** In the evening you reach a small hotel by a lake in Masuria. You have no booking, and it is starting to rain.  
+**Cel:** Get a room, and when something in it does not work, sort it out politely but firmly.  
+**Rozmówca:** Recepcjonista  
+**Zakończenia:** win: You sleep in a warm room with a view of the lake, and in the morning the receptionist brings you an “apology” coffee. · partial: You have a room and the heating works in the end, although the receptionist several times did not know what you meant. · fail: The receptionist does not understand what you want. You spend the night in your car.  
+
+### Poziom 1: Booking  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: rezerwację = booking (accusative of rezerwacja), jednoosobowy = single (for one person), dwuosobowy = double (for two people), Jednoosobowy = single (for one person), nocy = nights (genitive plural of noc), noce = nights (plural of noc), piątku = Friday (genitive of piątek), trzysta = three hundred, śniadaniem = breakfast (instrumental: ze śniadaniem = with breakfast), której = which (o której? = at what time?), siódmej = seven o'clock (od siódmej = from seven), dziesiątej = ten o'clock (o dziesiątej = at ten), wi-fi = wi-fi, kluczu = key (locative of klucz), Świetnie = great
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A wooden reception desk, the smell of coffee and a bell on the counter. The receptionist puts down his newspaper.  
+*Cel:* Ask for a free room, say for how many nights, and find out about breakfast and wi-fi.  
+*Zakończenia:* win: You get the key to room 204 and the wi-fi password. Time for bed. · partial: You have a room, although the receptionist had to ask several times. · fail: The receptionist spreads his hands: „Niestety, nie mamy wolnych miejsc”. No vacancies.
+
+| 1 | Dobry wieczór! Czy ma pan rezerwację? *(Good evening! Do you have a booking?)* | **Nie. Czy jest wolny pokój?** *(Say no and ask for a free room.)* | „Wolny pokój” means “a free room”. |
+| 2 | Tak. Pokój jednoosobowy czy dwuosobowy? *(Yes. A single or a double room?)* | **Jednoosobowy, poproszę.** *(Ask for a single room.)* | Jedno- means “one”, dwu- means “two”: jednoosobowy is “for one person”. |
+| 3 | Na ile nocy? *(For how many nights?)* | **Na trzy noce, do piątku.** *(Say: for three nights, until Friday.)* | „Do” takes the genitive: piątek → do piątku. |
+| 4 | Pokój kosztuje trzysta złotych za noc, ze śniadaniem. *(The room costs three hundred złoty a night, with breakfast.)* | **O której jest śniadanie?** *(Ask what time breakfast is.)* | „O której?” means “at what time?”. |
+| 5 | Od siódmej do dziesiątej. Oto pana klucz, pokój dwieście cztery. *(From seven to ten. Here is your key, room 204.)* | **Czy jest tu wi-fi?** *(Ask if there is wi-fi here.)* | Poles say wi-fi or internet bezprzewodowy. |
+| 6 | Tak, hasło jest na kluczu. *(Yes, the password is on the key.)* | **Świetnie, dziękuję! Dobranoc!** *(Thank him and wish him good night.)* | „Dobranoc” means “good night”. |
+| 7 | Dobranoc! *(Good night!)* | — |  |
+
+### Poziom 2: Something is wrong  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: chodzi = o co chodzi? = what is the matter?, Och = oh, przykro = przykro mi = I am sorry, przyślę = I will send (przysłać), zamyka = closes (zamykać się), niedobrze = not good, miłe = nice (neuter), zwrotu = refund, return (genitive of zwrot), Dostanie = will get (dostać), widokiem = view (instrumental: z widokiem na = with a view of), przyjdę = I will come (przyjść)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* It is midnight. The room is as cold as a fridge, and the window keeps opening by itself. You call reception.  
+*Cel:* Describe what does not work and politely ask for another room.  
+*Zakończenia:* win: You get the best room in the hotel, with a view of the lake. · partial: The heating is fixed, although the receptionist asked several times what the problem was. · fail: The receptionist hangs up. You sleep in your jacket.
+
+| 1 | Recepcja, dobry wieczór. W czym mogę pomóc? *(Reception, good evening. How can I help?)* | **Dobry wieczór, tu pokój dwieście cztery.** *(Greet him and say which room you are calling from.)* | On the phone, „tu…” means “this is…”. |
+| 2 | Tak, o co chodzi? *(Yes, what is the matter?)* | **Ogrzewanie nie działa.** *(Say that the heating does not work.)* | „Nie działa” means “does not work”. |
+| 3 | Och, przykro mi. Czy jest bardzo zimno? *(Oh, I am sorry. Is it very cold?)* | **Tak, w pokoju jest bardzo zimno.** *(Confirm that it is very cold in the room.)* | „Jest zimno” (it is cold) has no subject in Polish. |
+| 4 | Natychmiast przyślę technika. *(I will send a technician at once.)* | **I okno się nie zamyka.** *(Add that the window does not close.)* | „Zamykać się” is reflexive: się means the window closes “itself”. |
+| 5 | To niedobrze. Woli pan inny pokój? *(That is not good. Would you prefer another room?)* | **Tak, chętnie. To bardzo miłe.** (dobra); złe: Tak. Szybko!; Nie, chcę zwrotu pieniędzy! | A bare “Yes. Quickly!” sounds like an order.; The receptionist wants to help, and you demand a refund straight away. |
+| 6 | Nie ma problemu. Dostanie pan pokój trzysta z widokiem na jezioro. *(No problem. You will get room 300 with a view of the lake.)* | **Dziękuję bardzo! Zaraz przyjdę.** *(Thank him and say you will come right away.)* | „Zaraz” means “right away, in a moment”. |
+| 7 | Pana nowy klucz już czeka. *(Your new key is waiting.)* | — |  |
+
+## Theft (kradziez)
+
+**Scena:** Warsaw, morning in the metro. Someone pushed you, and when you get off, your bag is gone. You go to the nearest police station.  
+**Cel:** Report the theft: say what happened and describe the thief.  
+**Rozmówca:** Policjantka  
+**Zakończenia:** win: A week later the police call: the thief has been caught, and your phone is coming back to you. · partial: The report was taken, although the policewoman asked several times for details. · fail: The policewoman cannot write anything down because she does not understand what happened. The bag is gone for good.  
+
+### Poziom 1: The report  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: stało = happened (co się stało? = what happened?), Ukradziono = was stolen (impersonal: ukradziono mi = someone stole from me), metrze = metro (locative: w metrze), złodzieja = thief (genitive/accusative of złodziej), Smith = Smith (surname), Zrobimy = we will do (zrobić), naszej = our (genitive feminine), mocy = power (genitive: co w naszej mocy = what we can), Zadzwonię = I will call (zadzwonić)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A police station. The policewoman puts down her mug of coffee and takes a form.  
+*Cel:* Say what was stolen from you, where and when it happened.  
+*Zakończenia:* win: The policewoman writes everything down and promises to be in touch. · partial: The report was taken, but the policewoman had to ask again several times. · fail: The policewoman shakes her head: nothing can be done with this information.
+
+| 1 | Dzień dobry. Co się stało? *(Hello. What happened?)* | **Ukradziono mi torbę!** *(Say that your bag has been stolen.)* | „Ukradziono mi” is an impersonal past form: “someone stole from me”. |
+| 2 | O nie! Gdzie to się stało? *(Oh no! Where did it happen?)* | **W metrze.** *(Say: in the metro.)* | „W” meaning “in” takes the locative: metro → w metrze. |
+| 3 | Kiedy to było? *(When was it?)* | **Dziś rano o ósmej.** *(Say: this morning at eight.)* | „O” with a time takes the locative of the ordinal: o ósmej. |
+| 4 | Co było w torbie? *(What was in the bag?)* | **Mój telefon i portfel.** *(List your phone and your wallet.)* | „Portfel” means “wallet”. |
+| 5 | Czy widział pan złodzieja? *(Did you see the thief?)* | **Tak, widziałem go.** *(Confirm that you saw him.)* | Widziałem is the masculine past tense; go means “him”. |
+| 6 | Dobrze. Jak pan się nazywa? *(All right. What is your name?)* | **Nazywam się Smith.** *(Give your surname: Smith.)* | „Nazywam się” means “my name is”. |
+| 7 | Zrobimy, co w naszej mocy. Zadzwonię do pana. *(We will do what we can. I will call you.)* | — |  |
+
+### Poziom 2: The description  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: wyglądał = he looked (wyglądać), miał = he had (mieć), Miał = he had (mieć), krótkie = short (plural), czarne = black (plural), dwudziestu = twenty (genitive), czerwoną = red (accusative feminine), pobiegł = he ran (pobiec), Pobiegł = he ran (pobiec), Biegnie = runs (biec), Pobiegnie = will run (future of pobiec), nam = us (dative), pomoże = will help (pomóc), podpisać = to sign, potrzebuje = needs (potrzebować), Odezwiemy = we will get in touch (odezwać się)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* The policewoman opens a new form and looks at you closely. Now every detail counts.  
+*Cel:* Describe the thief: height, hair, age, clothes and where he ran.  
+*Zakończenia:* win: The policewoman recognises the thief from your description: he is an old acquaintance of the police. · partial: The description helped, although some details were unclear. · fail: The policewoman puts down her pen: half the city fits that description.
+
+| 1 | Widział pan złodzieja. Jak wyglądał? *(You saw the thief. What did he look like?)* | **Był wysoki i chudy.** *(Say that he was tall and thin.)* | „Był” is the masculine past tense of być (to be). |
+| 2 | Jakie miał włosy? *(What was his hair like?)* | **Miał krótkie, czarne włosy.** *(Say that he had short, black hair.)* | „Włosy” (hair) is plural in Polish. |
+| 3 | Ile mniej więcej miał lat? *(Roughly how old was he?)* | **Miał około dwudziestu lat.** *(Say that he was about twenty.)* | Age uses „mieć” (to have): miał dwadzieścia lat; after „około” comes the genitive: dwudziestu. |
+| 4 | Co miał na sobie? *(What was he wearing?)* | **Miał czerwoną kurtkę.** *(Say that he had a red jacket.)* | „Mieć” takes the accusative: czerwona kurtka → czerwoną kurtkę. |
+| 5 | A dokąd pobiegł? *(And where did he run?)* | **Pobiegł do wyjścia.** (dobra); złe: Biegnie do wyjścia wczoraj.; Pobiegnie do wyjścia. | You are talking about the past, so you need the past tense: pobiegł.; Pobiegnie is the future tense, but you are talking about the past. |
+| 6 | Dziękuję, to nam bardzo pomoże. Proszę tu podpisać. *(Thank you, that will help us a lot. Please sign here.)* | **Oczywiście. Czy potrzebuje pani czegoś jeszcze?** *(Agree and ask if she needs anything else.)* | „Czegoś jeszcze” is the genitive of „coś jeszcze” (something else). |
+| 7 | Nie, to wszystko. Odezwiemy się do pana. *(No, that is all. We will be in touch.)* | — |  |
+
+## On the phone (telefon)
+
+**Scena:** On the phone you cannot see gestures or faces, and people speak fast. Your tooth has hurt since the morning, and at the weekend you want to go to the cinema with a friend.  
+**Cel:** Book a dentist appointment and a meeting at the cinema: day, time, place.  
+**Rozmówca:** Rejestracja  
+**Zakończenia:** win: The appointment is booked, the tickets are bought, and the tooth hardly hurts any more. · partial: Everything is arranged, although you asked people to repeat themselves several times. · fail: You mixed up the days and times. The dentist waited for you on Tuesday, and Kasia sat in the cinema alone.  
+
+### Poziom 1: At the dentist's  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: stomatologiczny = dental, umówić = to arrange (umówić się na wizytę = book an appointment), wizytę = appointment (accusative of wizyta), we = in, on (form of w before some consonant clusters), środę = Wednesday (accusative: w środę = on Wednesday), czternastej = two p.m. (o czternastej = at two p.m.), pasuje = suits (pasować), czternasta = two p.m. (the fourteenth hour), usłyszenia = do usłyszenia = goodbye (on the phone)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* You call the dental surgery. After three rings an energetic voice answers.  
+*Cel:* Book an appointment: say what hurts and find a time that suits you.  
+*Zakończenia:* win: You have an appointment on Wednesday at two. The tooth is already scared. · partial: The appointment is booked, although the receptionist asked several times which day you meant. · fail: The receptionist does not understand who you are and hangs up.
+
+| 1 | Gabinet stomatologiczny Kowalski, dzień dobry! *(Kowalski dental surgery, good morning!)* | **Dzień dobry, chciałbym umówić się na wizytę.** *(Greet her and say you would like to book an appointment.)* | „Chciałbym” means “I would like” (said by a man). |
+| 2 | Tak, oczywiście. Czy coś pana boli? *(Yes, of course. Does something hurt?)* | **Tak, boli mnie ząb.** *(Confirm that you have a toothache.)* | Like „boli mnie głowa”: the tooth is the subject. |
+| 3 | Może pan przyjść we wtorek o dziesiątej? *(Can you come on Tuesday at ten?)* | **Nie, we wtorek pracuję.** *(Say no, because you work on Tuesday.)* | Before a word starting with w, „w” becomes „we”: we wtorek. |
+| 4 | A w środę o czternastej? *(And on Wednesday at two?)* | **Tak, środa mi pasuje.** *(Agree: Wednesday suits you.)* | „Pasuje mi” means “it suits me”. |
+| 5 | Dobrze. Jak pan się nazywa? *(Good. What is your name?)* | **Nazywam się Smith.** *(Give your surname: Smith.)* | On the phone you give your surname after „nazywam się”. |
+| 6 | Dziękuję, panie Smith. A więc środa, czternasta. *(Thank you, Mr Smith. So, Wednesday at two.)* | **Dziękuję bardzo! Do usłyszenia!** *(Thank her and say goodbye as on the phone.)* | On the phone people say „do usłyszenia” (until we hear each other) instead of „do widzenia”. |
+| 7 | Do usłyszenia! *(Goodbye!)* | — |  |
+
+### Poziom 2: The cinema with Kasia  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Kasia = Kasia (a girl's name), czas = time, Kasiu = Kasia (form used when calling her), sobotę = Saturday (accusative: w sobotę = on Saturday), kina = cinema (do kina = to the cinema), grają = they play, it is on (grać), kryminał = crime film, crime novel, spotkamy = we will meet (spotkać się), kinem = cinema (instrumental: przed kinem = in front of the cinema), kwadrans = a quarter of an hour, ósma = eight o'clock, bilety = tickets (plural of bilet), kupię = I will buy (kupić), kup = buy! (imperative of kupić), soboty = Saturday (genitive of sobota)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Your friend Kasia is calling. You can hear music and laughter in the background.  
+*Cel:* Arrange the cinema with Kasia: the day, the film, the time and the meeting place.  
+*Zakończenia:* win: Saturday, a quarter to eight, in front of the cinema. Kasia has already bought popcorn. · partial: The meeting is arranged, although Kasia asked twice: „Co powiedziałeś?” · fail: Kasia hangs up because she does not understand anything. She goes to the cinema with someone else.
+
+| 1 | Cześć, tu Kasia! Masz czas w weekend? *(Hi, it's Kasia! Are you free at the weekend?)* | **Cześć, Kasiu! W sobotę mam czas.** *(Greet her and say you are free on Saturday.)* | When you speak to someone, names change form (vocative): Kasia → Kasiu. |
+| 2 | Super! Pójdziemy do kina? *(Great! Shall we go to the cinema?)* | **Dobry pomysł! Jaki film grają?** *(Praise the idea and ask what film is on.)* | In Polish cinemas “play” films: jaki film grają? |
+| 3 | Nowy kryminał. Zaczyna się o ósmej. *(A new crime film. It starts at eight.)* | **Gdzie się spotkamy?** *(Ask where you will meet.)* | „Spotkać się” (to meet) is reflexive: gdzie się spotkamy? |
+| 4 | Przed kinem, za kwadrans ósma? *(In front of the cinema, at a quarter to eight?)* | **Dobrze, pasuje mi.** *(Agree that it suits you.)* | „Za kwadrans ósma” means “in a quarter, eight”: a quarter to eight. |
+| 5 | Możesz kupić bilety? *(Can you buy the tickets?)* | **Tak, kupię bilety przez internet.** (dobra); złe: Nie, ty kup!; Tak, kupiłem bilety wczoraj. | “No, you buy them!” sounds like a quarrel.; Yesterday? You have only just arranged it. |
+| 6 | Świetnie! To do soboty! *(Great! See you on Saturday!)* | **Do soboty! Cześć!** *(Say goodbye until Saturday.)* | „Do soboty” means “until Saturday”; do takes the genitive. |
+| 7 | Cieszę się! *(I'm looking forward to it!)* | — |  |
+
+## Job interview (praca)
+
+**Scena:** Zakopane. The hotel „Pod Giewontem” is looking for a cook, and today you have a job interview. Your suit is ironed, your heart is pounding.  
+**Cel:** Convince the HR manager that you are the right person, and find out what the work is like.  
+**Rozmówca:** Pani Nowicka  
+**Zakończenia:** win: You get the job. On the first of March you put on the white apron of the hotel „Pod Giewontem”. · partial: Pani Nowicka promises to be in touch. It sounds good, but not certain. · fail: Pani Nowicka thanks you for the interview and wishes you luck… elsewhere.  
+
+### Poziom 1: About yourself  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: opowiedzieć = to tell, dawna = od jak dawna = for how long, kucharzem = cook (instrumental of kucharz), dotąd = so far, until now, pracował = worked (pracować, masculine), restauracji = restaurant (locative of restauracja), państwa = your (formal, to a company or several people), weekendy = weekends, dostanę = I will get (dostać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* A bright office with a view of the mountains. Pani Nowicka looks through your CV and raises her eyes.  
+*Cel:* Introduce yourself, talk about your experience, and say why you want to work here.  
+*Zakończenia:* win: Pani Nowicka makes a note and nods approvingly. · partial: Pani Nowicka listens politely, but asks several follow-up questions. · fail: Pani Nowicka puts your CV aside. The interview is over.
+
+| 1 | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. *(Hello! Please sit down. Tell me something about yourself.)* | **Nazywam się Smith i jestem z Anglii.** *(Introduce yourself with your surname and say where you are from.)* | „Jestem z” (I am from) takes the genitive: Anglia → z Anglii. |
+| 2 | Od jak dawna mieszka pan w Polsce? *(How long have you lived in Poland?)* | **Mieszkam tu od dwóch lat.** *(Say you have lived here for two years.)* | Polish uses the present tense with „od”: mieszkam od dwóch lat. |
+| 3 | A jaki ma pan zawód? *(And what is your profession?)* | **Jestem kucharzem.** *(Say that you are a cook by profession.)* | After „jestem” a profession goes into the instrumental: kucharz → kucharzem. |
+| 4 | Gdzie pan dotąd pracował? *(Where have you worked so far?)* | **Przez pięć lat pracowałem w restauracji.** *(Say you worked in a restaurant for five years.)* | „Przez pięć lat” means “for five years”; pracowałem is the masculine past tense. |
+| 5 | Bardzo dobrze. Dlaczego chce pan u nas pracować? *(Very good. Why do you want to work for us?)* | **Lubię gotować, a państwa hotel jest bardzo znany.** *(Say that you like cooking and their hotel is very well known.)* | „Państwa” is the polite “your” when speaking to a company or several people. |
+| 6 | Czy może pan pracować także w weekendy? *(Can you also work at weekends?)* | **Tak, to nie problem.** (dobra); złe: Nie, nigdy!; Może. Ile dostanę pieniędzy? | The hotel kitchen works at weekends, so “never!” closes the door.; Asking about money at this moment sounds rude. |
+| 7 | Wspaniale. Odezwiemy się do piątku. *(Wonderful. We will be in touch by Friday.)* | — |  |
+
+### Poziom 2: Your questions  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: godziny = hours (plural of godzina), szóstej = six o'clock (od szóstej = from six), dwudziestej = twentieth (dwudziestej drugiej = 10 p.m.), drugiej = second (genitive feminine: dwudziestej drugiej = 10 p.m.), urlopu = holiday from work (genitive of urlop), zacząć = to start, Pierwszego = on the first (date: pierwszego marca), marca = March (genitive of marzec), zespole = team (locative of zespół), widzimy = we see (widzimy się = see you), pierwszego = on the first (date: pierwszego marca)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Nowicka puts down her pen and smiles. Now it is your turn to ask.  
+*Cel:* Ask about working hours, holidays and the start date.  
+*Zakończenia:* win: Pani Nowicka shakes your hand: „Witamy w zespole!” · partial: Pani Nowicka says she will let you know. It probably went well. · fail: Pani Nowicka looks at her watch: „Odezwiemy się.” She probably will not.
+
+| 1 | Czy ma pan jeszcze jakieś pytania? *(Do you have any questions for us?)* | **Tak. Jakie są godziny pracy?** *(Say yes and ask about the working hours.)* | „Godziny pracy” means “working hours”: pracy is the genitive of praca. |
+| 2 | Od szóstej do czternastej albo od czternastej do dwudziestej drugiej. *(From six to two or from two to ten in the evening.)* | **Ile jest dni urlopu?** *(Ask how many days of holiday there are.)* | „Urlop” is holiday from work; after „ile” comes the genitive: dni urlopu. |
+| 3 | Dwadzieścia sześć dni w roku. *(Twenty-six days a year.)* | **To dobrze. Kiedy mogę zacząć?** *(Say that is good and ask when you can start.)* | After „mogę” (I can) comes the infinitive: zacząć. |
+| 4 | Pierwszego marca. Czy pracował pan już w zespole? *(On the first of March. Have you worked in a team before?)* | **Tak, zawsze pracowałem w zespole.** *(Confirm that you have always worked in a team.)* | „W zespole” is the locative of zespół (team). |
+| 5 | Cieszę się. W takim razie widzimy się pierwszego marca! *(I am glad. In that case, see you on the first of March!)* | **Dziękuję bardzo! Bardzo się cieszę.** *(Thank her and say that you are very pleased.)* | „Cieszę się” means “I am glad”; it is reflexive. |
+| 6 | Witamy w zespole! *(Welcome to the team!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
