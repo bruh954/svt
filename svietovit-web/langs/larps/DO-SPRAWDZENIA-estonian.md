@@ -618,6 +618,321 @@ Nowe słowa: ääres = przy (akna ääres = przy oknie), pagasiriiulile = na pó
 | 10 | Kas teil on midagi deklareerida? Seda küsib toll. *(Czy ma Pan coś do oclenia? O to zapyta cło.)* | **Ei, mul ei ole midagi deklareerida.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to midagi: mul ei ole midagi. |
 | 11 | Siis on kõik hästi. Tere tulemast Poola ja head pulmapidu! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Tartu, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Apteeker  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: peavalu = ból głowy (pea – głowa, valu – ból), ajast = od czasu (mis ajast – od kiedy), valutab = boli (valutama), Eilsest = od wczoraj (eilne), saati = od (o czasie: eilsest saati – od wczoraj), palavikku = gorączki (forma cząstkowa od palavik), soovitan = polecam (soovitama), tablette = tabletki (forma cząstkowa l.mn. od tablett), korda = razy (kolm korda – trzy razy), päevas = dziennie (dosł. w dniu), sööki = jedzeniu (pärast sööki – po jedzeniu), euro = euro, paranemist = wyzdrowienia (head paranemist – szybkiego powrotu do zdrowia)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Tere päevast! Kuidas ma saan teid aidata? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Tere päevast! Mul on peavalu.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Ból głowy” to peavalu; „mam” to mul on. |
+| 2 | Mis ajast teil pea valutab? *(Od kiedy boli Pana głowa?)* | **Eilsest saati.** *(Powiedz, że od wczoraj.)* | „Od wczoraj” to eilsest saati. |
+| 3 | Kas teil on ka palavik? *(Czy ma Pan też gorączkę?)* | **Ei, mul ei ole palavikku.** *(Zaprzecz, że masz gorączkę.)* | Po przeczeniu forma cząstkowa: palavikku. |
+| 4 | Siis soovitan teile neid tablette. *(W takim razie polecam te tabletki.)* | **Kui tihti ma pean neid võtma?** *(Zapytaj, jak często masz brać tabletki.)* | „Jak często” to kui tihti; ma pean to „muszę”. |
+| 5 | Kolm korda päevas, pärast sööki. *(Trzy razy dziennie, po jedzeniu.)* | **Aitäh. Kui palju see maksab?** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to kui palju see maksab? |
+| 6 | Kaheksa eurot viiskümmend. *(To będzie osiem euro pięćdziesiąt.)* | **Palun, siin on kümme eurot.** *(Podaj dziesięć euro.)* | Palun, siin on to „proszę, oto”. |
+| 7 | Üks euro viiskümmend tagasi. Head paranemist! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Suur aitäh! Head aega!** *(Podziękuj i pożegnaj się.)* | Head paranemist mówi się choremu; odpowiada się po prostu aitäh. |
+| 8 | Head aega! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: istuge = usiądźcie (istuma), vaevab = dolega (mis teid vaevab? – co panu dolega?), valus = obolały, külmetus = przeziębienie, suitsetate = palicie (suitsetama), suitseta = palę (ma ei suitseta – nie palę), Jooge = pijcie (jooma), jääge = zostańcie (jääma), vajan = potrzebuję (vajama), haiguslehte = zwolnienie lekarskie (forma cząstkowa od haigusleht), haigusleht = zwolnienie lekarskie, kolmeks = na trzy, päevaks = na dzień (kolmeks päevaks – na trzy dni), doktor = doktor, Tšau = cześć, pa, Lõpuks = w końcu, ometi = przecież (lõpuks ometi – nareszcie)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Tere. Palun istuge. Mis teid vaevab? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Mul on kurk valus.** *(Powiedz, że boli cię gardło.)* | „Boli mnie gardło” to mul on kurk valus (dosł. „mam gardło obolałe”). |
+| 2 | Kas teil on ka köha? *(Czy ma Pan też kaszel?)* | **Jah, mul on köha ja nohu.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszel” to köha, „katar” to nohu. |
+| 3 | Kui kaua te olete haige olnud? *(Od kiedy jest Pan chory?)* | **Kolm päeva.** *(Powiedz, że od trzech dni.)* | Okres czasu podaje się bez przyimka: kolm päeva. |
+| 4 | Teil on külmetus. Kas te suitsetate? *(Ma Pan przeziębienie. Czy Pan pali?)* | **Ei, ma ei suitseta.** *(Zaprzecz, że palisz.)* | Przeczenie to ei + rdzeń czasownika: ma ei suitseta. |
+| 5 | Hästi. Jooge palju teed ja jääge koju. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Kas ma vajan haiguslehte?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to haigusleht. |
+| 6 | Jah, siin on teie haigusleht kolmeks päevaks. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Suur aitäh, doktor!** (dobra); złe: Aitäh. Tšau!; Lõpuks ometi! | Tšau mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Head paranemist! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Tallinnie. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Müüja  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Värsked = świeże, õunad = jabłka (l.poj. õun), värsked = świeże, tomatid = pomidory (l.poj. tomat), maksavad = kosztują (maksma), tomateid = pomidory (forma cząstkowa l.mn.), Tomatid = pomidory (l.poj. tomat), kartuleid = ziemniaki (forma cząstkowa l.mn. od kartul), kahjuks = niestety, sularahas = gotówką (sularaha), probleemi = problemu (pole probleemi – nie ma problemu), senti = centów (sent), Ilusat = ładnego (ilusat päeva – miłego dnia), Tulge = przyjdźcie (tulema)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Tere hommikust! Värsked õunad, värsked tomatid! Mida teile? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Tere hommikust! Kui palju õunad maksavad?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest maksavad, nie maksab. |
+| 2 | Kaks eurot kilo. *(Kilogram kosztuje dwa euro.)* | **Kaks kilo õunu, palun.** *(Weź dwa kilogramy jabłek.)* | Po ilości forma cząstkowa l.mn.: õunu. |
+| 3 | Hästi. Kas veel midagi? *(Chętnie. Coś jeszcze?)* | **Jah, pool kilo tomateid, palun.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół kilo” to pool kilo. |
+| 4 | Tomatid on täna väga head. Kas soovite ka kartuleid? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Ei, aitäh. See on kõik.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to see on kõik. |
+| 5 | Viis eurot viiskümmend. *(To będzie pięć euro pięćdziesiąt.)* | **Kas ma saan kaardiga maksta?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to kaardiga. |
+| 6 | Ei, kahjuks ainult sularahas. *(Niestety, tylko gotówką.)* | **Pole probleemi. Siin on kuus eurot.** *(Powiedz, że nie ma problemu, i podaj sześć euro.)* | „Nie ma problemu” to pole probleemi. |
+| 7 | Viiskümmend senti tagasi. Ilusat päeva! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **Aitäh, teile ka!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to teile ka. |
+| 8 | Tulge jälle! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: otsite = szukacie (otsima), kindlat = konkretnego (kindel), No = no, tahate = chcecie (tahtma), annan = daję, dam (andma), maksa = płacę (ma ei maksa – nie płacę), viimane = ostatni, Olgu = niech będzie, oskate = umiecie (oskama), kaubelda = targować się (kauplema), töötab = działa, pracuje (töötama), pirni = żarówki (forma cząstkowa od pirn), lambi = lampę (biernik od lamp), Nautige = cieszcie się (nautima), lampi = lampą (forma cząstkowa od lamp)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Tere! Kas otsite midagi kindlat? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Jah, kui palju see lamp maksab?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to kui palju … maksab. |
+| 2 | Lamp? Nelikümmend eurot. See on väga vana. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **See on liiga kallis.** *(Powiedz, że to za drogo.)* | „Za drogo” to liiga kallis. |
+| 3 | No hea küll. Kui palju te tahate maksta? *(No dobrze. Ile chce Pan zapłacić?)* | **Ma annan teile kakskümmend eurot.** (dobra); złe: Ma annan teile kaks eurot.; Ma ei maksa midagi. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Kakskümmend? Ei. Kolmkümmend eurot, see on minu viimane pakkumine. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **Kakskümmend viis eurot?** *(Zaproponuj dwadzieścia pięć euro.)* | „Dwadzieścia pięć” to kakskümmend viis. |
+| 5 | Olgu, kakskümmend viis. Te oskate kaubelda! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Aitäh! Kas lamp töötab?** *(Podziękuj i zapytaj, czy lampa działa.)* | O urządzeniu „działa” to töötab (dosł. „pracuje”). |
+| 6 | Muidugi töötab! Vaja on ainult pirni. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Hästi, ma võtan lambi.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to võtan; lamp w bierniku to lambi. |
+| 7 | Nautige lampi! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Tallinn, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Proua  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Tallinn już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: näete = wyglądacie (välja nägema), eksinud = zagubiony (eksima), rongijaam = dworzec kolejowy, Rongijaam = dworzec kolejowy, valgusfoorini = do świateł (valgusfoor), keerake = skręćcie (keerama), Jala = pieszo, abi = pomoc (abi eest – za pomoc)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Tere! Kas ma saan aidata? Te näete eksinud välja. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Jah, palun. Kus on rongijaam?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie jest” to kus on; dworzec kolejowy to rongijaam. |
+| 2 | Rongijaam? Minge otse kuni valgusfoorini. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **Ja siis?** *(Zapytaj, co potem.)* | „A potem?” to ja siis? |
+| 3 | Siis keerake vasakule ja võtke teine tänav paremale. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **Teine tänav paremale?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Täpselt. Siis on rongijaam otse teie ees. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Kas see on kaugel?** *(Zapytaj, czy to daleko.)* | „Daleko” to kaugel. |
+| 5 | Ei, ei ole kaugel. Jala kümme minutit. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Suur aitäh abi eest!** *(Podziękuj za pomoc.)* | „Za pomoc” to abi eest. |
+| 6 | Pole tänu väärt! Head reisi! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Vabandage = przepraszam, esimesele = w pierwszą, tänavale = w ulicę (tänav), Panga = banku (dopełniacz od pank), Super = super, siitkandist = stąd (z tych stron), puutu = dotyczy (see ei puutu teisse – to nie pana sprawa), teisse = was (do was), ilusat = ładnego (ilusat päeva – miłego dnia)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po estońsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Vabandage, kas te räägite eesti keelt? *(Przepraszam, mówi Pan po niemiecku?)* | **Jah, natuke.** *(Potwierdź: trochę.)* | „Trochę” to natuke. |
+| 2 | Kus on apteek? *(Gdzie tu jest apteka?)* | **Minge otse.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący ma końcówkę -ge: minge. |
+| 3 | Otse? Ja siis? *(Prosto? A potem?)* | **Siis keerake esimesele tänavale vasakule.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to esimene; „w ulicę” to tänavale. |
+| 4 | Ja kus täpselt see apteek on? *(A gdzie dokładnie jest apteka?)* | **Panga kõrval.** *(Powiedz, że obok banku.)* | „Obok” to kõrval, po dopełniaczu: panga kõrval. |
+| 5 | Super, aitäh! Kas te olete siitkandist? *(Super, dziękuję! Jest Pan stąd?)* | **Ei, ma olen Poolast.** (dobra); złe: See ei puutu teisse.; Ei. Tšau. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Poolast? Ja te teate teed nii hästi! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Aitäh! Ma elan siin juba aasta.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to ma elan siin juba aasta. |
+| 7 | Siis ilusat päeva! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem w Otepää. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Administraator  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: broneering = rezerwacja, Ühekohaline = jednoosobowy, kahekohaline = dwuosobowy, Mitmeks = na ile, ööks = na noc (öö), Kolmeks = na trzy, reedeni = do piątku (reede), hommikusöögiga = ze śniadaniem (hommikusöök), Seitsmest = od siódmej, kümneni = do dziesiątej, kakssada = dwieście, wifi = wi-fi, võtme = klucza (võtme peal – na kluczu)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Kahjuks on kõik täis”. Brak miejsc.
+
+| 1 | Tere õhtust! Kas teil on broneering? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Ei. Kas teil on vaba tuba?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to vaba tuba. |
+| 2 | Jah. Ühekohaline või kahekohaline? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Ühekohaline, palun.** *(Poproś o pokój jednoosobowy.)* | Ühekohaline to „jednoosobowy” (dosł. „na jedno miejsce”). |
+| 3 | Mitmeks ööks? *(Na ile nocy?)* | **Kolmeks ööks, reedeni.** *(Powiedz: na trzy noce, do piątku.)* | „Do” to końcówka -ni: reedeni. |
+| 4 | Tuba maksab kaheksakümmend eurot öö, koos hommikusöögiga. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **Mis kell on hommikusöök?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to mis kell. |
+| 5 | Seitsmest kümneni. Palun, teie võti, tuba kakssada neli. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Kas siin on wifi?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest tu” to kas siin on. |
+| 6 | Jah, parool on võtme peal. *(Tak, hasło jest na kluczu.)* | **Super, aitäh! Head ööd!** *(Podziękuj i życz dobrej nocy.)* | Head ööd mówi się na dobranoc. |
+| 7 | Head ööd! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: juhtus = stało się (juhtuma), Küte = ogrzewanie, tööta = działa (ei tööta – nie działa), saadan = wysyłam (saatma), tehniku = technika (biernik od tehnik), lähe = idzie (ei lähe kinni – nie zamyka się), kinni = zamknięty, pigem = raczej, teist = inny (forma cząstkowa od teine), oleks = byłoby (olema), toa = pokój (biernik od tuba), kolmsada = trzysta, vaatega = z widokiem (vaade), järvele = na jezioro (järv)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Vastuvõtt, tere õhtust. Kuidas ma saan aidata? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Tere õhtust, siin on tuba kakssada neli.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon siin on… znaczy „tu…”. |
+| 2 | Jah, mis juhtus? *(Tak, o co chodzi?)* | **Küte ei tööta.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to ei tööta. |
+| 3 | Oi, vabandust. Kas on väga külm? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Jah, toas on väga külm.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „Jest zimno” to on külm. |
+| 4 | Ma saadan kohe tehniku. *(Natychmiast przyślę technika.)* | **Ja aken ei lähe kinni.** *(Dodaj, że okno się nie zamyka.)* | „Nie zamyka się” to ei lähe kinni. |
+| 5 | See pole hea. Kas soovite pigem teist tuba? *(To niedobrze. Woli Pan inny pokój?)* | **Jah, hea meelega. See oleks väga lahke.** (dobra); złe: Jah. Kiiresti!; Ei, ma tahan oma raha tagasi! | Samo „Jah. Kiiresti!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Pole probleemi. Te saate toa kolmsada, vaatega järvele. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Suur aitäh! Ma tulen kohe.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to kohe. |
+| 7 | Teie uus võti on juba valmis. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Tallinn, rano w tramwaju. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Politseinik  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: varastati = skradziono (varastama), Oh = och, Trammis = w tramwaju (tramm), hommikul = rano, nägite = widzieliście (nägema), vargast = złodzieja (forma cząstkowa od varas), nägin = widziałem (nägema), Nowak = Nowak (nazwisko), helistan = zadzwonię (helistama)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Tere. Mis juhtus? *(Dzień dobry. Co się stało?)* | **Minu kott varastati ära!** *(Powiedz, że ukradziono ci torbę.)* | „Moją torbę ukradziono” to minu kott varastati ära. |
+| 2 | Oh ei! Kus see juhtus? *(O nie! Gdzie to się stało?)* | **Trammis.** *(Powiedz, że w tramwaju.)* | „W tramwaju” to końcówka -s: trammis. |
+| 3 | Millal see oli? *(Kiedy to było?)* | **Täna hommikul kell kaheksa.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to täna hommikul. |
+| 4 | Mis kotis oli? *(Co było w torbie?)* | **Minu telefon ja rahakott.** *(Wymień telefon i portfel.)* | „Portfel” to rahakott (dosł. „worek na pieniądze”). |
+| 5 | Kas te nägite vargast? *(Czy widział Pan złodzieja?)* | **Jah, ma nägin teda.** *(Potwierdź, że go widziałeś.)* | „Go” to teda; nägin to „widziałem”. |
+| 6 | Hästi. Mis on teie nimi? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Minu nimi on Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to minu nimi on. |
+| 7 | Me teeme kõik, mis võimalik. Ma helistan teile. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Missugused = jakie, tal = on ma (tal olid – miał), olid = były (olema), Tal = on ma (tal olid – miał), lühikesed = krótkie, mustad = czarne, seljas = na sobie (dosł. na plecach), jooksis = pobiegł (jooksma), väljapääsu = wyjścia (väljapääs), poole = w kierunku, jookseb = biegnie (jooksma), hakkab = zaczyna (hakkama), aitab = pomaga (aitama), kirjutage = napiszcie (alla kirjutama – podpisać), alla = pod (kirjutage alla – podpiszcie), anname = dajemy (teada andma – dać znać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Te nägite vargast. Kuidas ta välja nägi? *(Widział Pan złodzieja. Jak wyglądał?)* | **Ta oli pikk ja kõhn.** *(Powiedz, że był wysoki i chudy.)* | „Był” to oli. |
+| 2 | Missugused juuksed tal olid? *(Jakie miał włosy?)* | **Tal olid lühikesed mustad juuksed.** *(Powiedz, że miał krótkie, czarne włosy.)* | Juuksed to liczba mnoga: lühikesed mustad juuksed. |
+| 3 | Kui vana ta umbes oli? *(Ile mniej więcej miał lat?)* | **Umbes kakskümmend aastat.** *(Powiedz, że około dwudziestu lat.)* | „Około” to umbes. |
+| 4 | Mis tal seljas oli? *(Co miał na sobie?)* | **Tal oli seljas punane jope.** *(Powiedz, że miał czerwoną kurtkę.)* | „Miał na sobie” to tal oli seljas. |
+| 5 | Ja kuhu ta jooksis? *(A dokąd pobiegł?)* | **Ta jooksis väljapääsu poole.** (dobra); złe: Ta jookseb eile väljapääsu poole.; Ta hakkab väljapääsu poole jooksma. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: jooksis.; To znaczy „zacznie biec”, a mówisz o przeszłości. |
+| 6 | Aitäh, see aitab meid väga. Palun kirjutage siia alla. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Muidugi. Kas teil on veel midagi vaja?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to veel midagi. |
+| 7 | Ei, see on kõik. Me anname teada. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Registratuur  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Kertu w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Hambaravi = gabinet dentystyczny (dosł. leczenie zębów), tahaksin = chciałbym (tahtma), broneerida = zarezerwować, umówić, teisipäeval = we wtorek, kolmapäeval = w środę, sobib = pasuje (sobima)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Hambaravi Tamm, tere päevast! *(Gabinet dentystyczny Tamm, dzień dobry!)* | **Tere päevast, ma tahaksin aega broneerida.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to aega broneerida. |
+| 2 | Jah, muidugi. Kas teil on valu? *(Tak, chętnie. Czy coś Pana boli?)* | **Jah, mul valutab hammas.** *(Potwierdź, że boli cię ząb.)* | „Boli mnie ząb” to mul valutab hammas. |
+| 3 | Kas te saate tulla teisipäeval kell kümme? *(Może Pan przyjść we wtorek o dziesiątej?)* | **Ei, teisipäeval ma töötan.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to teisipäeval. |
+| 4 | Aga kolmapäeval kell kaks? *(A w środę o czternastej?)* | **Jah, kolmapäev sobib mulle.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to sobib mulle. |
+| 5 | Hästi. Mis on teie nimi? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Minu nimi on Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po minu nimi on. |
+| 6 | Aitäh, härra Nowak. Nii et kolmapäeval kell kaks. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Suur aitäh! Head aega!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Head aega mówi się też przez telefon. |
+| 7 | Head aega! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Kertu  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Kertu = Kertu (imię), nädalavahetusel = w weekend, Laupäeval = w sobotę, lähme = idziemy (minema), kinno = do kina (kino), mõte = pomysł, krimifilm = kryminał, kohtume = spotkamy się (kohtuma), kolmveerand = trzy kwadranse (kolmveerand kaheksa – za kwadrans ósma), saad = możesz (saama), piletid = bilety (l.poj. pilet), ostan = kupię (ostma), internetist = z internetu, laupäevani = do soboty, Laupäevani = do soboty
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Kertu. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Kertu do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Kertu już kupiła popcorn. · partial: Spotkanie umówione, choć Kertu dwa razy pytała: „Mida sa ütlesid?” · fail: Kertu się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Tšau, siin Kertu! Kas sul on nädalavahetusel aega? *(Cześć, tu Kertu! Masz czas w weekend?)* | **Tšau, Kertu! Laupäeval mul on aega.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to laupäeval. |
+| 2 | Super! Kas lähme kinno? *(Super! Pójdziemy do kina?)* | **Hea mõte! Mis film jookseb?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | Po estońsku film w kinie „biegnie”: jookseb. |
+| 3 | Uus krimifilm. See algab kell kaheksa. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Kus me kohtume?** *(Zapytaj, gdzie się spotkacie.)* | Kohtuma to „spotykać się”. |
+| 4 | Kino ees, kell kolmveerand kaheksa? *(Przed kinem, za kwadrans ósma?)* | **Olgu, see sobib mulle.** *(Zgódź się, że to pasuje.)* | „Za kwadrans ósma” to kolmveerand kaheksa (veerand kaheksa to 7:15). |
+| 5 | Kas sa saad piletid osta? *(Możesz kupić bilety?)* | **Jah, ma ostan piletid internetist.** (dobra); złe: Ei, osta sina!; Jah, ma ostsin piletid eile. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Suurepärane! Siis laupäevani! *(Świetnie! To do soboty!)* | **Laupäevani! Tšau!** *(Pożegnaj się do soboty.)* | Tšau mówi się do znajomych. |
+| 7 | Ma ootan juba! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Parnawa. Hotel „Merevaade” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Proua Saar  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Merevaade”. · partial: Pani Saar obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Saar dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: endast = o sobie, Eestis = w Estonii, elanud = mieszkał (elama), seni = dotąd, töötasin = pracowałem (töötama), restoranis = w restauracji, töötada = pracować, meeldib = podoba się (mulle meeldib – lubię), teha = robić (süüa teha – gotować), tuntud = znany, nädalavahetustel = w weekendy, mitte = nie (mitte kunagi – nigdy)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Saar przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Saar coś notuje i kiwa głową z uznaniem. · partial: Pani Saar słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Saar odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Tere päevast! Palun istuge. Rääkige natuke endast. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Minu nimi on Nowak ja ma olen Poolast.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to końcówka -st: Poolast. |
+| 2 | Kui kaua te olete Eestis elanud? *(Od jak dawna mieszka Pan w Niemczech?)* | **Ma elan siin juba kaks aastat.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to juba kaks aastat. |
+| 3 | Ja mis on teie amet? *(A jaki ma Pan zawód?)* | **Ma olen kokk.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: ma olen kokk. |
+| 4 | Kus te olete seni töötanud? *(Gdzie Pan dotąd pracował?)* | **Ma töötasin viis aastat restoranis.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | „W restauracji” to restoranis. |
+| 5 | Väga hea. Miks te tahate meie juures töötada? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Mulle meeldib süüa teha ja teie hotell on väga tuntud.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to mulle meeldib süüa teha. |
+| 6 | Kas te saate töötada ka nädalavahetustel? *(Czy może Pan pracować także w weekendy?)* | **Jah, see pole probleem.** (dobra); złe: Ei, mitte kunagi!; Võib-olla. Kui palju raha ma saan? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Suurepärane. Me anname teada reedeni. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Millised = jakie, tööajad = godziny pracy, Kuuest = od szóstej, kaheni = do drugiej, kahest = od drugiej, puhkusepäeva = dni urlopu, aastas = w roku, alustada = zacząć (alustama), Esimesel = pierwszego, märtsil = marca (esimesel märtsil – pierwszego marca), meeskonnas = w zespole, esimesel = pierwszego, meeskonda = do zespołu
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Saar odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Saar podaje ci rękę: „Tere tulemast meeskonda!” · partial: Pani Saar mówi, że da znać. Chyba dobrze poszło. · fail: Pani Saar patrzy na zegarek: „Me anname teada.” Raczej się nie odezwie.
+
+| 1 | Kas teil on küsimusi? *(Czy ma Pan jeszcze pytania do nas?)* | **Jah. Millised on tööajad?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to tööajad. |
+| 2 | Kuuest kaheni või kahest kümneni. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Mitu puhkusepäeva on?** *(Zapytaj, ile jest dni urlopu.)* | „Dni urlopu” to puhkusepäevad. |
+| 3 | Kolmkümmend päeva aastas. *(Trzydzieści dni w roku.)* | **See on hea. Millal ma saan alustada?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po saan stoi bezokolicznik: alustada. |
+| 4 | Esimesel märtsil. Kas te olete meeskonnas töötanud? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Jah, ma olen alati meeskonnas töötanud.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | „W zespole” to meeskonnas. |
+| 5 | Mul on hea meel. Siis näeme esimesel märtsil! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Suur aitäh! Mul on väga hea meel.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę” to mul on väga hea meel. |
+| 6 | Tere tulemast meeskonda! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |

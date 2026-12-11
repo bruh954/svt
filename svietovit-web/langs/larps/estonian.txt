@@ -1188,3 +1188,467 @@ w küsib | pyta (küsima)
 t Kas teil on midagi deklareerida? Seda küsib toll. | Czy ma Pan coś do oclenia? O to zapyta cło. | Ei, mul ei ole midagi deklareerida. | Powiedz, że nie masz nic do oclenia. | „Nic” to midagi: mul ei ole midagi.
 w pulmapidu | wesele
 e Siis on kõik hästi. Tere tulemast Poola ja head pulmapidu! | Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!
+
+# === NOWE SCENY (port z niemieckiego) ===
+
+@larp apteka | Apteka i lekarz | Apteeker | A | Tartu, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz. | Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.
+fee 0
+reward 15
+strict yes
+win Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem.
+partial Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli.
+fail Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.
+
+@level 1 | W aptece | patience=6 typed=0 extra=1 hint=none
+partner Apteeker | A
+scene Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.
+goal Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.
+win Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać.
+partial Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi.
+fail Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+w peavalu | ból głowy (pea – głowa, valu – ból)
+t Tere päevast! Kuidas ma saan teid aidata? | Dzień dobry! W czym mogę Panu pomóc? | Tere päevast! Mul on peavalu. | Przywitaj się i powiedz, że boli cię głowa. | „Ból głowy” to peavalu; „mam” to mul on.
+w ajast | od czasu (mis ajast – od kiedy)
+w valutab | boli (valutama)
+w Eilsest | od wczoraj (eilne)
+w saati | od (o czasie: eilsest saati – od wczoraj)
+t Mis ajast teil pea valutab? | Od kiedy boli Pana głowa? | Eilsest saati. | Powiedz, że od wczoraj. | „Od wczoraj” to eilsest saati.
+w palavikku | gorączki (forma cząstkowa od palavik)
+t Kas teil on ka palavik? | Czy ma Pan też gorączkę? | Ei, mul ei ole palavikku. | Zaprzecz, że masz gorączkę. | Po przeczeniu forma cząstkowa: palavikku.
+w soovitan | polecam (soovitama)
+w tablette | tabletki (forma cząstkowa l.mn. od tablett)
+t Siis soovitan teile neid tablette. | W takim razie polecam te tabletki. | Kui tihti ma pean neid võtma? | Zapytaj, jak często masz brać tabletki. | „Jak często” to kui tihti; ma pean to „muszę”.
+w korda | razy (kolm korda – trzy razy)
+w päevas | dziennie (dosł. w dniu)
+w sööki | jedzeniu (pärast sööki – po jedzeniu)
+t Kolm korda päevas, pärast sööki. | Trzy razy dziennie, po jedzeniu. | Aitäh. Kui palju see maksab? | Podziękuj i zapytaj o cenę. | „Ile to kosztuje?” to kui palju see maksab?
+t Kaheksa eurot viiskümmend. | To będzie osiem euro pięćdziesiąt. | Palun, siin on kümme eurot. | Podaj dziesięć euro. | Palun, siin on to „proszę, oto”.
+w euro | euro
+w paranemist | wyzdrowienia (head paranemist – szybkiego powrotu do zdrowia)
+t Üks euro viiskümmend tagasi. Head paranemist! | Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia! | Suur aitäh! Head aega! | Podziękuj i pożegnaj się. | Head paranemist mówi się choremu; odpowiada się po prostu aitäh.
+e Head aega! | Do widzenia!
+
+@level 2 | U lekarki | patience=5 typed=0.25 extra=3 hint=bank
+partner Arst | A
+scene Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.
+goal Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.
+win Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować.
+partial Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli.
+fail Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+w istuge | usiądźcie (istuma)
+w vaevab | dolega (mis teid vaevab? – co panu dolega?)
+w valus | obolały
+t Tere. Palun istuge. Mis teid vaevab? | Dzień dobry! Proszę usiąść. Co Panu dolega? | Mul on kurk valus. | Powiedz, że boli cię gardło. | „Boli mnie gardło” to mul on kurk valus (dosł. „mam gardło obolałe”).
+t Kas teil on ka köha? | Czy ma Pan też kaszel? | Jah, mul on köha ja nohu. | Potwierdź i dodaj, że masz katar. | „Kaszel” to köha, „katar” to nohu.
+t Kui kaua te olete haige olnud? | Od kiedy jest Pan chory? | Kolm päeva. | Powiedz, że od trzech dni. | Okres czasu podaje się bez przyimka: kolm päeva.
+w külmetus | przeziębienie
+w suitsetate | palicie (suitsetama)
+w suitseta | palę (ma ei suitseta – nie palę)
+t Teil on külmetus. Kas te suitsetate? | Ma Pan przeziębienie. Czy Pan pali? | Ei, ma ei suitseta. | Zaprzecz, że palisz. | Przeczenie to ei + rdzeń czasownika: ma ei suitseta.
+w Jooge | pijcie (jooma)
+w jääge | zostańcie (jääma)
+w vajan | potrzebuję (vajama)
+w haiguslehte | zwolnienie lekarskie (forma cząstkowa od haigusleht)
+t Hästi. Jooge palju teed ja jääge koju. | Dobrze. Proszę pić dużo herbaty i zostać w domu. | Kas ma vajan haiguslehte? | Zapytaj, czy potrzebujesz zwolnienia lekarskiego. | „Zwolnienie lekarskie” to haigusleht.
+w haigusleht | zwolnienie lekarskie
+w kolmeks | na trzy
+w päevaks | na dzień (kolmeks päevaks – na trzy dni)
+w doktor | doktor
+w Tšau | cześć, pa
+w Lõpuks | w końcu
+w ometi | przecież (lõpuks ometi – nareszcie)
+o Jah, siin on teie haigusleht kolmeks päevaks. | Tak, oto Pana zwolnienie na trzy dni. | Suur aitäh, doktor! | Aitäh. Tšau!; Lõpuks ometi! | Tšau mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie.
+w paranemist | wyzdrowienia (head paranemist – szybkiego powrotu do zdrowia)
+e Head paranemist! | Szybkiego powrotu do zdrowia!
+
+@larp targ | Na targu | Müüja | M | Sobota, targ w Tallinnie. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka euro. | Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.
+fee 0
+reward 15
+strict yes
+win Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie.
+partial Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz.
+fail Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.
+
+@level 1 | Owoce i warzywa | patience=6 typed=0 extra=1 hint=none
+partner Müüja | M
+scene Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.
+goal Zapytaj o ceny, kup jabłka i pomidory i zapłać.
+win Sprzedawczyni dorzuca ci gratis jabłko „na drogę”.
+partial Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz.
+fail Sprzedawczyni macha ręką i obsługuje następnego klienta.
+w Värsked | świeże
+w õunad | jabłka (l.poj. õun)
+w värsked | świeże
+w tomatid | pomidory (l.poj. tomat)
+w maksavad | kosztują (maksma)
+t Tere hommikust! Värsked õunad, värsked tomatid! Mida teile? | Dzień dobry! Świeże jabłka, świeże pomidory! Co podać? | Tere hommikust! Kui palju õunad maksavad? | Przywitaj się i zapytaj o cenę jabłek. | Przy liczbie mnogiej jest maksavad, nie maksab.
+t Kaks eurot kilo. | Kilogram kosztuje dwa euro. | Kaks kilo õunu, palun. | Weź dwa kilogramy jabłek. | Po ilości forma cząstkowa l.mn.: õunu.
+w tomateid | pomidory (forma cząstkowa l.mn.)
+t Hästi. Kas veel midagi? | Chętnie. Coś jeszcze? | Jah, pool kilo tomateid, palun. | Poproś jeszcze o pół kilo pomidorów. | „Pół kilo” to pool kilo.
+w Tomatid | pomidory (l.poj. tomat)
+w kartuleid | ziemniaki (forma cząstkowa l.mn. od kartul)
+t Tomatid on täna väga head. Kas soovite ka kartuleid? | Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki? | Ei, aitäh. See on kõik. | Odmów i powiedz, że to wszystko. | „To wszystko” to see on kõik.
+t Viis eurot viiskümmend. | To będzie pięć euro pięćdziesiąt. | Kas ma saan kaardiga maksta? | Zapytaj, czy możesz zapłacić kartą. | „Kartą” to kaardiga.
+w kahjuks | niestety
+w sularahas | gotówką (sularaha)
+w probleemi | problemu (pole probleemi – nie ma problemu)
+t Ei, kahjuks ainult sularahas. | Niestety, tylko gotówką. | Pole probleemi. Siin on kuus eurot. | Powiedz, że nie ma problemu, i podaj sześć euro. | „Nie ma problemu” to pole probleemi.
+w senti | centów (sent)
+w Ilusat | ładnego (ilusat päeva – miłego dnia)
+t Viiskümmend senti tagasi. Ilusat päeva! | Pięćdziesiąt centów reszty. Miłego dnia! | Aitäh, teile ka! | Podziękuj i odwzajemnij życzenia. | „Nawzajem” to teile ka.
+w Tulge | przyjdźcie (tulema)
+e Tulge jälle! | Do następnego razu!
+
+@level 2 | Pchli targ | patience=5 typed=0.25 extra=3 hint=bank
+partner Kaupmees | K
+scene Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.
+goal Potargój się o lampę i kup ją taniej, niż chce handlarz.
+win Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem.
+partial Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem.
+fail Handlarz obraża się i chowa lampę pod stół.
+w otsite | szukacie (otsima)
+w kindlat | konkretnego (kindel)
+t Tere! Kas otsite midagi kindlat? | Dzień dobry! Szuka Pan czegoś konkretnego? | Jah, kui palju see lamp maksab? | Potwierdź i zapytaj, ile kosztuje lampa. | „Ile kosztuje” to kui palju … maksab.
+t Lamp? Nelikümmend eurot. See on väga vana. | Lampa? Czterdzieści euro. Jest bardzo stara. | See on liiga kallis. | Powiedz, że to za drogo. | „Za drogo” to liiga kallis.
+w No | no
+w tahate | chcecie (tahtma)
+w annan | daję, dam (andma)
+w maksa | płacę (ma ei maksa – nie płacę)
+o No hea küll. Kui palju te tahate maksta? | No dobrze. Ile chce Pan zapłacić? | Ma annan teile kakskümmend eurot. | Ma annan teile kaks eurot.; Ma ei maksa midagi. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie.
+w viimane | ostatni
+t Kakskümmend? Ei. Kolmkümmend eurot, see on minu viimane pakkumine. | Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta. | Kakskümmend viis eurot? | Zaproponuj dwadzieścia pięć euro. | „Dwadzieścia pięć” to kakskümmend viis.
+w Olgu | niech będzie
+w oskate | umiecie (oskama)
+w kaubelda | targować się (kauplema)
+w töötab | działa, pracuje (töötama)
+t Olgu, kakskümmend viis. Te oskate kaubelda! | No dobrze, dwadzieścia pięć. Umie Pan się targować! | Aitäh! Kas lamp töötab? | Podziękuj i zapytaj, czy lampa działa. | O urządzeniu „działa” to töötab (dosł. „pracuje”).
+w pirni | żarówki (forma cząstkowa od pirn)
+w lambi | lampę (biernik od lamp)
+t Muidugi töötab! Vaja on ainult pirni. | Oczywiście, że działa! Potrzebuje Pan tylko żarówki. | Hästi, ma võtan lambi. | Powiedz, że bierzesz lampę. | „Biorę” to võtan; lamp w bierniku to lambi.
+w Nautige | cieszcie się (nautima)
+w lampi | lampą (forma cząstkowa od lamp)
+e Nautige lampi! | Miłej zabawy z lampą!
+
+@larp droga | Pytanie o drogę | Proua | P | Tallinn, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny. | Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.
+fee 0
+reward 15
+strict yes
+win Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Tallinn już nie wydaje się taki wielki.
+partial Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko.
+fail Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.
+
+@level 1 | Gdzie jest dworzec? | patience=6 typed=0 extra=1 hint=none
+partner Proua | P
+scene Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.
+goal Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.
+win Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę.
+partial Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy.
+fail Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+w näete | wyglądacie (välja nägema)
+w eksinud | zagubiony (eksima)
+w rongijaam | dworzec kolejowy
+t Tere! Kas ma saan aidata? Te näete eksinud välja. | Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego. | Jah, palun. Kus on rongijaam? | Zgódź się i zapytaj, gdzie jest dworzec. | „Gdzie jest” to kus on; dworzec kolejowy to rongijaam.
+w Rongijaam | dworzec kolejowy
+w valgusfoorini | do świateł (valgusfoor)
+t Rongijaam? Minge otse kuni valgusfoorini. | Dworzec? Proszę iść tutaj prosto aż do świateł. | Ja siis? | Zapytaj, co potem. | „A potem?” to ja siis?
+w keerake | skręćcie (keerama)
+t Siis keerake vasakule ja võtke teine tänav paremale. | Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo. | Teine tänav paremale? | Upewnij się, że chodzi o drugą ulicę w prawo. | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić.
+t Täpselt. Siis on rongijaam otse teie ees. | Dokładnie. Wtedy dworzec będzie prosto przed Panem. | Kas see on kaugel? | Zapytaj, czy to daleko. | „Daleko” to kaugel.
+w Jala | pieszo
+w abi | pomoc (abi eest – za pomoc)
+t Ei, ei ole kaugel. Jala kümme minutit. | Nie, niedaleko. Piechotą dziesięć minut. | Suur aitäh abi eest! | Podziękuj za pomoc. | „Za pomoc” to abi eest.
+e Pole tänu väärt! Head reisi! | Nie ma za co! Szczęśliwej podróży!
+
+@level 2 | Teraz ty pokazujesz drogę | patience=5 typed=0.25 extra=3 hint=bank
+partner Turist | T
+scene Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.
+goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
+win Turystka trafia do apteki i macha ci z daleka. Mówisz po estońsku jak miejscowy!
+partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
+fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+w Vabandage | przepraszam
+t Vabandage, kas te räägite eesti keelt? | Przepraszam, mówi Pan po niemiecku? | Jah, natuke. | Potwierdź: trochę. | „Trochę” to natuke.
+t Kus on apteek? | Gdzie tu jest apteka? | Minge otse. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący ma końcówkę -ge: minge.
+w keerake | skręćcie (keerama)
+w esimesele | w pierwszą
+w tänavale | w ulicę (tänav)
+t Otse? Ja siis? | Prosto? A potem? | Siis keerake esimesele tänavale vasakule. | Powiedz, żeby skręciła w pierwszą ulicę w lewo. | „Pierwsza” to esimene; „w ulicę” to tänavale.
+w Panga | banku (dopełniacz od pank)
+t Ja kus täpselt see apteek on? | A gdzie dokładnie jest apteka? | Panga kõrval. | Powiedz, że obok banku. | „Obok” to kõrval, po dopełniaczu: panga kõrval.
+w Super | super
+w siitkandist | stąd (z tych stron)
+w puutu | dotyczy (see ei puutu teisse – to nie pana sprawa)
+w teisse | was (do was)
+w Tšau | cześć, pa
+o Super, aitäh! Kas te olete siitkandist? | Super, dziękuję! Jest Pan stąd? | Ei, ma olen Poolast. | See ei puutu teisse.; Ei. Tšau. | „To nie pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro.
+t Poolast? Ja te teate teed nii hästi! | Z Polski? A tak dobrze zna Pan drogę! | Aitäh! Ma elan siin juba aasta. | Podziękuj i powiedz, że mieszkasz tu od roku. | „Mieszkam tu od roku” to ma elan siin juba aasta.
+w ilusat | ładnego (ilusat päeva – miłego dnia)
+e Siis ilusat päeva! | To miłego dnia!
+
+@larp hotel | Pokój w hotelu | Administraator | A | Wieczorem docierasz do małego hotelu nad jeziorem w Otepää. Nie masz rezerwacji, a zaczyna padać. | Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.
+fee 0
+reward 15
+strict yes
+win Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”.
+partial Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi.
+fail Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.
+
+@level 1 | Rezerwacja | patience=6 typed=0 extra=1 hint=none
+partner Administraator | A
+scene Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.
+goal Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.
+win Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać.
+partial Masz pokój, choć recepcjonista musiał kilka razy dopytywać.
+fail Recepcjonista rozkłada ręce: „Kahjuks on kõik täis”. Brak miejsc.
+w broneering | rezerwacja
+t Tere õhtust! Kas teil on broneering? | Dobry wieczór! Czy ma Pan rezerwację? | Ei. Kas teil on vaba tuba? | Zaprzecz i zapytaj o wolny pokój. | „Wolny pokój” to vaba tuba.
+w Ühekohaline | jednoosobowy
+w kahekohaline | dwuosobowy
+t Jah. Ühekohaline või kahekohaline? | Tak. Pokój jednoosobowy czy dwuosobowy? | Ühekohaline, palun. | Poproś o pokój jednoosobowy. | Ühekohaline to „jednoosobowy” (dosł. „na jedno miejsce”).
+w Mitmeks | na ile
+w ööks | na noc (öö)
+w Kolmeks | na trzy
+w reedeni | do piątku (reede)
+t Mitmeks ööks? | Na ile nocy? | Kolmeks ööks, reedeni. | Powiedz: na trzy noce, do piątku. | „Do” to końcówka -ni: reedeni.
+w hommikusöögiga | ze śniadaniem (hommikusöök)
+t Tuba maksab kaheksakümmend eurot öö, koos hommikusöögiga. | Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem. | Mis kell on hommikusöök? | Zapytaj, kiedy jest śniadanie. | „O której” to mis kell.
+w Seitsmest | od siódmej
+w kümneni | do dziesiątej
+w kakssada | dwieście
+w wifi | wi-fi
+t Seitsmest kümneni. Palun, teie võti, tuba kakssada neli. | Od siódmej do dziesiątej. Oto Pana klucz, pokój 204. | Kas siin on wifi? | Zapytaj, czy jest tu wi-fi. | „Czy jest tu” to kas siin on.
+w võtme | klucza (võtme peal – na kluczu)
+w Super | super
+t Jah, parool on võtme peal. | Tak, hasło jest na kluczu. | Super, aitäh! Head ööd! | Podziękuj i życz dobrej nocy. | Head ööd mówi się na dobranoc.
+e Head ööd! | Dobrej nocy!
+
+@level 2 | Coś nie działa | patience=5 typed=0.25 extra=3 hint=bank
+partner Administraator | A
+scene Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.
+goal Opisz, co nie działa, i grzecznie poproś o inny pokój.
+win Dostajesz najlepszy pokój w hotelu z widokiem na jezioro.
+partial Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi.
+fail Recepcjonista się rozłącza. Śpisz w kurtce.
+w kakssada | dwieście
+t Vastuvõtt, tere õhtust. Kuidas ma saan aidata? | Recepcja, dobry wieczór. W czym mogę pomóc? | Tere õhtust, siin on tuba kakssada neli. | Przywitaj się i powiedz, z którego pokoju dzwonisz. | Przez telefon siin on… znaczy „tu…”.
+w juhtus | stało się (juhtuma)
+w Küte | ogrzewanie
+w tööta | działa (ei tööta – nie działa)
+t Jah, mis juhtus? | Tak, o co chodzi? | Küte ei tööta. | Powiedz, że ogrzewanie nie działa. | „Nie działa” to ei tööta.
+t Oi, vabandust. Kas on väga külm? | Och, przykro mi. Czy jest bardzo zimno? | Jah, toas on väga külm. | Potwierdź, że w pokoju jest bardzo zimno. | „Jest zimno” to on külm.
+w saadan | wysyłam (saatma)
+w tehniku | technika (biernik od tehnik)
+w lähe | idzie (ei lähe kinni – nie zamyka się)
+w kinni | zamknięty
+t Ma saadan kohe tehniku. | Natychmiast przyślę technika. | Ja aken ei lähe kinni. | Dodaj, że okno się nie zamyka. | „Nie zamyka się” to ei lähe kinni.
+w pigem | raczej
+w teist | inny (forma cząstkowa od teine)
+w oleks | byłoby (olema)
+o See pole hea. Kas soovite pigem teist tuba? | To niedobrze. Woli Pan inny pokój? | Jah, hea meelega. See oleks väga lahke. | Jah. Kiiresti!; Ei, ma tahan oma raha tagasi! | Samo „Jah. Kiiresti!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy.
+w probleemi | problemu (pole probleemi – nie ma problemu)
+w toa | pokój (biernik od tuba)
+w kolmsada | trzysta
+w vaatega | z widokiem (vaade)
+w järvele | na jezioro (järv)
+t Pole probleemi. Te saate toa kolmsada, vaatega järvele. | Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro. | Suur aitäh! Ma tulen kohe. | Podziękuj i powiedz, że zaraz przyjdziesz. | „Zaraz, natychmiast” to kohe.
+e Teie uus võti on juba valmis. | Pana nowy klucz już czeka.
+
+@larp kradziez | Kradzież | Politseinik | P | Tallinn, rano w tramwaju. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji. | Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.
+fee 0
+reward 20
+strict yes
+win Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie.
+partial Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły.
+fail Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.
+
+@level 1 | Zgłoszenie | patience=6 typed=0 extra=1 hint=none
+partner Politseinik | P
+scene Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.
+goal Powiedz, co ci ukradziono, gdzie i kiedy to się stało.
+win Policjantka zapisuje wszystko i obiecuje się odezwać.
+partial Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie.
+fail Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+w juhtus | stało się (juhtuma)
+w varastati | skradziono (varastama)
+t Tere. Mis juhtus? | Dzień dobry. Co się stało? | Minu kott varastati ära! | Powiedz, że ukradziono ci torbę. | „Moją torbę ukradziono” to minu kott varastati ära.
+w Oh | och
+w Trammis | w tramwaju (tramm)
+t Oh ei! Kus see juhtus? | O nie! Gdzie to się stało? | Trammis. | Powiedz, że w tramwaju. | „W tramwaju” to końcówka -s: trammis.
+w hommikul | rano
+t Millal see oli? | Kiedy to było? | Täna hommikul kell kaheksa. | Powiedz: dziś rano o ósmej. | „Dziś rano” to täna hommikul.
+t Mis kotis oli? | Co było w torbie? | Minu telefon ja rahakott. | Wymień telefon i portfel. | „Portfel” to rahakott (dosł. „worek na pieniądze”).
+w nägite | widzieliście (nägema)
+w vargast | złodzieja (forma cząstkowa od varas)
+w nägin | widziałem (nägema)
+t Kas te nägite vargast? | Czy widział Pan złodzieja? | Jah, ma nägin teda. | Potwierdź, że go widziałeś. | „Go” to teda; nägin to „widziałem”.
+w Nowak | Nowak (nazwisko)
+t Hästi. Mis on teie nimi? | Dobrze. Jak brzmi Pana nazwisko? | Minu nimi on Nowak. | Podaj nazwisko: Nowak. | „Nazywam się” to minu nimi on.
+w helistan | zadzwonię (helistama)
+e Me teeme kõik, mis võimalik. Ma helistan teile. | Zrobimy, co w naszej mocy. Zadzwonię do Pana.
+
+@level 2 | Rysopis | patience=5 typed=0.25 extra=3 hint=bank
+partner Politseinik | P
+scene Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.
+goal Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.
+win Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji.
+partial Opis przydał się, choć część szczegółów była niejasna.
+fail Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+w nägite | widzieliście (nägema)
+w vargast | złodzieja (forma cząstkowa od varas)
+t Te nägite vargast. Kuidas ta välja nägi? | Widział Pan złodzieja. Jak wyglądał? | Ta oli pikk ja kõhn. | Powiedz, że był wysoki i chudy. | „Był” to oli.
+w Missugused | jakie
+w tal | on ma (tal olid – miał)
+w olid | były (olema)
+w Tal | on ma (tal olid – miał)
+w lühikesed | krótkie
+w mustad | czarne
+t Missugused juuksed tal olid? | Jakie miał włosy? | Tal olid lühikesed mustad juuksed. | Powiedz, że miał krótkie, czarne włosy. | Juuksed to liczba mnoga: lühikesed mustad juuksed.
+t Kui vana ta umbes oli? | Ile mniej więcej miał lat? | Umbes kakskümmend aastat. | Powiedz, że około dwudziestu lat. | „Około” to umbes.
+w seljas | na sobie (dosł. na plecach)
+t Mis tal seljas oli? | Co miał na sobie? | Tal oli seljas punane jope. | Powiedz, że miał czerwoną kurtkę. | „Miał na sobie” to tal oli seljas.
+w jooksis | pobiegł (jooksma)
+w väljapääsu | wyjścia (väljapääs)
+w poole | w kierunku
+w jookseb | biegnie (jooksma)
+w hakkab | zaczyna (hakkama)
+o Ja kuhu ta jooksis? | A dokąd pobiegł? | Ta jooksis väljapääsu poole. | Ta jookseb eile väljapääsu poole.; Ta hakkab väljapääsu poole jooksma. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: jooksis.; To znaczy „zacznie biec”, a mówisz o przeszłości.
+w aitab | pomaga (aitama)
+w kirjutage | napiszcie (alla kirjutama – podpisać)
+w alla | pod (kirjutage alla – podpiszcie)
+t Aitäh, see aitab meid väga. Palun kirjutage siia alla. | Dziękuję, to nam bardzo pomoże. Proszę tu podpisać. | Muidugi. Kas teil on veel midagi vaja? | Zgódź się i zapytaj, czy potrzeba czegoś jeszcze. | „Coś jeszcze” to veel midagi.
+w anname | dajemy (teada andma – dać znać)
+e Ei, see on kõik. Me anname teada. | Nie, to wszystko. Odezwiemy się do Pana.
+
+@larp telefon | Przez telefon | Registratuur | R | Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina. | Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.
+fee 0
+reward 15
+strict yes
+win Wizyta umówiona, bilety kupione, a ząb już prawie nie boli.
+partial Wszystko umówione, choć kilka razy prosiłeś o powtórzenie.
+fail Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Kertu w kinie sama.
+
+@level 1 | U dentysty | patience=6 typed=0 extra=1 hint=none
+partner Registratuur | R
+scene Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.
+goal Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.
+win Masz wizytę w środę o czternastej. Ząb już się boi.
+partial Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi.
+fail Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+w Hambaravi | gabinet dentystyczny (dosł. leczenie zębów)
+w tahaksin | chciałbym (tahtma)
+w broneerida | zarezerwować, umówić
+t Hambaravi Tamm, tere päevast! | Gabinet dentystyczny Tamm, dzień dobry! | Tere päevast, ma tahaksin aega broneerida. | Przywitaj się i powiedz, że chcesz umówić wizytę. | „Umówić wizytę” to aega broneerida.
+w valutab | boli (valutama)
+t Jah, muidugi. Kas teil on valu? | Tak, chętnie. Czy coś Pana boli? | Jah, mul valutab hammas. | Potwierdź, że boli cię ząb. | „Boli mnie ząb” to mul valutab hammas.
+w teisipäeval | we wtorek
+t Kas te saate tulla teisipäeval kell kümme? | Może Pan przyjść we wtorek o dziesiątej? | Ei, teisipäeval ma töötan. | Odmów, bo we wtorek pracujesz. | „We wtorek” to teisipäeval.
+w kolmapäeval | w środę
+w sobib | pasuje (sobima)
+t Aga kolmapäeval kell kaks? | A w środę o czternastej? | Jah, kolmapäev sobib mulle. | Zgódź się: środa pasuje. | „Pasuje mi” to sobib mulle.
+w Nowak | Nowak (nazwisko)
+t Hästi. Mis on teie nimi? | Dobrze. Jak brzmi Pana nazwisko? | Minu nimi on Nowak. | Podaj nazwisko: Nowak. | Przez telefon nazwisko podaje się po minu nimi on.
+t Aitäh, härra Nowak. Nii et kolmapäeval kell kaks. | Dziękuję, panie Nowak. A więc środa, czternasta. | Suur aitäh! Head aega! | Podziękuj i pożegnaj się jak przez telefon. | Head aega mówi się też przez telefon.
+e Head aega! | Do usłyszenia!
+
+@level 2 | Kino z Kertu | patience=5 typed=0.25 extra=3 hint=bank
+partner Kertu | K
+scene Dzwoni twoja koleżanka Kertu. W tle słychać muzykę i śmiech.
+goal Umów się z Kertu do kina: dzień, film, godzina i miejsce spotkania.
+win Sobota, kwadrans przed ósmą, przed kinem. Kertu już kupiła popcorn.
+partial Spotkanie umówione, choć Kertu dwa razy pytała: „Mida sa ütlesid?”
+fail Kertu się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+w Tšau | cześć, pa
+w Kertu | Kertu (imię)
+w nädalavahetusel | w weekend
+w Laupäeval | w sobotę
+t Tšau, siin Kertu! Kas sul on nädalavahetusel aega? | Cześć, tu Kertu! Masz czas w weekend? | Tšau, Kertu! Laupäeval mul on aega. | Przywitaj się i powiedz, że w sobotę masz czas. | „W sobotę” to laupäeval.
+w Super | super
+w lähme | idziemy (minema)
+w kinno | do kina (kino)
+w mõte | pomysł
+w jookseb | biegnie (jooksma)
+t Super! Kas lähme kinno? | Super! Pójdziemy do kina? | Hea mõte! Mis film jookseb? | Pochwal pomysł i zapytaj, jaki film grają. | Po estońsku film w kinie „biegnie”: jookseb.
+w krimifilm | kryminał
+w kohtume | spotkamy się (kohtuma)
+t Uus krimifilm. See algab kell kaheksa. | Nowy kryminał. Zaczyna się o ósmej. | Kus me kohtume? | Zapytaj, gdzie się spotkacie. | Kohtuma to „spotykać się”.
+w kolmveerand | trzy kwadranse (kolmveerand kaheksa – za kwadrans ósma)
+w Olgu | niech będzie
+w sobib | pasuje (sobima)
+t Kino ees, kell kolmveerand kaheksa? | Przed kinem, za kwadrans ósma? | Olgu, see sobib mulle. | Zgódź się, że to pasuje. | „Za kwadrans ósma” to kolmveerand kaheksa (veerand kaheksa to 7:15).
+w saad | możesz (saama)
+w piletid | bilety (l.poj. pilet)
+w ostan | kupię (ostma)
+w internetist | z internetu
+o Kas sa saad piletid osta? | Możesz kupić bilety? | Jah, ma ostan piletid internetist. | Ei, osta sina!; Jah, ma ostsin piletid eile. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście.
+w laupäevani | do soboty
+w Laupäevani | do soboty
+t Suurepärane! Siis laupäevani! | Świetnie! To do soboty! | Laupäevani! Tšau! | Pożegnaj się do soboty. | Tšau mówi się do znajomych.
+e Ma ootan juba! | Cieszę się!
+
+@larp praca | Rozmowa o pracę | Proua Saar | S | Parnawa. Hotel „Merevaade” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko. | Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.
+fee 0
+reward 20
+strict yes
+win Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Merevaade”.
+partial Pani Saar obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie.
+fail Pani Saar dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.
+
+@level 1 | O sobie | patience=5 typed=0 extra=1 hint=none
+partner Proua Saar | S
+scene Jasny gabinet z widokiem na góry. Pani Saar przegląda twoje CV i podnosi wzrok.
+goal Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.
+win Pani Saar coś notuje i kiwa głową z uznaniem.
+partial Pani Saar słucha uprzejmie, ale kilka razy dopytuje.
+fail Pani Saar odkłada CV na bok. Rozmowa skończona.
+w istuge | usiądźcie (istuma)
+w endast | o sobie
+w Nowak | Nowak (nazwisko)
+t Tere päevast! Palun istuge. Rääkige natuke endast. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Minu nimi on Nowak ja ma olen Poolast. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to końcówka -st: Poolast.
+w Eestis | w Estonii
+w elanud | mieszkał (elama)
+t Kui kaua te olete Eestis elanud? | Od jak dawna mieszka Pan w Niemczech? | Ma elan siin juba kaks aastat. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to juba kaks aastat.
+t Ja mis on teie amet? | A jaki ma Pan zawód? | Ma olen kokk. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się bez rodzajnika: ma olen kokk.
+w seni | dotąd
+w töötasin | pracowałem (töötama)
+w restoranis | w restauracji
+t Kus te olete seni töötanud? | Gdzie Pan dotąd pracował? | Ma töötasin viis aastat restoranis. | Powiedz, że pięć lat pracowałeś w restauracji. | „W restauracji” to restoranis.
+w tahate | chcecie (tahtma)
+w töötada | pracować
+w meeldib | podoba się (mulle meeldib – lubię)
+w teha | robić (süüa teha – gotować)
+w tuntud | znany
+t Väga hea. Miks te tahate meie juures töötada? | Bardzo dobrze. Dlaczego chce Pan u nas pracować? | Mulle meeldib süüa teha ja teie hotell on väga tuntud. | Powiedz, że lubisz gotować, a ich hotel jest bardzo znany. | „Lubię gotować” to mulle meeldib süüa teha.
+w nädalavahetustel | w weekendy
+w mitte | nie (mitte kunagi – nigdy)
+o Kas te saate töötada ka nädalavahetustel? | Czy może Pan pracować także w weekendy? | Jah, see pole probleem. | Ei, mitte kunagi!; Võib-olla. Kui palju raha ma saan? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie.
+w anname | dajemy (teada andma – dać znać)
+w reedeni | do piątku (reede)
+e Suurepärane. Me anname teada reedeni. | Wspaniale. Odezwiemy się do piątku.
+
+@level 2 | Twoje pytania | patience=5 typed=0.25 extra=3 hint=bank
+partner Proua Saar | S
+scene Pani Saar odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.
+goal Zapytaj o godziny pracy, urlop i datę rozpoczęcia.
+win Pani Saar podaje ci rękę: „Tere tulemast meeskonda!”
+partial Pani Saar mówi, że da znać. Chyba dobrze poszło.
+fail Pani Saar patrzy na zegarek: „Me anname teada.” Raczej się nie odezwie.
+w Millised | jakie
+w tööajad | godziny pracy
+t Kas teil on küsimusi? | Czy ma Pan jeszcze pytania do nas? | Jah. Millised on tööajad? | Potwierdź i zapytaj o godziny pracy. | „Godziny pracy” to tööajad.
+w Kuuest | od szóstej
+w kaheni | do drugiej
+w kahest | od drugiej
+w kümneni | do dziesiątej
+w puhkusepäeva | dni urlopu
+t Kuuest kaheni või kahest kümneni. | Od szóstej do czternastej albo od czternastej do dwudziestej drugiej. | Mitu puhkusepäeva on? | Zapytaj, ile jest dni urlopu. | „Dni urlopu” to puhkusepäevad.
+w aastas | w roku
+w alustada | zacząć (alustama)
+t Kolmkümmend päeva aastas. | Trzydzieści dni w roku. | See on hea. Millal ma saan alustada? | Pochwal i zapytaj, kiedy możesz zacząć. | Po saan stoi bezokolicznik: alustada.
+w Esimesel | pierwszego
+w märtsil | marca (esimesel märtsil – pierwszego marca)
+w meeskonnas | w zespole
+t Esimesel märtsil. Kas te olete meeskonnas töötanud? | Pierwszego marca. Czy pracował Pan już w zespole? | Jah, ma olen alati meeskonnas töötanud. | Potwierdź, że zawsze pracowałeś w zespole. | „W zespole” to meeskonnas.
+w esimesel | pierwszego
+t Mul on hea meel. Siis näeme esimesel märtsil! | Cieszę się. W takim razie widzimy się pierwszego marca! | Suur aitäh! Mul on väga hea meel. | Podziękuj i powiedz, że bardzo się cieszysz. | „Bardzo się cieszę” to mul on väga hea meel.
+w meeskonda | do zespołu
+e Tere tulemast meeskonda! | Witamy w zespole!
