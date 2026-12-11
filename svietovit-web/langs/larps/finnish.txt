@@ -1430,7 +1430,7 @@ win Turystka trafia do apteki i macha ci z daleka. Mówisz po fińsku jak miejsc
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 w puhutko | czy mówisz (puhua)
-t Anteeksi, puhutko suomea? | Przepraszam, mówi Pan po niemiecku? | Kyllä, vähän. | Potwierdź: trochę. | „Trochę” to vähän.
+t Anteeksi, puhutko suomea? | Przepraszam, mówi Pan po fińsku? | Kyllä, vähän. | Potwierdź: trochę. | „Trochę” to vähän.
 t Missä on apteekki? | Gdzie tu jest apteka? | Mene suoraan. | Powiedz jej, żeby szła prosto. | Tryb rozkazujący to sam rdzeń czasownika: mene.
 w käänny | skręć (kääntyä)
 w ensimmäiselle | w pierwszą
@@ -1697,7 +1697,7 @@ w Nowak | Nowak (nazwisko)
 t Hyvää päivää! Istu, ole hyvä. Kerro vähän itsestäsi. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Nimeni on Nowak ja olen Puolasta. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to końcówka -sta: Puolasta.
 w asunut | mieszkał (asua)
 w Suomessa | w Finlandii
-t Kuinka kauan olet asunut Suomessa? | Od jak dawna mieszka Pan w Niemczech? | Olen asunut täällä kaksi vuotta. | Powiedz, że mieszkasz tu od dwóch lat. | Czas perfekt: olen asunut.
+t Kuinka kauan olet asunut Suomessa? | Od jak dawna mieszka Pan w Finlandii? | Olen asunut täällä kaksi vuotta. | Powiedz, że mieszkasz tu od dwóch lat. | Czas perfekt: olen asunut.
 w ammattisi | twój zawód (ammatti)
 t Ja mikä sinun ammattisi on? | A jaki ma Pan zawód? | Olen kokki. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się bez rodzajnika: olen kokki.
 w ravintolassa | w restauracji

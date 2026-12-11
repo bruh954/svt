@@ -747,7 +747,7 @@ Nowe słowa: prvo = pierwszą, Zraven = obok, banke = banku (dopełniacz od bank
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po słoweńsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Oprostite, govorite slovensko? *(Przepraszam, mówi Pan po niemiecku?)* | **Da, malo.** *(Potwierdź: trochę.)* | „Trochę” to malo. |
+| 1 | Oprostite, govorite slovensko? *(Przepraszam, mówi Pan po słoweńsku?)* | **Da, malo.** *(Potwierdź: trochę.)* | „Trochę” to malo. |
 | 2 | Kje je lekarna? *(Gdzie tu jest apteka?)* | **Pojdite naravnost.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący od iti to pojdite. |
 | 3 | Naravnost? In potem? *(Prosto? A potem?)* | **Potem vzemite prvo ulico levo.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to prva, w bierniku prvo; vzemite to „proszę wziąć”. |
 | 4 | In kje točno je lekarna? *(A gdzie dokładnie jest apteka?)* | **Zraven banke.** *(Powiedz, że obok banku.)* | Po zraven stoi dopełniacz: banke. |
@@ -909,7 +909,7 @@ Nowe słowa: Sloveniji = Słowenii (miejscownik), dve = dwie, leti = lata (liczb
 *Zakończenia:* win: Pani Zupan coś notuje i kiwa głową z uznaniem. · partial: Pani Zupan słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Zupan odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Dober dan! Prosim, sedite. Povejte mi kaj o sebi. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Pišem se Nowak in sem iz Poljske.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to sem iz + dopełniacz: iz Poljske. |
-| 2 | Koliko časa že živite v Sloveniji? *(Od jak dawna mieszka Pan w Niemczech?)* | **Tukaj živim že dve leti.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Liczba podwójna: dve leti. |
+| 2 | Koliko časa že živite v Sloveniji? *(Od jak dawna mieszka Pan w Słowenii?)* | **Tukaj živim že dve leti.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Liczba podwójna: dve leti. |
 | 3 | In kaj ste po poklicu? *(A jaki ma Pan zawód?)* | **Sem kuhar.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się w mianowniku: sem kuhar. |
 | 4 | Kje ste delali do zdaj? *(Gdzie Pan dotąd pracował?)* | **Pet let sem delal v restavraciji.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Czas przeszły: sem delal; sem stoi na drugim miejscu w zdaniu. |
 | 5 | Zelo dobro. Zakaj bi radi delali pri nas? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Rad kuham in vaš hotel je zelo znan.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to rad kuham. |

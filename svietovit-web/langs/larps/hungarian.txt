@@ -1407,7 +1407,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po węgiersku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Elnézést, beszél magyarul? | Przepraszam, mówi Pan po niemiecku? | Igen, egy kicsit. | Potwierdź: trochę. | „Trochę” to egy kicsit.
+t Elnézést, beszél magyarul? | Przepraszam, mówi Pan po węgiersku? | Igen, egy kicsit. | Potwierdź: trochę. | „Trochę” to egy kicsit.
 t Hol van a gyógyszertár? | Gdzie tu jest apteka? | Menjen egyenesen. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący (ön): menjen.
 w forduljon | niech pan skręci (fordulni)
 w utcán | ulicą, na ulicy (utca)
@@ -1660,7 +1660,7 @@ t Jó napot! Foglaljon helyet. Meséljen egy kicsit magáról. | Dzień dobry! P
 w él | żyje, mieszka (élni)
 w Magyarországon | na Węgrzech
 w éve | od lat (egy éve – od roku)
-t Mióta él Magyarországon? | Od jak dawna mieszka Pan w Niemczech? | Két éve lakom itt. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to két éve.
+t Mióta él Magyarországon? | Od jak dawna mieszka Pan na Węgrzech? | Két éve lakom itt. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to két éve.
 w foglalkozása | pana zawód (foglalkozás)
 t És mi a foglalkozása? | A jaki ma Pan zawód? | Szakács vagyok. | Powiedz, że z zawodu jesteś kucharzem. | „Jestem kucharzem” to szakács vagyok.
 w eddig | dotąd

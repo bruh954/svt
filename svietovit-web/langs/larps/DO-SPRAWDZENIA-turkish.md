@@ -746,7 +746,7 @@ Nowe słowa: Affedersiniz = przepraszam, ilk = pierwszy, Bankanın = banku (dope
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po turecku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Affedersiniz, Türkçe biliyor musunuz? *(Przepraszam, mówi Pan po niemiecku?)* | **Evet, biraz.** *(Potwierdź: trochę.)* | „Trochę” to biraz. |
+| 1 | Affedersiniz, Türkçe biliyor musunuz? *(Przepraszam, mówi Pan po turecku?)* | **Evet, biraz.** *(Potwierdź: trochę.)* | „Trochę” to biraz. |
 | 2 | Eczane nerede? *(Gdzie tu jest apteka?)* | **Düz gidin.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący ma końcówkę -in: gidin. |
 | 3 | Düz mü? Sonra? *(Prosto? A potem?)* | **Sonra ilk sokaktan sola dönün.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to ilk. |
 | 4 | Eczane tam olarak nerede? *(A gdzie dokładnie jest apteka?)* | **Bankanın yanında.** *(Powiedz, że obok banku.)* | „Obok banku” to bankanın yanında. |
@@ -908,7 +908,7 @@ Nowe słowa: kendinizden = o sobie (kendi), bahseder = opowie (bahsetmek), Türk
 *Zakończenia:* win: Pani Demir coś notuje i kiwa głową z uznaniem. · partial: Pani Demir słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Demir odkłada CV na bok. Rozmowa skończona.
 
 | 1 | İyi günler! Buyurun, oturun. Biraz kendinizden bahseder misiniz? *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Adım Nowak, Polonyalıyım.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem Polakiem” to Polonyalıyım. |
-| 2 | Ne zamandır Türkiye'de yaşıyorsunuz? *(Od jak dawna mieszka Pan w Niemczech?)* | **İki yıldır burada yaşıyorum.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to iki yıldır. |
+| 2 | Ne zamandır Türkiye'de yaşıyorsunuz? *(Od jak dawna mieszka Pan w Turcji?)* | **İki yıldır burada yaşıyorum.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to iki yıldır. |
 | 3 | Mesleğiniz ne? *(A jaki ma Pan zawód?)* | **Aşçıyım.** *(Powiedz, że z zawodu jesteś kucharzem.)* | „Jestem kucharzem” to aşçıyım (końcówka -yım = „jestem”). |
 | 4 | Şimdiye kadar nerede çalıştınız? *(Gdzie Pan dotąd pracował?)* | **Beş yıl bir restoranda çalıştım.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Czas przeszły: çalıştım; „w restauracji” to restoranda. |
 | 5 | Çok güzel. Neden bizimle çalışmak istiyorsunuz? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Yemek yapmayı seviyorum ve oteliniz çok ünlü.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to yemek yapmayı seviyorum. |

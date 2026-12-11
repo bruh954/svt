@@ -1177,7 +1177,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po francusku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Pardon, vous parlez français ? | Przepraszam, mówi Pan po niemiecku? | Oui, un peu. | Potwierdź: trochę. | „Trochę” to un peu.
+t Pardon, vous parlez français ? | Przepraszam, mówi Pan po francusku? | Oui, un peu. | Potwierdź: trochę. | „Trochę” to un peu.
 t Où est la pharmacie, s'il vous plaît ? | Gdzie tu jest apteka? | Allez tout droit. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący: forma vous bez zaimka: allez.
 w Prenez | proszę wziąć (prendre; prenez soin de vous – proszę na siebie uważać)
 w première | pierwsza
@@ -1380,7 +1380,7 @@ w Asseyez-vous | proszę usiąść (s'asseoir)
 w Parlez-moi | proszę mi opowiedzieć (parler)
 w Nowak | Nowak (nazwisko)
 t Bonjour ! Asseyez-vous, je vous en prie. Parlez-moi un peu de vous. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Je m'appelle Nowak et je viens de Pologne. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Pochodzę z” to je viens de.
-t Vous habitez en France depuis combien de temps ? | Od jak dawna mieszka Pan w Niemczech? | J'habite ici depuis deux ans. | Powiedz, że mieszkasz tu od dwóch lat. | Depuis + czas teraźniejszy: j'habite ici depuis deux ans.
+t Vous habitez en France depuis combien de temps ? | Od jak dawna mieszka Pan we Francji? | J'habite ici depuis deux ans. | Powiedz, że mieszkasz tu od dwóch lat. | Depuis + czas teraźniejszy: j'habite ici depuis deux ans.
 t Et quelle est votre profession ? | A jaki ma Pan zawód? | Je suis cuisinier. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się bez rodzajnika: je suis cuisinier.
 w jusqu'à | aż do
 w présent | teraźniejszość (jusqu'à présent – dotąd)

@@ -746,7 +746,7 @@ Nowe słowa: Szuper = super, idevalósi = tutejszy, stąd, Ehhez = do tego (ehhe
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po węgiersku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Elnézést, beszél magyarul? *(Przepraszam, mówi Pan po niemiecku?)* | **Igen, egy kicsit.** *(Potwierdź: trochę.)* | „Trochę” to egy kicsit. |
+| 1 | Elnézést, beszél magyarul? *(Przepraszam, mówi Pan po węgiersku?)* | **Igen, egy kicsit.** *(Potwierdź: trochę.)* | „Trochę” to egy kicsit. |
 | 2 | Hol van a gyógyszertár? *(Gdzie tu jest apteka?)* | **Menjen egyenesen.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący (ön): menjen. |
 | 3 | Egyenesen? És aztán? *(Prosto? A potem?)* | **Aztán forduljon be az első utcán balra.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to első. |
 | 4 | És pontosan hol van a gyógyszertár? *(A gdzie dokładnie jest apteka?)* | **A bank mellett.** *(Powiedz, że obok banku.)* | „Obok” to mellett i stoi po rzeczowniku: a bank mellett. |
@@ -908,7 +908,7 @@ Nowe słowa: Meséljen = niech pan opowie (mesélni), magáról = o sobie (forma
 *Zakończenia:* win: Pani Szabó coś notuje i kiwa głową z uznaniem. · partial: Pani Szabó słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Szabó odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Jó napot! Foglaljon helyet. Meséljen egy kicsit magáról. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **A nevem Nowak, és Lengyelországból jöttem.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to …ból jöttem (dosł. „przyszedłem z”). |
-| 2 | Mióta él Magyarországon? *(Od jak dawna mieszka Pan w Niemczech?)* | **Két éve lakom itt.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to két éve. |
+| 2 | Mióta él Magyarországon? *(Od jak dawna mieszka Pan na Węgrzech?)* | **Két éve lakom itt.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to két éve. |
 | 3 | És mi a foglalkozása? *(A jaki ma Pan zawód?)* | **Szakács vagyok.** *(Powiedz, że z zawodu jesteś kucharzem.)* | „Jestem kucharzem” to szakács vagyok. |
 | 4 | Hol dolgozott eddig? *(Gdzie Pan dotąd pracował?)* | **Öt évig dolgoztam egy étteremben.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | „Przez pięć lat” to öt évig; czas przeszły: dolgoztam. |
 | 5 | Nagyon jó. Miért szeretne nálunk dolgozni? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Szeretek főzni, és a szállodájuk nagyon híres.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to szeretek főzni. |

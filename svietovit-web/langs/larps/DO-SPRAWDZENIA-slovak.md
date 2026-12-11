@@ -747,7 +747,7 @@ Nowe słowa: prvej = pierwszej, ulice = ulicy (dopełniacz od ulica), banky = ba
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po słowacku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Prepáčte, hovoríte po slovensky? *(Przepraszam, mówi Pan po niemiecku?)* | **Áno, trochu.** *(Potwierdź: trochę.)* | „Trochę” to trochu. |
+| 1 | Prepáčte, hovoríte po slovensky? *(Przepraszam, mówi Pan po słowacku?)* | **Áno, trochu.** *(Potwierdź: trochę.)* | „Trochę” to trochu. |
 | 2 | Kde je tu lekáreň? *(Gdzie tu jest apteka?)* | **Choďte rovno.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący od ísť to choďte. |
 | 3 | Rovno? A potom? *(Prosto? A potem?)* | **Potom zabočte do prvej ulice doľava.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Skręćcie” to zabočte. |
 | 4 | A kde presne je tá lekáreň? *(A gdzie dokładnie jest apteka?)* | **Vedľa banky.** *(Powiedz, że obok banku.)* | Po vedľa stoi dopełniacz: banky. |
@@ -909,7 +909,7 @@ Nowe słowa: Slovensku = Słowacji (miejscownik; na Slovensku – na Słowacji),
 *Zakończenia:* win: Pani Kováčová coś notuje i kiwa głową z uznaniem. · partial: Pani Kováčová słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Kováčová odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Dobrý deň! Posaďte sa, prosím. Povedzte mi niečo o sebe. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Volám sa Nowak a som z Poľska.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to som z + dopełniacz: z Poľska. |
-| 2 | Ako dlho už bývate na Slovensku? *(Od jak dawna mieszka Pan w Niemczech?)* | **Bývam tu už dva roky.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to bývam tu už dva roky. |
+| 2 | Ako dlho už bývate na Slovensku? *(Od jak dawna mieszka Pan na Słowacji?)* | **Bývam tu už dva roky.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to bývam tu už dva roky. |
 | 3 | A aké máte povolanie? *(A jaki ma Pan zawód?)* | **Som kuchár.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się w mianowniku: som kuchár. |
 | 4 | Kde ste doteraz pracovali? *(Gdzie Pan dotąd pracował?)* | **Päť rokov som pracoval v reštaurácii.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Czas przeszły: pracoval som; som stoi na drugim miejscu w zdaniu. |
 | 5 | Veľmi dobre. Prečo chcete pracovať u nás? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Rád varím a váš hotel je veľmi známy.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to rád varím. |

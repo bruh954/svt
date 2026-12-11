@@ -1353,7 +1353,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po słoweńsku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Oprostite, govorite slovensko? | Przepraszam, mówi Pan po niemiecku? | Da, malo. | Potwierdź: trochę. | „Trochę” to malo.
+t Oprostite, govorite slovensko? | Przepraszam, mówi Pan po słoweńsku? | Da, malo. | Potwierdź: trochę. | „Trochę” to malo.
 t Kje je lekarna? | Gdzie tu jest apteka? | Pojdite naravnost. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący od iti to pojdite.
 w prvo | pierwszą
 w ulico | ulicę (biernik od ulica)
@@ -1605,7 +1605,7 @@ t Dober dan! Prosim, sedite. Povejte mi kaj o sebi. | Dzień dobry! Proszę usi�
 w Sloveniji | Słowenii (miejscownik)
 w dve | dwie
 w leti | lata (liczba podwójna od leto)
-t Koliko časa že živite v Sloveniji? | Od jak dawna mieszka Pan w Niemczech? | Tukaj živim že dve leti. | Powiedz, że mieszkasz tu od dwóch lat. | Liczba podwójna: dve leti.
+t Koliko časa že živite v Sloveniji? | Od jak dawna mieszka Pan w Słowenii? | Tukaj živim že dve leti. | Powiedz, że mieszkasz tu od dwóch lat. | Liczba podwójna: dve leti.
 w poklicu | zawodzie (po poklicu – z zawodu)
 t In kaj ste po poklicu? | A jaki ma Pan zawód? | Sem kuhar. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się w mianowniku: sem kuhar.
 w delali | pracowali (delati)

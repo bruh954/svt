@@ -1350,7 +1350,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po islandzku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Afsakið, talar þú íslensku? | Przepraszam, mówi Pan po niemiecku? | Já, smá. | Potwierdź: trochę. | „Trochę” to smá.
+t Afsakið, talar þú íslensku? | Przepraszam, mówi Pan po islandzku? | Já, smá. | Potwierdź: trochę. | „Trochę” to smá.
 w apótekið | apteka (apótek + rodzajnik)
 t Hvar er apótekið? | Gdzie tu jest apteka? | Farðu beint áfram. | Powiedz jej, żeby szła prosto. | Tryb rozkazujący od fara to farðu.
 w beygirðu | skręcasz (beygja)
@@ -1587,7 +1587,7 @@ fail Pani Guðrún odkłada CV na bok. Rozmowa skończona.
 w Fáðu | weź (fáðu þér sæti – usiądź)
 w Nowak | Nowak (nazwisko)
 t Góðan dag! Fáðu þér sæti. Segðu mér aðeins frá þér. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Ég heiti Nowak og ég er frá Póllandi. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to ég er frá.
-t Hvað hefurðu búið lengi á Íslandi? | Od jak dawna mieszka Pan w Niemczech? | Ég hef búið hér í tvö ár. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to í tvö ár.
+t Hvað hefurðu búið lengi á Íslandi? | Od jak dawna mieszka Pan na Islandii? | Ég hef búið hér í tvö ár. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to í tvö ár.
 w gerirðu | robisz (hvað gerirðu – czym się zajmujesz)
 t Og hvað gerirðu? | A jaki ma Pan zawód? | Ég er kokkur. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się bez rodzajnika: ég er kokkur.
 w hingað | dotąd (hingað til)

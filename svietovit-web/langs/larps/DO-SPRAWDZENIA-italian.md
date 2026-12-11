@@ -746,7 +746,7 @@ Nowe słowa: italiano = po włosku; Włoch, esattamente = dokładnie, affari = s
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po włosku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Scusi, parla italiano? *(Przepraszam, mówi Pan po niemiecku?)* | **Sì, un po'.** *(Potwierdź: trochę.)* | „Trochę” to un po'. |
+| 1 | Scusi, parla italiano? *(Przepraszam, mówi Pan po włosku?)* | **Sì, un po'.** *(Potwierdź: trochę.)* | „Trochę” to un po'. |
 | 2 | Dov'è la farmacia? *(Gdzie tu jest apteka?)* | **Vada sempre dritto.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący (Lei) od andare: vada. |
 | 3 | Sempre dritto? E poi? *(Prosto? A potem?)* | **Poi prenda la prima strada a sinistra.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to prima, a prenda to „proszę wziąć”. |
 | 4 | E dov'è esattamente la farmacia? *(A gdzie dokładnie jest apteka?)* | **Accanto alla banca.** *(Powiedz, że obok banku.)* | „Obok” to accanto a; a + la daje alla. |
@@ -908,7 +908,7 @@ Nowe słowa: parli = proszę mówić (parlare, forma grzecznościowa), vive = mi
 *Zakończenia:* win: Pani Bianchi coś notuje i kiwa głową z uznaniem. · partial: Pani Bianchi słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Bianchi odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Buongiorno! Si accomodi, prego. Mi parli un po' di lei. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Mi chiamo Nowak e vengo dalla Polonia.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to vengo da; przed nazwą kraju stoi rodzajnik: dalla Polonia. |
-| 2 | Da quanto tempo vive in Italia? *(Od jak dawna mieszka Pan w Niemczech?)* | **Vivo qui da due anni.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Da + czas teraźniejszy: vivo qui da due anni. |
+| 2 | Da quanto tempo vive in Italia? *(Od jak dawna mieszka Pan we Włoszech?)* | **Vivo qui da due anni.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Da + czas teraźniejszy: vivo qui da due anni. |
 | 3 | E qual è la sua professione? *(A jaki ma Pan zawód?)* | **Sono cuoco.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: sono cuoco. |
 | 4 | Dove ha lavorato finora? *(Gdzie Pan dotąd pracował?)* | **Ho lavorato cinque anni in un ristorante.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Passato prossimo: ho lavorato; czas trwania bez przyimka: cinque anni. |
 | 5 | Molto bene. Perché vuole lavorare da noi? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Mi piace cucinare e il vostro albergo è molto famoso.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to mi piace cucinare. |

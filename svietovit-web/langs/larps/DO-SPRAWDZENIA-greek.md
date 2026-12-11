@@ -744,7 +744,7 @@ Nowe słowa: πρώτο = pierwszy, αφορά = dotyczy (δεν σας αφορ
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po grecku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Συγγνώμη, μιλάτε ελληνικά; *(Przepraszam, mówi Pan po niemiecku?)* | **Ναι, λίγο.** *(Potwierdź: trochę.)* | „Trochę” to λίγο. |
+| 1 | Συγγνώμη, μιλάτε ελληνικά; *(Przepraszam, mówi Pan po grecku?)* | **Ναι, λίγο.** *(Potwierdź: trochę.)* | „Trochę” to λίγο. |
 | 2 | Πού είναι το φαρμακείο; *(Gdzie tu jest apteka?)* | **Πηγαίνετε ευθεία.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący ma końcówkę -ετε: πηγαίνετε. |
 | 3 | Ευθεία; Και μετά; *(Prosto? A potem?)* | **Μετά πάρτε τον πρώτο δρόμο αριστερά.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to πρώτος; πάρτε to „proszę wziąć”. |
 | 4 | Και πού ακριβώς είναι το φαρμακείο; *(A gdzie dokładnie jest apteka?)* | **Δίπλα στην τράπεζα.** *(Powiedz, że obok banku.)* | „Obok” to δίπλα σε; σε + την daje στην. |
@@ -906,7 +906,7 @@ Nowe słowa: λίγα = kilka, trochę, λόγια = słowa (λίγα λόγια
 *Zakończenia:* win: Pani Nikolau coś notuje i kiwa głową z uznaniem. · partial: Pani Nikolau słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Nikolau odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Καλημέρα! Καθίστε, παρακαλώ. Πείτε μου λίγα λόγια για εσάς. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Λέγομαι Νόβακ και είμαι από την Πολωνία.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to είμαι από. |
-| 2 | Πόσο καιρό μένετε στην Ελλάδα; *(Od jak dawna mieszka Pan w Niemczech?)* | **Μένω εδώ δύο χρόνια.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to μένω εδώ δύο χρόνια. |
+| 2 | Πόσο καιρό μένετε στην Ελλάδα; *(Od jak dawna mieszka Pan w Grecji?)* | **Μένω εδώ δύο χρόνια.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to μένω εδώ δύο χρόνια. |
 | 3 | Και τι δουλειά κάνετε; *(A jaki ma Pan zawód?)* | **Είμαι μάγειρας.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: είμαι μάγειρας. |
 | 4 | Πού έχετε δουλέψει μέχρι τώρα; *(Gdzie Pan dotąd pracował?)* | **Δούλεψα πέντε χρόνια σε ένα εστιατόριο.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Zamknięty okres w przeszłości to aoryst: δούλεψα. |
 | 5 | Πολύ ωραία. Γιατί θέλετε να δουλέψετε σε εμάς; *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Μου αρέσει να μαγειρεύω και το ξενοδοχείο σας είναι πολύ γνωστό.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to μου αρέσει να μαγειρεύω. |

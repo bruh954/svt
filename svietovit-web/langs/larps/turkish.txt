@@ -1454,7 +1454,7 @@ win Turystka trafia do apteki i macha ci z daleka. Mówisz po turecku jak miejsc
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 w Affedersiniz | przepraszam
-t Affedersiniz, Türkçe biliyor musunuz? | Przepraszam, mówi Pan po niemiecku? | Evet, biraz. | Potwierdź: trochę. | „Trochę” to biraz.
+t Affedersiniz, Türkçe biliyor musunuz? | Przepraszam, mówi Pan po turecku? | Evet, biraz. | Potwierdź: trochę. | „Trochę” to biraz.
 t Eczane nerede? | Gdzie tu jest apteka? | Düz gidin. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący ma końcówkę -in: gidin.
 w ilk | pierwszy
 w sokaktan | z ulicy (sokak; ikinci sokaktan – w drugą ulicę)
@@ -1710,7 +1710,7 @@ w Türkiye'de | w Turcji
 w yaşıyorsunuz | mieszkacie (yaşamak)
 w yıldır | od lat (bir yıldır – od roku)
 w yaşıyorum | mieszkam, żyję (yaşamak)
-t Ne zamandır Türkiye'de yaşıyorsunuz? | Od jak dawna mieszka Pan w Niemczech? | İki yıldır burada yaşıyorum. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to iki yıldır.
+t Ne zamandır Türkiye'de yaşıyorsunuz? | Od jak dawna mieszka Pan w Turcji? | İki yıldır burada yaşıyorum. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to iki yıldır.
 w Mesleğiniz | wasz zawód (meslek)
 w Aşçıyım | jestem kucharzem (aşçı)
 t Mesleğiniz ne? | A jaki ma Pan zawód? | Aşçıyım. | Powiedz, że z zawodu jesteś kucharzem. | „Jestem kucharzem” to aşçıyım (końcówka -yım = „jestem”).

@@ -746,7 +746,7 @@ Nowe słowa: Vabandage = przepraszam, esimesele = w pierwszą, tänavale = w uli
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po estońsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Vabandage, kas te räägite eesti keelt? *(Przepraszam, mówi Pan po niemiecku?)* | **Jah, natuke.** *(Potwierdź: trochę.)* | „Trochę” to natuke. |
+| 1 | Vabandage, kas te räägite eesti keelt? *(Przepraszam, mówi Pan po estońsku?)* | **Jah, natuke.** *(Potwierdź: trochę.)* | „Trochę” to natuke. |
 | 2 | Kus on apteek? *(Gdzie tu jest apteka?)* | **Minge otse.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący ma końcówkę -ge: minge. |
 | 3 | Otse? Ja siis? *(Prosto? A potem?)* | **Siis keerake esimesele tänavale vasakule.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to esimene; „w ulicę” to tänavale. |
 | 4 | Ja kus täpselt see apteek on? *(A gdzie dokładnie jest apteka?)* | **Panga kõrval.** *(Powiedz, że obok banku.)* | „Obok” to kõrval, po dopełniaczu: panga kõrval. |
@@ -908,7 +908,7 @@ Nowe słowa: endast = o sobie, Eestis = w Estonii, elanud = mieszkał (elama), s
 *Zakończenia:* win: Pani Saar coś notuje i kiwa głową z uznaniem. · partial: Pani Saar słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Saar odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Tere päevast! Palun istuge. Rääkige natuke endast. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Minu nimi on Nowak ja ma olen Poolast.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to końcówka -st: Poolast. |
-| 2 | Kui kaua te olete Eestis elanud? *(Od jak dawna mieszka Pan w Niemczech?)* | **Ma elan siin juba kaks aastat.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to juba kaks aastat. |
+| 2 | Kui kaua te olete Eestis elanud? *(Od jak dawna mieszka Pan w Estonii?)* | **Ma elan siin juba kaks aastat.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to juba kaks aastat. |
 | 3 | Ja mis on teie amet? *(A jaki ma Pan zawód?)* | **Ma olen kokk.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: ma olen kokk. |
 | 4 | Kus te olete seni töötanud? *(Gdzie Pan dotąd pracował?)* | **Ma töötasin viis aastat restoranis.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | „W restauracji” to restoranis. |
 | 5 | Väga hea. Miks te tahate meie juures töötada? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Mulle meeldib süüa teha ja teie hotell on väga tuntud.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to mulle meeldib süüa teha. |

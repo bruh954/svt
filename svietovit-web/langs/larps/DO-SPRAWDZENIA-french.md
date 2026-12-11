@@ -746,7 +746,7 @@ Nowe słowa: première = pierwsza, Super = super, chemin = droga (le chemin)
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po francusku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Pardon, vous parlez français ? *(Przepraszam, mówi Pan po niemiecku?)* | **Oui, un peu.** *(Potwierdź: trochę.)* | „Trochę” to un peu. |
+| 1 | Pardon, vous parlez français ? *(Przepraszam, mówi Pan po francusku?)* | **Oui, un peu.** *(Potwierdź: trochę.)* | „Trochę” to un peu. |
 | 2 | Où est la pharmacie, s'il vous plaît ? *(Gdzie tu jest apteka?)* | **Allez tout droit.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący: forma vous bez zaimka: allez. |
 | 3 | Tout droit ? Et après ? *(Prosto? A potem?)* | **Après, prenez la première rue à gauche.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to première, a prenez to „proszę wziąć”. |
 | 4 | Et où est la pharmacie exactement ? *(A gdzie dokładnie jest apteka?)* | **À côté de la banque.** *(Powiedz, że obok banku.)* | „Obok” to à côté de. |
@@ -908,7 +908,7 @@ Nowe słowa: Parlez-moi = proszę mi opowiedzieć (parler), présent = teraźnie
 *Zakończenia:* win: Pani Dubois coś notuje i kiwa głową z uznaniem. · partial: Pani Dubois słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Dubois odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Bonjour ! Asseyez-vous, je vous en prie. Parlez-moi un peu de vous. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Je m'appelle Nowak et je viens de Pologne.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to je viens de. |
-| 2 | Vous habitez en France depuis combien de temps ? *(Od jak dawna mieszka Pan w Niemczech?)* | **J'habite ici depuis deux ans.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Depuis + czas teraźniejszy: j'habite ici depuis deux ans. |
+| 2 | Vous habitez en France depuis combien de temps ? *(Od jak dawna mieszka Pan we Francji?)* | **J'habite ici depuis deux ans.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Depuis + czas teraźniejszy: j'habite ici depuis deux ans. |
 | 3 | Et quelle est votre profession ? *(A jaki ma Pan zawód?)* | **Je suis cuisinier.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: je suis cuisinier. |
 | 4 | Où avez-vous travaillé jusqu'à présent ? *(Gdzie Pan dotąd pracował?)* | **J'ai travaillé cinq ans dans un restaurant.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Passé composé: j'ai travaillé; czas trwania bez przyimka: cinq ans. |
 | 5 | Très bien. Pourquoi voulez-vous travailler chez nous ? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **J'aime cuisiner et votre hôtel est très connu.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to j'aime cuisiner. |

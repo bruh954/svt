@@ -1258,7 +1258,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po serbsku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Izvinite, govorite li srpski? | Przepraszam, mówi Pan po niemiecku? | Da, malo. | Potwierdź: trochę. | „Trochę” to malo.
+t Izvinite, govorite li srpski? | Przepraszam, mówi Pan po serbsku? | Da, malo. | Potwierdź: trochę. | „Trochę” to malo.
 t Gde je apoteka? | Gdzie tu jest apteka? | Idite pravo. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący od ići to idite.
 w skrenite | skręćcie (skrenuti)
 w prvu | pierwszą
@@ -1499,7 +1499,7 @@ w Nowak | Nowak (nazwisko)
 t Dobar dan! Izvolite, sedite. Recite mi nešto o sebi. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Prezivam se Nowak i ja sam iz Poljske. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to ja sam iz + dopełniacz: iz Poljske.
 w Srbiji | Serbii (miejscownik)
 w godine | lata (dve godine)
-t Koliko dugo već živite u Srbiji? | Od jak dawna mieszka Pan w Niemczech? | Živim ovde već dve godine. | Powiedz, że mieszkasz tu od dwóch lat. | „Mieszkam tu od dwóch lat” to živim ovde već dve godine.
+t Koliko dugo već živite u Srbiji? | Od jak dawna mieszka Pan w Serbii? | Živim ovde već dve godine. | Powiedz, że mieszkasz tu od dwóch lat. | „Mieszkam tu od dwóch lat” to živim ovde već dve godine.
 w po | pół (dve i po – dwa i pół); po
 w zanimanju | zawodzie (po zanimanju – z zawodu)
 t A šta ste po zanimanju? | A jaki ma Pan zawód? | Ja sam kuvar. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się w mianowniku: ja sam kuvar.

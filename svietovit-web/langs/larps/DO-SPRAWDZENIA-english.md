@@ -746,7 +746,7 @@ Nowe słowa: chemist's = apteka (brytyjskie), I'm = jestem (I am), I've = mam, (
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po angielsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Excuse me, do you speak English? *(Przepraszam, mówi Pan po niemiecku?)* | **Yes, a little.** *(Potwierdź: trochę.)* | „Trochę” to a little. |
+| 1 | Excuse me, do you speak English? *(Przepraszam, mówi Pan po angielsku?)* | **Yes, a little.** *(Potwierdź: trochę.)* | „Trochę” to a little. |
 | 2 | Where is the chemist's? *(Gdzie tu jest apteka?)* | **Go straight on.** *(Powiedz jej, żeby szła prosto.)* | Tryb rozkazujący to sam czasownik: go. |
 | 3 | Straight on? And then? *(Prosto? A potem?)* | **Then take the first street on the left.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to first. |
 | 4 | And where exactly is the chemist's? *(A gdzie dokładnie jest apteka?)* | **Next to the bank.** *(Powiedz, że obok banku.)* | „Obok” to next to. |
@@ -908,7 +908,7 @@ Nowe słowa: Britain = Wielka Brytania, cooking = gotowanie (cook – gotować),
 *Zakończenia:* win: Pani Brown coś notuje i kiwa głową z uznaniem. · partial: Pani Brown słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Brown odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Good morning! Please take a seat. Tell me a little about yourself. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **My name is Nowak and I'm from Poland.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to I'm from. |
-| 2 | How long have you lived in Britain? *(Od jak dawna mieszka Pan w Niemczech?)* | **I've lived here for two years.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Present perfect z for: I've lived here for two years. |
+| 2 | How long have you lived in Britain? *(Od jak dawna mieszka Pan w Wielkiej Brytanii?)* | **I've lived here for two years.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Present perfect z for: I've lived here for two years. |
 | 3 | And what do you do? *(A jaki ma Pan zawód?)* | **I'm a cook.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się z rodzajnikiem a: I'm a cook. |
 | 4 | Where have you worked so far? *(Gdzie Pan dotąd pracował?)* | **I worked in a restaurant for five years.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Zamknięty okres w przeszłości to czas past simple: I worked. |
 | 5 | Very good. Why do you want to work for us? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **I like cooking and your hotel is very famous.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to I like cooking. |

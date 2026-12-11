@@ -747,7 +747,7 @@ Nowe słowa: banky = banku (dopełniacz od banka), Super = super, odsud = stąd,
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po czesku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Promiňte, mluvíte česky? *(Przepraszam, mówi Pan po niemiecku?)* | **Ano, trochu.** *(Potwierdź: trochę.)* | „Trochę” to trochu. |
+| 1 | Promiňte, mluvíte česky? *(Przepraszam, mówi Pan po czesku?)* | **Ano, trochu.** *(Potwierdź: trochę.)* | „Trochę” to trochu. |
 | 2 | Kde je tady lékárna? *(Gdzie tu jest apteka?)* | **Jděte rovně.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący od jít to jděte. |
 | 3 | Rovně? A pak? *(Prosto? A potem?)* | **Pak zahněte do první ulice doleva.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Skręćcie” to zahněte. |
 | 4 | A kde přesně je ta lékárna? *(A gdzie dokładnie jest apteka?)* | **Vedle banky.** *(Powiedz, że obok banku.)* | Po vedle stoi dopełniacz: banky. |
@@ -909,7 +909,7 @@ Nowe słowa: Česku = Czechach (miejscownik od Česko), roky = lata (dva roky), 
 *Zakończenia:* win: Pani Dvořáková coś notuje i kiwa głową z uznaniem. · partial: Pani Dvořáková słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Dvořáková odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Dobrý den! Posaďte se, prosím. Řekněte mi něco o sobě. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Jmenuji se Nowak a jsem z Polska.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to jsem z + dopełniacz: z Polska. |
-| 2 | Jak dlouho už bydlíte v Česku? *(Od jak dawna mieszka Pan w Niemczech?)* | **Bydlím tady už dva roky.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to bydlím tady už dva roky. |
+| 2 | Jak dlouho už bydlíte v Česku? *(Od jak dawna mieszka Pan w Czechach?)* | **Bydlím tady už dva roky.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to bydlím tady už dva roky. |
 | 3 | A jaké máte povolání? *(A jaki ma Pan zawód?)* | **Jsem kuchař.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się w mianowniku: jsem kuchař. |
 | 4 | Kde jste zatím pracoval? *(Gdzie Pan dotąd pracował?)* | **Pět let jsem pracoval v restauraci.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Czas przeszły: pracoval jsem; jsem stoi na drugim miejscu w zdaniu. |
 | 5 | Velmi dobře. Proč chcete pracovat u nás? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Rád vařím a váš hotel je velmi známý.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to rád vařím. |

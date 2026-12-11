@@ -1381,7 +1381,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po czesku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Promiňte, mluvíte česky? | Przepraszam, mówi Pan po niemiecku? | Ano, trochu. | Potwierdź: trochę. | „Trochę” to trochu.
+t Promiňte, mluvíte česky? | Przepraszam, mówi Pan po czesku? | Ano, trochu. | Potwierdź: trochę. | „Trochę” to trochu.
 t Kde je tady lékárna? | Gdzie tu jest apteka? | Jděte rovně. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący od jít to jděte.
 w zahněte | skręćcie (zahnout)
 w doleva | w lewo
@@ -1618,7 +1618,7 @@ w Nowak | Nowak (nazwisko)
 t Dobrý den! Posaďte se, prosím. Řekněte mi něco o sobě. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Jmenuji se Nowak a jsem z Polska. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to jsem z + dopełniacz: z Polska.
 w Česku | Czechach (miejscownik od Česko)
 w roky | lata (dva roky)
-t Jak dlouho už bydlíte v Česku? | Od jak dawna mieszka Pan w Niemczech? | Bydlím tady už dva roky. | Powiedz, że mieszkasz tu od dwóch lat. | „Mieszkam tu od dwóch lat” to bydlím tady už dva roky.
+t Jak dlouho už bydlíte v Česku? | Od jak dawna mieszka Pan w Czechach? | Bydlím tady už dva roky. | Powiedz, że mieszkasz tu od dwóch lat. | „Mieszkam tu od dwóch lat” to bydlím tady už dva roky.
 t A jaké máte povolání? | A jaki ma Pan zawód? | Jsem kuchař. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się w mianowniku: jsem kuchař.
 w pracoval | pracował (pracovat)
 w restauraci | restauracji (miejscownik od restaurace)

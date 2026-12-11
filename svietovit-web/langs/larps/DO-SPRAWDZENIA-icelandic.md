@@ -746,7 +746,7 @@ Nowe słowa: apótekið = apteka (apótek + rodzajnik), fyrstu = pierwszą, nák
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po islandzku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Afsakið, talar þú íslensku? *(Przepraszam, mówi Pan po niemiecku?)* | **Já, smá.** *(Potwierdź: trochę.)* | „Trochę” to smá. |
+| 1 | Afsakið, talar þú íslensku? *(Przepraszam, mówi Pan po islandzku?)* | **Já, smá.** *(Potwierdź: trochę.)* | „Trochę” to smá. |
 | 2 | Hvar er apótekið? *(Gdzie tu jest apteka?)* | **Farðu beint áfram.** *(Powiedz jej, żeby szła prosto.)* | Tryb rozkazujący od fara to farðu. |
 | 3 | Beint áfram? Og svo? *(Prosto? A potem?)* | **Svo beygirðu inn fyrstu götu til vinstri.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to fyrsta, w bierniku fyrstu. |
 | 4 | Og hvar nákvæmlega er apótekið? *(A gdzie dokładnie jest apteka?)* | **Við hliðina á bankanum.** *(Powiedz, że obok banku.)* | „Obok banku” to við hliðina á bankanum. |
@@ -908,7 +908,7 @@ Nowe słowa: gerirðu = robisz (hvað gerirðu – czym się zajmujesz), hingað
 *Zakończenia:* win: Pani Guðrún coś notuje i kiwa głową z uznaniem. · partial: Pani Guðrún słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Guðrún odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Góðan dag! Fáðu þér sæti. Segðu mér aðeins frá þér. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Ég heiti Nowak og ég er frá Póllandi.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to ég er frá. |
-| 2 | Hvað hefurðu búið lengi á Íslandi? *(Od jak dawna mieszka Pan w Niemczech?)* | **Ég hef búið hér í tvö ár.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to í tvö ár. |
+| 2 | Hvað hefurðu búið lengi á Íslandi? *(Od jak dawna mieszka Pan na Islandii?)* | **Ég hef búið hér í tvö ár.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to í tvö ár. |
 | 3 | Og hvað gerirðu? *(A jaki ma Pan zawód?)* | **Ég er kokkur.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: ég er kokkur. |
 | 4 | Hvar hefurðu unnið hingað til? *(Gdzie Pan dotąd pracował?)* | **Ég vann í fimm ár á veitingastað.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | „W restauracji” to á veitingastað. |
 | 5 | Mjög gott. Af hverju viltu vinna hjá okkur? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Mér finnst gaman að elda og hótelið ykkar er mjög þekkt.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to mér finnst gaman að elda. |

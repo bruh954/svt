@@ -1367,7 +1367,7 @@ win Turystka trafia do apteki i macha ci z daleka. Mówisz po estońsku jak miej
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 w Vabandage | przepraszam
-t Vabandage, kas te räägite eesti keelt? | Przepraszam, mówi Pan po niemiecku? | Jah, natuke. | Potwierdź: trochę. | „Trochę” to natuke.
+t Vabandage, kas te räägite eesti keelt? | Przepraszam, mówi Pan po estońsku? | Jah, natuke. | Potwierdź: trochę. | „Trochę” to natuke.
 t Kus on apteek? | Gdzie tu jest apteka? | Minge otse. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący ma końcówkę -ge: minge.
 w keerake | skręćcie (keerama)
 w esimesele | w pierwszą
@@ -1606,7 +1606,7 @@ w Nowak | Nowak (nazwisko)
 t Tere päevast! Palun istuge. Rääkige natuke endast. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Minu nimi on Nowak ja ma olen Poolast. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to końcówka -st: Poolast.
 w Eestis | w Estonii
 w elanud | mieszkał (elama)
-t Kui kaua te olete Eestis elanud? | Od jak dawna mieszka Pan w Niemczech? | Ma elan siin juba kaks aastat. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to juba kaks aastat.
+t Kui kaua te olete Eestis elanud? | Od jak dawna mieszka Pan w Estonii? | Ma elan siin juba kaks aastat. | Powiedz, że mieszkasz tu od dwóch lat. | „Od dwóch lat” to juba kaks aastat.
 t Ja mis on teie amet? | A jaki ma Pan zawód? | Ma olen kokk. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się bez rodzajnika: ma olen kokk.
 w seni | dotąd
 w töötasin | pracowałem (töötama)

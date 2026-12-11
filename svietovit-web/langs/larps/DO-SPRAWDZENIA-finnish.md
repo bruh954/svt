@@ -746,7 +746,7 @@ Nowe słowa: puhutko = czy mówisz (puhua), ensimmäiselle = w pierwszą, kadull
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po fińsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Anteeksi, puhutko suomea? *(Przepraszam, mówi Pan po niemiecku?)* | **Kyllä, vähän.** *(Potwierdź: trochę.)* | „Trochę” to vähän. |
+| 1 | Anteeksi, puhutko suomea? *(Przepraszam, mówi Pan po fińsku?)* | **Kyllä, vähän.** *(Potwierdź: trochę.)* | „Trochę” to vähän. |
 | 2 | Missä on apteekki? *(Gdzie tu jest apteka?)* | **Mene suoraan.** *(Powiedz jej, żeby szła prosto.)* | Tryb rozkazujący to sam rdzeń czasownika: mene. |
 | 3 | Suoraan? Ja sitten? *(Prosto? A potem?)* | **Sitten käänny ensimmäiselle kadulle vasemmalle.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to ensimmäinen; „w ulicę” to kadulle. |
 | 4 | Ja missä apteekki on tarkalleen? *(A gdzie dokładnie jest apteka?)* | **Pankin vieressä.** *(Powiedz, że obok banku.)* | „Obok” to vieressä, po dopełniaczu: pankin vieressä. |
@@ -908,7 +908,7 @@ Nowe słowa: itsestäsi = o sobie, Suomessa = w Finlandii, ammattisi = twój zaw
 *Zakończenia:* win: Pani Korhonen coś notuje i kiwa głową z uznaniem. · partial: Pani Korhonen słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Korhonen odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Hyvää päivää! Istu, ole hyvä. Kerro vähän itsestäsi. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Nimeni on Nowak ja olen Puolasta.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to końcówka -sta: Puolasta. |
-| 2 | Kuinka kauan olet asunut Suomessa? *(Od jak dawna mieszka Pan w Niemczech?)* | **Olen asunut täällä kaksi vuotta.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Czas perfekt: olen asunut. |
+| 2 | Kuinka kauan olet asunut Suomessa? *(Od jak dawna mieszka Pan w Finlandii?)* | **Olen asunut täällä kaksi vuotta.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Czas perfekt: olen asunut. |
 | 3 | Ja mikä sinun ammattisi on? *(A jaki ma Pan zawód?)* | **Olen kokki.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: olen kokki. |
 | 4 | Missä olet työskennellyt tähän asti? *(Gdzie Pan dotąd pracował?)* | **Olen työskennellyt viisi vuotta ravintolassa.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | „W restauracji” to ravintolassa. |
 | 5 | Oikein hyvä. Miksi haluat töihin meille? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Tykkään kokata ja teidän hotellinne on tosi tunnettu.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to tykkään kokata. |

@@ -747,7 +747,7 @@ Nowe słowa: prvu = pierwszą, banke = banku (dopełniacz od banka), Super = sup
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po serbsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Izvinite, govorite li srpski? *(Przepraszam, mówi Pan po niemiecku?)* | **Da, malo.** *(Potwierdź: trochę.)* | „Trochę” to malo. |
+| 1 | Izvinite, govorite li srpski? *(Przepraszam, mówi Pan po serbsku?)* | **Da, malo.** *(Potwierdź: trochę.)* | „Trochę” to malo. |
 | 2 | Gde je apoteka? *(Gdzie tu jest apteka?)* | **Idite pravo.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący od ići to idite. |
 | 3 | Pravo? A onda? *(Prosto? A potem?)* | **Onda skrenite u prvu ulicu levo.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Skręćcie” to skrenite; u + biernik: u prvu ulicu. |
 | 4 | A gde je tačno apoteka? *(A gdzie dokładnie jest apteka?)* | **Pored banke.** *(Powiedz, że obok banku.)* | Po pored stoi dopełniacz: banke. |
@@ -909,7 +909,7 @@ Nowe słowa: Srbiji = Serbii (miejscownik), godine = lata (dve godine), zanimanj
 *Zakończenia:* win: Pani Jovanović coś notuje i kiwa głową z uznaniem. · partial: Pani Jovanović słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Jovanović odkłada CV na bok. Rozmowa skończona.
 
 | 1 | Dobar dan! Izvolite, sedite. Recite mi nešto o sebi. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Prezivam se Nowak i ja sam iz Poljske.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to ja sam iz + dopełniacz: iz Poljske. |
-| 2 | Koliko dugo već živite u Srbiji? *(Od jak dawna mieszka Pan w Niemczech?)* | **Živim ovde već dve godine.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to živim ovde već dve godine. |
+| 2 | Koliko dugo već živite u Srbiji? *(Od jak dawna mieszka Pan w Serbii?)* | **Živim ovde već dve godine.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Mieszkam tu od dwóch lat” to živim ovde već dve godine. |
 | 3 | A šta ste po zanimanju? *(A jaki ma Pan zawód?)* | **Ja sam kuvar.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się w mianowniku: ja sam kuvar. |
 | 4 | Gde ste radili do sada? *(Gdzie Pan dotąd pracował?)* | **Radio sam pet godina u restoranu.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Czas przeszły: radio sam; sam stoi na drugim miejscu w zdaniu. |
 | 5 | Vrlo dobro. Zašto želite da radite kod nas? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Volim da kuvam i vaš hotel je veoma poznat.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to volim da kuvam. |

@@ -955,7 +955,7 @@ Nowe słowa: Пря́мо = prosto, пе́рвую = pierwszą, Ря́дом = o
 *Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
 *Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po rosyjsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
 
-| 1 | Извини́те, вы говори́те по-ру́сски? *(Przepraszam, mówi Pan po niemiecku?)* | **Да, немно́го.** *(Potwierdź: trochę.)* | „Trochę” to немного. |
+| 1 | Извини́те, вы говори́те по-ру́сски? *(Przepraszam, mówi Pan po rosyjsku?)* | **Да, немно́го.** *(Potwierdź: trochę.)* | „Trochę” to немного. |
 | 2 | Где здесь апте́ка? *(Gdzie tu jest apteka?)* | **Иди́те пря́мо.** *(Powiedz jej, żeby szła prosto.)* | Grzeczny tryb rozkazujący ma końcówkę -те: идите. |
 | 3 | Пря́мо? А пото́м? *(Prosto? A potem?)* | **Пото́м поверни́те нале́во на пе́рвую у́лицу.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to первая; на + biernik: на первую улицу. |
 | 4 | А где и́менно апте́ка? *(A gdzie dokładnie jest apteka?)* | **Ря́дом с ба́нком.** *(Powiedz, że obok banku.)* | „Obok” to рядом с + narzędnik: с банком. |
@@ -1117,7 +1117,7 @@ Nowe słowa: Расскажи́те = opowiedzcie (рассказа́ть), го
 *Zakończenia:* win: Pani Pietrowa coś notuje i kiwa głową z uznaniem. · partial: Pani Pietrowa słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Pietrowa odkłada CV na bok. Rozmowa skończona.
 
 | 1 | До́брый день! Сади́тесь, пожа́луйста. Расскажи́те немно́го о себе́. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Меня́ зову́т Нова́к, я из По́льши.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to я из + dopełniacz: из Польши. |
-| 2 | Как давно́ вы живёте в Росси́и? *(Od jak dawna mieszka Pan w Niemczech?)* | **Я живу́ здесь уже́ два го́да.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Po два dopełniacz l.poj.: года. |
+| 2 | Как давно́ вы живёте в Росси́и? *(Od jak dawna mieszka Pan w Rosji?)* | **Я живу́ здесь уже́ два го́да.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Po два dopełniacz l.poj.: года. |
 | 3 | А кто вы по профе́ссии? *(A jaki ma Pan zawód?)* | **Я по́вар.** *(Powiedz, że z zawodu jesteś kucharzem.)* | W czasie teraźniejszym nie ma „jestem”: я повар. |
 | 4 | Где вы рабо́тали ра́ньше? *(Gdzie Pan dotąd pracował?)* | **Я пять лет рабо́тал в рестора́не.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | Po пять dopełniacz l.mn.: пять лет. |
 | 5 | Хорошо́. Почему́ вы хоти́те рабо́тать у нас? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Я люблю́ гото́вить, и ваш оте́ль о́чень изве́стный.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to я люблю готовить. |

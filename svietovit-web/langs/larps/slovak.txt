@@ -1376,7 +1376,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po słowacku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Prepáčte, hovoríte po slovensky? | Przepraszam, mówi Pan po niemiecku? | Áno, trochu. | Potwierdź: trochę. | „Trochę” to trochu.
+t Prepáčte, hovoríte po slovensky? | Przepraszam, mówi Pan po słowacku? | Áno, trochu. | Potwierdź: trochę. | „Trochę” to trochu.
 t Kde je tu lekáreň? | Gdzie tu jest apteka? | Choďte rovno. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący od ísť to choďte.
 w zabočte | skręćcie (zabočiť)
 w prvej | pierwszej
@@ -1618,7 +1618,7 @@ w Nowak | Nowak (nazwisko)
 t Dobrý deň! Posaďte sa, prosím. Povedzte mi niečo o sebe. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Volám sa Nowak a som z Poľska. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to som z + dopełniacz: z Poľska.
 w Slovensku | Słowacji (miejscownik; na Slovensku – na Słowacji)
 w roky | lata (dva roky)
-t Ako dlho už bývate na Slovensku? | Od jak dawna mieszka Pan w Niemczech? | Bývam tu už dva roky. | Powiedz, że mieszkasz tu od dwóch lat. | „Mieszkam tu od dwóch lat” to bývam tu už dva roky.
+t Ako dlho už bývate na Slovensku? | Od jak dawna mieszka Pan na Słowacji? | Bývam tu už dva roky. | Powiedz, że mieszkasz tu od dwóch lat. | „Mieszkam tu od dwóch lat” to bývam tu už dva roky.
 t A aké máte povolanie? | A jaki ma Pan zawód? | Som kuchár. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się w mianowniku: som kuchár.
 w doteraz | dotąd
 w pracovali | pracowaliście (pracovať)

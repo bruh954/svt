@@ -826,7 +826,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po angielsku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Excuse me, do you speak English? | Przepraszam, mówi Pan po niemiecku? | Yes, a little. | Potwierdź: trochę. | „Trochę” to a little.
+t Excuse me, do you speak English? | Przepraszam, mówi Pan po angielsku? | Yes, a little. | Potwierdź: trochę. | „Trochę” to a little.
 w chemist's | apteka (brytyjskie)
 t Where is the chemist's? | Gdzie tu jest apteka? | Go straight on. | Powiedz jej, żeby szła prosto. | Tryb rozkazujący to sam czasownik: go.
 t Straight on? And then? | Prosto? A potem? | Then take the first street on the left. | Powiedz, żeby skręciła w pierwszą ulicę w lewo. | „Pierwsza” to first.
@@ -1015,7 +1015,7 @@ w I'm | jestem (I am)
 t Good morning! Please take a seat. Tell me a little about yourself. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | My name is Nowak and I'm from Poland. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Pochodzę z” to I'm from.
 w Britain | Wielka Brytania
 w I've | mam, (czas present perfect: I have)
-t How long have you lived in Britain? | Od jak dawna mieszka Pan w Niemczech? | I've lived here for two years. | Powiedz, że mieszkasz tu od dwóch lat. | Present perfect z for: I've lived here for two years.
+t How long have you lived in Britain? | Od jak dawna mieszka Pan w Wielkiej Brytanii? | I've lived here for two years. | Powiedz, że mieszkasz tu od dwóch lat. | Present perfect z for: I've lived here for two years.
 t And what do you do? | A jaki ma Pan zawód? | I'm a cook. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się z rodzajnikiem a: I'm a cook.
 t Where have you worked so far? | Gdzie Pan dotąd pracował? | I worked in a restaurant for five years. | Powiedz, że pięć lat pracowałeś w restauracji. | Zamknięty okres w przeszłości to czas past simple: I worked.
 w cooking | gotowanie (cook – gotować)

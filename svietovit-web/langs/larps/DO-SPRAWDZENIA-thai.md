@@ -615,6 +615,321 @@ Nowe słowa: (brak)
 | 9 | คุณ มี อะไร บางอย่าง ไหม *(Czy ma Pan coś do oclenia?)* | **ไม่ ครับ ผม ไม่ มี อะไร** *(Powiedz, że nie masz nic do oclenia.)* | ไม่ มี อะไร znaczy „nic nie mam”. |
 | 10 | สนุก กับ งานแต่งงาน ค่ะ *(Dobrej zabawy na weselu!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Chiang Mai, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** เภสัชกร  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: ตั้งแต่ = od (o czasie), ด้วย = też; (płacić) czymś, งั้น = w takim razie, แนะนำ = polecać, ละ = na (każdy): วัน ละ – dziennie, ทอน = wydać resztę, ขอให้ = życzę, oby, หาย = wyzdrowieć; zniknąć, นะ = partykuła łagodząca („co?”, „dobrze?”)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | สวัสดี ค่ะ ให้ ช่วย อะไร คะ *(Dzień dobry! W czym mogę Panu pomóc?)* | **สวัสดี ครับ ผม ปวดหัว ครับ** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Boli mnie głowa” to ปวดหัว: ปวด „boleć” + หัว „głowa”. |
+| 2 | ปวดหัว ตั้งแต่ เมื่อไร คะ *(Od kiedy boli Pana głowa?)* | **ตั้งแต่ เมื่อวาน ครับ** *(Powiedz, że od wczoraj.)* | „Od wczoraj” to ตั้งแต่ เมื่อวาน. |
+| 3 | มี ไข้ ด้วย ไหม คะ *(Czy ma Pan też gorączkę?)* | **ไม่ มี ไข้ ครับ** *(Zaprzecz, że masz gorączkę.)* | Na pytanie มี … ไหม odpowiada się มี albo ไม่ มี. |
+| 4 | งั้น แนะนำ ยา นี้ ค่ะ *(W takim razie polecam te tabletki.)* | **ต้อง กิน ยา วัน ละ กี่ ครั้ง ครับ** *(Zapytaj, jak często masz brać tabletki.)* | Tabletki po tajsku się „je”: กิน ยา; „ile razy dziennie” to วัน ละ กี่ ครั้ง. |
+| 5 | วัน ละ สาม ครั้ง หลัง อาหาร ค่ะ *(Trzy razy dziennie, po jedzeniu.)* | **ขอบคุณ ครับ ราคา เท่าไร ครับ** *(Podziękuj i zapytaj o cenę.)* | „Ile kosztuje?” to ราคา เท่าไร. |
+| 6 | หนึ่ง ร้อย ห้าสิบ บาท ค่ะ *(To będzie sto pięćdziesiąt batów.)* | **นี่ ครับ สอง ร้อย บาท** *(Podaj dwieście batów.)* | นี่ ครับ to „proszę, oto”. |
+| 7 | ทอน ห้าสิบ บาท ค่ะ ขอให้ หาย เร็ว นะ คะ *(Pięćdziesiąt batów reszty. Szybkiego powrotu do zdrowia!)* | **ขอบคุณ มาก ครับ ลาก่อน ครับ** *(Podziękuj i pożegnaj się.)* | ขอให้ หาย เร็ว to „szybkiego powrotu do zdrowia”; ลาก่อน to „do widzenia”. |
+| 8 | สวัสดี ค่ะ *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: เจ็บคอ = ból gardła, หวัด = przeziębienie, สูบบุหรี่ = palić papierosy, พัก = odpoczywać, zatrzymać się, ใบรับรองแพทย์ = zwolnienie lekarskie, คุณหมอ = pani doktor, panie doktorze, บาย = pa (do znajomych), ในที่สุด = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | สวัสดี ค่ะ เชิญ นั่ง ค่ะ เป็น อะไร คะ *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **ผม เจ็บคอ ครับ** *(Powiedz, że boli cię gardło.)* | „Boli mnie gardło” to เจ็บคอ; เป็น อะไร to lekarskie „co dolega?”. |
+| 2 | ไอ ด้วย ไหม คะ *(Czy ma Pan też kaszel?)* | **ครับ ผม ไอ และ มี น้ำมูก ครับ** *(Potwierdź i dodaj, że masz katar.)* | „Kaszlę” to ไอ, „mam katar” to มี น้ำมูก. |
+| 3 | ป่วย มา กี่ วัน แล้ว คะ *(Od kiedy jest Pan chory?)* | **สาม วัน แล้ว ครับ** *(Powiedz, że od trzech dni.)* | „Od trzech dni” to สาม วัน แล้ว. |
+| 4 | คุณ เป็น หวัด ค่ะ สูบบุหรี่ ไหม คะ *(Ma Pan przeziębienie. Czy Pan pali?)* | **ไม่ ครับ ผม ไม่ สูบบุหรี่** *(Zaprzecz, że palisz.)* | Przeczenie ไม่ stoi przed czasownikiem. |
+| 5 | ดี ค่ะ ดื่ม ชา มาก และ พัก ที่ บ้าน นะ คะ *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **ผม ต้อง มี ใบรับรองแพทย์ ไหม ครับ** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to ใบรับรองแพทย์ (dosł. „zaświadczenie lekarza”). |
+| 6 | ค่ะ นี่ ใบรับรองแพทย์ สาม วัน ค่ะ *(Tak, oto Pana zwolnienie na trzy dni.)* | **ขอบคุณ มาก ครับ คุณหมอ** (dobra); złe: ขอบคุณ บาย; ในที่สุด | บาย mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | ขอให้ หาย เร็ว นะ คะ *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Bangkoku. Wszędzie pachnie mango i trawą cytrynową, a ty masz w kieszeni kilkaset batów.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** แม่ค้า  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: สด = świeży, กิโล = kilogram, ได้ = móc; dostać; może być, อีก = jeszcze, แค่นี้ = to wszystko, เป็นไร = (ไม่ เป็นไร – nic nie szkodzi), เช่นกัน = nawzajem, również
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | สวัสดี ค่ะ แอปเปิล สด มะเขือเทศ สด ค่ะ รับ อะไร ดี คะ *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **สวัสดี ครับ แอปเปิล ราคา เท่าไร ครับ** *(Przywitaj się i zapytaj o cenę jabłek.)* | Najpierw rzecz, potem ราคา เท่าไร. |
+| 2 | กิโล ละ ห้าสิบ บาท ค่ะ *(Kilogram kosztuje pięćdziesiąt batów.)* | **ขอ แอปเปิล สอง กิโล ครับ** *(Weź dwa kilogramy jabłek.)* | Liczebnik stoi po rzeczowniku: แอปเปิล สอง กิโล. |
+| 3 | ได้ ค่ะ รับ อะไร อีก ไหม คะ *(Chętnie. Coś jeszcze?)* | **ขอ มะเขือเทศ ครึ่ง กิโล ด้วย ครับ** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół kilo” to ครึ่ง กิโล; ด้วย to „też”. |
+| 4 | วันนี้ มะเขือเทศ ดี มาก ค่ะ รับ มันฝรั่ง ด้วย ไหม คะ *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **ไม่ ครับ ขอบคุณ แค่นี้ ครับ** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to แค่นี้. |
+| 5 | ทั้งหมด หนึ่ง ร้อย สี่สิบ บาท ค่ะ *(To będzie sto czterdzieści batów.)* | **จ่าย ด้วย บัตร ได้ ไหม ครับ** *(Zapytaj, czy możesz zapłacić kartą.)* | „Czy mogę…?” to … ได้ ไหม na końcu zdania. |
+| 6 | ขอโทษ ค่ะ รับ แต่ เงินสด ค่ะ *(Niestety, tylko gotówką.)* | **ไม่ เป็นไร ครับ นี่ ครับ หนึ่ง ร้อย ห้าสิบ บาท** *(Powiedz, że nie ma problemu, i podaj sto pięćdziesiąt batów.)* | ไม่ เป็นไร to „nie ma problemu”. |
+| 7 | ทอน สิบ บาท ค่ะ ขอให้ เป็น วัน ที่ ดี นะ คะ *(Dziesięć batów reszty. Miłego dnia!)* | **ขอบคุณ ครับ เช่นกัน ครับ** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to เช่นกัน. |
+| 8 | แล้ว มา ใหม่ นะ คะ *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: เหรอ = tak? naprawdę? (pytanie upewniające), ก็ได้ = no dobrze, może być, จะ = będzie (przyszłość), เลย = wcale, w ogóle, สุดท้าย = ostatni, เก่ง = zdolny, dobry w czymś, แค่ = tylko, หลอดไฟ = żarówka
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za siedemset batów. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | สวัสดี ครับ หา อะไร อยู่ ไหม ครับ *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **ครับ โคมไฟ นี้ ราคา เท่าไร ครับ** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Lampa” to โคมไฟ. |
+| 2 | โคมไฟ เหรอ ครับ หนึ่ง พัน บาท ครับ เก่า มาก *(Lampa? Tysiąc batów. Jest bardzo stara.)* | **แพง เกินไป ครับ** *(Powiedz, że to za drogo.)* | „Za drogo” to แพง เกินไป. |
+| 3 | ก็ได้ ครับ จะ ให้ เท่าไร ครับ *(No dobrze. Ile chce Pan zapłacić?)* | **ผม ให้ ห้า ร้อย บาท ครับ** (dobra); złe: ผม ให้ ห้าสิบ บาท; ผม ไม่ จ่าย อะไร เลย | Pięćdziesiąt batów za lampę za tysiąc to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | ห้า ร้อย เหรอ ไม่ ได้ ครับ แปด ร้อย บาท ราคา สุดท้าย ครับ *(Pięćset? Nie. Osiemset batów, to moja ostatnia oferta.)* | **เจ็ด ร้อย บาท ได้ ไหม ครับ** *(Zaproponuj siedemset batów.)* | ได้ ไหม na końcu to „czy może być?”. |
+| 5 | ก็ได้ ครับ เจ็ด ร้อย คุณ ต่อราคา เก่ง นะ ครับ *(No dobrze, siedemset. Umie Pan się targować!)* | **ขอบคุณ ครับ โคมไฟ ใช้ ได้ ไหม ครับ** *(Podziękuj i zapytaj, czy lampa działa.)* | „Działa” to ใช้ ได้ (dosł. „da się używać”). |
+| 6 | ใช้ ได้ แน่นอน ครับ แค่ ต้อง ซื้อ หลอดไฟ ใหม่ *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **ดี ครับ ผม เอา โคมไฟ นี้** *(Powiedz, że bierzesz lampę.)* | „Biorę” to ผม เอา. |
+| 7 | ขอให้ สนุก กับ โคมไฟ นะ ครับ *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Bangkok, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** ผู้หญิง  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Bangkok już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: เหมือน = jak, podobnie, หลงทาง = zgubić drogę, สถานีรถไฟ = dworzec kolejowy, ไฟแดง = światła (czerwone), ไหน = który, gdzie, ตรงหน้า = prosto przed (tobą), เดินทาง = podróżować, ปลอดภัย = bezpieczny
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | สวัสดี ค่ะ ให้ ช่วย ไหม คะ ดู เหมือน หลงทาง *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **ครับ ขอบคุณ สถานีรถไฟ อยู่ ที่ไหน ครับ** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie jest” to … อยู่ ที่ไหน na końcu zdania. |
+| 2 | สถานีรถไฟ เหรอ คะ เดิน ตรง ไป ถึง ไฟแดง ค่ะ *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **แล้ว ไป ทาง ไหน ครับ** *(Zapytaj, co potem.)* | „A potem którędy?” to แล้ว ไป ทาง ไหน. |
+| 3 | แล้ว เลี้ยว ซ้าย และ เลี้ยว ขวา ที่ ซอย ที่ สอง ค่ะ *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **ซอย ที่ สอง ทาง ขวา ใช่ ไหม ครับ** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | ใช่ ไหม na końcu to „prawda?”: dobry sposób, żeby się upewnić. |
+| 4 | ใช่ ค่ะ แล้ว สถานีรถไฟ จะ อยู่ ตรงหน้า ค่ะ *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **ไกล ไหม ครับ** *(Zapytaj, czy to daleko.)* | „Daleko” to ไกล. |
+| 5 | ไม่ ไกล ค่ะ เดิน สิบ นาที *(Nie, niedaleko. Piechotą dziesięć minut.)* | **ขอบคุณ มาก ที่ ช่วย ครับ** *(Podziękuj za pomoc.)* | „Za pomoc” to ที่ ช่วย. |
+| 6 | ไม่ เป็นไร ค่ะ เดินทาง ปลอดภัย นะ คะ *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: ภาษาไทย = język tajski, แรก = pierwszy, ตรงไหน = gdzie dokładnie, จัง = tak bardzo
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po tajsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | ขอโทษ ค่ะ พูด ภาษาไทย ได้ ไหม คะ *(Przepraszam, mówi Pan po tajsku?)* | **ได้ ครับ นิดหน่อย** *(Potwierdź: trochę.)* | „Trochę” to นิดหน่อย. |
+| 2 | ร้านขายยา อยู่ ที่ไหน คะ *(Gdzie tu jest apteka?)* | **เดิน ตรง ไป ครับ** *(Powiedz jej, żeby szła prosto.)* | „Iść prosto” to เดิน ตรง ไป. |
+| 3 | ตรง ไป เหรอ คะ แล้ว ไป ทาง ไหน คะ *(Prosto? A potem?)* | **แล้ว เลี้ยว ซ้าย ที่ ซอย แรก ครับ** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to แรก, stoi po rzeczowniku: ซอย แรก. |
+| 4 | แล้ว ร้านขายยา อยู่ ตรงไหน คะ *(A gdzie dokładnie jest apteka?)* | **อยู่ ข้าง ธนาคาร ครับ** *(Powiedz, że obok banku.)* | „Obok” to ข้าง. |
+| 5 | เยี่ยม ขอบคุณ ค่ะ คุณ เป็น คน ที่นี่ ไหม คะ *(Super, dziękuję! Jest Pan stąd?)* | **ไม่ ครับ ผม มา จาก โปแลนด์** (dobra); złe: ไม่ ใช่ เรื่อง ของ คุณ; ไม่ บาย | „To nie Pani sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | จาก โปแลนด์ เหรอ คะ รู้จัก ทาง ดี จัง *(Z Polski? A tak dobrze zna Pan drogę!)* | **ขอบคุณ ครับ ผม อยู่ ที่นี่ มา หนึ่ง ปี แล้ว** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to ผม อยู่ ที่นี่ มา หนึ่ง ปี แล้ว. |
+| 7 | ขอให้ เป็น วัน ที่ ดี นะ คะ *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad morzem w Krabi. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** พนักงานต้อนรับ  
+**Zakończenia:** win: Śpisz w chłodnym pokoju z widokiem na morze, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, klimatyzacja w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: ไว้ = (z góry, na zapas), เดี่ยว = pojedynczy, รวม = wliczony, razem, โมง = godzina (w dzień), รหัส = hasło, kod, ราตรีสวัสดิ์ = dobranoc
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „ขอโทษครับ ห้องเต็มแล้ว”. Brak miejsc.
+
+| 1 | สวัสดี ครับ จอง ห้อง ไว้ ไหม ครับ *(Dobry wieczór! Czy ma Pan rezerwację?)* | **ไม่ ได้ จอง ครับ มี ห้อง ว่าง ไหม ครับ** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to ห้อง ว่าง. |
+| 2 | มี ครับ ห้อง เดี่ยว หรือ ห้อง คู่ ครับ *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **ห้อง เดี่ยว ครับ** *(Poproś o pokój jednoosobowy.)* | เดี่ยว to „pojedynczy”, คู่ to „podwójny”. |
+| 3 | พัก กี่ คืน ครับ *(Na ile nocy?)* | **สาม คืน ถึง วันศุกร์ ครับ** *(Powiedz: na trzy noce, do piątku.)* | „Do piątku” to ถึง วันศุกร์. |
+| 4 | ห้อง คืน ละ หนึ่ง พัน สอง ร้อย บาท รวม อาหารเช้า ครับ *(Pokój kosztuje tysiąc dwieście batów za noc, ze śniadaniem.)* | **อาหารเช้า กี่ โมง ครับ** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to กี่ โมง. |
+| 5 | เจ็ด โมง ถึง สิบ โมง ครับ นี่ กุญแจ ห้อง สอง ร้อย สี่ ครับ *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **ที่นี่ มี ไวไฟ ไหม ครับ** *(Zapytaj, czy jest tu wi-fi.)* | Wi-fi to ไวไฟ. |
+| 6 | มี ครับ รหัส อยู่ ที่ กุญแจ *(Tak, hasło jest na kluczu.)* | **ขอบคุณ ครับ ราตรีสวัสดิ์ ครับ** *(Podziękuj i życz dobrej nocy.)* | „Dobranoc” to ราตรีสวัสดิ์. |
+| 7 | ราตรีสวัสดิ์ ครับ *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: แผนกต้อนรับ = recepcja, แอร์ = klimatyzacja, เสีย = zepsuty, เดี๋ยวนี้ = teraz, zaraz, พร้อม = gotowy
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju gorąco jak w piecu, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na morze. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | แผนกต้อนรับ สวัสดี ครับ ให้ ช่วย อะไร ครับ *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **สวัสดี ครับ ผม โทร จาก ห้อง สอง ร้อย สี่ ครับ** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | „Dzwonię z pokoju” to โทร จาก ห้อง. |
+| 2 | ครับ มี อะไร ครับ *(Tak, o co chodzi?)* | **แอร์ เสีย ครับ** *(Powiedz, że klimatyzacja nie działa.)* | „Klimatyzacja” to แอร์; เสีย to „zepsuty, nie działa”. |
+| 3 | ขอโทษ ครับ ร้อน มาก ไหม ครับ *(Och, przykro mi. Czy jest bardzo gorąco?)* | **ครับ ใน ห้อง ร้อน มาก** *(Potwierdź, że w pokoju jest bardzo gorąco.)* | „Gorąco” to ร้อน. |
+| 4 | ผม จะ ส่ง ช่าง ไป เดี๋ยวนี้ ครับ *(Natychmiast przyślę technika.)* | **และ หน้าต่าง ปิด ไม่ ได้ ครับ** *(Dodaj, że okno się nie zamyka.)* | „Nie da się zamknąć” to ปิด ไม่ ได้. |
+| 5 | ไม่ ดี เลย ครับ อยาก ได้ ห้อง อื่น ไหม ครับ *(To niedobrze. Woli Pan inny pokój?)* | **ได้ ครับ ขอบคุณ มาก คุณ ใจดี มาก** (dobra); złe: เอา เร็ว; ไม่ ผม อยาก ได้ เงิน คืน | Samo „เอา เร็ว” („dawaj szybko”) brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | ไม่ มี ปัญหา ครับ คุณ ได้ ห้อง สาม ร้อย วิว ทะเล ครับ *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na morze.)* | **ขอบคุณ มาก ครับ ผม ไป เดี๋ยวนี้** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, teraz” to เดี๋ยวนี้. |
+| 7 | กุญแจ ใหม่ พร้อม แล้ว ครับ *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Bangkok, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** ตำรวจ  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: เกิด = zdarzyć się, แย่ = źle, okropnie, โนวัก = Nowak, ที่สุด = najbardziej
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | สวัสดี ค่ะ เกิด อะไร ขึ้น คะ *(Dzień dobry. Co się stało?)* | **กระเป๋า ของ ผม ถูก ขโมย ครับ** *(Powiedz, że ukradziono ci torbę.)* | Strona bierna z ถูก: ถูก ขโมย to „został ukradziony”. |
+| 2 | แย่ จัง ค่ะ เกิด ที่ไหน คะ *(O nie! Gdzie to się stało?)* | **ใน รถไฟใต้ดิน ครับ** *(Powiedz, że w metrze.)* | „Metro” to รถไฟใต้ดิน (dosł. „pociąg podziemny”). |
+| 3 | เมื่อไร คะ *(Kiedy to było?)* | **เช้า นี้ แปด โมง ครับ** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to เช้า นี้; ósma rano to แปด โมง. |
+| 4 | ใน กระเป๋า มี อะไร คะ *(Co było w torbie?)* | **โทรศัพท์ และ กระเป๋าสตางค์ ของ ผม ครับ** *(Wymień telefon i portfel.)* | „Portfel” to กระเป๋าสตางค์ (dosł. „torba na pieniądze”). |
+| 5 | เห็น ขโมย ไหม คะ *(Czy widział Pan złodzieja?)* | **ครับ ผม เห็น เขา** *(Potwierdź, że go widziałeś.)* | „Go” to เขา; czas przeszły wynika z kontekstu. |
+| 6 | ดี ค่ะ คุณ ชื่อ อะไร คะ *(Dobrze. Jak brzmi Pana nazwisko?)* | **ผม ชื่อ โนวัก ครับ** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to ผม ชื่อ. |
+| 7 | เรา จะ ทำ ให้ ดี ที่สุด ค่ะ แล้ว จะ โทร หา คุณ นะ คะ *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: หน้าตา = wygląd (twarzy), ยังไง = jak, ดำ = czarny, ใส่ = nosić, mieć na sobie, เสื้อแจ็คเก็ต = kurtka, กำลัง = właśnie (w trakcie), เซ็น = podpisać, ตรงนี้ = tutaj, ติดต่อ = kontaktować się
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | คุณ เห็น ขโมย หน้าตา เป็น ยังไง คะ *(Widział Pan złodzieja. Jak wyglądał?)* | **เขา สูง และ ผอม ครับ** *(Powiedz, że był wysoki i chudy.)* | Przymiotnik stoi bez „być”: เขา สูง („on wysoki”). |
+| 2 | ผม ของ เขา เป็น ยังไง คะ *(Jakie miał włosy?)* | **ผม ของ เขา สั้น และ ดำ ครับ** *(Powiedz, że miał krótkie, czarne włosy.)* | ผม to „ja” (mówi mężczyzna), ale też „włosy”. |
+| 3 | อายุ ประมาณ เท่าไร คะ *(Ile mniej więcej miał lat?)* | **ประมาณ ยี่สิบ ปี ครับ** *(Powiedz, że około dwudziestu lat.)* | „Około” to ประมาณ. |
+| 4 | เขา ใส่ อะไร คะ *(Co miał na sobie?)* | **เขา ใส่ เสื้อแจ็คเก็ต สีแดง ครับ** *(Powiedz, że miał czerwoną kurtkę.)* | „Mieć na sobie” to ใส่; kolor stoi po rzeczowniku. |
+| 5 | แล้ว เขา วิ่ง ไป ทาง ไหน คะ *(A dokąd pobiegł?)* | **เขา วิ่ง ไป ที่ ทางออก แล้ว ครับ** (dobra); złe: เขา จะ วิ่ง ไป ที่ ทางออก; เขา กำลัง วิ่ง ไป ที่ ทางออก | จะ oznacza przyszłość, a mówisz o tym, co już się stało.; กำลัง to „właśnie teraz”, a złodziej uciekł wcześniej. |
+| 6 | ขอบคุณ ค่ะ ช่วย ได้ มาก เซ็น ชื่อ ตรงนี้ ค่ะ *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **ได้ ครับ ต้องการ อะไร อีก ไหม ครับ** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to อะไร อีก. |
+| 7 | ไม่ ค่ะ แค่นี้ แล้ว เรา จะ ติดต่อ กลับ ค่ะ *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** คลินิกทันตกรรม  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Nok w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: คลินิกทันตกรรม = gabinet dentystyczny, สมศักดิ์ = Somsak (imię), นัด = umówić (się), ปวด = boleć, บ่าย = popołudnie, ล่ะ = a (co z…?), สะดวก = wygodny, pasuje
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | คลินิกทันตกรรม หมอ สมศักดิ์ สวัสดี ค่ะ *(Gabinet dentystyczny doktora Somsaka, dzień dobry!)* | **สวัสดี ครับ ผม อยาก นัด หมอ ครับ** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić się do lekarza” to นัด หมอ. |
+| 2 | ได้ ค่ะ ปวด ไหม คะ *(Tak, chętnie. Czy coś Pana boli?)* | **ครับ ผม ปวดฟัน ครับ** *(Potwierdź, że boli cię ząb.)* | „Boli mnie ząb” to ปวดฟัน. |
+| 3 | มา วันอังคาร สิบ โมง ได้ ไหม คะ *(Może Pan przyjść we wtorek o dziesiątej?)* | **ไม่ ได้ ครับ วันอังคาร ผม ทำงาน** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to วันอังคาร; ทำงาน to „pracować”. |
+| 4 | แล้ว วันพุธ บ่าย สอง โมง ล่ะ คะ *(A w środę o czternastej?)* | **ได้ ครับ วันพุธ สะดวก** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to สะดวก (dosł. „wygodnie”); czternasta to บ่าย สอง โมง („druga po południu”). |
+| 5 | ดี ค่ะ คุณ ชื่อ อะไร คะ *(Dobrze. Jak brzmi Pana nazwisko?)* | **ผม ชื่อ โนวัก ครับ** *(Podaj nazwisko: Nowak.)* | Przez telefon też: ผม ชื่อ. |
+| 6 | ขอบคุณ ค่ะ คุณ โนวัก วันพุธ บ่าย สอง โมง นะ คะ *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **ขอบคุณ ครับ สวัสดี ครับ** *(Podziękuj i pożegnaj się jak przez telefon.)* | สวัสดี to także „do widzenia”, również przez telefon. |
+| 7 | สวัสดี ค่ะ *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Nok  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: ฮัลโหล = halo, สุดสัปดาห์ = weekend, สืบสวน = śledczy (หนัง สืบสวน – kryminał), สี่สิบห้า = czterdzieści pięć, ออนไลน์ = online, เอง = sam
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Nok. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Nok do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Nok już kupiła popcorn. · partial: Spotkanie umówione, choć Nok dwa razy pytała: „พูดว่าอะไรนะ” · fail: Nok się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | ฮัลโหล นก นะ ว่าง สุดสัปดาห์ นี้ ไหม *(Cześć, tu Nok! Masz czas w weekend?)* | **ฮัลโหล นก ผม ว่าง วันเสาร์ ครับ** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „Mam czas” to ว่าง (dosł. „wolny”). |
+| 2 | เยี่ยม ไป ดู หนัง กัน ไหม *(Super! Pójdziemy do kina?)* | **ดี ครับ หนัง เรื่อง อะไร ครับ** *(Pochwal pomysł i zapytaj, jaki film grają.)* | „Jaki film” to หนัง เรื่อง อะไร (เรื่อง liczy filmy i historie). |
+| 3 | หนัง สืบสวน เรื่อง ใหม่ เริ่ม สอง ทุ่ม *(Nowy kryminał. Zaczyna się o ósmej.)* | **เรา จะ เจอ กัน ที่ไหน ครับ** *(Zapytaj, gdzie się spotkacie.)* | „Spotkać się” to เจอ กัน; สอง ทุ่ม to dwudziesta. |
+| 4 | หน้า โรงหนัง หนึ่ง ทุ่ม สี่สิบห้า นาที ดี ไหม *(Przed kinem, za kwadrans ósma?)* | **ได้ ครับ สะดวก** *(Zgódź się, że to pasuje.)* | ได้ to „może być, w porządku”. |
+| 5 | ซื้อ ตั๋ว ได้ ไหม *(Możesz kupić bilety?)* | **ได้ ครับ ผม จะ ซื้อ ตั๋ว ทาง ออนไลน์** (dobra); złe: ไม่ คุณ ซื้อ เอง; ได้ ผม ซื้อ ตั๋ว เมื่อวาน แล้ว | „Nie, sama kup!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | เยี่ยม เจอ กัน วันเสาร์ นะ *(Świetnie! To do soboty!)* | **เจอ กัน วันเสาร์ ครับ บาย** *(Pożegnaj się do soboty.)* | Do znajomych można powiedzieć บาย. |
+| 7 | ดีใจ จัง *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Phuket. Hotel „Sea View” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Koszula wyprasowana, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** คุณ วนิดา  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Sea View”. · partial: Pani Wanida obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Wanida dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: เล่า = opowiadać, ตัวเอง = siebie, sam, หน่อย = trochę (łagodzi prośbę), เมืองไทย = Tajlandia, นาน = długo, เคย = kiedyś już (coś robić), บ้าง = (pytanie o kilka rzeczy), ชื่อเสียง = sława (มี ชื่อเสียง – znany), อาทิตย์ = niedziela; tydzień
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na morze. Pani Wanida przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Wanida coś notuje i kiwa głową z uznaniem. · partial: Pani Wanida słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Wanida odkłada CV na bok. Rozmowa skończona.
+
+| 1 | สวัสดี ค่ะ เชิญ นั่ง ค่ะ เล่า เกี่ยวกับ ตัวเอง หน่อย ค่ะ *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **ผม ชื่อ โนวัก ผม มา จาก โปแลนด์ ครับ** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Pochodzę z” to มา จาก. |
+| 2 | คุณ อยู่ เมืองไทย มา นาน เท่าไร แล้ว คะ *(Od jak dawna mieszka Pan w Tajlandii?)* | **ผม อยู่ ที่นี่ มา สอง ปี แล้ว ครับ** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to มา สอง ปี แล้ว. |
+| 3 | คุณ ทำงาน อะไร คะ *(A jaki ma Pan zawód?)* | **ผม เป็น พ่อครัว ครับ** *(Powiedz, że z zawodu jesteś kucharzem.)* | „Kucharz” to พ่อครัว; zawód podaje się po เป็น. |
+| 4 | เคย ทำงาน ที่ไหน มา บ้าง คะ *(Gdzie Pan dotąd pracował?)* | **ผม ทำงาน ที่ ร้านอาหาร ห้า ปี ครับ** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | „Restauracja” to ร้านอาหาร. |
+| 5 | ดี มาก ค่ะ ทำไม อยาก ทำงาน กับ เรา คะ *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **ผม ชอบ ทำอาหาร และ โรงแรม ของ คุณ มี ชื่อเสียง มาก ครับ** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to ชอบ ทำอาหาร; „znany” to มี ชื่อเสียง. |
+| 6 | ทำงาน วันเสาร์ อาทิตย์ ได้ ไหม คะ *(Czy może Pan pracować także w weekendy?)* | **ได้ ครับ ไม่ มี ปัญหา** (dobra); złe: ไม่ ได้ ไม่ มี ทาง; อาจจะ ได้ เงิน เท่าไร ครับ | Kuchnia hotelu pracuje w weekendy, więc „w żadnym razie” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | เยี่ยม ค่ะ เรา จะ ติดต่อ กลับ ก่อน วันศุกร์ *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: เวลา = czas, godziny, พักร้อน = urlop (wypoczynek), ต่อ = na (rok); dalej, ยินดีต้อนรับ = witamy
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Wanida odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Wanida podaje ci rękę: „ยินดีต้อนรับสู่ทีมค่ะ!” · partial: Pani Wanida mówi, że da znać. Chyba dobrze poszło. · fail: Pani Wanida patrzy na zegarek: „แล้วเราจะติดต่อกลับไปค่ะ” Raczej się nie odezwie.
+
+| 1 | มี คำถาม อะไร ไหม คะ *(Czy ma Pan jeszcze pytania do nas?)* | **มี ครับ เวลา ทำงาน เป็น ยังไง ครับ** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to เวลา ทำงาน. |
+| 2 | หก โมง เช้า ถึง บ่าย สอง โมง หรือ บ่าย สอง โมง ถึง สี่ ทุ่ม ค่ะ *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **วันหยุด พักร้อน มี กี่ วัน ครับ** *(Zapytaj, ile jest dni urlopu.)* | „Urlop” to วันหยุด พักร้อน. |
+| 3 | สามสิบ วัน ต่อ ปี ค่ะ *(Trzydzieści dni w roku.)* | **ดี ครับ ผม เริ่ม งาน ได้ เมื่อไร ครับ** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | เมื่อไร na końcu zdania to „kiedy”. |
+| 4 | วันที่ หนึ่ง มีนาคม ค่ะ เคย ทำงาน เป็น ทีม ไหม คะ *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **เคย ครับ ผม ทำงาน เป็น ทีม เสมอ** *(Potwierdź, że zawsze pracowałeś w zespole.)* | เคย to „już kiedyś (robiłem)”; twierdząco odpowiada się เคย. |
+| 5 | ดีใจ ค่ะ งั้น เจอ กัน วันที่ หนึ่ง มีนาคม นะ คะ *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **ขอบคุณ มาก ครับ ผม ดีใจ มาก** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę” to ดีใจ มาก. |
+| 6 | ยินดีต้อนรับ สู่ ทีม ค่ะ *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |

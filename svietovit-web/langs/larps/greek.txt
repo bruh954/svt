@@ -1352,7 +1352,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po grecku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Συγγνώμη, μιλάτε ελληνικά; | Przepraszam, mówi Pan po niemiecku? | Ναι, λίγο. | Potwierdź: trochę. | „Trochę” to λίγο.
+t Συγγνώμη, μιλάτε ελληνικά; | Przepraszam, mówi Pan po grecku? | Ναι, λίγο. | Potwierdź: trochę. | „Trochę” to λίγο.
 t Πού είναι το φαρμακείο; | Gdzie tu jest apteka? | Πηγαίνετε ευθεία. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący ma końcówkę -ετε: πηγαίνετε.
 w πρώτο | pierwszy
 t Ευθεία; Και μετά; | Prosto? A potem? | Μετά πάρτε τον πρώτο δρόμο αριστερά. | Powiedz, żeby skręciła w pierwszą ulicę w lewo. | „Pierwsza” to πρώτος; πάρτε to „proszę wziąć”.
@@ -1570,7 +1570,7 @@ w Λέγομαι | nazywam się
 w Νόβακ | Nowak (nazwisko)
 t Καλημέρα! Καθίστε, παρακαλώ. Πείτε μου λίγα λόγια για εσάς. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Λέγομαι Νόβακ και είμαι από την Πολωνία. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to είμαι από.
 w χρόνια | lata (l.poj. ο χρόνος)
-t Πόσο καιρό μένετε στην Ελλάδα; | Od jak dawna mieszka Pan w Niemczech? | Μένω εδώ δύο χρόνια. | Powiedz, że mieszkasz tu od dwóch lat. | „Mieszkam tu od dwóch lat” to μένω εδώ δύο χρόνια.
+t Πόσο καιρό μένετε στην Ελλάδα; | Od jak dawna mieszka Pan w Grecji? | Μένω εδώ δύο χρόνια. | Powiedz, że mieszkasz tu od dwóch lat. | „Mieszkam tu od dwóch lat” to μένω εδώ δύο χρόνια.
 t Και τι δουλειά κάνετε; | A jaki ma Pan zawód? | Είμαι μάγειρας. | Powiedz, że z zawodu jesteś kucharzem. | Zawód podaje się bez rodzajnika: είμαι μάγειρας.
 w μέχρι | aż do
 w Δούλεψα | pracowałem (δουλεύω)

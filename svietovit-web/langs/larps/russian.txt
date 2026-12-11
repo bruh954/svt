@@ -1654,7 +1654,7 @@ goal Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.
 win Turystka trafia do apteki i macha ci z daleka. Mówisz po rosyjsku jak miejscowy!
 partial Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie.
 fail Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
-t Извини́те, вы говори́те по-ру́сски? | Przepraszam, mówi Pan po niemiecku? | Да, немно́го. | Potwierdź: trochę. | „Trochę” to немного.
+t Извини́те, вы говори́те по-ру́сски? | Przepraszam, mówi Pan po rosyjsku? | Да, немно́го. | Potwierdź: trochę. | „Trochę” to немного.
 w пря́мо | prosto
 t Где здесь апте́ка? | Gdzie tu jest apteka? | Иди́те пря́мо. | Powiedz jej, żeby szła prosto. | Grzeczny tryb rozkazujący ma końcówkę -те: идите.
 w Пря́мо | prosto
@@ -1882,7 +1882,7 @@ w Расскажи́те | opowiedzcie (рассказа́ть)
 w Нова́к | Nowak (nazwisko)
 t До́брый день! Сади́тесь, пожа́луйста. Расскажи́те немно́го о себе́. | Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie. | Меня́ зову́т Нова́к, я из По́льши. | Przedstaw się nazwiskiem i powiedz, skąd jesteś. | „Jestem z” to я из + dopełniacz: из Польши.
 w го́да | lata (dopełniacz od год)
-t Как давно́ вы живёте в Росси́и? | Od jak dawna mieszka Pan w Niemczech? | Я живу́ здесь уже́ два го́да. | Powiedz, że mieszkasz tu od dwóch lat. | Po два dopełniacz l.poj.: года.
+t Как давно́ вы живёте в Росси́и? | Od jak dawna mieszka Pan w Rosji? | Я живу́ здесь уже́ два го́да. | Powiedz, że mieszkasz tu od dwóch lat. | Po два dopełniacz l.poj.: года.
 w профе́ссии | zawodu (по профессии – z zawodu)
 t А кто вы по профе́ссии? | A jaki ma Pan zawód? | Я по́вар. | Powiedz, że z zawodu jesteś kucharzem. | W czasie teraźniejszym nie ma „jestem”: я повар.
 w рабо́тали | pracowaliście (рабо́тать)
