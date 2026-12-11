@@ -1136,3 +1136,275 @@ w mikil | wielka (r. ż.)
 w skemmtun | zabawa
 w brúðlaupinu | wesele (celownik, z rodzajnikiem)
 e Þá er allt gott. Velkominn til Nóregs ok mikil skemmtun í brúðlaupinu! | Wtedy wszystko w porządku. Witamy w Norwegii i dobrej zabawy na weselu!
+
+# === NOWE SCENY (port z niemieckiego) ===
+
+@larp laeknir | U uzdrowicielki | Þórdís | Þ | Heiðabýr, deszczowy ranek. Od wczoraj źle się czujesz, a na targu mówią, że najlepsza uzdrowicielka mieszka przy bramie. | Powiedz, co ci dolega, zdobądź zioła i dowiedz się, kiedy możesz ruszyć w drogę.
+fee 0
+reward 15
+strict yes
+win Masz zioła i dobrą radę. Leżysz pod futrem przy ogniu i z każdym dniem czujesz się lepiej.
+partial Dostałeś zioła, choć Þórdís kilka razy musiała zgadywać, co cię boli.
+fail Nikt nie zrozumiał, co ci dolega. Wracasz z garścią suchej trawy i dalej cię boli.
+
+@level 1 | Ból głowy | patience=6 typed=0 extra=1 hint=none
+partner Þórdís | Þ
+scene Niska chata przy bramie. Pod stropem suszą się pęki ziół, a uzdrowicielka Þórdís miesza coś w kociołku.
+goal Powiedz, co cię boli, dowiedz się, jak pić zioła, i zapłać.
+win Þórdís podaje ci woreczek ziół i życzy zdrowia. Wiesz dokładnie, co robić.
+partial Masz zioła, ale Þórdís dwa razy pytała, o co ci chodzi.
+fail Þórdís nie rozumie, czego chcesz, i daje ci tylko kubek ciepłej wody.
+w amar | dolega (ama)
+w Heil | witaj (do kobiety)
+w hǫfði | głowa (celownik od hǫfuð)
+t Heill, gestr! Hvat amar þér? | Witaj, gościu! Co ci dolega? | Heil! Ek hefi verk í hǫfði. | Przywitaj się i powiedz, że boli cię głowa. | Do kobiety mówi się heil, do mężczyzny heill. „Ból” to verkr (w bierniku verk), „w głowie” to í hǫfði.
+w Hversu | jak (hversu oft – jak często)
+w haft | miał (imiesłów od hafa)
+w verkinn | ten ból (biernik)
+t Hversu lengi hefir þú haft verkinn? | Od jak dawna masz ten ból? | Síðan í gær. | Powiedz, że od wczoraj. | „Od wczoraj” to síðan í gær.
+t Hefir þú ok sótt? | Czy masz też gorączkę? | Nei, ek hefi enga sótt. | Zaprzecz, że masz gorączkę. | Sótt jest rodzaju żeńskiego, więc „żadnej” w bierniku to enga.
+w grǫs | zioła (l.mn. od gras)
+w Sjóð | ugotuj (sjóða)
+w þau | one (nijaki l.mn.)
+w vatni | woda (celownik od vatn)
+t Þá gef ek þér grǫs. Sjóð þau í vatni. | W takim razie dam ci zioła. Ugotuj je w wodzie. | Hversu oft skal ek drekka? | Zapytaj, jak często masz pić. | „Jak często” to hversu oft; skal ek to „mam”.
+w Þrisvar | trzy razy
+w mat | jedzenie (biernik od matr)
+t Þrisvar á dag, eftir mat. | Trzy razy dziennie, po jedzeniu. | Þökk. Hvat kostar þat? | Podziękuj i zapytaj o cenę. | „Ile to kosztuje?” to hvat kostar þat?
+t Verð er þrjú silfr. | Cena to trzy srebrne. | Hér eru fjǫgur silfr. | Podaj cztery srebrne. | „Oto” przy liczbie mnogiej to hér eru.
+w aftr | z powrotem, znowu
+w Batni | niech się poprawi (batna; batni þér – wyzdrowiej)
+t Hér er eitt silfr aftr. Batni þér skjótt! | Oto jedno srebrne reszty. Szybko wyzdrowiej! | Þökk fyrir! Far vel! | Podziękuj i pożegnaj się. | Far vel to „bywaj, żegnaj”.
+e Far vel, gestr! | Bywaj, gościu!
+
+@level 2 | Kaszel | patience=5 typed=0.25 extra=3 hint=bank
+partner Þórdís | Þ
+scene Następnego dnia głowa już nie boli, za to drapie cię w gardle i kaszlesz. Za trzy dni masz płynąć okrętem. Znowu pukasz do Þórdís.
+goal Opisz objawy, odpowiedz na pytania i zapytaj, czy możesz płynąć.
+win Þórdís daje ci nowe zioła i radzi zostać na lądzie tydzień. Okręt poczeka, a ty wyzdrowiejesz.
+partial Masz zioła, ale Þórdís kilka razy dopytywała, co dokładnie cię boli.
+fail Þórdís nie rozumie twoich objawów i odsyła cię do kapłana.
+w aftr | z powrotem, znowu
+w amar | dolega (ama)
+w hálsi | gardło, szyja (celownik od háls)
+t Heill aftr! Hvat amar þér nú? | Witaj znowu! Co ci teraz dolega? | Ek hefi verk í hálsi. | Powiedz, że boli cię gardło. | „W gardle” to í hálsi; háls to zarówno szyja, jak i gardło.
+w Hóstar | kaszlesz (hósta)
+w hósta | kaszleć; kaszlę
+t Hóstar þú ok? | Czy też kaszlesz? | Já, ek hósta mikit. | Potwierdź, że dużo kaszlesz. | Hósta to „kaszleć”, mikit to „dużo”.
+w Hversu | jak (hversu oft – jak często)
+w marga | wielu (biernik l.mn.)
+w verit | był (imiesłów od vera)
+w Þrjá | trzy (biernik męski)
+t Hversu marga daga hefir þú verit sjúkr? | Ile dni już chorujesz? | Þrjá daga. | Powiedz: trzy dni. | Dagr w bierniku liczby mnogiej to daga, a „trzy” w rodzaju męskim to þrjá.
+w Drekk | pij (drekka)
+w hunangi | miód (celownik od hunang)
+w ligg | leż (liggja)
+w rúmi | łóżko (celownik od rúm)
+w Má | mogę, wolno (mega)
+w þrjá | trzy (biernik męski)
+t Drekk heitt vatn með hunangi ok ligg í rúmi. | Pij gorącą wodę z miodem i leż w łóżku. | Má ek fara á skip eftir þrjá daga? | Zapytaj, czy możesz za trzy dni wsiąść na okręt. | Má ek to „czy mogę”; po eftir w znaczeniu czasu jest biernik.
+w fyrr | wcześniej
+w sjau | siedem
+t Nei, eigi fyrr en eftir sjau daga. | Nie, nie wcześniej niż za siedem dni. | Þá bíð ek sjau daga. | Powiedz, że w takim razie poczekasz siedem dni. | Po þá orzeczenie idzie przed podmiot: þá bíð ek.
+w grǫsin | te zioła
+w Þórdís | Þórdís (imię)
+w fljótt | szybko
+o Gott. Hér eru grǫsin þín. | Dobrze. Oto twoje zioła. | Þökk fyrir, Þórdís! | Gef mér meira, fljótt!; Þú ert eigi læknir. | „Dawaj więcej, szybko!” brzmi jak rozkaz.; „Nie jesteś uzdrowicielką” obraża kogoś, kto ci pomaga.
+w Batni | niech się poprawi (batna; batni þér – wyzdrowiej)
+e Batni þér skjótt! | Szybko wyzdrowiej!
+
+@larp torg | Targ w Heiðabýr | Kaupkona | K | Dzień targowy w Heiðabýr. Pachnie wędzoną rybą i miodem, kupcy wołają w kilku językach, a ty masz w mieszku kilka srebrnych. | Kup jedzenie na drogę, a u kupca z dalekich stron potargój się o dobry nóż.
+fee 0
+reward 15
+strict yes
+win Wracasz z pełną torbą i ostrym nożem kupionym za rozsądną cenę. Kupcy machają ci na pożegnanie.
+partial Zakupy zrobione, choć kupcy kilka razy musieli zgadywać, czego chcesz.
+fail Kupcy cię nie rozumieją. Wracasz z jednym jabłkiem.
+
+@level 1 | Jabłka i ryba | patience=6 typed=0 extra=1 hint=none
+partner Kaupkona | K
+scene Stragan przy wale. Kupcowa przekrzykuje tłum i macha do przechodniów.
+goal Zapytaj o cenę, kup jabłka i rybę i zapłać.
+win Kupcowa dorzuca ci jabłko „na drogę”.
+partial Kupiłeś, co trzeba, ale kupcowa dwa razy pytała, ile chcesz.
+fail Kupcowa macha ręką i obsługuje następnego.
+w Heil | witaj (do kobiety)
+w kosta | kosztują (kosta)
+w eplin | te jabłka (epli + rodzajnik)
+t Heill! Ný epli ok nýr fiskr! Hvat vilt þú? | Witaj! Świeże jabłka i świeża ryba! Czego chcesz? | Heil! Hvat kosta eplin? | Przywitaj się i zapytaj o cenę jabłek. | Przy liczbie mnogiej jest kosta, nie kostar; eplin to „te jabłka”.
+t Tíu epli kosta eitt silfr. | Dziesięć jabłek kosztuje jedno srebrne. | Gef mér tuttugu epli. | Weź dwadzieścia jabłek. | „Daj mi” to gef mér.
+w annat | inne, innego
+t Vel. Vilt þú nǫkkut annat? | Dobrze. Chcesz coś jeszcze? | Já, einn fisk. | Poproś jeszcze o jedną rybę. | Fiskr w bierniku to fisk, a „jeden” w bierniku rodzaju męskiego to einn.
+w Fiskrinn | ta ryba (fiskr + rodzajnik)
+t Fiskrinn er góðr í dag. Vilt þú ok ost? | Ryba jest dziś dobra. Chcesz też sera? | Nei, þökk. Þat er allt. | Odmów i powiedz, że to wszystko. | „To wszystko” to þat er allt.
+t Verð er fjǫgur silfr. | Cena to cztery srebrne. | Hér eru fimm silfr. | Podaj pięć srebrnych. | „Oto” przy liczbie mnogiej to hér eru.
+w aftr | z powrotem, znowu
+t Hér er eitt silfr aftr. Góðan dag! | Oto jedno srebrne reszty. Dobrego dnia! | Þökk fyrir! Far vel! | Podziękuj i pożegnaj się. | Far vel to „bywaj”.
+e Kom aftr! | Przyjdź znowu!
+
+@level 2 | Nóż z dalekich stron | patience=5 typed=0.25 extra=3 hint=bank
+partner Kaupmaðr | K
+scene Na końcu targu kupiec z rudą brodą rozkłada na skórze broń i ozdoby. Wśród nich leży nóż z rękojeścią z kości. Kupiec widzi, że ci się podoba.
+goal Potargój się o nóż i kup go taniej, niż chce kupiec.
+win Nóż jest twój za trzynaście srebrnych. Kupiec kręci głową z uznaniem.
+partial Kupiłeś nóż, ale kupiec kilka razy patrzył na ciebie z politowaniem.
+fail Kupiec obraża się i chowa nóż pod skórę.
+w Leitar | szukasz (leita)
+w nǫkkuru | coś (celownik)
+w knífrinn | ten nóż
+t Heill, vinr! Leitar þú at nǫkkuru? | Witaj, przyjacielu! Szukasz czegoś? | Já, hvat kostar knífrinn? | Potwierdź i zapytaj, ile kosztuje nóż. | Knífr to „nóż”; końcówka -inn to rodzajnik „ten”.
+w Knífrinn | ten nóż
+w Frakklandi | kraj Franków (celownik od Frakkland)
+t Knífrinn? Tuttugu silfr. Hann er frá Frakklandi. | Nóż? Dwadzieścia srebrnych. Jest z kraju Franków. | Þat er of dýrt. | Powiedz, że to za drogo. | „Za drogo” to of dýrt.
+w geld | płacę (gjalda)
+o Vel. Hvat vilt þú gjalda? | Dobrze. Ile chcesz zapłacić? | Ek gef þér tíu silfr. | Ek gef þér eitt silfr.; Ek geld ekkert. | Jedno srebrne za nóż za dwadzieścia to obraza.; „Nic nie zapłacę” kończy każde targowanie.
+w síðasta | ostatni
+t Tíu? Nei. Sextán silfr, þat er síðasta boð mitt. | Dziesięć? Nie. Szesnaście srebrnych, to moja ostatnia oferta. | Þrettán silfr? | Zaproponuj trzynaście srebrnych. | Liczebniki od trzynastu w górę się nie odmieniają: þrettán.
+w kannt | umiesz (kunna)
+w hvass | ostry
+t Vel, þrettán. Þú kannt at kaupa! | Dobrze, trzynaście. Umiesz się targować! | Þökk! Er knífrinn hvass? | Podziękuj i zapytaj, czy nóż jest ostry. | Hvass to „ostry”.
+w skerr | tnie (skera)
+w kaupi | kupuję (kaupa)
+w knífinn | ten nóż (biernik)
+t Víst er hann hvass! Hann skerr bein. | Pewnie, że ostry! Tnie kości. | Gott, ek kaupi knífinn. | Powiedz, że kupujesz nóż. | Knífr z rodzajnikiem w bierniku to knífinn.
+w Njót | używaj, ciesz się (njóta)
+e Njót vel! | Używaj z pożytkiem!
+
+@larp thjofr | Kradzież na thingu | Goði | G | Dzień zgromadzenia (þing). W tłumie przy budach ktoś przeciął rzemień twojego mieszka. Idziesz do goðiego, który rozstrzyga sprawy. | Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.
+fee 0
+reward 20
+strict yes
+win Wieczorem ludzie goðiego przyprowadzają złodzieja. Odzyskujesz mieszek, a on musi zapłacić grzywnę.
+partial Sprawa przyjęta, choć goði kilka razy dopytywał o szczegóły.
+fail Goði nie rozumie, co się stało. Mieszek przepada.
+
+@level 1 | Skarga | patience=6 typed=0 extra=1 hint=none
+partner Goði | G
+scene Buda goðiego przy polu zgromadzenia. Goði Arnkell odkłada róg z piwem i słucha.
+goal Powiedz, co ci ukradziono, gdzie i kiedy to się stało.
+win Goði wysyła swoich ludzi na poszukiwania.
+partial Goði przyjmuje skargę, ale kilka razy musiał pytać ponownie.
+fail Goði kręci głową: z tego nic się nie da zrobić.
+w gerðisk | stało się (gerask)
+w stal | ukradł (stela)
+w pungi | mieszek (celownik od pungr)
+t Heill. Hvat gerðisk? | Witaj. Co się stało? | Maðr stal pungi mínum! | Powiedz, że ktoś ukradł ci mieszek. | Stela („kraść”) łączy się z celownikiem: pungr → pungi mínum.
+w torginu | targ (celownik z rodzajnikiem od torg)
+t Hvar var þat? | Gdzie to było? | Á torginu. | Powiedz, że na targu. | „Na targu” to á torginu.
+w morgun | ranek (í morgun – dziś rano)
+t Hvenær var þat? | Kiedy to było? | Í morgun. | Powiedz: dziś rano. | „Dziś rano” to í morgun.
+w gullhringr | złoty pierścień
+t Hvat var í punginum? | Co było w mieszku? | Tuttugu silfr ok gullhringr. | Wymień dwadzieścia srebrnych i złoty pierścień. | Gullhringr to „złoty pierścień”: gull („złoto”) + hringr („pierścień”).
+w Sátt | widziałeś (sjá)
+w þjófinn | złodzieja (biernik z rodzajnikiem)
+t Sátt þú þjófinn? | Czy widziałeś złodzieja? | Já, ek sá hann. | Potwierdź, że go widziałeś. | Sá to „widziałem”, hann to „go”.
+w Bjǫrn | Bjǫrn (imię; dosł. „niedźwiedź”)
+t Gott. Hvat heitir þú? | Dobrze. Jak się nazywasz? | Ek heiti Bjǫrn. | Podaj imię: Bjǫrn. | „Nazywam się” to ek heiti.
+w skulum | będziemy, mamy (skulu)
+w aftr | z powrotem, znowu
+w kveld | wieczór (í kveld – dziś wieczorem)
+e Vér skulum leita hans. Kom aftr í kveld. | Poszukamy go. Wróć wieczorem.
+
+@level 2 | Wygląd złodzieja | patience=5 typed=0.25 extra=3 hint=bank
+partner Goði | G
+scene Goði przywołuje dwóch ludzi i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.
+goal Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.
+win Ludzie goðiego od razu wiedzą, o kogo chodzi: to stary znajomy z portu.
+partial Opis się przydał, choć część szczegółów była niejasna.
+fail Goði macha ręką: do takiego opisu pasuje pół thingu.
+w sátt | widziałeś (sjá)
+w þjófinn | złodzieja (biernik z rodzajnikiem)
+w Hvernig | jak, jaki
+t Þú sátt þjófinn. Hvernig var hann? | Widziałeś złodzieja. Jak wyglądał? | Hann var hár ok mjór. | Powiedz, że był wysoki i chudy. | „Był” to var.
+w rautt | rudy, czerwony (nijaki)
+t Hvernig hár hafði hann? | Jakie miał włosy? | Hann hafði rautt hár. | Powiedz, że miał rude włosy. | Hár („włosy”) jest rodzaju nijakiego, więc rauðr ma formę rautt.
+w Hversu | jak (hversu oft – jak często)
+w tvítugt | dwadzieścia lat (um tvítugt – około dwudziestki)
+t Hversu gamall var hann? | Ile miał lat? | Hann var um tvítugt. | Powiedz, że około dwudziestu. | Um tvítugt to „około dwudziestki”.
+w klæddr | ubrany
+w blári | niebieski (celownik ż. od blár)
+w kápu | płaszcz (biernik/celownik od kápa)
+t Hvernig var hann klæddr? | Jak był ubrany? | Hann var í blári kápu. | Powiedz, że miał niebieski płaszcz. | „W płaszczu” to í kápu; blár w celowniku rodzaju żeńskiego to blári.
+w hljóp | pobiegł (hlaupa)
+w skipanna | statków (dopełniacz l.mn. z rodzajnikiem)
+w hleypr | biegnie (hlaupa)
+w mun | będzie (czas przyszły)
+o Hvert hljóp hann? | Dokąd pobiegł? | Hann hljóp til skipanna. | Hann hleypr til skipanna í gær.; Hann mun hlaupa til skipanna. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: hljóp.; Mun hlaupa to czas przyszły, a mówisz o przeszłości.
+w Þarft | potrzebujesz (þurfa)
+w fleira | więcej, coś jeszcze
+t Þökk, þetta hjálpar mikit. | Dziękuję, to bardzo pomoże. | Þarft þú nǫkkut fleira? | Zapytaj, czy potrzebuje czegoś jeszcze. | „Coś jeszcze” to nǫkkut fleira.
+w finnum | znajdziemy (finna)
+e Nei, þat er allt. Vér finnum hann! | Nie, to wszystko. Znajdziemy go!
+
+@larp skip | Najem na okręt | Hallvarðr | H | Port w Heiðabýr. Kupiec Hallvarðr płynie na Gotlandię i szuka wioślarza. Przy kei kręci się wielu chętnych, a ty potrzebujesz srebra. | Przekonaj Hallvarðra, że się nadajesz, i dowiedz się, jak wygląda rejs.
+fee 0
+reward 20
+strict yes
+win Hallvarðr przyjmuje cię do załogi. O świcie siadasz przy wiośle, a okręt rusza na Gotlandię.
+partial Hallvarðr obiecuje dać znać. Brzmi dobrze, ale nie pewnie.
+fail Hallvarðr bierze kogoś innego. Patrzysz z kei, jak okręt odpływa.
+
+@level 1 | O sobie | patience=5 typed=0 extra=1 hint=none
+partner Hallvarðr | H
+scene Hallvarðr siedzi na skrzyni przy swoim okręcie i przygląda ci się od stóp do głów.
+goal Przedstaw się, powiedz, co umiesz i dlaczego chcesz płynąć.
+win Hallvarðr kiwa głową z uznaniem.
+partial Hallvarðr słucha, ale kilka razy dopytuje.
+fail Hallvarðr odwraca się do następnego chętnego.
+w heyri | słyszę (heyra)
+w Bjǫrn | Bjǫrn (imię; dosł. „niedźwiedź”)
+w Vindlandi | Wendlandia, ziemie Słowian (celownik od Vindland)
+t Heill! Ek heyri, at þú vilt fara með oss. Hvat heitir þú? | Witaj! Słyszę, że chcesz płynąć z nami. Jak się nazywasz? | Ek heiti Bjǫrn ok em frá Vindlandi. | Przedstaw się i powiedz, że jesteś z Wendlandii (ziem Słowian). | „Jestem z” to em frá; Vindland to nordycka nazwa ziem słowiańskich nad Bałtykiem.
+w Hversu | jak (hversu oft – jak często)
+w verit | był (imiesłów od vera)
+w tvá | dwa (biernik męski)
+t Hversu lengi hefir þú verit hér? | Od jak dawna tu jesteś? | Ek hefi verit hér tvá vetr. | Powiedz, że jesteś tu od dwóch zim. | Nordowie liczyli lata zimami: tvá vetr („dwie zimy”).
+w kannt | umiesz (kunna)
+w kann | umiem (kunna)
+t Hvat kannt þú? | Co umiesz? | Ek kann at róa ok at sigla. | Powiedz, że umiesz wiosłować i żeglować. | Kann at z bezokolicznikiem to „umiem”.
+w róit | wiosłował (imiesłów od róa)
+w fyrr | wcześniej
+w reri | wiosłowałem (róa)
+w sumur | lata (l.mn. od sumar)
+w kaupskipi | statek kupiecki (celownik)
+t Hefir þú róit fyrr? | Wiosłowałeś już wcześniej? | Já, ek reri fimm sumur á kaupskipi. | Powiedz, że przez pięć lat wiosłowałeś na statku kupieckim. | Reri to czas przeszły od róa; lata żeglugi liczono latami: fimm sumur.
+w Gotland | Gotlandia
+t Gott. Hví vilt þú fara með oss? | Dobrze. Dlaczego chcesz płynąć z nami? | Ek vil sjá Gotland, ok skip þitt er gott. | Powiedz, że chcesz zobaczyć Gotlandię, a jego okręt jest dobry. | Skip jest rodzaju nijakiego, więc „twój” to þitt.
+w Getr | możesz (geta)
+w staðit | stać (imiesłów od standa; standa vǫrð – trzymać wartę)
+w vǫrð | warta (biernik od vǫrðr)
+w nætr | noce (um nætr – nocą)
+w má | mogę, wolno (mega)
+w fæ | dostaję (fá)
+o Getr þú ok staðit vǫrð um nætr? | Czy możesz też trzymać wartę w nocy? | Já, þat geri ek gjarna. | Nei, aldri!; Vera má. Hversu mikit silfr fæ ek? | Na okręcie każdy trzyma wartę, więc „nigdy!” zamyka drogę.; Pytanie o srebro w tej chwili brzmi chciwie.
+w læt | daję (láta; láta vita – dać znać)
+w kveld | wieczór (í kveld – dziś wieczorem)
+e Gott. Ek læt þik vita fyrir kveld. | Dobrze. Dam ci znać przed wieczorem.
+
+@level 2 | Twoje pytania | patience=5 typed=0.25 extra=3 hint=bank
+partner Hallvarðr | H
+scene Wieczorem Hallvarðr sam cię znajduje. Uśmiecha się: teraz twoja kolej, żeby pytać.
+goal Zapytaj, kiedy wypływacie, ile trwa rejs, ile zarobisz i gdzie będziesz spać.
+win Hallvarðr ściska ci rękę: „Velkominn á skip!”
+partial Hallvarðr mówi, że jeszcze się zastanowi. Chyba dobrze poszło.
+fail Hallvarðr wzrusza ramionami: „Vera má.” Raczej cię nie weźmie.
+t Hefir þú spurningar? | Masz jakieś pytania? | Já. Nær siglum vér? | Potwierdź i zapytaj, kiedy wypływacie. | Nær to „kiedy”; po nær orzeczenie idzie przed podmiot: siglum vér.
+w dagan | świt (í dagan – o świcie)
+w Hversu | jak (hversu oft – jak często)
+t Á morgin í dagan. | Jutro o świcie. | Hversu lengi er ferðin? | Zapytaj, ile trwa podróż. | Ferð to „podróż”, ferðin to „ta podróż”.
+w fæ | dostaję (fá)
+t Fimm daga, ef byrr er góðr. | Pięć dni, jeśli wiatr będzie pomyślny. | Hvat fæ ek í kaup? | Zapytaj, ile dostaniesz zapłaty. | Kaup to „zapłata, zarobek”.
+w mat | jedzenie (biernik od matr)
+w hverjum | każdy (celownik)
+w degi | dzień (celownik od dagr)
+w sef | śpię (sofa)
+t Tíu silfr ok mat á hverjum degi. | Dziesięć srebrnych i jedzenie każdego dnia. | Þat er gott. Hvar sef ek? | Pochwal i zapytaj, gdzie będziesz spać. | Sef to „śpię” (od sofa).
+w þiljum | pokład (celownik l.mn. od þilja)
+w segli | żagiel (celownik od segl)
+w vanr | przyzwyczajony
+t Á þiljum, undir segli, sem allir. | Na pokładzie, pod żaglem, jak wszyscy. | Gott, ek em vanr því. | Powiedz, że jesteś do tego przyzwyczajony. | Vanr („przyzwyczajony”) łączy się z celownikiem: því.
+w ertu | jesteś (ert þú)
+w ráðinn | przyjęty, najęty
+w Sjáumsk | do zobaczenia (sjásk)
+o Þá ertu ráðinn! Sjáumsk á morgin. | W takim razie jesteś przyjęty! Do zobaczenia jutro. | Þökk! Ek kem í dagan. | Ek kem, ef ek vakna.; Ek vil meira silfr! | „Przyjdę, jeśli się obudzę” brzmi niepewnie, a okręt nie czeka.; Targowanie się zaraz po przyjęciu do załogi to zły pomysł.
+e Velkominn á skip! | Witaj na pokładzie!
