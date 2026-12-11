@@ -618,6 +618,321 @@ Nowe słowa: paikkasi = twoje miejsce (paikka + -si), ylös = do góry, lokeroon
 | 10 | Onko sinulla tullattavaa? Sitä tulli kysyy. *(Masz coś do oclenia? O to zapyta cło.)* | **Ei, minulla ei ole mitään tullattavaa.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” w przeczeniu to mitään. |
 | 11 | Silloin kaikki on hyvin. Tervetuloa Puolaan ja hauskoja häitä! *(Wtedy wszystko w porządku. Witamy w Polsce i udanego wesela!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Tampere, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Farmaseutti  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: voin = mogę (voida), päänsärkyä = ból głowy (forma cząstkowa od päänsärky), lähtien = od (o czasie: mistä lähtien – od kiedy), Eilisestä = od wczoraj (eilinen), kuumetta = gorączki (forma cząstkowa od kuume), suosittelen = polecam (suositella), tabletteja = tabletki (forma cząstkowa l.mn. od tabletti), kertaa = razy (kolme kertaa – trzy razy), päivässä = dziennie (dosł. w dniu), ruoan = jedzenia (ruoan jälkeen – po jedzeniu), Euro = euro, Pikaista = szybkiego (pikaista paranemista – szybkiego powrotu do zdrowia), paranemista = wyzdrowienia
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Hyvää päivää! Miten voin auttaa? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Hyvää päivää! Minulla on päänsärkyä.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Ból głowy” to päänsärky; „mam” to minulla on. |
+| 2 | Mistä lähtien sinulla on ollut päänsärkyä? *(Od kiedy boli Pana głowa?)* | **Eilisestä lähtien.** *(Powiedz, że od wczoraj.)* | „Od wczoraj” to eilisestä lähtien. |
+| 3 | Onko sinulla myös kuumetta? *(Czy ma Pan też gorączkę?)* | **Ei, minulla ei ole kuumetta.** *(Zaprzecz, że masz gorączkę.)* | „Nie mam” to minulla ei ole + forma cząstkowa: kuumetta. |
+| 4 | Sitten suosittelen näitä tabletteja. *(W takim razie polecam te tabletki.)* | **Kuinka usein minun pitää ottaa niitä?** *(Zapytaj, jak często masz brać tabletki.)* | „Jak często” to kuinka usein; minun pitää to „muszę”. |
+| 5 | Kolme kertaa päivässä, ruoan jälkeen. *(Trzy razy dziennie, po jedzeniu.)* | **Kiitos. Paljonko se maksaa?** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to paljonko se maksaa? |
+| 6 | Se tekee kahdeksan euroa viisikymmentä. *(To będzie osiem euro pięćdziesiąt.)* | **Tässä on kymmenen euroa.** *(Podaj dziesięć euro.)* | Tässä on to „proszę, oto”. |
+| 7 | Euro viisikymmentä takaisin. Pikaista paranemista! *(Euro pięćdziesiąt reszty. Szybkiego powrotu do zdrowia!)* | **Kiitos paljon! Näkemiin!** *(Podziękuj i pożegnaj się.)* | Pikaista paranemista mówi się choremu; odpowiada się po prostu kiitos. |
+| 8 | Näkemiin! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Istu = usiądź (istua), vaivaa = dolega (mikä vaivaa? – co dolega?), kurkkuni = moje gardło (kurkku), kipeä = obolały, chory, yskää = kaszel (forma cząstkowa od yskä), nuhaa = katar (forma cząstkowa od nuha), sairaana = chorym (olla sairaana – być chorym), flunssa = przeziębienie, grypa, Tupakoitko = czy palisz (tupakoida), tupakoi = pali; (en tupakoi – nie palę), Juo = pij (juoda), pysy = zostań (pysyä), Tarvitsenko = czy potrzebuję (tarvita), sairauslomatodistuksen = zwolnienie lekarskie (biernik od sairauslomatodistus), todistus = zaświadczenie, kolmeksi = na trzy, päiväksi = na dzień (kolmeksi päiväksi – na trzy dni), tohtori = doktor, Kiitti = dzięki, Moikka = cześć, pa, Vihdoinkin = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Päivää. Istu, ole hyvä. Mikä vaivaa? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Minun kurkkuni on kipeä.** *(Powiedz, że boli cię gardło.)* | „Boli mnie gardło” to kurkkuni on kipeä (dosł. „moje gardło jest obolałe”). |
+| 2 | Onko sinulla myös yskää? *(Czy ma Pan też kaszel?)* | **Kyllä, minulla on yskää ja nuhaa.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszel” to yskä, „katar” to nuha (w formie cząstkowej). |
+| 3 | Kuinka kauan olet ollut sairaana? *(Od kiedy jest Pan chory?)* | **Kolme päivää.** *(Powiedz, że od trzech dni.)* | Okres czasu podaje się bez przyimka: kolme päivää. |
+| 4 | Sinulla on flunssa. Tupakoitko? *(Ma Pan przeziębienie. Czy Pan pali?)* | **En, en tupakoi.** *(Zaprzecz, że palisz.)* | Przeczenie to odmieniany czasownik en + forma podstawowa: en tupakoi. |
+| 5 | Hyvä. Juo paljon teetä ja pysy kotona. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Tarvitsenko sairauslomatodistuksen?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to sairauslomatodistus. |
+| 6 | Kyllä, tässä on todistus kolmeksi päiväksi. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Kiitos paljon, tohtori!** (dobra); złe: Kiitti. Moikka!; Vihdoinkin! | Moikka mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Pikaista paranemista! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Helsinkach. Wszędzie pachnie świeżym chlebem i truskawkami, a ty masz w kieszeni kilka euro.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Myyjä  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Tuoreita = świeże (forma cząstkowa l.mn. od tuore), tuoreita = świeże (forma cząstkowa l.mn. od tuore), tomaatteja = pomidory (forma cząstkowa l.mn. od tomaatti), omenat = jabłka (l.poj. omena), maksavat = kosztują (maksaa), kilo = kilogram, Saako = czy można (saako olla muuta? – coś jeszcze?), Tomaatit = pomidory, hyviä = dobre (forma cząstkowa l.mn. od hyvä), perunoita = ziemniaki (forma cząstkowa l.mn. od peruna), valitettavasti = niestety, käteisellä = gotówką (käteinen), kuusi = sześć, senttiä = centów (sentti), uudelleen = ponownie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Huomenta! Tuoreita omenoita, tuoreita tomaatteja! Mitä saisi olla? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Huomenta! Paljonko omenat maksavat?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest maksavat, nie maksaa. |
+| 2 | Kaksi euroa kilo. *(Kilogram kosztuje dwa euro.)* | **Kaksi kiloa omenoita, kiitos.** *(Weź dwa kilogramy jabłek.)* | Po liczebniku forma cząstkowa: kaksi kiloa omenoita. |
+| 3 | Selvä. Saako olla muuta? *(Chętnie. Coś jeszcze?)* | **Kyllä, puoli kiloa tomaatteja, kiitos.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół kilo” to puoli kiloa. |
+| 4 | Tomaatit ovat tänään tosi hyviä. Haluatko myös perunoita? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Ei kiitos. Siinä kaikki.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to siinä kaikki. |
+| 5 | Se tekee viisi euroa viisikymmentä. *(To będzie pięć euro pięćdziesiąt.)* | **Voinko maksaa kortilla?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to kortilla. |
+| 6 | Ei, valitettavasti vain käteisellä. *(Niestety, tylko gotówką.)* | **Ei se mitään. Tässä on kuusi euroa.** *(Powiedz, że nie ma problemu, i podaj sześć euro.)* | „Nic nie szkodzi” to ei se mitään. |
+| 7 | Viisikymmentä senttiä takaisin. Hyvää päivänjatkoa! *(Pięćdziesiąt centów reszty. Miłego dnia!)* | **Kiitos, samoin!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to samoin. |
+| 8 | Tervetuloa uudelleen! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Etsitkö = czy szukasz (etsiä), erityistä = szczególnego (erityinen), Annan = daję, dam (antaa), maksa = płacę (en maksa – nie płacę), viimeinen = ostatni, tarjoukseni = moja oferta (tarjous), Kaksikymmentäviisi = dwadzieścia pięć, olkoon = niech będzie, kaksikymmentäviisi = dwadzieścia pięć, Osaat = umiesz (osata), tinkiä = targować się, Toimiiko = czy działa (toimia), kai = chyba (totta kai – oczywiście), toimii = działa (toimia), tarvitsee = potrzebuje (tarvita), hehkulampun = żarówkę (biernik od hehkulamppu), lampun = lampę (biernik od lamppu), Nauti = ciesz się (nauttia), lampusta = lampą (nauti lampusta – ciesz się lampą)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za dwadzieścia pięć euro. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Päivää! Etsitkö jotain erityistä? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Kyllä, paljonko tämä lamppu maksaa?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to paljonko … maksaa. |
+| 2 | Lamppu? Neljäkymmentä euroa. Se on tosi vanha. *(Lampa? Czterdzieści euro. Jest bardzo stara.)* | **Se on liian kallis.** *(Powiedz, że to za drogo.)* | „Za drogo” to liian kallis. |
+| 3 | No hyvä. Paljonko haluat maksaa? *(No dobrze. Ile chce Pan zapłacić?)* | **Annan kaksikymmentä euroa.** (dobra); złe: Annan kaksi euroa.; En maksa mitään. | Dwa euro za lampę za czterdzieści to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Kaksikymmentä? Ei. Kolmekymmentä euroa, se on viimeinen tarjoukseni. *(Dwadzieścia? Nie. Trzydzieści euro, to moja ostatnia oferta.)* | **Kaksikymmentäviisi euroa?** *(Zaproponuj dwadzieścia pięć euro.)* | Liczby od 21 pisze się jednym słowem: kaksikymmentäviisi. |
+| 5 | No olkoon, kaksikymmentäviisi. Osaat tinkiä! *(No dobrze, dwadzieścia pięć. Umie Pan się targować!)* | **Kiitos! Toimiiko lamppu?** *(Podziękuj i zapytaj, czy lampa działa.)* | „Działa” to toimii; -ko robi pytanie. |
+| 6 | Totta kai se toimii! Se tarvitsee vain hehkulampun. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Hyvä, otan lampun.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to otan; lamppu w bierniku to lampun. |
+| 7 | Nauti lampusta! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Turku, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a pociąg odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Rouva  
+**Zakończenia:** win: Zdążyłeś na pociąg, a do tego pomogłeś turystce trafić do apteki. Turku już nie wydaje się takie wielkie. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Pociąg odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Näytät = wyglądasz (näyttää), eksyneeltä = na zagubionego (eksynyt), rautatieasema = dworzec kolejowy, liikennevaloihin = do świateł (liikennevalot), käänny = skręć (kääntyä), Juuri = właśnie (juuri niin – dokładnie tak), edessäsi = przed tobą, Kävellen = pieszo, avusta = za pomoc (apu)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Hei! Voinko auttaa? Näytät eksyneeltä. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Kyllä, kiitos. Missä on rautatieasema?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie jest” to missä on; dworzec kolejowy to rautatieasema. |
+| 2 | Asema? Mene suoraan liikennevaloihin asti. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **Ja sitten?** *(Zapytaj, co potem.)* | „A potem?” to ja sitten? |
+| 3 | Sitten käänny vasemmalle ja ota toinen katu oikealle. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **Toinen katu oikealle?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Juuri niin. Sitten asema on suoraan edessäsi. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Onko se kaukana?** *(Zapytaj, czy to daleko.)* | „Daleko” to kaukana. |
+| 5 | Ei, ei ole kaukana. Kävellen kymmenen minuuttia. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Kiitos paljon avusta!** *(Podziękuj za pomoc.)* | „Za pomoc” to końcówka -sta: avusta. |
+| 6 | Ole hyvä! Hyvää matkaa! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: puhutko = czy mówisz (puhua), ensimmäiselle = w pierwszą, kadulle = w ulicę (katu), tarkalleen = dokładnie, Pankin = banku (dopełniacz od pankki), Mahtavaa = świetnie, täältä = stąd (täältä kotoisin – stąd pochodzący), kuulu = należy (ei kuulu sinulle – to nie twoja sprawa), asunut = mieszkał (asua), vuoden = rok (biernik od vuosi)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po fińsku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Anteeksi, puhutko suomea? *(Przepraszam, mówi Pan po niemiecku?)* | **Kyllä, vähän.** *(Potwierdź: trochę.)* | „Trochę” to vähän. |
+| 2 | Missä on apteekki? *(Gdzie tu jest apteka?)* | **Mene suoraan.** *(Powiedz jej, żeby szła prosto.)* | Tryb rozkazujący to sam rdzeń czasownika: mene. |
+| 3 | Suoraan? Ja sitten? *(Prosto? A potem?)* | **Sitten käänny ensimmäiselle kadulle vasemmalle.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to ensimmäinen; „w ulicę” to kadulle. |
+| 4 | Ja missä apteekki on tarkalleen? *(A gdzie dokładnie jest apteka?)* | **Pankin vieressä.** *(Powiedz, że obok banku.)* | „Obok” to vieressä, po dopełniaczu: pankin vieressä. |
+| 5 | Mahtavaa, kiitos! Oletko täältä kotoisin? *(Super, dziękuję! Jest Pan stąd?)* | **En, olen Puolasta.** (dobra); złe: Ei kuulu sinulle.; Ei. Moikka. | „To nie twoja sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Puolasta? Ja tunnet tien niin hyvin! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Kiitos! Olen asunut täällä vuoden.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to olen asunut täällä vuoden. |
+| 7 | Hyvää päivänjatkoa sitten! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem w Laponii. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Respa  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: varaus = rezerwacja, vapaata = wolny (forma cząstkowa od vapaa), huonetta = pokój (forma cząstkowa od huone), Yhden = jednej (yhden hengen – jednoosobowy), hengen = osoby (henki), kahden = dwóch (kahden hengen – dwuosobowy), moneksi = na ile (kuinka moneksi yöksi – na ile nocy), yöksi = na noc (yö), Kolmeksi = na trzy, perjantaihin = do piątku (perjantai), yöltä = za noc, aamiaisen = śniadania (aamiaisen kanssa – ze śniadaniem), aikaan = o porze (mihin aikaan – o której), Seitsemästä = od siódmej, kymmeneen = do dziesiątej, avaimesi = twój klucz (avain), kaksisataaneljä = dwieście cztery, wifiä = wi-fi (forma cząstkowa), avaimessa = na kluczu
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Valitettavasti kaikki on varattu”. Brak miejsc.
+
+| 1 | Hyvää iltaa! Onko sinulla varaus? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Ei. Onko teillä vapaata huonetta?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to vapaa huone (w formie cząstkowej: vapaata huonetta). |
+| 2 | On. Yhden hengen vai kahden hengen huone? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Yhden hengen huone, kiitos.** *(Poproś o pokój jednoosobowy.)* | Yhden hengen to „jednoosobowy” (dosł. „dla jednej osoby”). |
+| 3 | Kuinka moneksi yöksi? *(Na ile nocy?)* | **Kolmeksi yöksi, perjantaihin asti.** *(Powiedz: na trzy noce, do piątku.)* | „Do” to końcówka -hin + asti: perjantaihin asti. |
+| 4 | Huone maksaa kahdeksankymmentä euroa yöltä, aamiaisen kanssa. *(Pokój kosztuje osiemdziesiąt euro za noc, ze śniadaniem.)* | **Mihin aikaan aamiainen on?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to mihin aikaan. |
+| 5 | Seitsemästä kymmeneen. Tässä avaimesi, huone kaksisataaneljä. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Onko täällä wifiä?** *(Zapytaj, czy jest tu wi-fi.)* | „Czy jest” to onko… + forma cząstkowa: wifiä. |
+| 6 | On, salasana on avaimessa. *(Tak, hasło jest na kluczu.)* | **Mahtavaa, kiitos! Hyvää yötä!** *(Podziękuj i życz dobrej nocy.)* | Hyvää yötä mówi się na dobranoc. |
+| 7 | Hyvää yötä! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Vastaanotto = recepcja; rejestracja, hätänä = w kłopocie (mikä hätänä? – co się stało?), Lämmitys = ogrzewanie, toimi = działa (ei toimi – nie działa), pahoillani = przykro mi (olen pahoillani), kovin = bardzo, Lähetän = wyślę (lähettää), teknikon = technika (biernik od teknikko), kiinni = zamknięty (mennä kiinni – zamykać się), Haluaisitko = czy chciałbyś (haluta), mieluummin = chętniej, raczej, toisen = inny (biernik od toinen), huoneen = pokój (biernik od huone), olisi = byłoby (olla), ystävällistä = uprzejme, rahani = moje pieniądze (raha), hätää = kłopotu (ei hätää – nie ma problemu), Saat = dostaniesz (saada), kolmesataa = trzysta, järvinäköalalla = z widokiem na jezioro, valmiina = gotowy
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Vastaanotto, hyvää iltaa. Miten voin auttaa? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Hyvää iltaa, täällä huone kaksisataaneljä.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon täällä… znaczy „tu…”. |
+| 2 | Niin, mikä hätänä? *(Tak, o co chodzi?)* | **Lämmitys ei toimi.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to ei toimi. |
+| 3 | Voi, olen pahoillani. Onko kovin kylmä? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Kyllä, huoneessa on tosi kylmä.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „Jest zimno” to on kylmä. |
+| 4 | Lähetän heti teknikon. *(Natychmiast przyślę technika.)* | **Ja ikkuna ei mene kiinni.** *(Dodaj, że okno się nie zamyka.)* | „Nie zamyka się” to ei mene kiinni. |
+| 5 | Se ei ole hyvä. Haluaisitko mieluummin toisen huoneen? *(To niedobrze. Woli Pan inny pokój?)* | **Kyllä, mielelläni. Se olisi tosi ystävällistä.** (dobra); złe: Kyllä. Nopeasti!; Ei, haluan rahani takaisin! | Samo „Kyllä. Nopeasti!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Ei hätää. Saat huoneen kolmesataa, järvinäköalalla. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Kiitos paljon! Tulen heti.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to heti. |
+| 7 | Uusi avaimesi on jo valmiina. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Helsinki, rano w metrze. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Poliisi  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: tapahtunut = stało się (tapahtua), varastettiin = skradziono (varastaa), tapahtui = stało się, Metrossa = w metrze, Tänä = tego (tänä aamuna – dziś rano), aamuna = rano (aamu), Puhelimeni = mój telefon (puhelin), lompakkoni = mój portfel (lompakko), Näitkö = czy widziałeś (nähdä), varkaan = złodzieja (biernik od varas), näin = widziałem (nähdä), Nowak = Nowak (nazwisko), parhaamme = nasze najlepsze (teemme parhaamme – zrobimy, co w naszej mocy)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Päivää. Mitä on tapahtunut? *(Dzień dobry. Co się stało?)* | **Minun laukkuni varastettiin!** *(Powiedz, że ukradziono ci torbę.)* | „Moja torba została skradziona” to laukkuni varastettiin. |
+| 2 | Voi ei! Missä se tapahtui? *(O nie! Gdzie to się stało?)* | **Metrossa.** *(Powiedz, że w metrze.)* | „W metrze” to końcówka -ssa: metrossa. |
+| 3 | Milloin se oli? *(Kiedy to było?)* | **Tänä aamuna kello kahdeksan.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to tänä aamuna. |
+| 4 | Mitä laukussa oli? *(Co było w torbie?)* | **Puhelimeni ja lompakkoni.** *(Wymień telefon i portfel.)* | „Mój portfel” to lompakkoni (końcówka -ni = „mój”). |
+| 5 | Näitkö varkaan? *(Czy widział Pan złodzieja?)* | **Kyllä, näin hänet.** *(Potwierdź, że go widziałeś.)* | „Go” to hänet; näin to „widziałem”. |
+| 6 | Hyvä. Mikä sinun nimesi on? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Nimeni on Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to nimeni on. |
+| 7 | Teemme parhaamme. Soitan sinulle. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: näit = widziałeś, näytti = wyglądał (miltä hän näytti? – jak wyglądał?), Millaiset = jakie (l.mn.), hänellä = on miał (hänellä oli – miał), Hänellä = on miał (hänellä oli – miał), lyhyet = krótkie, mustat = czarne, suunnilleen = mniej więcej, juoksi = pobiegł (juosta), uloskäyntiä = wyjście (uloskäynti), kohti = w kierunku, juoksee = biegnie, juoksemassa = w trakcie biegu, Allekirjoita = podpisz (allekirjoittaa), Tarvitsetko = czy potrzebujesz (tarvita), yhteydessä = w kontakcie (olemme yhteydessä – odezwiemy się)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Sinä näit varkaan. Miltä hän näytti? *(Widział Pan złodzieja. Jak wyglądał?)* | **Hän oli pitkä ja laiha.** *(Powiedz, że był wysoki i chudy.)* | „Był” to oli. |
+| 2 | Millaiset hiukset hänellä oli? *(Jakie miał włosy?)* | **Hänellä oli lyhyet mustat hiukset.** *(Powiedz, że miał krótkie, czarne włosy.)* | Hiukset to liczba mnoga: lyhyet mustat hiukset. |
+| 3 | Kuinka vanha hän oli suunnilleen? *(Ile mniej więcej miał lat?)* | **Noin kaksikymmentä vuotta.** *(Powiedz, że około dwudziestu lat.)* | „Około” to noin. |
+| 4 | Mitä hänellä oli päällä? *(Co miał na sobie?)* | **Hänellä oli punainen takki.** *(Powiedz, że miał czerwoną kurtkę.)* | „Miał na sobie” to hänellä oli päällä. |
+| 5 | Ja mihin hän juoksi? *(A dokąd pobiegł?)* | **Hän juoksi uloskäyntiä kohti.** (dobra); złe: Hän juoksee eilen uloskäyntiä kohti.; Hän on juoksemassa uloskäyntiä kohti. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: juoksi.; To znaczy „właśnie biegnie”, a mówisz o przeszłości. |
+| 6 | Kiitos, tämä auttaa paljon. Allekirjoita tähän, ole hyvä. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Tietysti. Tarvitsetko vielä jotain?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to vielä jotain. |
+| 7 | Ei, siinä kaikki. Olemme yhteydessä. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Vastaanotto  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Aino w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Hammaslääkäri = dentysta, Virtanen = Virtanen (nazwisko), haluaisin = chciałbym (haluta), varata = zarezerwować, umówić, ajan = termin (biernik od aika), kipuja = bóle (kipu), hammastani = mój ząb (hammas), särkee = boli (särkeä), Pääsetkö = czy możesz przyjść (päästä), tiistaina = we wtorek, töissä = w pracy, keskiviikkona = w środę, sopii = pasuje (sopia), Eli = czyli, Kuulemiin = do usłyszenia
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Hammaslääkäri Virtanen, hyvää päivää! *(Gabinet dentystyczny Virtanen, dzień dobry!)* | **Hyvää päivää, haluaisin varata ajan.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to varata aika (biernik: ajan). |
+| 2 | Kyllä, totta kai. Onko sinulla kipuja? *(Tak, chętnie. Czy coś Pana boli?)* | **Kyllä, minun hammastani särkee.** *(Potwierdź, że boli cię ząb.)* | „Boli mnie ząb” to hammastani särkee. |
+| 3 | Pääsetkö tiistaina kello kymmenen? *(Może Pan przyjść we wtorek o dziesiątej?)* | **En, tiistaina olen töissä.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to tiistaina. |
+| 4 | Entä keskiviikkona kello kaksi? *(A w środę o czternastej?)* | **Kyllä, keskiviikko sopii hyvin.** *(Zgódź się: środa pasuje.)* | „Pasuje” to sopii. |
+| 5 | Hyvä. Mikä sinun nimesi on? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Nimeni on Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po nimeni on. |
+| 6 | Kiitos. Eli keskiviikkona kello kaksi. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Kiitos paljon! Kuulemiin!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Przez telefon mówi się kuulemiin (od kuulla – słyszeć). |
+| 7 | Kuulemiin! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Ainą  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Moi = cześć, viikonloppuna = w weekend, Lauantaina = w sobotę, Mennäänkö = czy idziemy (mennä), elokuviin = do kina, dekkari = kryminał, alkaa = zaczyna się, tavataan = spotkajmy się (tavata), Elokuvateatterin = kina (dopełniacz od elokuvateatteri), varttia = kwadrans (varttia vaille – za kwadrans), vaille = bez, za, Okei = okej, liput = bilety (l.poj. lippu), ostan = kupię (ostaa), netistä = z internetu, osta = kup, Täydellistä = doskonale, lauantaina = w sobotę, innolla = z niecierpliwością (odotan innolla – nie mogę się doczekać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Aino. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Ainą do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Aino już kupiła popcorn. · partial: Spotkanie umówione, choć Aino dwa razy pytała: „Mitä sanoit?” · fail: Aino się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Moi, Aino täällä! Onko sinulla aikaa viikonloppuna? *(Cześć, tu Aino! Masz czas w weekend?)* | **Moi Aino! Lauantaina minulla on aikaa.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to lauantaina. |
+| 2 | Mahtavaa! Mennäänkö elokuviin? *(Super! Pójdziemy do kina?)* | **Hyvä idea! Mikä elokuva tulee?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | O filmie mówi się tulee (dosł. „przychodzi”). |
+| 3 | Uusi dekkari. Se alkaa kello kahdeksan. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Missä tavataan?** *(Zapytaj, gdzie się spotkacie.)* | Tavataan to „spotkajmy się”. |
+| 4 | Elokuvateatterin edessä, varttia vaille kahdeksan? *(Przed kinem, za kwadrans ósma?)* | **Okei, se sopii.** *(Zgódź się, że to pasuje.)* | „Za kwadrans ósma” to varttia vaille kahdeksan. |
+| 5 | Voitko ostaa liput? *(Możesz kupić bilety?)* | **Kyllä, ostan liput netistä.** (dobra); złe: Ei, osta sinä!; Kyllä, ostin liput eilen. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Täydellistä! Nähdään lauantaina! *(Świetnie! To do soboty!)* | **Nähdään lauantaina! Moikka!** *(Pożegnaj się do soboty.)* | Moikka mówi się do znajomych. |
+| 7 | Odotan innolla! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Rovaniemi. Hotel „Revontuli” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Leena Korhonen  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Revontuli”. · partial: Pani Korhonen obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Korhonen dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: itsestäsi = o sobie, Suomessa = w Finlandii, ammattisi = twój zawód (ammatti), ravintolassa = w restauracji, töihin = do pracy, Tykkään = lubię (tykätä), kokata = gotować, teidän = wasz, hotellinne = wasz hotel, tunnettu = znany, töitä = pracy (tehdä töitä – pracować), viikonloppuisin = w weekendy, saan = dostanę (saada), mennessä = do (o terminie: perjantaihin mennessä – do piątku)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Korhonen przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Korhonen coś notuje i kiwa głową z uznaniem. · partial: Pani Korhonen słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Korhonen odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Hyvää päivää! Istu, ole hyvä. Kerro vähän itsestäsi. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Nimeni on Nowak ja olen Puolasta.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to końcówka -sta: Puolasta. |
+| 2 | Kuinka kauan olet asunut Suomessa? *(Od jak dawna mieszka Pan w Niemczech?)* | **Olen asunut täällä kaksi vuotta.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | Czas perfekt: olen asunut. |
+| 3 | Ja mikä sinun ammattisi on? *(A jaki ma Pan zawód?)* | **Olen kokki.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: olen kokki. |
+| 4 | Missä olet työskennellyt tähän asti? *(Gdzie Pan dotąd pracował?)* | **Olen työskennellyt viisi vuotta ravintolassa.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | „W restauracji” to ravintolassa. |
+| 5 | Oikein hyvä. Miksi haluat töihin meille? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Tykkään kokata ja teidän hotellinne on tosi tunnettu.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to tykkään kokata. |
+| 6 | Voitko tehdä töitä myös viikonloppuisin? *(Czy może Pan pracować także w weekendy?)* | **Kyllä, se ei ole ongelma.** (dobra); złe: Ei, ei koskaan!; Ehkä. Paljonko rahaa saan? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Erinomaista. Olemme yhteydessä perjantaihin mennessä. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: kysyttävää = pytań (onko kysyttävää? – czy masz pytania?), työajat = godziny pracy, Kuudesta = od szóstej, kahteen = do drugiej, kahdesta = od drugiej, Montako = ile, lomapäivää = dni urlopu, vuodessa = w roku, Maaliskuun = marca (dopełniacz od maaliskuu), ensimmäisenä = pierwszego, tehnyt = robił (tehdä), tiimissä = w zespole, maaliskuun = marca (dopełniacz od maaliskuu), tiimiin = do zespołu
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Korhonen odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Korhonen podaje ci rękę: „Tervetuloa tiimiin!” · partial: Pani Korhonen mówi, że da znać. Chyba dobrze poszło. · fail: Pani Korhonen patrzy na zegarek: „Olemme yhteydessä.” Raczej się nie odezwie.
+
+| 1 | Onko sinulla kysyttävää? *(Czy ma Pan jeszcze pytania do nas?)* | **Kyllä. Millaiset työajat ovat?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to työajat. |
+| 2 | Kuudesta kahteen tai kahdesta kymmeneen. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Montako lomapäivää on?** *(Zapytaj, ile jest dni urlopu.)* | „Dni urlopu” to lomapäivät. |
+| 3 | Kolmekymmentä päivää vuodessa. *(Trzydzieści dni w roku.)* | **Hyvä. Milloin voin aloittaa?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po voin stoi bezokolicznik: aloittaa. |
+| 4 | Maaliskuun ensimmäisenä. Oletko tehnyt töitä tiimissä? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Kyllä, olen aina tehnyt töitä tiimissä.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | „W zespole” to tiimissä. |
+| 5 | Hienoa. Nähdään siis maaliskuun ensimmäisenä! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Kiitos paljon! Olen tosi iloinen.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę” to olen tosi iloinen. |
+| 6 | Tervetuloa tiimiin! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
