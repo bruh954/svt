@@ -618,6 +618,321 @@ Nowe słowa: Sætið = miejsce (sæti + -ð), númer = numer, hólfið = schowek
 | 10 | Ertu með eitthvað til að tollafgreiða? Tollurinn spyr um það. *(Masz coś do oclenia? Cło o to zapyta.)* | **Nei, ég er ekki með neitt til að tollafgreiða.** *(Powiedz, że nie masz nic do oclenia.)* | „Nic” to neitt; „do oclenia” to til að tollafgreiða. |
 | 11 | Þá er allt í lagi. Velkominn til Póllands og góða skemmtun í brúðkaupinu! *(Wtedy wszystko w porządku. Witaj w Polsce i dobrej zabawy na weselu!)* | — |  |
 
+## Apteka i lekarz (apteka)
+
+**Scena:** Akureyri, poniedziałek rano. Od wczoraj źle się czujesz, a w poniedziałek trzeba działać: najpierw apteka, potem lekarz.  
+**Cel:** Opowiedz, co ci dolega, kup lekarstwo i załatw zwolnienie lekarskie.  
+**Rozmówca:** Lyfjafræðingur  
+**Zakończenia:** win: Masz tabletki, receptę i zwolnienie. Kładziesz się do łóżka z herbatą i czystym sumieniem. · partial: Wszystko załatwione, choć farmaceutka i lekarka kilka razy musiały się domyślać, co cię boli. · fail: Nikt nie zrozumiał, co ci dolega. Wracasz do domu z pudełkiem witaminy C i dalej cię boli.  
+
+### Poziom 1: W aptece  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: aðstoðað = pomóc (aðstoða), hausverk = ból głowy (biernik od hausverkur), Síðan = od (o czasie: síðan í gær – od wczoraj), hita = gorączkę (biernik od hiti), mæli = polecam (mæla með), þessum = tymi (celownik l.mn.), töflum = tabletkami (celownik l.mn. od tafla), þær = je (rodzaj żeński, l.mn.), Þrisvar = trzy razy, mat = jedzeniu (eftir mat – po jedzeniu), bata = poprawy (góðan bata – szybkiego powrotu do zdrowia)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Mała apteka przy rynku. Farmaceutka w białym fartuchu uśmiecha się zza lady.  
+*Cel:* Powiedz, co ci dolega, dowiedz się, jak brać tabletki, i zapłać.  
+*Zakończenia:* win: Farmaceutka podaje ci tabletki i życzy zdrowia. Wiesz dokładnie, jak je brać. · partial: Kupiłeś tabletki, ale farmaceutka dwa razy musiała pytać, o co chodzi. · fail: Farmaceutka nie rozumie, czego potrzebujesz, i daje ci ulotkę o witaminach.
+
+| 1 | Góðan dag! Hvernig get ég aðstoðað? *(Dzień dobry! W czym mogę Panu pomóc?)* | **Góðan dag! Ég er með hausverk.** *(Przywitaj się i powiedz, że boli cię głowa.)* | „Mam ból głowy” to ég er með hausverk (dosł. „jestem z bólem głowy”). |
+| 2 | Síðan hvenær? *(Od kiedy boli Pana głowa?)* | **Síðan í gær.** *(Powiedz, że od wczoraj.)* | „Od wczoraj” to síðan í gær. |
+| 3 | Ertu líka með hita? *(Czy ma Pan też gorączkę?)* | **Nei, ég er ekki með hita.** *(Zaprzecz, że masz gorączkę.)* | Przeczenie ekki stoi po czasowniku: ég er ekki. |
+| 4 | Þá mæli ég með þessum töflum. *(W takim razie polecam te tabletki.)* | **Hversu oft á ég að taka þær?** *(Zapytaj, jak często masz brać tabletki.)* | „Jak często” to hversu oft; á ég að to „mam”. |
+| 5 | Þrisvar á dag, eftir mat. *(Trzy razy dziennie, po jedzeniu.)* | **Takk. Hvað kostar þetta?** *(Podziękuj i zapytaj o cenę.)* | „Ile to kosztuje?” to hvað kostar þetta? |
+| 6 | Það eru fimmtán hundruð krónur. *(To będzie tysiąc pięćset koron.)* | **Gjörðu svo vel, tvö þúsund krónur.** *(Podaj dwa tysiące koron.)* | Gjörðu svo vel to „proszę, oto”. |
+| 7 | Fimm hundruð krónur til baka. Góðan bata! *(Pięćset koron reszty. Szybkiego powrotu do zdrowia!)* | **Takk fyrir! Bless!** *(Podziękuj i pożegnaj się.)* | Góðan bata mówi się choremu; odpowiada się po prostu takk. |
+| 8 | Bless bless! *(Do widzenia!)* | — |  |
+
+### Poziom 2: U lekarki  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Fáðu = weź (fáðu þér sæti – usiądź), hálsbólgu = ból gardła (biernik od hálsbólga), hósta = kaszel (biernik od hósti), búinn = skończony (hvað ertu búinn að vera lengi – od jak dawna jesteś), Reykirðu = czy palisz (reykja), reyki = palę, Drekktu = pij (drekka), vertu = bądź, zostań (vera), veikindavottorð = zwolnienie lekarskie, vottorðið = zaświadczenie (vottorð), Bæ = pa, cześć, Loksins = nareszcie
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Poczekalnia pełna kaszlących ludzi. W końcu lekarka woła cię do gabinetu.  
+*Cel:* Opisz objawy, odpowiedz na pytania i poproś o zwolnienie do pracy.  
+*Zakończenia:* win: Lekarka wypisuje receptę i zwolnienie na trzy dni. Możesz spokojnie chorować. · partial: Dostałeś receptę, ale lekarka kilka razy dopytywała, co dokładnie cię boli. · fail: Lekarka nie rozumie twoich objawów i odsyła cię na badania. Następny termin za trzy tygodnie.
+
+| 1 | Góðan dag. Fáðu þér sæti. Hvað er að? *(Dzień dobry! Proszę usiąść. Co Panu dolega?)* | **Ég er með hálsbólgu.** *(Powiedz, że boli cię gardło.)* | „Ból gardła” to hálsbólga; po með biernik: hálsbólgu. |
+| 2 | Ertu líka með hósta? *(Czy ma Pan też kaszel?)* | **Já, ég er með hósta og kvef.** *(Potwierdź i dodaj, że masz katar.)* | „Kaszel” to hósti, „katar” to kvef. |
+| 3 | Hvað ertu búinn að vera lengi veikur? *(Od kiedy jest Pan chory?)* | **Í þrjá daga.** *(Powiedz, że od trzech dni.)* | „Od trzech dni” to í þrjá daga. |
+| 4 | Þú ert með kvef. Reykirðu? *(Ma Pan przeziębienie. Czy Pan pali?)* | **Nei, ég reyki ekki.** *(Zaprzecz, że palisz.)* | Przeczenie ekki stoi po czasowniku: ég reyki ekki. |
+| 5 | Gott. Drekktu mikið te og vertu heima. *(Dobrze. Proszę pić dużo herbaty i zostać w domu.)* | **Þarf ég veikindavottorð?** *(Zapytaj, czy potrzebujesz zwolnienia lekarskiego.)* | „Zwolnienie lekarskie” to veikindavottorð. |
+| 6 | Já, hér er vottorðið þitt fyrir þrjá daga. *(Tak, oto Pana zwolnienie na trzy dni.)* | **Takk kærlega, læknir!** (dobra); złe: Takk. Bæ!; Loksins! | Bæ mówi się do znajomych, nie do lekarki.; „Nareszcie!” brzmi, jakbyś przyszedł tylko po zwolnienie. |
+| 7 | Góðan bata! *(Szybkiego powrotu do zdrowia!)* | — |  |
+
+## Na targu (targ)
+
+**Scena:** Sobota, targ w Reykjavíku. Wszędzie pachnie świeżym chlebem i rybami, a ty masz w kieszeni kilka tysięcy koron.  
+**Cel:** Kup owoce i warzywa, a na pchlim targu potargój się o starą lampę.  
+**Rozmówca:** Sölukona  
+**Zakończenia:** win: Wracasz z pełną torbą i starą lampą kupioną za rozsądną cenę. Sprzedawcy machają ci na pożegnanie. · partial: Zakupy zrobione, choć sprzedawcy kilka razy musieli zgadywać, ile czego chcesz. · fail: Sprzedawcy cię nie rozumieją. Wracasz do domu z jednym ogórkiem.  
+
+### Poziom 1: Owoce i warzywa  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Fersk = świeże (rodzaj nijaki, l.mn.), ferskir = świeże (rodzaj męski, l.mn.), tómatar = pomidory (l.poj. tómatur), kosta = kosztują (kosta), eplin = te jabłka (epli + rodzajnik), kílóið = kilogram (kíló + rodzajnik), eplum = jabłkach (celownik l.mn. od epli), hálft = pół, tómötum = pomidorach (celownik l.mn.), Tómatarnir = te pomidory, góðir = dobre (rodzaj męski, l.mn.), kartöflur = ziemniaki, borgað = zapłacić (borga), miður = gorzej (því miður – niestety), næst = następnym razem (sjáumst næst – do następnego razu)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Stragan z owocami. Sprzedawczyni woła głośno i macha do przechodniów.  
+*Cel:* Zapytaj o ceny, kup jabłka i pomidory i zapłać.  
+*Zakończenia:* win: Sprzedawczyni dorzuca ci gratis jabłko „na drogę”. · partial: Kupiłeś, co trzeba, ale sprzedawczyni dwa razy pytała, ile chcesz. · fail: Sprzedawczyni macha ręką i obsługuje następnego klienta.
+
+| 1 | Góðan daginn! Fersk epli, ferskir tómatar! Hvað má bjóða þér? *(Dzień dobry! Świeże jabłka, świeże pomidory! Co podać?)* | **Góðan daginn! Hvað kosta eplin?** *(Przywitaj się i zapytaj o cenę jabłek.)* | Przy liczbie mnogiej jest kosta, nie kostar. |
+| 2 | Fimm hundruð krónur kílóið. *(Kilogram kosztuje pięćset koron.)* | **Tvö kíló af eplum, takk.** *(Weź dwa kilogramy jabłek.)* | Po af celownik: af eplum. |
+| 3 | Gott. Eitthvað fleira? *(Chętnie. Coś jeszcze?)* | **Já, hálft kíló af tómötum, takk.** *(Poproś jeszcze o pół kilo pomidorów.)* | „Pół kilo” to hálft kíló. |
+| 4 | Tómatarnir eru mjög góðir í dag. Viltu líka kartöflur? *(Pomidory są dziś bardzo dobre. Chce Pan też ziemniaki?)* | **Nei, takk. Þetta er allt.** *(Odmów i powiedz, że to wszystko.)* | „To wszystko” to þetta er allt. |
+| 5 | Það eru tólf hundruð krónur. *(To będzie tysiąc dwieście koron.)* | **Get ég borgað með korti?** *(Zapytaj, czy możesz zapłacić kartą.)* | „Kartą” to með korti. |
+| 6 | Nei, því miður bara reiðufé. *(Niestety, tylko gotówką.)* | **Ekkert mál. Gjörðu svo vel, fimmtán hundruð krónur.** *(Powiedz, że nie ma problemu, i podaj tysiąc pięćset koron.)* | „Nie ma problemu” to ekkert mál. |
+| 7 | Þrjú hundruð krónur til baka. Eigðu góðan dag! *(Trzysta koron reszty. Miłego dnia!)* | **Takk, sömuleiðis!** *(Podziękuj i odwzajemnij życzenia.)* | „Nawzajem” to sömuleiðis. |
+| 8 | Sjáumst næst! *(Do następnego razu!)* | — |  |
+
+### Poziom 2: Pchli targ  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: sérstöku = szczególnego, lampinn = ta lampa (lampi + rodzajnik), Lampinn = ta lampa (lampi + rodzajnik), býð = oferuję (bjóða), síðasta = ostatnie, boð = oferta, kannt = umiesz (kunna), prútta = targować się, Virkar = działa (virka), virkar = działa (virka), vantar = brakuje (það vantar – brakuje), peru = żarówki (biernik od pera), lampann = lampę (biernik z rodzajnikiem), lampans = lampy (dopełniacz z rodzajnikiem)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pchli targ nad rzeką. Między starymi płytami stoi piękna mosiężna lampa. Handlarz z wąsem widzi, że ci się podoba.  
+*Cel:* Potargój się o lampę i kup ją taniej, niż chce handlarz.  
+*Zakończenia:* win: Lampa jest twoja za pięć tysięcy koron. Handlarz kręci głową z uznaniem. · partial: Kupiłeś lampę, ale handlarz kilka razy patrzył na ciebie z politowaniem. · fail: Handlarz obraża się i chowa lampę pod stół.
+
+| 1 | Halló! Ertu að leita að einhverju sérstöku? *(Dzień dobry! Szuka Pan czegoś konkretnego?)* | **Já, hvað kostar lampinn?** *(Potwierdź i zapytaj, ile kosztuje lampa.)* | „Ile kosztuje” to hvað kostar. |
+| 2 | Lampinn? Átta þúsund krónur. Hann er mjög gamall. *(Lampa? Osiem tysięcy koron. Jest bardzo stara.)* | **Það er of dýrt.** *(Powiedz, że to za drogo.)* | „Za drogo” to of dýrt. |
+| 3 | Jæja. Hvað viltu borga? *(No dobrze. Ile chce Pan zapłacić?)* | **Ég býð þér fjögur þúsund.** (dobra); złe: Ég býð þér fimm hundruð.; Ég borga ekkert. | Pięćset koron za lampę za osiem tysięcy to obraza.; „Nic nie zapłacę” kończy każde targowanie. |
+| 4 | Fjögur þúsund? Nei. Sex þúsund, það er mitt síðasta boð. *(Cztery tysiące? Nie. Sześć tysięcy, to moja ostatnia oferta.)* | **Fimm þúsund krónur?** *(Zaproponuj pięć tysięcy koron.)* | „Pięć tysięcy” to fimm þúsund. |
+| 5 | Allt í lagi, fimm þúsund. Þú kannt að prútta! *(No dobrze, pięć tysięcy. Umie Pan się targować!)* | **Takk! Virkar lampinn?** *(Podziękuj i zapytaj, czy lampa działa.)* | „Działa” to virkar. |
+| 6 | Auðvitað virkar hann! Það vantar bara peru. *(Oczywiście, że działa! Potrzebuje Pan tylko żarówki.)* | **Gott, ég tek lampann.** *(Powiedz, że bierzesz lampę.)* | „Biorę” to ég tek; lampinn w bierniku to lampann. |
+| 7 | Njóttu lampans! *(Miłej zabawy z lampą!)* | — |  |
+
+## Pytanie o drogę (droga)
+
+**Scena:** Reykjavík, pierwszy dzień wakacji. Telefon się rozładował, mapy nie ma, a autobus odjeżdża za pół godziny.  
+**Cel:** Dowiedz się, jak dojść na dworzec, a potem sam pomóż komuś, kto się zgubił.  
+**Rozmówca:** Kona  
+**Zakończenia:** win: Zdążyłeś na autobus, a do tego pomogłeś turystce trafić do apteki. Reykjavík już nie wydaje się taki wielki. · partial: Trafiłeś, gdzie trzeba, ale kilka razy krążyłeś w kółko. · fail: Zgubiłeś się na dobre. Autobus odjechał, a ty stoisz w porcie i patrzysz na statki.  
+
+### Poziom 1: Gdzie jest dworzec?  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: virðist = wydajesz się (virðast), villtur = zagubiony, strætóstöðin = dworzec autobusowy, Stöðin = dworzec, stacja, umferðarljósunum = świateł (celownik l.mn. od umferðarljós), beygirðu = skręcasz (beygja), götu = ulicę (biernik od gata), stöðin = dworzec, stacja, framan = przód (fyrir framan – przed), hjálpina = pomoc (biernik z rodzajnikiem od hjálp)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Ruchliwa ulica przy porcie. Starsza pani z psem widzi, że rozglądasz się bezradnie.  
+*Cel:* Zapytaj o drogę na dworzec, upewnij się, że dobrze zrozumiałeś, i podziękuj.  
+*Zakończenia:* win: Pani z psem uśmiecha się: znasz drogę i masz jeszcze czas na kawę. · partial: Wiesz, dokąd iść, choć pani musiała wszystko powtórzyć dwa razy. · fail: Pani nie rozumie, czego szukasz, i odsyła cię do portu.
+
+| 1 | Halló! Get ég hjálpað þér? Þú virðist vera villtur. *(Dzień dobry! Mogę Panu pomóc? Wygląda Pan na zagubionego.)* | **Já, takk. Hvar er strætóstöðin?** *(Zgódź się i zapytaj, gdzie jest dworzec.)* | „Gdzie jest” to hvar er; dworzec autobusowy to strætóstöð (na Islandii nie ma kolei). |
+| 2 | Stöðin? Farðu beint áfram að umferðarljósunum. *(Dworzec? Proszę iść tutaj prosto aż do świateł.)* | **Og svo?** *(Zapytaj, co potem.)* | „A potem?” to og svo? |
+| 3 | Svo beygirðu til vinstri og ferð aðra götu til hægri. *(Potem proszę skręcić w lewo i wziąć drugą ulicę w prawo.)* | **Aðra götu til hægri?** *(Upewnij się, że chodzi o drugą ulicę w prawo.)* | Powtórzenie z pytającą intonacją to grzeczny sposób, żeby się upewnić. |
+| 4 | Einmitt. Þá er stöðin beint fyrir framan þig. *(Dokładnie. Wtedy dworzec będzie prosto przed Panem.)* | **Er það langt?** *(Zapytaj, czy to daleko.)* | „Daleko” to langt. |
+| 5 | Nei, það er ekki langt. Tíu mínútur gangandi. *(Nie, niedaleko. Piechotą dziesięć minut.)* | **Takk kærlega fyrir hjálpina!** *(Podziękuj za pomoc.)* | „Za pomoc” to fyrir hjálpina. |
+| 6 | Ekkert að þakka! Góða ferð! *(Nie ma za co! Szczęśliwej podróży!)* | — |  |
+
+### Poziom 2: Teraz ty pokazujesz drogę  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: apótekið = apteka (apótek + rodzajnik), fyrstu = pierwszą, nákvæmlega = dokładnie, hliðina = bok (við hliðina á – obok), bankanum = banku (celownik z rodzajnikiem), héðan = stąd, svona = tak, eitt = jeden (eitt ár – rok)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Kilka dni później znasz już okolicę. Turystka z mapą zatrzymuje cię na chodniku.  
+*Cel:* Wytłumacz turystce, jak dojść do apteki: prosto, w lewo, obok banku.  
+*Zakończenia:* win: Turystka trafia do apteki i macha ci z daleka. Mówisz po islandzku jak miejscowy! · partial: Turystka w końcu trafia, choć dwa razy prosiła cię o powtórzenie. · fail: Turystka idzie w zupełnie złą stronę. Lepiej było pokazać palcem.
+
+| 1 | Afsakið, talar þú íslensku? *(Przepraszam, mówi Pan po niemiecku?)* | **Já, smá.** *(Potwierdź: trochę.)* | „Trochę” to smá. |
+| 2 | Hvar er apótekið? *(Gdzie tu jest apteka?)* | **Farðu beint áfram.** *(Powiedz jej, żeby szła prosto.)* | Tryb rozkazujący od fara to farðu. |
+| 3 | Beint áfram? Og svo? *(Prosto? A potem?)* | **Svo beygirðu inn fyrstu götu til vinstri.** *(Powiedz, żeby skręciła w pierwszą ulicę w lewo.)* | „Pierwsza” to fyrsta, w bierniku fyrstu. |
+| 4 | Og hvar nákvæmlega er apótekið? *(A gdzie dokładnie jest apteka?)* | **Við hliðina á bankanum.** *(Powiedz, że obok banku.)* | „Obok banku” to við hliðina á bankanum. |
+| 5 | Frábært, takk! Ertu héðan? *(Super, dziękuję! Jest Pan stąd?)* | **Nei, ég er frá Póllandi.** (dobra); złe: Það kemur þér ekki við.; Nei. Bæ. | „To nie twoja sprawa” brzmi bardzo niegrzecznie.; Za szorstko: turystce robi się przykro. |
+| 6 | Frá Póllandi? Og þú þekkir leiðina svona vel! *(Z Polski? A tak dobrze zna Pan drogę!)* | **Takk! Ég hef búið hér í eitt ár.** *(Podziękuj i powiedz, że mieszkasz tu od roku.)* | „Mieszkam tu od roku” to ég hef búið hér í eitt ár. |
+| 7 | Eigðu þá góðan dag! *(To miłego dnia!)* | — |  |
+
+## Pokój w hotelu (hotel)
+
+**Scena:** Wieczorem docierasz do małego hotelu nad jeziorem Mývatn. Nie masz rezerwacji, a zaczyna padać.  
+**Cel:** Zdobądź pokój, a gdy coś w nim nie działa, załatw to grzecznie, ale skutecznie.  
+**Rozmówca:** Móttaka  
+**Zakończenia:** win: Śpisz w ciepłym pokoju z widokiem na jezioro, a recepcjonista przynosi ci rano kawę „na przeprosiny”. · partial: Pokój jest, ogrzewanie w końcu działa, choć recepcjonista kilka razy nie wiedział, o co ci chodzi. · fail: Recepcjonista nie rozumie, czego chcesz. Noc spędzasz w samochodzie.  
+
+### Poziom 1: Rezerwacja  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: bókun = rezerwacja, Eins = jednego (eins manns – jednoosobowy), manns = osoby (maður), nætur = noce, þrjár = trzy (rodzaj żeński), föstudags = piątku (dopełniacz od föstudagur), Herbergið = ten pokój (herbergi + rodzajnik), nóttin = noc (za noc), lykillinn = klucz (lykill + rodzajnik), hérna = tutaj, lyklinum = kluczu (celownik z rodzajnikiem)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Drewniana recepcja, zapach kawy i dzwonek na ladzie. Recepcjonista odkłada gazetę.  
+*Cel:* Zapytaj o wolny pokój, powiedz, na ile nocy, i dowiedz się o śniadanie i wi-fi.  
+*Zakończenia:* win: Dostajesz klucz do pokoju 204 i hasło do wi-fi. Pora spać. · partial: Masz pokój, choć recepcjonista musiał kilka razy dopytywać. · fail: Recepcjonista rozkłada ręce: „Því miður er fullbókað”. Brak miejsc.
+
+| 1 | Gott kvöld! Ertu með bókun? *(Dobry wieczór! Czy ma Pan rezerwację?)* | **Nei. Áttu laust herbergi?** *(Zaprzecz i zapytaj o wolny pokój.)* | „Wolny pokój” to laust herbergi. |
+| 2 | Já. Eins manns eða tveggja manna? *(Tak. Pokój jednoosobowy czy dwuosobowy?)* | **Eins manns herbergi, takk.** *(Poproś o pokój jednoosobowy.)* | Eins manns to „jednoosobowy” (dosł. „jednej osoby”). |
+| 3 | Í hvað margar nætur? *(Na ile nocy?)* | **Í þrjár nætur, til föstudags.** *(Powiedz: na trzy noce, do piątku.)* | „Do piątku” to til föstudags (po til dopełniacz). |
+| 4 | Herbergið kostar tuttugu og fimm þúsund krónur nóttin, með morgunmat. *(Pokój kosztuje pięć tysięcy tysięcy koron za noc, ze śniadaniem.)* | **Klukkan hvað er morgunmaturinn?** *(Zapytaj, kiedy jest śniadanie.)* | „O której” to klukkan hvað. |
+| 5 | Frá sjö til tíu. Gjörðu svo vel, lykillinn þinn, herbergi tvö hundruð og fjögur. *(Od siódmej do dziesiątej. Oto Pana klucz, pokój 204.)* | **Er þráðlaust net hérna?** *(Zapytaj, czy jest tu wi-fi.)* | Wi-fi to po islandzku þráðlaust net. |
+| 6 | Já, lykilorðið er á lyklinum. *(Tak, hasło jest na kluczu.)* | **Frábært, takk! Góða nótt!** *(Podziękuj i życz dobrej nocy.)* | Góða nótt mówi się na dobranoc. |
+| 7 | Góða nótt! *(Dobrej nocy!)* | — |  |
+
+### Poziom 2: Coś nie działa  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Móttakan = recepcja, Hitinn = ogrzewanie (hiti + rodzajnik), Æ = och, sendi = wysyłam (senda), tæknimann = technika (biernik od tæknimaður), glugginn = okno (gluggi + rodzajnik), lokast = zamyka się (loka), frekar = raczej, gjarnan = chętnie, vingjarnlegt = uprzejme, peningana = pieniądze (biernik z rodzajnikiem), færð = dostajesz (fá), útsýni = widok, vatnið = jezioro (vatn + rodzajnik), Nýi = nowy
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jest północ. W pokoju zimno jak w lodówce, a okno samo się otwiera. Dzwonisz na recepcję.  
+*Cel:* Opisz, co nie działa, i grzecznie poproś o inny pokój.  
+*Zakończenia:* win: Dostajesz najlepszy pokój w hotelu z widokiem na jezioro. · partial: Ogrzewanie naprawione, choć recepcjonista kilka razy dopytywał, o co chodzi. · fail: Recepcjonista się rozłącza. Śpisz w kurtce.
+
+| 1 | Móttakan, gott kvöld. Hvernig get ég aðstoðað? *(Recepcja, dobry wieczór. W czym mogę pomóc?)* | **Gott kvöld, þetta er herbergi tvö hundruð og fjögur.** *(Przywitaj się i powiedz, z którego pokoju dzwonisz.)* | Przez telefon „tu…” to þetta er… |
+| 2 | Já, hvað er að? *(Tak, o co chodzi?)* | **Hitinn virkar ekki.** *(Powiedz, że ogrzewanie nie działa.)* | „Nie działa” to virkar ekki. |
+| 3 | Æ, því miður. Er mjög kalt? *(Och, przykro mi. Czy jest bardzo zimno?)* | **Já, það er mjög kalt í herberginu.** *(Potwierdź, że w pokoju jest bardzo zimno.)* | „Jest zimno” to það er kalt. |
+| 4 | Ég sendi tæknimann strax. *(Natychmiast przyślę technika.)* | **Og glugginn lokast ekki.** *(Dodaj, że okno się nie zamyka.)* | „Nie zamyka się” to lokast ekki. |
+| 5 | Það er ekki gott. Viltu frekar annað herbergi? *(To niedobrze. Woli Pan inny pokój?)* | **Já, gjarnan. Það væri mjög vingjarnlegt.** (dobra); złe: Já. Fljótt!; Nei, ég vil fá peningana mína aftur! | Samo „Já. Fljótt!” brzmi jak rozkaz.; Recepcjonista chce pomóc, a ty od razu żądasz zwrotu pieniędzy. |
+| 6 | Ekkert mál. Þú færð herbergi þrjú hundruð, með útsýni yfir vatnið. *(Nie ma problemu. Dostanie Pan pokój 300 z widokiem na jezioro.)* | **Takk kærlega! Ég kem strax.** *(Podziękuj i powiedz, że zaraz przyjdziesz.)* | „Zaraz, natychmiast” to strax. |
+| 7 | Nýi lykillinn þinn er tilbúinn. *(Pana nowy klucz już czeka.)* | — |  |
+
+## Kradzież (kradziez)
+
+**Scena:** Reykjavík, rano w autobusie. Ktoś cię popchnął, a kiedy wysiadasz, torby już nie ma. Idziesz na najbliższy posterunek policji.  
+**Cel:** Zgłoś kradzież: opowiedz, co się stało, i opisz złodzieja.  
+**Rozmówca:** Lögreglukona  
+**Zakończenia:** win: Po tygodniu dzwoni policja: złodziej złapany, a twój telefon wraca do ciebie. · partial: Zgłoszenie przyjęte, choć policjantka kilka razy dopytywała o szczegóły. · fail: Policjantka nie może nic zapisać, bo nie rozumie, co się stało. Torba przepada.  
+
+### Poziom 1: Zgłoszenie  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: gerðist = stało się (gerast), stolið = skradziony (stela), Síminn = telefon (sími + rodzajnik), veskið = portfel (veski + rodzajnik), Sástu = czy widziałeś (sjá), þjófinn = złodzieja (biernik od þjófur), Nowak = Nowak (nazwisko), getum = możemy (geta), hringi = dzwonię (hringja í – dzwonić do)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Posterunek policji. Policjantka odkłada kubek kawy i bierze formularz.  
+*Cel:* Powiedz, co ci ukradziono, gdzie i kiedy to się stało.  
+*Zakończenia:* win: Policjantka zapisuje wszystko i obiecuje się odezwać. · partial: Zgłoszenie przyjęte, ale policjantka kilka razy musiała pytać ponownie. · fail: Policjantka kręci głową: z tych informacji nic nie da się zrobić.
+
+| 1 | Góðan dag. Hvað gerðist? *(Dzień dobry. Co się stało?)* | **Það var stolið töskunni minni!** *(Powiedz, że ukradziono ci torbę.)* | „Ukradziono mi torbę” to það var stolið töskunni minni (celownik). |
+| 2 | Æ, nei! Hvar gerðist það? *(O nie! Gdzie to się stało?)* | **Í strætó.** *(Powiedz, że w autobusie.)* | „W autobusie” to í strætó. |
+| 3 | Hvenær var það? *(Kiedy to było?)* | **Í morgun klukkan átta.** *(Powiedz: dziś rano o ósmej.)* | „Dziś rano” to í morgun. |
+| 4 | Hvað var í töskunni? *(Co było w torbie?)* | **Síminn minn og veskið mitt.** *(Wymień telefon i portfel.)* | „Portfel” to veski; zaimek stoi po rzeczowniku: veskið mitt. |
+| 5 | Sástu þjófinn? *(Czy widział Pan złodzieja?)* | **Já, ég sá hann.** *(Potwierdź, że go widziałeś.)* | „Go” to hann; sá to „widziałem”. |
+| 6 | Gott. Hvað heitir þú? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Ég heiti Nowak.** *(Podaj nazwisko: Nowak.)* | „Nazywam się” to ég heiti. |
+| 7 | Við gerum allt sem við getum. Ég hringi í þig. *(Zrobimy, co w naszej mocy. Zadzwonię do Pana.)* | — |  |
+
+### Poziom 2: Rysopis  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: sást = widziałeś (sjá), leit = wyglądał (hvernig leit hann út – jak wyglądał), stutt = krótkie, svart = czarne, bil = odstęp (um það bil – mniej więcej), tvítugur = dwudziestoletni, rauðum = czerwonej (celownik), jakka = kurtce (celownik od jakki), hljóp = pobiegł (hlaupa), hleypur = biegnie (hlaupa), mun = będzie (mun hlaupa – pobiegnie), hjálpar = pomaga (hjálpa), Skrifaðu = napisz (skrifa undir – podpisać), samband = kontakt (við höfum samband – odezwiemy się)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Policjantka otwiera nowy formularz i patrzy na ciebie uważnie. Teraz liczy się każdy szczegół.  
+*Cel:* Opisz złodzieja: wzrost, włosy, wiek, ubranie i dokąd uciekł.  
+*Zakończenia:* win: Policjantka rozpoznaje złodzieja z twojego opisu: to stary znajomy policji. · partial: Opis przydał się, choć część szczegółów była niejasna. · fail: Policjantka odkłada długopis: z takim opisem pasuje pół miasta.
+
+| 1 | Þú sást þjófinn. Hvernig leit hann út? *(Widział Pan złodzieja. Jak wyglądał?)* | **Hann var hár og grannur.** *(Powiedz, że był wysoki i chudy.)* | „Był” to var. |
+| 2 | Hvernig hár var hann með? *(Jakie miał włosy?)* | **Hann var með stutt svart hár.** *(Powiedz, że miał krótkie, czarne włosy.)* | Hár (włosy) to rzeczownik w liczbie pojedynczej: stutt svart hár. |
+| 3 | Hvað var hann gamall, um það bil? *(Ile mniej więcej miał lat?)* | **Um það bil tvítugur.** *(Powiedz, że około dwudziestu lat.)* | „Dwudziestoletni” to tvítugur; „około” to um það bil. |
+| 4 | Í hverju var hann? *(Co miał na sobie?)* | **Hann var í rauðum jakka.** *(Powiedz, że miał czerwoną kurtkę.)* | „Miał na sobie czerwoną kurtkę” to hann var í rauðum jakka. |
+| 5 | Og hvert hljóp hann? *(A dokąd pobiegł?)* | **Hann hljóp að útganginum.** (dobra); złe: Hann hleypur að útganginum í gær.; Hann mun hlaupa að útganginum. | Mówisz o przeszłości, więc potrzebny jest czas przeszły: hljóp.; Mun hlaupa to czas przyszły, a mówisz o przeszłości. |
+| 6 | Takk, þetta hjálpar okkur mikið. Skrifaðu undir hér. *(Dziękuję, to nam bardzo pomoże. Proszę tu podpisać.)* | **Auðvitað. Þarftu eitthvað fleira?** *(Zgódź się i zapytaj, czy potrzeba czegoś jeszcze.)* | „Coś jeszcze” to eitthvað fleira. |
+| 7 | Nei, þetta er allt. Við höfum samband. *(Nie, to wszystko. Odezwiemy się do Pana.)* | — |  |
+
+## Przez telefon (telefon)
+
+**Scena:** Przez telefon nie widać gestów ani min, a ludzie mówią szybko. Ząb boli od rana, a w weekend chcesz wyjść z koleżanką do kina.  
+**Cel:** Umów wizytę u dentysty i spotkanie w kinie: dzień, godzina, miejsce.  
+**Rozmówca:** Tannlæknastofa  
+**Zakończenia:** win: Wizyta umówiona, bilety kupione, a ząb już prawie nie boli. · partial: Wszystko umówione, choć kilka razy prosiłeś o powtórzenie. · fail: Pomyliłeś dni i godziny. Dentysta czekał na ciebie we wtorek, a Sigrún w kinie sama.  
+
+### Poziom 1: U dentysty  (typed=0, hint=none, cierpliwość 6)
+
+Nowe słowa: Tannlæknastofa = gabinet dentystyczny, Jónssonar = Jónssona (dopełniacz od Jónsson), panta = zamówić (panta tíma – umówić wizytę), sjálfsagt = oczywiście, verki = bóle (með verki – z bólem), verkjar = boli (mig verkjar – boli mnie), þriðjudaginn = wtorek (á þriðjudaginn – we wtorek), miðvikudaginn = środę (á miðvikudaginn – w środę), hentar = pasuje (henta)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwonisz do gabinetu dentystycznego. Po trzech sygnałach odzywa się energiczny głos.  
+*Cel:* Umów wizytę: powiedz, co cię boli, i znajdź termin, który ci pasuje.  
+*Zakończenia:* win: Masz wizytę w środę o czternastej. Ząb już się boi. · partial: Termin umówiony, choć rejestratorka kilka razy pytała, o który dzień chodzi. · fail: Rejestratorka nie rozumie, kim jesteś, i odkłada słuchawkę.
+
+| 1 | Tannlæknastofa Jónssonar, góðan dag! *(Gabinet dentystyczny Jónsson, dzień dobry!)* | **Góðan dag, ég vil panta tíma.** *(Przywitaj się i powiedz, że chcesz umówić wizytę.)* | „Umówić wizytę” to panta tíma. |
+| 2 | Já, sjálfsagt. Ertu með verki? *(Tak, chętnie. Czy coś Pana boli?)* | **Já, mig verkjar í tönn.** *(Potwierdź, że boli cię ząb.)* | „Boli mnie ząb” to mig verkjar í tönn. |
+| 3 | Geturðu komið á þriðjudaginn klukkan tíu? *(Może Pan przyjść we wtorek o dziesiątej?)* | **Nei, á þriðjudaginn er ég að vinna.** *(Odmów, bo we wtorek pracujesz.)* | „We wtorek” to á þriðjudaginn. |
+| 4 | En á miðvikudaginn klukkan tvö? *(A w środę o czternastej?)* | **Já, miðvikudagur hentar mér.** *(Zgódź się: środa pasuje.)* | „Pasuje mi” to hentar mér. |
+| 5 | Gott. Hvað heitir þú? *(Dobrze. Jak brzmi Pana nazwisko?)* | **Ég heiti Nowak.** *(Podaj nazwisko: Nowak.)* | Przez telefon nazwisko podaje się po ég heiti. |
+| 6 | Takk. Þá er það miðvikudagur klukkan tvö. *(Dziękuję, panie Nowak. A więc środa, czternasta.)* | **Takk kærlega! Bless!** *(Podziękuj i pożegnaj się jak przez telefon.)* | Bless to zwykłe pożegnanie, także przez telefon. |
+| 7 | Bless! *(Do usłyszenia!)* | — |  |
+
+### Poziom 2: Kino z Sigrún  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: Sigrún = Sigrún (imię), laus = wolny, helgina = weekend (um helgina – w weekend), laugardaginn = sobotę (á laugardaginn – w sobotę), Eigum = mamy (eigum við að – czy mamy, może), sýnd = pokazywany, glæpamynd = kryminał (film), byrjar = zaczyna się (byrja), hittumst = spotkamy się (hittast), bíóið = kino (bíó + rodzajnik), korter = kwadrans (korter í átta – za kwadrans ósma), keypt = kupić (geturðu keypt – możesz kupić), miðana = bilety (biernik z rodzajnikiem od miði), kaupi = kupię (kaupa), netinu = sieci (á netinu – w internecie), kaupir = kupujesz, Fullkomið = doskonale, Hlakka = cieszę się (hlakka til – nie mogę się doczekać)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Dzwoni twoja koleżanka Sigrún. W tle słychać muzykę i śmiech.  
+*Cel:* Umów się z Sigrún do kina: dzień, film, godzina i miejsce spotkania.  
+*Zakończenia:* win: Sobota, kwadrans przed ósmą, przed kinem. Sigrún już kupiła popcorn. · partial: Spotkanie umówione, choć Sigrún dwa razy pytała: „Hvað sagðirðu?” · fail: Sigrún się rozłącza, bo nic nie rozumie. Idzie do kina z kimś innym.
+
+| 1 | Hæ, þetta er Sigrún! Ertu laus um helgina? *(Cześć, tu Sigrún! Masz czas w weekend?)* | **Hæ, Sigrún! Ég er laus á laugardaginn.** *(Przywitaj się i powiedz, że w sobotę masz czas.)* | „W sobotę” to á laugardaginn. |
+| 2 | Frábært! Eigum við að fara í bíó? *(Super! Pójdziemy do kina?)* | **Góð hugmynd! Hvaða mynd er sýnd?** *(Pochwal pomysł i zapytaj, jaki film grają.)* | O filmie w kinie mówi się er sýnd („jest pokazywany”). |
+| 3 | Ný glæpamynd. Hún byrjar klukkan átta. *(Nowy kryminał. Zaczyna się o ósmej.)* | **Hvar hittumst við?** *(Zapytaj, gdzie się spotkacie.)* | Hittast to „spotkać się”. |
+| 4 | Fyrir framan bíóið, korter í átta? *(Przed kinem, za kwadrans ósma?)* | **Allt í lagi, það hentar mér.** *(Zgódź się, że to pasuje.)* | „Za kwadrans ósma” to korter í átta. |
+| 5 | Geturðu keypt miðana? *(Możesz kupić bilety?)* | **Já, ég kaupi miðana á netinu.** (dobra); złe: Nei, þú kaupir!; Já, ég keypti miðana í gær. | „Nie, ty kupujesz!” brzmi jak kłótnia.; Wczoraj? Przecież dopiero teraz się umówiliście. |
+| 6 | Fullkomið! Sjáumst á laugardaginn! *(Świetnie! To do soboty!)* | **Sjáumst á laugardaginn! Bæ!** *(Pożegnaj się do soboty.)* | Bæ mówi się do znajomych. |
+| 7 | Hlakka til! *(Cieszę się!)* | — |  |
+
+## Rozmowa o pracę (praca)
+
+**Scena:** Selfoss. Hotel „Fjallasýn” szuka kucharza, a ty masz dziś rozmowę kwalifikacyjną. Garnitur wyprasowany, serce bije szybko.  
+**Cel:** Przekonaj szefową kadr, że jesteś odpowiednią osobą, i dowiedz się, jak wygląda praca.  
+**Rozmówca:** Guðrún  
+**Zakończenia:** win: Dostajesz pracę. Pierwszego marca zakładasz biały fartuch hotelu „Fjallasýn”. · partial: Pani Guðrún obiecuje się odezwać. Brzmi to dobrze, ale nie pewnie. · fail: Pani Guðrún dziękuje za rozmowę i życzy ci powodzenia… gdzie indziej.  
+
+### Poziom 1: O sobie  (typed=0, hint=none, cierpliwość 5)
+
+Nowe słowa: gerirðu = robisz (hvað gerirðu – czym się zajmujesz), hingað = dotąd (hingað til), veitingastað = restauracji (celownik od veitingastaður), finnst = wydaje się (mér finnst gaman – lubię), ykkar = wasz, þekkt = znany, helgar = weekendy (um helgar – w weekendy), föstudag = piątek
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Jasny gabinet z widokiem na góry. Pani Guðrún przegląda twoje CV i podnosi wzrok.  
+*Cel:* Przedstaw się, opowiedz o swoim doświadczeniu i powiedz, dlaczego chcesz tu pracować.  
+*Zakończenia:* win: Pani Guðrún coś notuje i kiwa głową z uznaniem. · partial: Pani Guðrún słucha uprzejmie, ale kilka razy dopytuje. · fail: Pani Guðrún odkłada CV na bok. Rozmowa skończona.
+
+| 1 | Góðan dag! Fáðu þér sæti. Segðu mér aðeins frá þér. *(Dzień dobry! Proszę usiąść. Proszę opowiedzieć coś o sobie.)* | **Ég heiti Nowak og ég er frá Póllandi.** *(Przedstaw się nazwiskiem i powiedz, skąd jesteś.)* | „Jestem z” to ég er frá. |
+| 2 | Hvað hefurðu búið lengi á Íslandi? *(Od jak dawna mieszka Pan w Niemczech?)* | **Ég hef búið hér í tvö ár.** *(Powiedz, że mieszkasz tu od dwóch lat.)* | „Od dwóch lat” to í tvö ár. |
+| 3 | Og hvað gerirðu? *(A jaki ma Pan zawód?)* | **Ég er kokkur.** *(Powiedz, że z zawodu jesteś kucharzem.)* | Zawód podaje się bez rodzajnika: ég er kokkur. |
+| 4 | Hvar hefurðu unnið hingað til? *(Gdzie Pan dotąd pracował?)* | **Ég vann í fimm ár á veitingastað.** *(Powiedz, że pięć lat pracowałeś w restauracji.)* | „W restauracji” to á veitingastað. |
+| 5 | Mjög gott. Af hverju viltu vinna hjá okkur? *(Bardzo dobrze. Dlaczego chce Pan u nas pracować?)* | **Mér finnst gaman að elda og hótelið ykkar er mjög þekkt.** *(Powiedz, że lubisz gotować, a ich hotel jest bardzo znany.)* | „Lubię gotować” to mér finnst gaman að elda. |
+| 6 | Geturðu líka unnið um helgar? *(Czy może Pan pracować także w weekendy?)* | **Já, það er ekkert mál.** (dobra); złe: Nei, aldrei!; Kannski. Hvað fæ ég mikið borgað? | Kuchnia hotelu pracuje w weekendy, więc „nigdy!” zamyka drzwi.; Pytanie o pieniądze w tej chwili brzmi niegrzecznie. |
+| 7 | Frábært. Við höfum samband fyrir föstudag. *(Wspaniale. Odezwiemy się do piątku.)* | — |  |
+
+### Poziom 2: Twoje pytania  (typed=0.25, hint=bank, cierpliwość 5)
+
+Nowe słowa: einhverjar = jakieś, vinnutíminn = godziny pracy, frídagar = dni wolne, urlop, dagar = dni, ári = roku (á ári – w roku), byrjað = zacząć (byrja), Fyrsta = pierwszego, teymi = zespole, gleður = cieszy (það gleður mig – cieszę się), fyrsta = pierwszego, hlakka = cieszę się (hlakka til – nie mogę się doczekać), hópinn = grupę, zespół (biernik z rodzajnikiem od hópur)
+
+| # | Rozmówca | Uczeń (poprawnie) | Wyjaśnienie |
+|---|---|---|---|
+
+*Scena:* Pani Guðrún odkłada długopis i uśmiecha się. Teraz twoja kolej, żeby pytać.  
+*Cel:* Zapytaj o godziny pracy, urlop i datę rozpoczęcia.  
+*Zakończenia:* win: Pani Guðrún podaje ci rękę: „Velkominn í hópinn!” · partial: Pani Guðrún mówi, że da znać. Chyba dobrze poszło. · fail: Pani Guðrún patrzy na zegarek: „Við höfum samband.” Raczej się nie odezwie.
+
+| 1 | Ertu með einhverjar spurningar? *(Czy ma Pan jeszcze pytania do nas?)* | **Já. Hver er vinnutíminn?** *(Potwierdź i zapytaj o godziny pracy.)* | „Godziny pracy” to vinnutími. |
+| 2 | Frá sex til tvö eða frá tvö til tíu. *(Od szóstej do czternastej albo od czternastej do dwudziestej drugiej.)* | **Hvað eru margir frídagar?** *(Zapytaj, ile jest dni urlopu.)* | „Dni urlopu” to frídagar. |
+| 3 | Þrjátíu dagar á ári. *(Trzydzieści dni w roku.)* | **Það er gott. Hvenær get ég byrjað?** *(Pochwal i zapytaj, kiedy możesz zacząć.)* | Po get ég stoi imiesłów: byrjað. |
+| 4 | Fyrsta mars. Hefurðu unnið í teymi? *(Pierwszego marca. Czy pracował Pan już w zespole?)* | **Já, ég hef alltaf unnið í teymi.** *(Potwierdź, że zawsze pracowałeś w zespole.)* | „W zespole” to í teymi. |
+| 5 | Það gleður mig. Sjáumst þá fyrsta mars! *(Cieszę się. W takim razie widzimy się pierwszego marca!)* | **Takk kærlega! Ég hlakka mikið til.** *(Podziękuj i powiedz, że bardzo się cieszysz.)* | „Bardzo się cieszę (na to)” to ég hlakka mikið til. |
+| 6 | Velkominn í hópinn! *(Witamy w zespole!)* | — |  |
+
 ## Utarte zwroty (zakładka Powtórka)
 
 | po polsku | zwrot | uwaga |
